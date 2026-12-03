@@ -1,4 +1,5 @@
 catalog/
+order/
 .DS_Store
 
 .sass-cache/
