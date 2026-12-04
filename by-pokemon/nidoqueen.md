@@ -4,11 +4,11 @@ English products: **24** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728032_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoqueen 057/103](https://www.tcgplayer.com/product/728032)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728032_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoqueen 057/103](https://www.tcgplayer.com/product/728032)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632924_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoqueen 116/182](https://www.tcgplayer.com/product/632924)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516004_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidoqueen 031/165](https://www.tcgplayer.com/product/516004)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/87709_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoqueen - 2009 (David Cohen) 30/111](https://www.tcgplayer.com/product/479929)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.99 |
@@ -20,7 +20,7 @@ Unique designs: **20**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/183970_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoqueen - SM160 (Prerelease)](https://www.tcgplayer.com/product/183970)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $11.55 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183834_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nidoqueen 56/181](https://www.tcgplayer.com/product/183834)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.66 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/106985_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nidoqueen (23)](https://www.tcgplayer.com/product/106985)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $24.14 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95967_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nidoqueen (Omega) 69/160](https://www.tcgplayer.com/product/95967)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $2.49 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95967_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nidoqueen (Omega) 69/160](https://www.tcgplayer.com/product/95967)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $2.54 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/95966_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nidoqueen 68/160](https://www.tcgplayer.com/product/95966)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87712_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidoqueen (Delta Species) 7/101](https://www.tcgplayer.com/product/87712)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Holo Rare ★<br>**Market:** $35.60 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87711_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Nidoqueen 42/116](https://www.tcgplayer.com/product/87711)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.69 |

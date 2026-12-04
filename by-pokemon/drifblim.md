@@ -4,18 +4,18 @@ English products: **21** across **19** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/656256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drifblim - 006 (Cosmos Holo)](https://www.tcgplayer.com/product/656256)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/576974_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drifblim - 135 (Prerelease) [Staff]](https://www.tcgplayer.com/product/580336)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $24.09 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/576974_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drifblim - 135](https://www.tcgplayer.com/product/576974)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.98 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567287_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drifblim 061/142](https://www.tcgplayer.com/product/567287)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567287_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drifblim 061/142](https://www.tcgplayer.com/product/567287)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534670_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drifblim 156/091](https://www.tcgplayer.com/product/534670)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.90 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487956_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drifblim 090/198](https://www.tcgplayer.com/product/515671)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487956_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drifblim 090/198](https://www.tcgplayer.com/product/487956)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272265_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drifblim 064/189](https://www.tcgplayer.com/product/272265)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272265_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drifblim 064/189](https://www.tcgplayer.com/product/272265)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195011_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Drifblim 81/236](https://www.tcgplayer.com/product/195011)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.84 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/157669_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drifblim 52/156](https://www.tcgplayer.com/product/157669)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/121136_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drifblim 47/114](https://www.tcgplayer.com/product/121136)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |

@@ -4,16 +4,16 @@ English products: **18** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pelipper 039/159](https://www.tcgplayer.com/product/623466)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pelipper 039/159](https://www.tcgplayer.com/product/623466)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497577_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pelipper - 159/193](https://www.tcgplayer.com/product/538736)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497577_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pelipper 159/193](https://www.tcgplayer.com/product/497577)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/535200_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pelipper 204/091](https://www.tcgplayer.com/product/535200)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.06 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/501896_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pelipper - 022 (Prerelease) [Staff]](https://www.tcgplayer.com/product/527564)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $36.84 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/501896_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pelipper - 022 (Prerelease)](https://www.tcgplayer.com/product/501896)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.83 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/501896_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pelipper - 022 (Prerelease)](https://www.tcgplayer.com/product/501896)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.87 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213120_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pelipper 042/192](https://www.tcgplayer.com/product/213120)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170941_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pelipper 112/168](https://www.tcgplayer.com/product/170941)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126909_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pelipper 38/149](https://www.tcgplayer.com/product/126909)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

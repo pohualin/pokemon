@@ -4,13 +4,13 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 [Staff]](https://www.tcgplayer.com/product/707702)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $16.15 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 (Pitch Black Stamped)](https://www.tcgplayer.com/product/706133)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.43 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bastiodon - 062/084 (Non-Holo)](https://www.tcgplayer.com/product/707025)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 (Pitch Black Stamped)](https://www.tcgplayer.com/product/706133)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.46 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bastiodon - 062/084 (Non-Holo)](https://www.tcgplayer.com/product/707025)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bastiodon - 062/084](https://www.tcgplayer.com/product/704819)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704850_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bastiodon - 093/084](https://www.tcgplayer.com/product/704850)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272325_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bastiodon 110/189](https://www.tcgplayer.com/product/272325)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |

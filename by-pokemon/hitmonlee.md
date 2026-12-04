@@ -4,7 +4,7 @@ English products: **16** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,9 +17,9 @@ Unique designs: **16**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/92224_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hitmonlee 47/111](https://www.tcgplayer.com/product/92224)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86109_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hitmonlee - HGSS25](https://www.tcgplayer.com/product/86109)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $25.16 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86108_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hitmonlee 58/95](https://www.tcgplayer.com/product/86108)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $1.04 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86107_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hitmonlee 52/90](https://www.tcgplayer.com/product/86107)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.81 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86107_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hitmonlee 52/90](https://www.tcgplayer.com/product/86107)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.82 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86106_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hitmonlee 100/146](https://www.tcgplayer.com/product/86106)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.57 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86105_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hitmonlee 25/115](https://www.tcgplayer.com/product/86105)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $3.61 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86105_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hitmonlee 25/115](https://www.tcgplayer.com/product/86105)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $3.71 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86104_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hitmonlee 081/165](https://www.tcgplayer.com/product/86104)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $8.42 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86103_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hitmonlee 042/105](https://www.tcgplayer.com/product/86103)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $18.96 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86101_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hitmonlee 013/110](https://www.tcgplayer.com/product/86101)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $41.72 |

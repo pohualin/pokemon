@@ -4,15 +4,15 @@ English products: **17** across **12** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup (Poke Ball Pattern) 074/086](https://www.tcgplayer.com/product/642428)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup (Master Ball Pattern) 074/086](https://www.tcgplayer.com/product/642356)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.18 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup 074/086](https://www.tcgplayer.com/product/642187)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642268_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lillipup - 154/086](https://www.tcgplayer.com/product/642268)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.60 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509707_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lillipup 170/197](https://www.tcgplayer.com/product/509707)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup 074/086](https://www.tcgplayer.com/product/642187)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642268_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lillipup - 154/086](https://www.tcgplayer.com/product/642268)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509707_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lillipup 170/197](https://www.tcgplayer.com/product/509707)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246867_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lillipup 133/203](https://www.tcgplayer.com/product/246867)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201296_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lillipup 174/236](https://www.tcgplayer.com/product/201296)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/164212_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lillipup - 81/114 (League Promo) 081/114](https://www.tcgplayer.com/product/164212)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.58 |

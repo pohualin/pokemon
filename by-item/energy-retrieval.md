@@ -6,11 +6,11 @@ Unique designs: **14**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Retrieval 108/086](https://www.tcgplayer.com/product/693482)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Retrieval 108/086](https://www.tcgplayer.com/product/693482)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.38 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642194_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Retrieval (Poke Ball Pattern) 082/086](https://www.tcgplayer.com/product/644831)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642194_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Retrieval 082/086](https://www.tcgplayer.com/product/642194)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488076_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Energy Retrieval 171/198](https://www.tcgplayer.com/product/488076)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |

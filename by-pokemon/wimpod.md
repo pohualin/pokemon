@@ -4,13 +4,13 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727570_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wimpod 010/103](https://www.tcgplayer.com/product/727570)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727570_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wimpod 010/103](https://www.tcgplayer.com/product/727570)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wimpod 025/086](https://www.tcgplayer.com/product/693562)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wimpod - 191/182](https://www.tcgplayer.com/product/523872)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.50 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wimpod - 191/182](https://www.tcgplayer.com/product/523872)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.62 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523657_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wimpod - 048/182](https://www.tcgplayer.com/product/523657)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wimpod - 047/182](https://www.tcgplayer.com/product/523656)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138286_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wimpod - 2017 (Kabu Fukase) 16/147](https://www.tcgplayer.com/product/481930)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.34 |

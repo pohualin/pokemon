@@ -4,11 +4,11 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shedinja - 144/132](https://www.tcgplayer.com/product/654483)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.92 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shedinja - 144/132](https://www.tcgplayer.com/product/654483)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.81 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654400_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shedinja - 061/132](https://www.tcgplayer.com/product/654400)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/228156_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shedinja - 14/107 014/107](https://www.tcgplayer.com/product/228156)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.06 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226470_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shedinja 066/185](https://www.tcgplayer.com/product/226470)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.32 |

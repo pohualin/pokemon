@@ -4,14 +4,14 @@ English products: **13** across **11** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716474_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cosmog 078/128](https://www.tcgplayer.com/product/716474)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716474_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cosmog 078/128](https://www.tcgplayer.com/product/716474)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201274_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cosmog - 99/236](https://www.tcgplayer.com/product/499427)<br>**Set:** League & Championship Cards<br>**Rarity:** Common ●<br>**Market:** — |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201274_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cosmog - 99/236](https://www.tcgplayer.com/product/201274)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.26 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/250311_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cosmog 013/025](https://www.tcgplayer.com/product/250311)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201274_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cosmog - 99/236](https://www.tcgplayer.com/product/201274)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/250311_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cosmog 013/025](https://www.tcgplayer.com/product/250311)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195040_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cosmog - 100/236](https://www.tcgplayer.com/product/201275)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195040_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cosmog 100/236](https://www.tcgplayer.com/product/195040)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/183847_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cosmog 69/181](https://www.tcgplayer.com/product/183847)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.25 |

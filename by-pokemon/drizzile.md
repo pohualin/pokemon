@@ -4,11 +4,11 @@ English products: **8** across **6** sets
 
 Unique designs: **5**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654379_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drizzile 040/132](https://www.tcgplayer.com/product/654379)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654379_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drizzile 040/132](https://www.tcgplayer.com/product/654379)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208353_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drizzile - 2022 (Rikuto Ohashi) 056/202](https://www.tcgplayer.com/product/485013)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208353_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drizzile - 2022 (Sebastian Lashmet) 056/202](https://www.tcgplayer.com/product/484978)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208353_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drizzile - 056/202](https://www.tcgplayer.com/product/476001)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.65 |

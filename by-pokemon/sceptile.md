@@ -4,19 +4,19 @@ English products: **27** across **17** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189786_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sceptile - 10a/168 010a/168](https://www.tcgplayer.com/product/189786)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $5.10 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178823_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sceptile GX (Secret) 216/214](https://www.tcgplayer.com/product/178823)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $46.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189786_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sceptile - 10a/168 010a/168](https://www.tcgplayer.com/product/189786)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $5.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178823_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sceptile GX (Secret) 216/214](https://www.tcgplayer.com/product/178823)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $45.74 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178822_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sceptile GX (Full Art) 196/214](https://www.tcgplayer.com/product/178822)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.50 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178821_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sceptile GX 22/214](https://www.tcgplayer.com/product/178821)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.08 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/173065_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sceptile - 10/168 (SM Celestial Storm) 010/168](https://www.tcgplayer.com/product/173065)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $4.91 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170818_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sceptile 10/168](https://www.tcgplayer.com/product/170818)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $3.02 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/123628_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sceptile - 10/100 (DP Stormfront) 010/100](https://www.tcgplayer.com/product/123628)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $6.14 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/101507_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sceptile EX (84 Full Art) 84/98](https://www.tcgplayer.com/product/101507)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.92 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/101506_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [M Sceptile EX (85 Full Art) 85/98](https://www.tcgplayer.com/product/101506)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $125.13 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/101506_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [M Sceptile EX (85 Full Art) 85/98](https://www.tcgplayer.com/product/101506)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $123.82 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/100618_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [M Sceptile EX 8/98](https://www.tcgplayer.com/product/100618)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.13 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/100617_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sceptile EX 7/98](https://www.tcgplayer.com/product/100617)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.09 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/100509_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sceptile EX - XY53](https://www.tcgplayer.com/product/100509)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $11.01 |
@@ -27,7 +27,7 @@ Unique designs: **27**
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88954_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Sceptile ex 93/95](https://www.tcgplayer.com/product/88954)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $494.99 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88953_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Sceptile 8/116](https://www.tcgplayer.com/product/88953)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $9.73 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88952_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Sceptile (31)](https://www.tcgplayer.com/product/88952)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $3.51 |
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88951_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Sceptile (30)](https://www.tcgplayer.com/product/88951)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $4.72 |
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88951_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Sceptile (30)](https://www.tcgplayer.com/product/88951)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $4.81 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/88950_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Sceptile 10/100](https://www.tcgplayer.com/product/88950)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $76.96 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88949_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Sceptile 8/106](https://www.tcgplayer.com/product/88949)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $32.41 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88948_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Sceptile 005/017](https://www.tcgplayer.com/product/88948)<br>**Set:** POP Series 4<br>**Rarity:** Rare ★<br>**Market:** — |

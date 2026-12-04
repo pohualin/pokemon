@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,4 +17,4 @@ Unique designs: **3**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131050_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rescue Stretcher - 2017 (Naoto Suzuki) 130/145](https://www.tcgplayer.com/product/481903)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131050_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rescue Stretcher 130/145](https://www.tcgplayer.com/product/131050)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/190380_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rescue Stretcher - 130a/145 (Pokemon League)](https://www.tcgplayer.com/product/190380)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.39 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/138632_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rescue Stretcher (Secret) 165/147](https://www.tcgplayer.com/product/138632)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.25 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/138632_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rescue Stretcher (Secret) 165/147](https://www.tcgplayer.com/product/138632)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.24 |

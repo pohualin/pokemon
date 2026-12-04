@@ -4,18 +4,18 @@ English products: **27** across **23** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Geodude 044/159](https://www.tcgplayer.com/product/623471)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Geodude 044/159](https://www.tcgplayer.com/product/623471)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/153284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Geodude (Stamped) 043/083](https://www.tcgplayer.com/product/600060)<br>**Set:** Generations<br>**Rarity:** Promo<br>**Market:** $15.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/153284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Geodude - 43/83 (Toys R Us Promo) 043/083](https://www.tcgplayer.com/product/153284)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $99.43 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516569_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Geodude 074/165](https://www.tcgplayer.com/product/516569)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253339_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Geodude 135/264](https://www.tcgplayer.com/product/253339)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197677_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Geodude 33/68](https://www.tcgplayer.com/product/197677)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189186_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Geodude 87/214](https://www.tcgplayer.com/product/189186)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Geodude (35)](https://www.tcgplayer.com/product/183808)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Geodude (35)](https://www.tcgplayer.com/product/183808)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.92 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183807_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Geodude (34)](https://www.tcgplayer.com/product/183807)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149055_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Geodude 32/111](https://www.tcgplayer.com/product/149055)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/130942_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Geodude 40/145](https://www.tcgplayer.com/product/130942)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.20 |
@@ -31,7 +31,7 @@ Unique designs: **26**
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85686_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Geodude 110/165](https://www.tcgplayer.com/product/85686)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $6.32 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85685_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Geodude 077/110](https://www.tcgplayer.com/product/85685)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.04 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85683_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Geodude 44/64](https://www.tcgplayer.com/product/85683)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.06 |
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83965_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Brock's Geodude 068/132](https://www.tcgplayer.com/product/83965)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.18 |
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83964_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Brock's Geodude (66) 066/132](https://www.tcgplayer.com/product/83964)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.01 |
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83965_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Brock's Geodude 068/132](https://www.tcgplayer.com/product/83965)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.24 |
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83964_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Brock's Geodude (66) 066/132](https://www.tcgplayer.com/product/83964)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.09 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83963_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Brock's Geodude (38) 038/132](https://www.tcgplayer.com/product/83963)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $5.21 |
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/44449_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Geodude 47/62](https://www.tcgplayer.com/product/44449)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.67 |
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/44449_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Geodude 47/62](https://www.tcgplayer.com/product/44449)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.70 |

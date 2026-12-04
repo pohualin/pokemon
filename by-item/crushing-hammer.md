@@ -6,12 +6,12 @@ Unique designs: **12**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704862_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crushing Hammer 105/084](https://www.tcgplayer.com/product/704862)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.91 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684325_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Crushing Hammer 071/088](https://www.tcgplayer.com/product/684325)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704862_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crushing Hammer 105/084](https://www.tcgplayer.com/product/704862)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.88 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684325_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Crushing Hammer 071/088](https://www.tcgplayer.com/product/684325)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488073_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crushing Hammer - 2024 (Fernando Cifuentes) 168/198](https://www.tcgplayer.com/product/637578)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488073_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crushing Hammer 168/198](https://www.tcgplayer.com/product/488073)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478166_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Crushing Hammer 125/159](https://www.tcgplayer.com/product/478166)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |

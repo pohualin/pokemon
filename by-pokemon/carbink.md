@@ -4,18 +4,18 @@ English products: **14** across **8** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675929_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carbink - 117/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677084)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675929_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carbink - 117/217 (Love Ball)](https://www.tcgplayer.com/product/676944)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675929_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carbink - 117/217 (Love Ball)](https://www.tcgplayer.com/product/676944)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675929_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carbink - 117/217](https://www.tcgplayer.com/product/675929)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carbink - 242/217](https://www.tcgplayer.com/product/676054)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.53 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632896_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Carbink 086/182](https://www.tcgplayer.com/product/632896)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284003_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Carbink 108/196](https://www.tcgplayer.com/product/284003)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carbink - 242/217](https://www.tcgplayer.com/product/676054)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.51 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632896_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Carbink 086/182](https://www.tcgplayer.com/product/632896)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284003_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Carbink 108/196](https://www.tcgplayer.com/product/284003)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/236076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Carbink - 68/106 068/106](https://www.tcgplayer.com/product/236076)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.93 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178962_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Carbink (143)](https://www.tcgplayer.com/product/178962)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178962_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Carbink (143)](https://www.tcgplayer.com/product/178962)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178930_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Carbink (117)](https://www.tcgplayer.com/product/178930)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/117810_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Carbink (50)](https://www.tcgplayer.com/product/117810)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/117809_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Carbink (49)](https://www.tcgplayer.com/product/117809)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.70 |

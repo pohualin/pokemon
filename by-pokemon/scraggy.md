@@ -4,19 +4,19 @@ English products: **26** across **19** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716487_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scraggy - 094/128](https://www.tcgplayer.com/product/716487)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scraggy - 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.11 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675946_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scraggy (Energy Symbol Pattern) 134/217](https://www.tcgplayer.com/product/677099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716487_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scraggy - 094/128](https://www.tcgplayer.com/product/716487)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scraggy - 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.01 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675946_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scraggy (Energy Symbol Pattern) 134/217](https://www.tcgplayer.com/product/677099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675946_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scraggy (Quick Ball) 134/217](https://www.tcgplayer.com/product/676959)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675946_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scraggy 134/217](https://www.tcgplayer.com/product/675946)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675946_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scraggy 134/217](https://www.tcgplayer.com/product/675946)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scraggy (Poke Ball Pattern) 057/086](https://www.tcgplayer.com/product/642411)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.32 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scraggy (Master Ball Pattern) 057/086](https://www.tcgplayer.com/product/642339)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.04 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scraggy (Master Ball Pattern) 057/086](https://www.tcgplayer.com/product/642339)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.03 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scraggy 057/086](https://www.tcgplayer.com/product/642169)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642251_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scraggy - 138/086](https://www.tcgplayer.com/product/642251)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.07 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642251_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scraggy - 138/086](https://www.tcgplayer.com/product/642251)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/632940_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marnie's Scraggy 132/182](https://www.tcgplayer.com/product/632940)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/627707_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Scraggy - 186 (Cosmos Holo)](https://www.tcgplayer.com/product/627707)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.63 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/534422_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Scraggy 060/091](https://www.tcgplayer.com/product/534422)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.12 |

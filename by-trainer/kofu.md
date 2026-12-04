@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kofu - 165/142](https://www.tcgplayer.com/product/567467)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.00 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567404_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kofu - 138/142](https://www.tcgplayer.com/product/567404)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kofu - 165/142](https://www.tcgplayer.com/product/567467)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567404_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kofu - 138/142](https://www.tcgplayer.com/product/567404)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

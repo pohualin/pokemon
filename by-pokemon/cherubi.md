@@ -4,15 +4,15 @@ English products: **13** across **13** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherubi 006/128](https://www.tcgplayer.com/product/716440)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherubi 006/128](https://www.tcgplayer.com/product/716440)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478060_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherubi 011/159](https://www.tcgplayer.com/product/478060)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263606_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cherubi 012/172](https://www.tcgplayer.com/product/263606)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234050_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cherubi 007/163](https://www.tcgplayer.com/product/234050)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157627_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cherubi 10/156](https://www.tcgplayer.com/product/157627)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $2.99 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157627_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cherubi 10/156](https://www.tcgplayer.com/product/157627)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $3.02 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84266_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cherubi 4/113](https://www.tcgplayer.com/product/84266)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84265_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cherubi 6/135](https://www.tcgplayer.com/product/84265)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84264_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cherubi 47/95](https://www.tcgplayer.com/product/84264)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.32 |

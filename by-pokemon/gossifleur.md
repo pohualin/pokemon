@@ -4,7 +4,7 @@ English products: **9** across **9** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **8**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/206429_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gossifleur - SWSH010](https://www.tcgplayer.com/product/206429)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.55 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gossifleur 014/072](https://www.tcgplayer.com/product/232392)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232356_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gossifleur SV010/SV122](https://www.tcgplayer.com/product/232356)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.31 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208299_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gossifleur 020/202](https://www.tcgplayer.com/product/208299)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208299_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gossifleur 020/202](https://www.tcgplayer.com/product/208299)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |

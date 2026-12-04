@@ -4,14 +4,14 @@ English products: **16** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662230_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swinub 023/094](https://www.tcgplayer.com/product/662230)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623592_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swinub - 165/159](https://www.tcgplayer.com/product/623592)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623504_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swinub - 077/159](https://www.tcgplayer.com/product/623504)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272231_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swinub 031/189](https://www.tcgplayer.com/product/272231)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662230_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swinub 023/094](https://www.tcgplayer.com/product/662230)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623592_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swinub - 165/159](https://www.tcgplayer.com/product/623592)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623504_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swinub - 077/159](https://www.tcgplayer.com/product/623504)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272231_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swinub 031/189](https://www.tcgplayer.com/product/272231)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/149040_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swinub 19/111](https://www.tcgplayer.com/product/149040)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107199_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swinub 80/162](https://www.tcgplayer.com/product/107199)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89706_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Swinub 26/135](https://www.tcgplayer.com/product/89706)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.31 |

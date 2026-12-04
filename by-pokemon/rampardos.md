@@ -4,12 +4,12 @@ English products: **9** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rampardos ex - 100/084](https://www.tcgplayer.com/product/704857)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704802_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rampardos ex - 045/084](https://www.tcgplayer.com/product/704802)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.48 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rampardos ex - 100/084](https://www.tcgplayer.com/product/704857)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704802_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rampardos ex - 045/084](https://www.tcgplayer.com/product/704802)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.45 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272278_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rampardos 077/189](https://www.tcgplayer.com/product/272278)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/218608_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rampardos - 33/123 (Cosmos Holo) 033/123](https://www.tcgplayer.com/product/218608)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $15.99 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157682_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rampardos 65/156](https://www.tcgplayer.com/product/157682)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $2.24 |

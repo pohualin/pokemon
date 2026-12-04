@@ -4,12 +4,12 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567343_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Purugly 117/142](https://www.tcgplayer.com/product/567343)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272367_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Purugly 128/189](https://www.tcgplayer.com/product/272367)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272367_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Purugly 128/189](https://www.tcgplayer.com/product/272367)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234158_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Purugly 116/163](https://www.tcgplayer.com/product/234158)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189262_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Purugly 160/214](https://www.tcgplayer.com/product/189262)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.96 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157726_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Purugly 109/156](https://www.tcgplayer.com/product/157726)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |

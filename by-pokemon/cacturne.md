@@ -4,7 +4,7 @@ English products: **15** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -20,6 +20,6 @@ Unique designs: **15**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84083_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cacturne (Delta Species) 15/100](https://www.tcgplayer.com/product/84083)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $3.52 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84082_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cacturne 10/116](https://www.tcgplayer.com/product/84082)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84081_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cacturne 42/127](https://www.tcgplayer.com/product/84081)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84080_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cacturne 34/106](https://www.tcgplayer.com/product/84080)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84079_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cacturne 27/108](https://www.tcgplayer.com/product/84079)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84080_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cacturne 34/106](https://www.tcgplayer.com/product/84080)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84079_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cacturne 27/108](https://www.tcgplayer.com/product/84079)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84078_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Cacturne 2/100](https://www.tcgplayer.com/product/84078)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $37.09 |

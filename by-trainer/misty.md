@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716159_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty 18/132](https://www.tcgplayer.com/product/716159)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.02 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716159_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty 18/132](https://www.tcgplayer.com/product/716159)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $3.99 |

@@ -4,7 +4,7 @@ English products: **12** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,6 +17,6 @@ Unique designs: **11**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165741_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flabebe (83)](https://www.tcgplayer.com/product/165741)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107220_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Flabebe - 101/162 (Pokemon League)](https://www.tcgplayer.com/product/153305)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.81 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107220_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Flabebe 101/162](https://www.tcgplayer.com/product/107220)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.26 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113759_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flabebe RC17/RC32](https://www.tcgplayer.com/product/113759)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.49 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113759_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flabebe RC17/RC32](https://www.tcgplayer.com/product/113759)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.45 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91200_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Flabebe (63)](https://www.tcgplayer.com/product/91200)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/91199_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Flabebe (62)](https://www.tcgplayer.com/product/91199)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.30 |

@@ -6,12 +6,12 @@ Unique designs: **16**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.59 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.61 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher - 2024 (Fernando Cifuentes) 187/198](https://www.tcgplayer.com/product/637579)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher 187/198](https://www.tcgplayer.com/product/488093)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88211_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Catcher - 2014 (Trent Orndorff) 36/39](https://www.tcgplayer.com/product/480932)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
@@ -21,8 +21,8 @@ Unique designs: **16**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2013 (Clement Lamberton) 95/98](https://www.tcgplayer.com/product/480724)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2013 (Ian Whiton) 95/98](https://www.tcgplayer.com/product/480723)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2012 (Shuto Itagaki) 95/98](https://www.tcgplayer.com/product/480599)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.50 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2012 (Igor Costa) 95/98](https://www.tcgplayer.com/product/480598)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2012 (Chase Moloney) 95/98](https://www.tcgplayer.com/product/480597)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.66 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2012 (Igor Costa) 95/98](https://www.tcgplayer.com/product/480598)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2012 (Chase Moloney) 95/98](https://www.tcgplayer.com/product/480597)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.58 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher - 2012 (Zachary Bokhari) 95/98](https://www.tcgplayer.com/product/480596)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.98 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88209_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Catcher 95/98](https://www.tcgplayer.com/product/88209)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.63 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478192_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pokemon Catcher 138/159](https://www.tcgplayer.com/product/478192)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |

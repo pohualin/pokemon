@@ -4,12 +4,12 @@ English products: **9** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693546_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sliggoo - 095/086](https://www.tcgplayer.com/product/693546)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.50 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693545_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sliggoo - 067/086](https://www.tcgplayer.com/product/693545)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693546_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sliggoo - 095/086](https://www.tcgplayer.com/product/693546)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.44 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693545_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sliggoo - 067/086](https://www.tcgplayer.com/product/693545)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284054_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Sliggoo 133/196](https://www.tcgplayer.com/product/284054)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253354_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sliggoo 196/264](https://www.tcgplayer.com/product/253354)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165753_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sliggoo 93/131](https://www.tcgplayer.com/product/165753)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |

@@ -4,18 +4,18 @@ English products: **17** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704774_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Relicanth 017/084](https://www.tcgplayer.com/product/704774)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Relicanth - 084/162](https://www.tcgplayer.com/product/543959)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Relicanth - 084/162](https://www.tcgplayer.com/product/542828)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Relicanth - 173/162](https://www.tcgplayer.com/product/542894)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.13 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Relicanth - 173/162](https://www.tcgplayer.com/product/542894)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.24 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451684_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Relicanth 044/195](https://www.tcgplayer.com/product/451684)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283994_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Relicanth 101/196](https://www.tcgplayer.com/product/283994)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219322_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Relicanth 040/189](https://www.tcgplayer.com/product/219322)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195064_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Relicanth 111/236](https://www.tcgplayer.com/product/195064)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.73 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195064_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Relicanth 111/236](https://www.tcgplayer.com/product/195064)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.74 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/101444_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Relicanth 23/98](https://www.tcgplayer.com/product/101444)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88684_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Relicanth (Team Plasma) 24/101](https://www.tcgplayer.com/product/88691)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88684_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Relicanth 24/101](https://www.tcgplayer.com/product/88684)<br>**Set:** EX Hidden Legends<br>**Rarity:** Rare ★<br>**Market:** $1.81 |

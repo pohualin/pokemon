@@ -4,14 +4,14 @@ English products: **34** across **25** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684409_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shinx 026/088](https://www.tcgplayer.com/product/684409)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550110_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shinx 066/167](https://www.tcgplayer.com/product/550110)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534528_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shinx 135/091](https://www.tcgplayer.com/product/534528)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.61 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497480_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shinx - 069/193](https://www.tcgplayer.com/product/497480)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534528_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shinx 135/091](https://www.tcgplayer.com/product/534528)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.69 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497480_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shinx - 069/193](https://www.tcgplayer.com/product/497480)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497479_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shinx - 068/193](https://www.tcgplayer.com/product/497479)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478144_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shinx (40) 040/159](https://www.tcgplayer.com/product/478144)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478141_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shinx (39) 039/159](https://www.tcgplayer.com/product/478141)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.16 |
@@ -20,9 +20,9 @@ Unique designs: **27**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253247_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shinx - 091/264 (#20 Pikachu Stamped)](https://www.tcgplayer.com/product/268226)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.32 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253247_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shinx - 091/264 (#6 Pikachu Stamped)](https://www.tcgplayer.com/product/268225)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253247_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shinx 091/264](https://www.tcgplayer.com/product/253247)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263755_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Shinx 049/172](https://www.tcgplayer.com/product/263755)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263755_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Shinx 049/172](https://www.tcgplayer.com/product/263755)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234197_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shinx - 046/163 (Cosmos Holo)](https://www.tcgplayer.com/product/234727)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.73 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234197_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shinx 046/163](https://www.tcgplayer.com/product/234197)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234197_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shinx 046/163](https://www.tcgplayer.com/product/234197)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/234309_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Shinx - 43/99 (Cracked Ice Holo) 043/099](https://www.tcgplayer.com/product/234309)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $33.04 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89172_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shinx - 98/130 (City Championships) [Staff]](https://www.tcgplayer.com/product/233307)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $223.33 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89172_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shinx - 98/130 (City Championships)](https://www.tcgplayer.com/product/213022)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $14.53 |
@@ -40,5 +40,5 @@ Unique designs: **27**
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89177_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Shinx 74/99](https://www.tcgplayer.com/product/89177)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.59 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89176_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Shinx 126](https://www.tcgplayer.com/product/89176)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89175_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Shinx - DP15](https://www.tcgplayer.com/product/89175)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $77.49 |
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89174_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Shinx 118/146](https://www.tcgplayer.com/product/89174)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $2.28 |
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89174_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Shinx 118/146](https://www.tcgplayer.com/product/89174)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $2.36 |
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/89173_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Shinx 98/123](https://www.tcgplayer.com/product/89173)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.12 |

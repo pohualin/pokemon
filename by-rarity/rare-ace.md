@@ -4,7 +4,7 @@ English products: **14** across **5** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -20,5 +20,5 @@ Unique designs: **14**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85595_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [G Booster (Team Plasma)](https://www.tcgplayer.com/product/85595)<br>**Set:** Plasma Blast<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $5.59 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84896_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dowsing Machine](https://www.tcgplayer.com/product/84896)<br>**Set:** Plasma Storm<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $5.49 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84522_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Crystal Wall](https://www.tcgplayer.com/product/84522)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $2.86 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84517_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Crystal Edge](https://www.tcgplayer.com/product/84517)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $3.41 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84517_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Crystal Edge](https://www.tcgplayer.com/product/84517)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $3.46 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Computer Search](https://www.tcgplayer.com/product/84416)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $15.71 |

@@ -4,11 +4,11 @@ English products: **17** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tentacruel 073/165](https://www.tcgplayer.com/product/516567)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tentacruel 073/165](https://www.tcgplayer.com/product/516567)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tentacruel 027/203](https://www.tcgplayer.com/product/246822)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189120_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tentacruel 41/214](https://www.tcgplayer.com/product/189120)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89876_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tentacruel - 45/92 (Prerelease)](https://www.tcgplayer.com/product/186572)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $54.99 |

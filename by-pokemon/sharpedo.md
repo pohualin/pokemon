@@ -4,15 +4,15 @@ English products: **30** across **26** sets
 
 Unique designs: **28**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728035_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sharpedo 062/103](https://www.tcgplayer.com/product/728035)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662191_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Sharpedo ex - 061/094](https://www.tcgplayer.com/product/704435)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $9.35 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662191_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Sharpedo ex - 061/094](https://www.tcgplayer.com/product/662191)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.87 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662191_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Sharpedo ex - 061/094](https://www.tcgplayer.com/product/662191)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.79 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Sharpedo ex - 127/094](https://www.tcgplayer.com/product/662193)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.63 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/662192_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Sharpedo ex - 113/094](https://www.tcgplayer.com/product/662192)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.37 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/662192_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Sharpedo ex - 113/094](https://www.tcgplayer.com/product/662192)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.42 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542787_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sharpedo 043/162](https://www.tcgplayer.com/product/542787)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509770_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sharpedo 047/197](https://www.tcgplayer.com/product/509770)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253377_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sharpedo - 163/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268241)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.14 |
@@ -27,7 +27,7 @@ Unique designs: **28**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/126954_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sharpedo 82/149](https://www.tcgplayer.com/product/126954)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.55 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97067_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Team Aqua's Sharpedo 21/34](https://www.tcgplayer.com/product/97067)<br>**Set:** Double Crisis<br>**Rarity:** Holo Rare ★<br>**Market:** $5.58 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/96050_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Sharpedo EX (152 Full Art) 152/160](https://www.tcgplayer.com/product/96050)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.06 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/95989_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Sharpedo EX 91/160](https://www.tcgplayer.com/product/95989)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.91 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/95989_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Sharpedo EX 91/160](https://www.tcgplayer.com/product/95989)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.98 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89800_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Team Aqua's Sharpedo - 18/95](https://www.tcgplayer.com/product/89800)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $5.40 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89799_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Team Aqua's Sharpedo - 5/95](https://www.tcgplayer.com/product/89799)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $66.58 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89104_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Sharpedo ex 104/107](https://www.tcgplayer.com/product/89104)<br>**Set:** EX Deoxys<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $197.50 |

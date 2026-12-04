@@ -4,13 +4,13 @@ English products: **9** across **6** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704853_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lurantis ex - 096/084](https://www.tcgplayer.com/product/704853)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.82 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704761_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lurantis ex - 004/084](https://www.tcgplayer.com/product/704761)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.48 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632840_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lurantis 014/182](https://www.tcgplayer.com/product/632840)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704853_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lurantis ex - 096/084](https://www.tcgplayer.com/product/704853)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.85 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704761_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lurantis ex - 004/084](https://www.tcgplayer.com/product/704761)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632840_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lurantis 014/182](https://www.tcgplayer.com/product/632840)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234078_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lurantis 015/163](https://www.tcgplayer.com/product/234078)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/194932_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lurantis 16/236](https://www.tcgplayer.com/product/194932)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/133829_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lurantis - SM25](https://www.tcgplayer.com/product/133829)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.56 |

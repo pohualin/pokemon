@@ -6,12 +6,12 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676105_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Surfer - 293/217](https://www.tcgplayer.com/product/676105)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.04 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676012_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Surfer - 200/217](https://www.tcgplayer.com/product/676012)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676105_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Surfer - 293/217](https://www.tcgplayer.com/product/676105)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.96 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676012_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Surfer - 200/217](https://www.tcgplayer.com/product/676012)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590066_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Surfer - 187/191 (Regional Championship) [Staff]](https://www.tcgplayer.com/product/617803)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $161.03 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590066_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Surfer - 187/191 (Regional Championship)](https://www.tcgplayer.com/product/617802)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $8.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590066_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Surfer - 187/191](https://www.tcgplayer.com/product/590066)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

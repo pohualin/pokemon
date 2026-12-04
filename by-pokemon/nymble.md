@@ -4,11 +4,11 @@ English products: **8** across **5** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662204_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nymble - 096/094](https://www.tcgplayer.com/product/662204)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662204_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nymble - 096/094](https://www.tcgplayer.com/product/662204)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662203_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nymble - 009/094](https://www.tcgplayer.com/product/662203)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623446_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nymble 019/159](https://www.tcgplayer.com/product/623446)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567241_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nymble 015/142](https://www.tcgplayer.com/product/567241)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.15 |

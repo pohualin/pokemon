@@ -4,7 +4,7 @@ English products: **9** across **9** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -13,7 +13,7 @@ Unique designs: **8**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178838_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skiddo 35/214](https://www.tcgplayer.com/product/178838)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149031_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skiddo (13) 10/111](https://www.tcgplayer.com/product/168241)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149031_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skiddo 10/111](https://www.tcgplayer.com/product/149031)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skiddo 9/131](https://www.tcgplayer.com/product/165656)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skiddo 9/131](https://www.tcgplayer.com/product/165656)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107135_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skiddo 16/162](https://www.tcgplayer.com/product/107135)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/96372_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skiddo - XY11](https://www.tcgplayer.com/product/96372)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $3.91 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89251_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skiddo 18/146](https://www.tcgplayer.com/product/89251)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |

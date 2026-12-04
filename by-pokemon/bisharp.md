@@ -4,17 +4,17 @@ English products: **30** across **20** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp (Energy Symbol Pattern) 147/217](https://www.tcgplayer.com/product/677107)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp (Quick Ball) 147/217](https://www.tcgplayer.com/product/676967)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp 147/217](https://www.tcgplayer.com/product/675959)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp (Energy Symbol Pattern) 147/217](https://www.tcgplayer.com/product/677107)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp (Quick Ball) 147/217](https://www.tcgplayer.com/product/676967)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp 147/217](https://www.tcgplayer.com/product/675959)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642516_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bisharp (Poke Ball Pattern) 065/086](https://www.tcgplayer.com/product/642758)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642516_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bisharp (Master Ball Pattern) 065/086](https://www.tcgplayer.com/product/642685)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $11.66 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642516_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bisharp 065/086](https://www.tcgplayer.com/product/642516)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bisharp - 143/086](https://www.tcgplayer.com/product/642597)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.51 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bisharp - 143/086](https://www.tcgplayer.com/product/642597)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.50 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509936_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bisharp - 149/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562092)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.28 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509936_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bisharp 149/197](https://www.tcgplayer.com/product/509936)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/556815_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bisharp - Darkrai Deck 112](https://www.tcgplayer.com/product/556815)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.28 |
@@ -31,7 +31,7 @@ Unique designs: **25**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/98176_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bisharp (#30 Holo) 30/30](https://www.tcgplayer.com/product/98176)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $1.39 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98165_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bisharp (#16 Non-Holo) 16/30](https://www.tcgplayer.com/product/98165)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.85 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83849_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bisharp (Team Plasma) (74)](https://www.tcgplayer.com/product/83849)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83848_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bisharp (Team Plasma) (73)](https://www.tcgplayer.com/product/83848)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.23 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83848_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bisharp (Team Plasma) (73)](https://www.tcgplayer.com/product/83848)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.25 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83847_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bisharp 20/39](https://www.tcgplayer.com/product/83847)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.54 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83846_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bisharp 82/146](https://www.tcgplayer.com/product/83846)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83845_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Bisharp (79)](https://www.tcgplayer.com/product/83845)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.50 |

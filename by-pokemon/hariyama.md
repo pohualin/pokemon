@@ -4,7 +4,7 @@ English products: **19** across **18** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -23,7 +23,7 @@ Unique designs: **16**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86016_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hariyama 14/90](https://www.tcgplayer.com/product/86016)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $5.87 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86015_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hariyama 20/99](https://www.tcgplayer.com/product/86015)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $0.72 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86014_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hariyama 41/106](https://www.tcgplayer.com/product/86014)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86013_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hariyama 44/113](https://www.tcgplayer.com/product/86013)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $1.74 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86013_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hariyama 44/113](https://www.tcgplayer.com/product/86013)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $1.70 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86012_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hariyama 31/106](https://www.tcgplayer.com/product/86012)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.35 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86011_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hariyama - 33/109](https://www.tcgplayer.com/product/86011)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86010_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hariyama - 8/109](https://www.tcgplayer.com/product/86010)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $18.69 |

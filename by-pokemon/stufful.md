@@ -4,13 +4,13 @@ English products: **13** across **12** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stufful - 154/132](https://www.tcgplayer.com/product/654493)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.67 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stufful - 154/132](https://www.tcgplayer.com/product/654493)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.82 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654450_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stufful - 111/132](https://www.tcgplayer.com/product/654450)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stufful 052/064](https://www.tcgplayer.com/product/560363)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stufful 052/064](https://www.tcgplayer.com/product/560363)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253364_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stufful 150/264](https://www.tcgplayer.com/product/253364)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213249_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stufful 149/192](https://www.tcgplayer.com/product/213249)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201303_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Stufful 181/236](https://www.tcgplayer.com/product/201303)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.22 |

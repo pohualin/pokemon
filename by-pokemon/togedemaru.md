@@ -4,12 +4,12 @@ English products: **15** across **12** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togedemaru ex 149/217](https://www.tcgplayer.com/product/675961)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.65 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togedemaru - 104/094](https://www.tcgplayer.com/product/662233)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.05 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togedemaru ex 149/217](https://www.tcgplayer.com/product/675961)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togedemaru - 104/094](https://www.tcgplayer.com/product/662233)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.06 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662232_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Togedemaru - 073/094](https://www.tcgplayer.com/product/662232)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togedemaru 050/159](https://www.tcgplayer.com/product/623477)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567280_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Togedemaru 054/142](https://www.tcgplayer.com/product/567280)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |

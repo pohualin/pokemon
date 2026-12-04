@@ -4,17 +4,17 @@ English products: **15** across **11** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142 (Holiday Calendar)](https://www.tcgplayer.com/product/650958)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.09 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142](https://www.tcgplayer.com/product/567431)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.87 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142 (Holiday Calendar)](https://www.tcgplayer.com/product/650958)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142](https://www.tcgplayer.com/product/567431)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.93 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/580335_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Crabominable - 134 (Prerelease) [Staff] 134/142](https://www.tcgplayer.com/product/580335)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $18.37 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/576972_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crabominable - 134 (Prerelease)](https://www.tcgplayer.com/product/576972)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.45 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567268_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Crabominable - 042/142](https://www.tcgplayer.com/product/567268)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Crabominable 115/197](https://www.tcgplayer.com/product/509842)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253226_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Crabominable V 076/264](https://www.tcgplayer.com/product/253226)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.68 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Crabominable 115/197](https://www.tcgplayer.com/product/509842)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253226_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Crabominable V 076/264](https://www.tcgplayer.com/product/253226)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253143_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Crabominable V (Full Art) 248/264](https://www.tcgplayer.com/product/253143)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241752_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Crabominable 085/198](https://www.tcgplayer.com/product/241752)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201157_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Crabominable 122/236](https://www.tcgplayer.com/product/201157)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.27 |

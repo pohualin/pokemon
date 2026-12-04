@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,5 +17,5 @@ Unique designs: **3**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542674_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prime Catcher - 2024 (Evan Pavelski) 157/162](https://www.tcgplayer.com/product/637519)<br>**Set:** World Championship Decks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.88 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542674_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prime Catcher - 2024 (Sakuya O.) 157/162](https://www.tcgplayer.com/product/637518)<br>**Set:** World Championship Decks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.75 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542674_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prime Catcher - 157/162](https://www.tcgplayer.com/product/577139)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542674_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prime Catcher 157/162](https://www.tcgplayer.com/product/542674)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.81 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Prime Catcher 119/131](https://www.tcgplayer.com/product/610474)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.37 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542674_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prime Catcher 157/162](https://www.tcgplayer.com/product/542674)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.79 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Prime Catcher 119/131](https://www.tcgplayer.com/product/610474)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.32 |

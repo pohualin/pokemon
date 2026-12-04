@@ -4,11 +4,11 @@ English products: **22** across **21** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542901_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lickitung - 180/162](https://www.tcgplayer.com/product/542901)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $26.75 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542901_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lickitung - 180/162](https://www.tcgplayer.com/product/542901)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $26.61 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542868_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lickitung - 124/162](https://www.tcgplayer.com/product/542868)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516677_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lickitung 108/165](https://www.tcgplayer.com/product/516677)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86724_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lickitung (Delta Species) - 2007 (Tom Roos) 19/101](https://www.tcgplayer.com/product/479700)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $7.95 |
@@ -27,6 +27,6 @@ Unique designs: **20**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86720_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lickitung 91/132](https://www.tcgplayer.com/product/86720)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86719_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lickitung 37/112](https://www.tcgplayer.com/product/86719)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $7.50 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86718_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lickitung 090/147](https://www.tcgplayer.com/product/86718)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $34.93 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83970_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Brock's Lickitung 041/132](https://www.tcgplayer.com/product/83970)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $10.65 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45141_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lickitung 38/64](https://www.tcgplayer.com/product/45141)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $7.67 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83970_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Brock's Lickitung 041/132](https://www.tcgplayer.com/product/83970)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $10.80 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45141_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lickitung 38/64](https://www.tcgplayer.com/product/45141)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $7.54 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42511_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lickitung 048/130](https://www.tcgplayer.com/product/42511)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.04 |

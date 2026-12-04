@@ -4,14 +4,14 @@ English products: **8** across **6** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus - 024/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709694)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus - 024/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709694)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.21 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus (Perfect Order Stamped) 024/088](https://www.tcgplayer.com/product/685559)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $7.24 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus - 024/088](https://www.tcgplayer.com/product/684356)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684357_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aurorus - 092/088](https://www.tcgplayer.com/product/684357)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.97 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus - 024/088](https://www.tcgplayer.com/product/684356)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684357_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aurorus - 092/088](https://www.tcgplayer.com/product/684357)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/210202_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Aurorus - 26/111 (Cosmos Holo) 026/111](https://www.tcgplayer.com/product/210202)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $11.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165679_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aurorus 28/131](https://www.tcgplayer.com/product/165679)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $7.37 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/114010_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aurorus EX - XY102](https://www.tcgplayer.com/product/114010)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $21.36 |

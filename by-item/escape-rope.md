@@ -6,14 +6,14 @@ Unique designs: **6**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope - 2023 (Shao Tong Yen) 125/163](https://www.tcgplayer.com/product/542085)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope - 2023 (Vance Kelley) 125/163](https://www.tcgplayer.com/product/542041)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope - 125/163](https://www.tcgplayer.com/product/476113)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope 125/163](https://www.tcgplayer.com/product/234117)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope 125/163](https://www.tcgplayer.com/product/234117)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/485000_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Escape Rope - 2022 (Andre Chiasson)](https://www.tcgplayer.com/product/485084)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/485000_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Escape Rope - 2022 (Rikuto Ohashi)](https://www.tcgplayer.com/product/485040)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/485000_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Escape Rope - 2022 (Sebastian Lashmet)](https://www.tcgplayer.com/product/485000)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |

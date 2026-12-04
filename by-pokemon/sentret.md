@@ -4,12 +4,12 @@ English products: **12** across **12** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623545_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sentret 118/159](https://www.tcgplayer.com/product/623545)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219331_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sentret 135/189](https://www.tcgplayer.com/product/219331)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623545_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sentret 118/159](https://www.tcgplayer.com/product/623545)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219331_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sentret 135/189](https://www.tcgplayer.com/product/219331)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/98190_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sentret 4/30](https://www.tcgplayer.com/product/98190)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $1.82 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/91218_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sentret 81/106](https://www.tcgplayer.com/product/91218)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89068_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sentret 80/123](https://www.tcgplayer.com/product/89068)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.43 |

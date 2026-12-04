@@ -4,7 +4,7 @@ English products: **25** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,7 +17,7 @@ Unique designs: **24**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189256_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon (154)](https://www.tcgplayer.com/product/189256)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/180460_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Porygon - 12/12 012/012](https://www.tcgplayer.com/product/180460)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $13.67 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138599_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Porygon 103/147](https://www.tcgplayer.com/product/138599)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124084_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Porygon 71/108](https://www.tcgplayer.com/product/124084)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124084_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Porygon 71/108](https://www.tcgplayer.com/product/124084)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42381_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon 039/102](https://www.tcgplayer.com/product/107036)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $42.08 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42381_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon 039/102](https://www.tcgplayer.com/product/42381)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $3.04 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/101486_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Porygon 64/98](https://www.tcgplayer.com/product/101486)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.25 |

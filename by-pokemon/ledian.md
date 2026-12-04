@@ -4,13 +4,13 @@ English products: **17** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567229_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ledian - 003/142](https://www.tcgplayer.com/product/619138)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567229_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ledian - 003/142](https://www.tcgplayer.com/product/576968)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567229_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ledian - 003/142](https://www.tcgplayer.com/product/567229)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567229_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ledian - 003/142](https://www.tcgplayer.com/product/567229)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/576970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ledian - 133 (Prerelease) [Staff]](https://www.tcgplayer.com/product/580334)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $24.91 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/576970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ledian - 133](https://www.tcgplayer.com/product/576970)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.84 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567420_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ledian - 144/142](https://www.tcgplayer.com/product/567420)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.75 |
@@ -23,5 +23,5 @@ Unique designs: **14**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86694_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ledian 60/146](https://www.tcgplayer.com/product/86694)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86693_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ledian 23/109](https://www.tcgplayer.com/product/86693)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $2.22 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86692_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ledian 039/111](https://www.tcgplayer.com/product/86692)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.57 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86691_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ledian (15) 015/144](https://www.tcgplayer.com/product/86691)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $23.59 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86691_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ledian (15) 015/144](https://www.tcgplayer.com/product/86691)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $25.74 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86690_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ledian (H14)](https://www.tcgplayer.com/product/86690)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $240.00 |

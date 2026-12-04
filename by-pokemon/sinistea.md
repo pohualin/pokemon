@@ -4,7 +4,7 @@ English products: **7** across **7** sets
 
 Unique designs: **5**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -14,4 +14,4 @@ Unique designs: **5**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509930_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sinistea 097/197](https://www.tcgplayer.com/product/509930)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219468_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sinistea 082/189](https://www.tcgplayer.com/product/283838)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219468_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sinistea 082/189](https://www.tcgplayer.com/product/219468)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232415_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sinistea SV052/SV122](https://www.tcgplayer.com/product/232415)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.39 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232415_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sinistea SV052/SV122](https://www.tcgplayer.com/product/232415)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.42 |

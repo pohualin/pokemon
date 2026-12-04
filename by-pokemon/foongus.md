@@ -4,7 +4,7 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -13,7 +13,7 @@ Unique designs: **11**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus 010/086](https://www.tcgplayer.com/product/642459)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642544_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Foongus - 095/086](https://www.tcgplayer.com/product/642544)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.67 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623437_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Foongus 010/159](https://www.tcgplayer.com/product/623437)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509665_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Foongus 009/197](https://www.tcgplayer.com/product/509665)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509665_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Foongus 009/197](https://www.tcgplayer.com/product/509665)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451632_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Foongus 011/195](https://www.tcgplayer.com/product/451632)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/194929_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Foongus 13/236](https://www.tcgplayer.com/product/194929)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/121001_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Foongus 12/114](https://www.tcgplayer.com/product/121001)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.32 |

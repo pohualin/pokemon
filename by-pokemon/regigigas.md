@@ -4,21 +4,21 @@ English products: **30** across **19** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regigigas - 086/131](https://www.tcgplayer.com/product/648706)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regigigas (Master Ball Pattern) 086/131](https://www.tcgplayer.com/product/610700)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $1.50 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regigigas (Poke Ball Pattern) 086/131](https://www.tcgplayer.com/product/610599)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regigigas 086/131](https://www.tcgplayer.com/product/610441)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regigigas 086/131](https://www.tcgplayer.com/product/610441)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272371_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regigigas - 130/189](https://www.tcgplayer.com/product/520718)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272371_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regigigas 130/189](https://www.tcgplayer.com/product/272371)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478143_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regigigas VSTAR 114/159](https://www.tcgplayer.com/product/478143)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.67 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regigigas V 113/159](https://www.tcgplayer.com/product/478142)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478083_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regigigas VSTAR GG55/GG70](https://www.tcgplayer.com/product/478083)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.30 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272371_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regigigas 130/189](https://www.tcgplayer.com/product/272371)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478143_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regigigas VSTAR 114/159](https://www.tcgplayer.com/product/478143)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.68 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regigigas V 113/159](https://www.tcgplayer.com/product/478142)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478083_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regigigas VSTAR GG55/GG70](https://www.tcgplayer.com/product/478083)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.39 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/285258_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Regigigas - SWSH247 (Cosmos Holo)](https://www.tcgplayer.com/product/285258)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.19 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/211626_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Regigigas - SM243](https://www.tcgplayer.com/product/211626)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $0.76 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/211626_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Regigigas - SM243](https://www.tcgplayer.com/product/211626)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $0.74 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/184331_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Regigigas - 84a/111 084a/111](https://www.tcgplayer.com/product/184331)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $5.00 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/162836_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Regigigas - 84/111 (League Challenge) [4th Place] 084/111](https://www.tcgplayer.com/product/162839)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.57 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/162836_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Regigigas - 84/111 (League Challenge) [3rd Place] 084/111](https://www.tcgplayer.com/product/162838)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.38 |

@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,6 +17,6 @@ Unique designs: **3**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2018 (Pedro Eugenio Torres) 113/131](https://www.tcgplayer.com/product/481992)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 113/131 (League Cup) [Staff]](https://www.tcgplayer.com/product/169144)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $13.53 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 113/131 (League Cup)](https://www.tcgplayer.com/product/169143)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.40 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure 113/131](https://www.tcgplayer.com/product/165789)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $3.46 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure 113/131](https://www.tcgplayer.com/product/165789)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $3.54 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/198227_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mysterious Treasure - 113a/131 (Pokemon League)](https://www.tcgplayer.com/product/198227)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.49 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/165788_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mysterious Treasure (Secret) 145/131](https://www.tcgplayer.com/product/165788)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $20.32 |

@@ -4,14 +4,14 @@ English products: **15** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple (Energy Symbol Pattern) 011/217](https://www.tcgplayer.com/product/677000)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple (Love Ball) 011/217](https://www.tcgplayer.com/product/676860)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple (Energy Symbol Pattern) 011/217](https://www.tcgplayer.com/product/677000)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple (Love Ball) 011/217](https://www.tcgplayer.com/product/676860)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple 011/217](https://www.tcgplayer.com/product/675823)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283870_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wurmple 006/196](https://www.tcgplayer.com/product/283870)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283870_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wurmple 006/196](https://www.tcgplayer.com/product/283870)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178825_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wurmple (24)](https://www.tcgplayer.com/product/178825)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178824_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wurmple (23)](https://www.tcgplayer.com/product/178824)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/162269_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wurmple - 2/5 002/005](https://www.tcgplayer.com/product/162269)<br>**Set:** Kids WB Promos<br>**Rarity:** Promo<br>**Market:** — |

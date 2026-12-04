@@ -4,16 +4,16 @@ English products: **13** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516206_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venonat 048/165](https://www.tcgplayer.com/product/516206)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516206_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venonat 048/165](https://www.tcgplayer.com/product/516206)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451620_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Venonat 001/195](https://www.tcgplayer.com/product/451620)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189048_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Venonat (10)](https://www.tcgplayer.com/product/189048)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $1.32 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189048_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Venonat (10)](https://www.tcgplayer.com/product/189048)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $1.30 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189047_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Venonat (9)](https://www.tcgplayer.com/product/189047)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/94134_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Venonat 1/119](https://www.tcgplayer.com/product/94134)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90309_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Venonat 81/102](https://www.tcgplayer.com/product/90309)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90309_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Venonat 81/102](https://www.tcgplayer.com/product/90309)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90308_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Venonat 116/132](https://www.tcgplayer.com/product/90308)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90307_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Venonat 84/112](https://www.tcgplayer.com/product/90307)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.62 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/90306_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Venonat 112/144](https://www.tcgplayer.com/product/90306)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $32.83 |

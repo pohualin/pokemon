@@ -4,11 +4,11 @@ English products: **16** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Combee 006/103](https://www.tcgplayer.com/product/727567)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Combee 006/103](https://www.tcgplayer.com/product/727567)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509662_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Combee 008/197](https://www.tcgplayer.com/product/509662)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497419_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Combee 008/193](https://www.tcgplayer.com/product/497419)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/101434_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Combee - 2016 (Jesper Eriksen) 9/98](https://www.tcgplayer.com/product/481736)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.25 |

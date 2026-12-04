@@ -4,11 +4,11 @@ English products: **8** across **7** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632869_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gorebyss 056/182](https://www.tcgplayer.com/product/632869)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632869_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gorebyss 056/182](https://www.tcgplayer.com/product/632869)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253210_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gorebyss 067/264](https://www.tcgplayer.com/product/253210)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170860_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gorebyss 43/168](https://www.tcgplayer.com/product/170860)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/95950_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gorebyss (Alpha) 52/160](https://www.tcgplayer.com/product/95950)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $1.31 |

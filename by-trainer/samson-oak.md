@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189294_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samson Oak 185/214](https://www.tcgplayer.com/product/189294)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189294_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samson Oak 185/214](https://www.tcgplayer.com/product/189294)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |

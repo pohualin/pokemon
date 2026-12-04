@@ -6,11 +6,11 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2015 (Alejandro Ng-Guzman) 137/149](https://www.tcgplayer.com/product/481171)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2015 (Alejandro Ng-Guzman) 137/149](https://www.tcgplayer.com/product/481171)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.22 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2015 (Jacob Van Wagner) 137/149](https://www.tcgplayer.com/product/481170)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $3.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2014 (Trent Orndorff) 137/149](https://www.tcgplayer.com/product/480833)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $3.02 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2013 (Yugo Sato) 137/149](https://www.tcgplayer.com/product/480674)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.13 |

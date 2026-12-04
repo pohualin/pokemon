@@ -4,16 +4,16 @@ English products: **19** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade - 008/182 (Cosmos Holo)](https://www.tcgplayer.com/product/703851)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade - 008/182 (Cosmos Holo)](https://www.tcgplayer.com/product/703851)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade - 008/182](https://www.tcgplayer.com/product/671318)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade 008/182](https://www.tcgplayer.com/product/630804)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632984_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Roserade - 184/182](https://www.tcgplayer.com/product/632984)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.05 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542759_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roserade 009/162](https://www.tcgplayer.com/product/542759)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284254_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roserade TG02/TG30](https://www.tcgplayer.com/product/284254)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.58 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade 008/182](https://www.tcgplayer.com/product/630804)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632984_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Roserade - 184/182](https://www.tcgplayer.com/product/632984)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542759_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roserade 009/162](https://www.tcgplayer.com/product/542759)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284254_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roserade TG02/TG30](https://www.tcgplayer.com/product/284254)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.55 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283882_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Roserade 015/196](https://www.tcgplayer.com/product/283882)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208270_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roserade 004/202](https://www.tcgplayer.com/product/208270)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157622_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Roserade 5/156](https://www.tcgplayer.com/product/157622)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.30 |

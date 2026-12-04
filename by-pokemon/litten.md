@@ -4,11 +4,11 @@ English products: **19** across **13** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litten - 044](https://www.tcgplayer.com/product/684468)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.98 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litten - 044](https://www.tcgplayer.com/product/684468)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.81 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542888_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litten - 167/162](https://www.tcgplayer.com/product/542888)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.46 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542776_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litten - 032/162](https://www.tcgplayer.com/product/542776)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451661_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litten 030/195](https://www.tcgplayer.com/product/451661)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
@@ -20,7 +20,7 @@ Unique designs: **16**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189071_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Litten (26)](https://www.tcgplayer.com/product/189071)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/183791_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Litten 20/181](https://www.tcgplayer.com/product/183791)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/175348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Litten 12/70](https://www.tcgplayer.com/product/175348)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.41 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/152683_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Litten - 3/12 003/012](https://www.tcgplayer.com/product/152683)<br>**Set:** McDonald's Promos 2017<br>**Rarity:** Promo<br>**Market:** $13.96 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/152683_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Litten - 3/12 003/012](https://www.tcgplayer.com/product/152683)<br>**Set:** McDonald's Promos 2017<br>**Rarity:** Promo<br>**Market:** $14.34 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/146668_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Litten 15/73](https://www.tcgplayer.com/product/146668)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126035_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Litten - 24/149 (Cosmos Holo) 024/149](https://www.tcgplayer.com/product/133826)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $5.68 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126035_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Litten - 24/149 (Water Web Holo) 024/149](https://www.tcgplayer.com/product/126035)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.30 |

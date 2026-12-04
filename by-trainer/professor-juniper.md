@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -27,5 +27,5 @@ Unique designs: **4**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper 98/108](https://www.tcgplayer.com/product/88396)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88395_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Juniper - 2011 (Christopher Kan) 101/114](https://www.tcgplayer.com/product/480450)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88395_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Juniper - 101/114 (2013)](https://www.tcgplayer.com/product/176633)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $20.51 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88395_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Juniper 101/114](https://www.tcgplayer.com/product/88395)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88395_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Juniper 101/114](https://www.tcgplayer.com/product/88395)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88398_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Juniper (116 Full Art) 116/116](https://www.tcgplayer.com/product/88398)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $116.32 |

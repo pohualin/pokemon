@@ -4,11 +4,11 @@ English products: **11** across **11** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Diggersby 065/088](https://www.tcgplayer.com/product/684442)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Diggersby 065/088](https://www.tcgplayer.com/product/684442)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Diggersby 113/197](https://www.tcgplayer.com/product/509836)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253314_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Diggersby 215/264](https://www.tcgplayer.com/product/253314)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219491_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Diggersby 096/189](https://www.tcgplayer.com/product/219491)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |

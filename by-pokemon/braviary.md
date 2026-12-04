@@ -4,7 +4,7 @@ English products: **18** across **12** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -14,11 +14,11 @@ Unique designs: **14**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary (Poke Ball Pattern) 078/086](https://www.tcgplayer.com/product/642432)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary (Master Ball Pattern) 078/086](https://www.tcgplayer.com/product/642360)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $10.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary 078/086](https://www.tcgplayer.com/product/642192)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642272_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Braviary - 155/086](https://www.tcgplayer.com/product/642272)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.53 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Braviary - 214/191](https://www.tcgplayer.com/product/589879)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.88 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642272_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Braviary - 155/086](https://www.tcgplayer.com/product/642272)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.39 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Braviary - 214/191](https://www.tcgplayer.com/product/589879)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.06 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589878_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Braviary - 153/191](https://www.tcgplayer.com/product/589878)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451798_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Braviary 149/195](https://www.tcgplayer.com/product/451798)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272373_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hisuian Braviary 132/189](https://www.tcgplayer.com/product/272373)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272373_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hisuian Braviary 132/189](https://www.tcgplayer.com/product/272373)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246877_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Braviary 137/203](https://www.tcgplayer.com/product/246877)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201300_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Braviary 178/236](https://www.tcgplayer.com/product/201300)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/121219_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Braviary 93/114](https://www.tcgplayer.com/product/121219)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |

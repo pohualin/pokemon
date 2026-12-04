@@ -4,11 +4,11 @@ English products: **18** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654401_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spoink 062/132](https://www.tcgplayer.com/product/654401)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654401_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spoink 062/132](https://www.tcgplayer.com/product/654401)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509863_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spoink 090/197](https://www.tcgplayer.com/product/509863)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234221_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spoink 055/163](https://www.tcgplayer.com/product/234221)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/170880_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spoink 59/168](https://www.tcgplayer.com/product/170880)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.28 |

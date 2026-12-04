@@ -4,19 +4,19 @@ English products: **29** across **18** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Salazzle ex - 101/088](https://www.tcgplayer.com/product/684377)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salazzle ex - 016/088](https://www.tcgplayer.com/product/684376)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.43 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675847_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salazzle - 035/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677021)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675847_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salazzle - 035/217 (Quick Ball)](https://www.tcgplayer.com/product/676881)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675847_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salazzle - 035/217](https://www.tcgplayer.com/product/675847)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676036_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Salazzle - 224/217](https://www.tcgplayer.com/product/676036)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.03 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Salazzle ex - 101/088](https://www.tcgplayer.com/product/684377)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salazzle ex - 016/088](https://www.tcgplayer.com/product/684376)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.45 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675847_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salazzle - 035/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677021)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675847_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salazzle - 035/217 (Quick Ball)](https://www.tcgplayer.com/product/676881)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675847_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salazzle - 035/217](https://www.tcgplayer.com/product/675847)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676036_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Salazzle - 224/217](https://www.tcgplayer.com/product/676036)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.04 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Salazzle 024/142](https://www.tcgplayer.com/product/567250)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509912_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salazzle - Darkrai Deck 140/197](https://www.tcgplayer.com/product/556888)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509912_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salazzle 140/197](https://www.tcgplayer.com/product/509912)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509912_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salazzle 140/197](https://www.tcgplayer.com/product/509912)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478126_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Salazzle 028/159](https://www.tcgplayer.com/product/478126)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234133_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Salazzle 028/163](https://www.tcgplayer.com/product/234133)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219095_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Salazzle - 34/236 (#49 Charizard Stamped) 034/236](https://www.tcgplayer.com/product/219097)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.23 |

@@ -4,20 +4,20 @@ English products: **24** across **15** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704860_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Excadrill ex - 103/084](https://www.tcgplayer.com/product/704860)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.62 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Excadrill ex - 065/084](https://www.tcgplayer.com/product/704822)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.45 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704860_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Excadrill ex - 103/084](https://www.tcgplayer.com/product/704860)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.75 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Excadrill ex - 065/084](https://www.tcgplayer.com/product/704822)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642620_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Excadrill ex - 168/086](https://www.tcgplayer.com/product/642620)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.45 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642612_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Excadrill ex - 160/086](https://www.tcgplayer.com/product/642612)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642498_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Excadrill ex 046/086](https://www.tcgplayer.com/product/642498)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642498_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Excadrill ex 046/086](https://www.tcgplayer.com/product/642498)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589938_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Excadrill 109/191](https://www.tcgplayer.com/product/589938)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542895_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Excadrill - 174/162](https://www.tcgplayer.com/product/542895)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.68 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/542830_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Excadrill - 086/162](https://www.tcgplayer.com/product/542830)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509934_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Excadrill 147/197](https://www.tcgplayer.com/product/509934)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253331_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Excadrill 183/264](https://www.tcgplayer.com/product/253331)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253331_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Excadrill 183/264](https://www.tcgplayer.com/product/253331)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226576_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Excadrill 122/185](https://www.tcgplayer.com/product/226576)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201357_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Excadrill (Secret) 246/236](https://www.tcgplayer.com/product/201357)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.89 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/201147_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Excadrill 115/236](https://www.tcgplayer.com/product/201147)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $0.67 |

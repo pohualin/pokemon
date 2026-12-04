@@ -4,12 +4,12 @@ English products: **12** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sunflora - 169/167](https://www.tcgplayer.com/product/550213)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.88 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sunflora - 007/167](https://www.tcgplayer.com/product/550051)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sunflora - 169/167](https://www.tcgplayer.com/product/550213)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.92 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sunflora - 007/167](https://www.tcgplayer.com/product/550051)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451844_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sunflora - SWSH269 (Prerelease) [STAFF]](https://www.tcgplayer.com/product/451884)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $27.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451844_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sunflora - SWSH269 (Prerelease)](https://www.tcgplayer.com/product/451844)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451626_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sunflora 006/195](https://www.tcgplayer.com/product/451626)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |

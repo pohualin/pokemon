@@ -4,13 +4,13 @@ English products: **25** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728034_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carvanha 061/103](https://www.tcgplayer.com/product/728034)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662140_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carvanha 060/094](https://www.tcgplayer.com/product/662140)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/544183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Carvanha - 093](https://www.tcgplayer.com/product/544183)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.42 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728034_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carvanha 061/103](https://www.tcgplayer.com/product/728034)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662140_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carvanha 060/094](https://www.tcgplayer.com/product/662140)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/544183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Carvanha - 093](https://www.tcgplayer.com/product/544183)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.41 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542786_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Carvanha 042/162](https://www.tcgplayer.com/product/542786)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509763_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Carvanha 046/197](https://www.tcgplayer.com/product/509763)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253376_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Carvanha - 162/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268240)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |

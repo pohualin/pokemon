@@ -4,7 +4,7 @@ English products: **16** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -20,7 +20,7 @@ Unique designs: **16**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89694_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Swellow 73/146](https://www.tcgplayer.com/product/89694)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89693_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Swellow 32/113](https://www.tcgplayer.com/product/89693)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $1.14 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89692_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Swellow 41/106](https://www.tcgplayer.com/product/89692)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.48 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89691_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Swellow 49/107](https://www.tcgplayer.com/product/89691)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $0.73 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89691_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Swellow 49/107](https://www.tcgplayer.com/product/89691)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $0.72 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89690_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Swellow 015/017](https://www.tcgplayer.com/product/89690)<br>**Set:** POP Series 1<br>**Rarity:** Common ●<br>**Market:** $1.98 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89689_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Swellow 45/97](https://www.tcgplayer.com/product/89689)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.82 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89688_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Swellow 46/109](https://www.tcgplayer.com/product/89688)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $1.10 |

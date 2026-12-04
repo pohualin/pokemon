@@ -4,11 +4,11 @@ English products: **18** across **17** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662162_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gligar 049/094](https://www.tcgplayer.com/product/662162)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662162_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gligar 049/094](https://www.tcgplayer.com/product/662162)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523758_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gligar 091/182](https://www.tcgplayer.com/product/523758)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283983_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gligar 095/196](https://www.tcgplayer.com/product/283983)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253348_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gligar 140/264](https://www.tcgplayer.com/product/253348)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.08 |

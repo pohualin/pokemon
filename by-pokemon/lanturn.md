@@ -4,12 +4,12 @@ English products: **26** across **22** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567275_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lanturn 049/142](https://www.tcgplayer.com/product/567275)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lanturn 021/091](https://www.tcgplayer.com/product/534167)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lanturn 021/091](https://www.tcgplayer.com/product/534167)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451707_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lanturn 052/195](https://www.tcgplayer.com/product/451707)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246893_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lanturn 053/203](https://www.tcgplayer.com/product/246893)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208368_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lanturn 069/202](https://www.tcgplayer.com/product/208368)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.23 |

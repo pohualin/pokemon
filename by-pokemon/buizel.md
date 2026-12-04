@@ -4,7 +4,7 @@ English products: **18** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -12,7 +12,7 @@ Unique designs: **18**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509772_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Buizel 048/197](https://www.tcgplayer.com/product/509772)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487891_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Buizel 046/198](https://www.tcgplayer.com/product/487891)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263737_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Buizel 038/172](https://www.tcgplayer.com/product/263737)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232418_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Buizel 022/072](https://www.tcgplayer.com/product/232418)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232418_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Buizel 022/072](https://www.tcgplayer.com/product/232418)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/157652_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Buizel 35/156](https://www.tcgplayer.com/product/157652)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/153086_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Buizel - 61/106 061/106](https://www.tcgplayer.com/product/153086)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $43.67 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146675_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Buizel 22/73](https://www.tcgplayer.com/product/146675)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.20 |

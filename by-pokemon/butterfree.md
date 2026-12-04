@@ -4,16 +4,16 @@ English products: **26** across **22** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Butterfree 003/159](https://www.tcgplayer.com/product/623430)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502561_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Butterfree 012/165](https://www.tcgplayer.com/product/502561)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253073_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Butterfree 003/264](https://www.tcgplayer.com/product/253073)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Butterfree VMAX (Secret) 190/189](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.66 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Butterfree V (Full Art) 177/189](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.87 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219055_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Butterfree VMAX 002/189](https://www.tcgplayer.com/product/219055)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.16 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Butterfree VMAX (Secret) 190/189](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.14 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Butterfree V (Full Art) 177/189](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.10 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219055_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Butterfree VMAX 002/189](https://www.tcgplayer.com/product/219055)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.81 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219054_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Butterfree V 001/189](https://www.tcgplayer.com/product/219054)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.23 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213073_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Butterfree 003/192](https://www.tcgplayer.com/product/213073)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Butterfree 3/68](https://www.tcgplayer.com/product/197645)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.28 |

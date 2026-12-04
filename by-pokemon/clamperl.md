@@ -4,12 +4,12 @@ English products: **8** across **7** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clamperl - 195/182](https://www.tcgplayer.com/product/632995)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.78 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632867_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clamperl - 054/182](https://www.tcgplayer.com/product/632867)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clamperl - 195/182](https://www.tcgplayer.com/product/632995)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.98 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632867_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clamperl - 054/182](https://www.tcgplayer.com/product/632867)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253208_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Clamperl 065/264](https://www.tcgplayer.com/product/253208)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/170858_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clamperl 41/168](https://www.tcgplayer.com/product/170858)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/95947_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Clamperl 49/160](https://www.tcgplayer.com/product/95947)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.24 |

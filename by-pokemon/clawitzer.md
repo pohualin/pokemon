@@ -4,13 +4,13 @@ English products: **11** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clawitzer (Cosmos Holo) 038/132](https://www.tcgplayer.com/product/686357)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clawitzer - 038/132](https://www.tcgplayer.com/product/654377)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654480_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clawitzer - 141/132](https://www.tcgplayer.com/product/654480)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.51 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654480_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clawitzer - 141/132](https://www.tcgplayer.com/product/654480)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.58 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487897_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Clawitzer 050/198](https://www.tcgplayer.com/product/487897)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253225_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clawitzer 075/264](https://www.tcgplayer.com/product/253225)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165677_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Clawitzer 26/131](https://www.tcgplayer.com/product/165677)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $0.35 |

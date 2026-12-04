@@ -4,7 +4,7 @@ English products: **24** across **19** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -13,13 +13,13 @@ Unique designs: **19**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263741_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manaphy - 041/172](https://www.tcgplayer.com/product/489322)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.55 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263741_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manaphy - 2022 (Rikuto Ohashi) 041/172](https://www.tcgplayer.com/product/485018)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263741_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manaphy - 2022 (Sebastian Lashmet) 041/172](https://www.tcgplayer.com/product/484982)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263741_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manaphy 041/172](https://www.tcgplayer.com/product/263741)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263741_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manaphy 041/172](https://www.tcgplayer.com/product/263741)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478023_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Manaphy GG06/GG70](https://www.tcgplayer.com/product/478023)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.73 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/454226_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Manaphy - SWSH275](https://www.tcgplayer.com/product/454226)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.99 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232424_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Manaphy 024/072](https://www.tcgplayer.com/product/232424)<br>**Set:** Shining Fates<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232424_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Manaphy 024/072](https://www.tcgplayer.com/product/232424)<br>**Set:** Shining Fates<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/177164_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Manaphy - 56/160 (Battle Arena Deck Exclusive) 056/160](https://www.tcgplayer.com/product/177164)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.80 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/157659_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Manaphy 42/156](https://www.tcgplayer.com/product/157659)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/146679_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Manaphy 25/73](https://www.tcgplayer.com/product/146679)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.47 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/146679_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Manaphy 25/73](https://www.tcgplayer.com/product/146679)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.42 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/127134_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Manaphy - XY190](https://www.tcgplayer.com/product/127134)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $5.84 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/118861_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Manaphy XY113](https://www.tcgplayer.com/product/118861)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $47.54 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/111539_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Manaphy EX (Full Art) 116/122](https://www.tcgplayer.com/product/111539)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.20 |

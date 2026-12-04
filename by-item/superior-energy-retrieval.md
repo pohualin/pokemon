@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -16,6 +16,6 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193](https://www.tcgplayer.com/product/538770)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193](https://www.tcgplayer.com/product/497562)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/690274_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Superior Energy Retrieval - 2025 (Liao Fu Guan)](https://www.tcgplayer.com/product/690274)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.54 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497699_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Superior Energy Retrieval - 277/193](https://www.tcgplayer.com/product/497699)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.00 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497699_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Superior Energy Retrieval - 277/193](https://www.tcgplayer.com/product/497699)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.03 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89642_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Superior Energy Retrieval - 2015 (Jacob Van Wagner) 103/116](https://www.tcgplayer.com/product/481262)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89642_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Superior Energy Retrieval 103/116](https://www.tcgplayer.com/product/89642)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |

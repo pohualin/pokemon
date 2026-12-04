@@ -4,11 +4,11 @@ English products: **22** across **21** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654417_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croagunk 078/132](https://www.tcgplayer.com/product/654417)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654417_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croagunk 078/132](https://www.tcgplayer.com/product/654417)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560333_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Croagunk 023/064](https://www.tcgplayer.com/product/560333)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Croagunk 114/193](https://www.tcgplayer.com/product/497529)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Croagunk 130/198](https://www.tcgplayer.com/product/487056)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |

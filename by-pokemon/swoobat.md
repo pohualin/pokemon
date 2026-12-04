@@ -4,15 +4,15 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642149_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swoobat (Poke Ball Pattern) 037/086](https://www.tcgplayer.com/product/642392)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642149_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swoobat (Poke Ball Pattern) 037/086](https://www.tcgplayer.com/product/642392)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642149_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swoobat (Master Ball Pattern) 037/086](https://www.tcgplayer.com/product/642320)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $15.90 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642149_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swoobat 037/086](https://www.tcgplayer.com/product/642149)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642232_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swoobat - 120/086](https://www.tcgplayer.com/product/642232)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.70 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swoobat 033/091](https://www.tcgplayer.com/product/534179)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swoobat 033/091](https://www.tcgplayer.com/product/534179)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swoobat 069/203](https://www.tcgplayer.com/product/246845)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226482_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swoobat 074/185](https://www.tcgplayer.com/product/226482)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201262_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swoobat 88/236](https://www.tcgplayer.com/product/201262)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.58 |

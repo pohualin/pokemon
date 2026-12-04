@@ -4,7 +4,7 @@ English products: **8** across **4** sets
 
 Unique designs: **3**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -14,5 +14,5 @@ Unique designs: **3**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523637_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Moth - 028/182 (Cosmos Holo)](https://www.tcgplayer.com/product/528480)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523637_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Moth - 028/182 (Non-Holo)](https://www.tcgplayer.com/product/528430)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523637_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Moth - 028/182 (Gamestop Promo)](https://www.tcgplayer.com/product/527015)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.81 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523637_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Moth - 028/182](https://www.tcgplayer.com/product/523637)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523868_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Moth - 187/182](https://www.tcgplayer.com/product/523868)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.34 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523637_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Moth - 028/182](https://www.tcgplayer.com/product/523637)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523868_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Moth - 187/182](https://www.tcgplayer.com/product/523868)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.35 |

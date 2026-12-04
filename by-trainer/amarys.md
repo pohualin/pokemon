@@ -6,11 +6,11 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amarys - 093/131 (Poke Ball Pattern)](https://www.tcgplayer.com/product/610604)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amarys - 093/131 (Poke Ball Pattern)](https://www.tcgplayer.com/product/610604)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amarys - 093/131](https://www.tcgplayer.com/product/610448)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.06 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610525_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Amarys - 170/131](https://www.tcgplayer.com/product/610525)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.81 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610487_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Amarys - 132/131](https://www.tcgplayer.com/product/610487)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.60 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610525_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Amarys - 170/131](https://www.tcgplayer.com/product/610525)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.82 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610487_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Amarys - 132/131](https://www.tcgplayer.com/product/610487)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.59 |

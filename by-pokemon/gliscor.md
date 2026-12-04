@@ -4,11 +4,11 @@ English products: **19** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gliscor 050/094](https://www.tcgplayer.com/product/662163)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gliscor 050/094](https://www.tcgplayer.com/product/662163)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523759_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gliscor 092/182](https://www.tcgplayer.com/product/523759)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283985_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gliscor 096/196](https://www.tcgplayer.com/product/283985)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272510_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gliscor E4 - 62/111 (Cracked Ice) 062/111](https://www.tcgplayer.com/product/272510)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $41.99 |
@@ -23,7 +23,7 @@ Unique designs: **19**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85777_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gliscor LV.X 141/146](https://www.tcgplayer.com/product/85777)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $91.11 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85776_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gliscor E4 62/111](https://www.tcgplayer.com/product/85776)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85775_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gliscor 81/149](https://www.tcgplayer.com/product/85775)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $2.30 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85774_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gliscor 4/90](https://www.tcgplayer.com/product/85774)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $27.02 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85774_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gliscor 4/90](https://www.tcgplayer.com/product/85774)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $31.83 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85773_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gliscor - DP36](https://www.tcgplayer.com/product/85773)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $12.42 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85772_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gliscor (55)](https://www.tcgplayer.com/product/85772)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85771_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gliscor (5)](https://www.tcgplayer.com/product/85771)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $24.62 |

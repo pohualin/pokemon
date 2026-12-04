@@ -4,14 +4,14 @@ English products: **14** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642136_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Basculin (Poke Ball Pattern) 024/086](https://www.tcgplayer.com/product/642380)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.34 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642136_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Basculin (Master Ball Pattern) 024/086](https://www.tcgplayer.com/product/642308)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.84 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642136_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Basculin (Poke Ball Pattern) 024/086](https://www.tcgplayer.com/product/642380)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642136_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Basculin (Master Ball Pattern) 024/086](https://www.tcgplayer.com/product/642308)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.87 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642136_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Basculin 024/086](https://www.tcgplayer.com/product/642136)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642220_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Basculin - 108/086](https://www.tcgplayer.com/product/642220)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642220_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Basculin - 108/086](https://www.tcgplayer.com/product/642220)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272243_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Basculin - 043/189 (Cosmos Holo)](https://www.tcgplayer.com/product/515394)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272243_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Basculin 043/189](https://www.tcgplayer.com/product/272243)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/454228_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hisuian Basculin - SWSH273](https://www.tcgplayer.com/product/454228)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.29 |

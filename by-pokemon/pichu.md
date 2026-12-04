@@ -4,13 +4,13 @@ English products: **19** across **17** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88015_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pichu (2002 E3 Promo) 58/165](https://www.tcgplayer.com/product/724537)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88015_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pichu (58)](https://www.tcgplayer.com/product/88015)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $57.06 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Pichu 071/182](https://www.tcgplayer.com/product/630819)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Pichu 071/182](https://www.tcgplayer.com/product/630819)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 2011 (Ross Cawthon) 28/123](https://www.tcgplayer.com/product/480432)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.94 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 28/123 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213014)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $475.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 28/123 (Prerelease)](https://www.tcgplayer.com/product/213013)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $169.99 |

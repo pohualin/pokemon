@@ -6,7 +6,7 @@ Unique designs: **12**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,12 +17,12 @@ Unique designs: **12**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684323_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Judge - 076/088 (Regional Championships)](https://www.tcgplayer.com/product/688808)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $14.87 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684323_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Judge 076/088](https://www.tcgplayer.com/product/684323)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632969_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Judge - 167/182](https://www.tcgplayer.com/product/685999)<br>**Set:** Professor Program Promos<br>**Rarity:** Uncommon ◆<br>**Market:** $22.37 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632969_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Judge - 167/182](https://www.tcgplayer.com/product/632969)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632969_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Judge - 167/182](https://www.tcgplayer.com/product/632969)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 176/198](https://www.tcgplayer.com/product/658743)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 2024 (Fernando Cifuentes) 176/198](https://www.tcgplayer.com/product/637575)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.90 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 176/198 (Cosmos Holo)](https://www.tcgplayer.com/product/538761)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.92 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 176/198 (Cosmos Holo)](https://www.tcgplayer.com/product/538761)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.93 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge 176/198](https://www.tcgplayer.com/product/488081)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633022_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Judge - 222/182](https://www.tcgplayer.com/product/633022)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.98 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633022_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Judge - 222/182](https://www.tcgplayer.com/product/633022)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534748_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Judge 228/091](https://www.tcgplayer.com/product/534748)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.09 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Judge - 2019 (Haruki Miyamoto) 108/131](https://www.tcgplayer.com/product/482077)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Judge (2019) 108/131](https://www.tcgplayer.com/product/213516)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $24.93 |

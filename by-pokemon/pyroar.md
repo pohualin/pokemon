@@ -4,15 +4,15 @@ English products: **20** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Pyroar ex - 099/086](https://www.tcgplayer.com/product/693520)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Pyroar ex - 015/086](https://www.tcgplayer.com/product/693519)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Pyroar ex - 099/086](https://www.tcgplayer.com/product/693520)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Pyroar ex - 015/086](https://www.tcgplayer.com/product/693519)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pyroar 024/132](https://www.tcgplayer.com/product/654363)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar (Master Ball Pattern) 016/131](https://www.tcgplayer.com/product/610648)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $1.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar (Poke Ball Pattern) 016/131](https://www.tcgplayer.com/product/610547)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar (Poke Ball Pattern) 016/131](https://www.tcgplayer.com/product/610547)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar 016/131](https://www.tcgplayer.com/product/610371)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497603_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pyroar - 200/193](https://www.tcgplayer.com/product/497603)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.74 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497443_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pyroar - 032/193](https://www.tcgplayer.com/product/497443)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

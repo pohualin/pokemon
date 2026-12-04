@@ -4,16 +4,16 @@ English products: **15** across **9** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642499_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Timburr (Poke Ball Pattern) 047/086](https://www.tcgplayer.com/product/642741)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642499_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Timburr (Master Ball Pattern) 047/086](https://www.tcgplayer.com/product/642668)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $13.12 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642499_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Timburr 047/086](https://www.tcgplayer.com/product/642499)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642580_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Timburr - 125/086](https://www.tcgplayer.com/product/642580)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.81 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550227_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Timburr - 183/167](https://www.tcgplayer.com/product/550227)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.54 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550147_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Timburr - 103/167](https://www.tcgplayer.com/product/550147)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642580_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Timburr - 125/086](https://www.tcgplayer.com/product/642580)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.72 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550227_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Timburr - 183/167](https://www.tcgplayer.com/product/550227)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.59 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550147_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Timburr - 103/167](https://www.tcgplayer.com/product/550147)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234249_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Timburr 073/163](https://www.tcgplayer.com/product/234249)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98686_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Timburr (#29) 29/30](https://www.tcgplayer.com/product/98686)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.81 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98685_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Timburr (#11) 11/30](https://www.tcgplayer.com/product/98685)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.19 |

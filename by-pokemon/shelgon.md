@@ -4,15 +4,15 @@ English products: **20** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shelgon 113/159](https://www.tcgplayer.com/product/623540)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shelgon 113/159](https://www.tcgplayer.com/product/623540)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/251200_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shelgon - 7/20 (Regional Championships) [Staff] 007/020](https://www.tcgplayer.com/product/251201)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $64.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/251200_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shelgon - 7/20 (Regional Championships) 007/020](https://www.tcgplayer.com/product/251200)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $36.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246908_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shelgon 108/203](https://www.tcgplayer.com/product/246908)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/175469_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shelgon 43/70](https://www.tcgplayer.com/product/175469)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.34 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/175469_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shelgon 43/70](https://www.tcgplayer.com/product/175469)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.33 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170932_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shelgon 105/168](https://www.tcgplayer.com/product/170932)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $9.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98092_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shelgon 56/108](https://www.tcgplayer.com/product/98092)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89134_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shelgon (Delta Species) 38/101](https://www.tcgplayer.com/product/89134)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $3.07 |
@@ -27,4 +27,4 @@ Unique designs: **19**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89125_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shelgon 45/107](https://www.tcgplayer.com/product/89125)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.47 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89124_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shelgon - 42/97](https://www.tcgplayer.com/product/89124)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.95 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89123_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Shelgon - 41/97](https://www.tcgplayer.com/product/89123)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $5.08 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89122_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shelgon - 20/97](https://www.tcgplayer.com/product/89122)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.45 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89122_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shelgon - 20/97](https://www.tcgplayer.com/product/89122)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.46 |

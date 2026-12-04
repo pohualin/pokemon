@@ -4,12 +4,12 @@ English products: **25** across **15** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cobalion ex - 103/086](https://www.tcgplayer.com/product/693469)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.24 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693468_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cobalion ex - 064/086](https://www.tcgplayer.com/product/693468)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693468_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cobalion ex - 064/086](https://www.tcgplayer.com/product/693468)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.44 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642517_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cobalion (Poke Ball Pattern) 066/086](https://www.tcgplayer.com/product/642759)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642517_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cobalion (Master Ball Pattern) 066/086](https://www.tcgplayer.com/product/642686)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $13.40 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642517_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cobalion 066/086](https://www.tcgplayer.com/product/642517)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.19 |

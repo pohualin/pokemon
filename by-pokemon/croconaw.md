@@ -4,12 +4,12 @@ English products: **19** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw (Energy Symbol Pattern) 042/217](https://www.tcgplayer.com/product/677027)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw (Friend Ball) 042/217](https://www.tcgplayer.com/product/676887)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw (Friend Ball) 042/217](https://www.tcgplayer.com/product/676887)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw 042/217](https://www.tcgplayer.com/product/675854)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542784_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Croconaw 040/162](https://www.tcgplayer.com/product/542784)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253187_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Croconaw 056/264](https://www.tcgplayer.com/product/253187)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

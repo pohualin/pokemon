@@ -4,7 +4,7 @@ English products: **30** across **22** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -13,10 +13,10 @@ Unique designs: **22**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty - 2004 (Reed Weichler) 5/109](https://www.tcgplayer.com/product/477376)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $1.43 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty - 2004 (Chris Fulop) 5/109](https://www.tcgplayer.com/product/477375)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $4.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty - 5/109](https://www.tcgplayer.com/product/84734)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $30.95 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Energy Symbol Pattern) 166/217](https://www.tcgplayer.com/product/677121)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Energy Symbol Pattern) 166/217](https://www.tcgplayer.com/product/677121)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Love Ball) 166/217](https://www.tcgplayer.com/product/676981)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty 166/217](https://www.tcgplayer.com/product/675978)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delcatty 131/162](https://www.tcgplayer.com/product/542875)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty 166/217](https://www.tcgplayer.com/product/675978)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delcatty 131/162](https://www.tcgplayer.com/product/542875)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253307_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delcatty 211/264](https://www.tcgplayer.com/product/253307)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219342_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delcatty 142/189](https://www.tcgplayer.com/product/219342)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/177121_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Delcatty - 8/108 (EX Power Keepers) 008/108](https://www.tcgplayer.com/product/177121)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.01 |

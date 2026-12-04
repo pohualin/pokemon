@@ -4,7 +4,7 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -12,9 +12,9 @@ Unique designs: **14**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/281476_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ledyba - 1/15 001/015](https://www.tcgplayer.com/product/281476)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.31 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241651_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ledyba 004/198](https://www.tcgplayer.com/product/241651)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/138279_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ledyba 9/147](https://www.tcgplayer.com/product/138279)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ledyba (Delta Species) 53/101](https://www.tcgplayer.com/product/86707)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.80 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ledyba (Delta Species) 53/101](https://www.tcgplayer.com/product/86707)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.81 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86706_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ledyba 6/146](https://www.tcgplayer.com/product/86706)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86705_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ledyba 71/123](https://www.tcgplayer.com/product/86705)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.75 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86705_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ledyba 71/123](https://www.tcgplayer.com/product/86705)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.72 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86704_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ledyba 104/146](https://www.tcgplayer.com/product/86704)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86703_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ledyba 64/109](https://www.tcgplayer.com/product/86703)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.84 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86702_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ledyba (73) 073/144](https://www.tcgplayer.com/product/86702)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $25.97 |

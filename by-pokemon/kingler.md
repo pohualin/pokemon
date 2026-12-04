@@ -4,14 +4,14 @@ English products: **12** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516668_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kingler 099/165](https://www.tcgplayer.com/product/516668)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263728_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kingler VMAX 029/172](https://www.tcgplayer.com/product/263728)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.55 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263727_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kingler V 028/172](https://www.tcgplayer.com/product/263727)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.81 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208343_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kingler 044/202](https://www.tcgplayer.com/product/208343)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516668_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kingler 099/165](https://www.tcgplayer.com/product/516668)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263728_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kingler VMAX 029/172](https://www.tcgplayer.com/product/263728)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263727_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kingler V 028/172](https://www.tcgplayer.com/product/263727)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208343_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kingler 044/202](https://www.tcgplayer.com/product/208343)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189146_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kingler 47/214](https://www.tcgplayer.com/product/189146)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94147_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kingler 14/119](https://www.tcgplayer.com/product/94147)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86458_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kingler (Delta Species) 22/100](https://www.tcgplayer.com/product/86458)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $6.36 |

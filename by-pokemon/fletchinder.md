@@ -4,12 +4,12 @@ English products: **16** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchinder 087/103](https://www.tcgplayer.com/product/728049)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684404_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fletchinder 013/088](https://www.tcgplayer.com/product/684404)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchinder 087/103](https://www.tcgplayer.com/product/728049)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684404_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fletchinder 013/088](https://www.tcgplayer.com/product/684404)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fletchinder 122/142](https://www.tcgplayer.com/product/567353)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497602_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fletchinder - 199/193](https://www.tcgplayer.com/product/497602)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.54 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497440_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fletchinder - 029/193](https://www.tcgplayer.com/product/497440)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |

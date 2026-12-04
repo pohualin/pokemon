@@ -4,16 +4,16 @@ English products: **25** across **22** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726526_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypno 044/103](https://www.tcgplayer.com/product/726526)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632890_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Hypno 080/182](https://www.tcgplayer.com/product/632890)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726526_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypno 044/103](https://www.tcgplayer.com/product/726526)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632890_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Hypno 080/182](https://www.tcgplayer.com/product/632890)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hypno 017/064](https://www.tcgplayer.com/product/560327)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/528000_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hypno 012/034](https://www.tcgplayer.com/product/528000)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.70 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516666_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hypno 097/165](https://www.tcgplayer.com/product/516666)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487946_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hypno 083/198](https://www.tcgplayer.com/product/487946)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487946_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hypno 083/198](https://www.tcgplayer.com/product/487946)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451715_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hypno 061/195](https://www.tcgplayer.com/product/451715)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246833_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hypno 062/203](https://www.tcgplayer.com/product/246833)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189172_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hypno 72/214](https://www.tcgplayer.com/product/189172)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.34 |

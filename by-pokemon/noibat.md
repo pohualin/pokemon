@@ -4,21 +4,21 @@ English products: **21** across **13** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675968_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noibat (Energy Symbol Pattern) 156/217](https://www.tcgplayer.com/product/677114)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675968_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noibat (Energy Symbol Pattern) 156/217](https://www.tcgplayer.com/product/677114)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675968_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noibat (Friend Ball) 156/217](https://www.tcgplayer.com/product/676974)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675968_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noibat 156/217](https://www.tcgplayer.com/product/675968)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623596_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noibat - 169/159](https://www.tcgplayer.com/product/623596)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.06 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675968_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noibat 156/217](https://www.tcgplayer.com/product/675968)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623596_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noibat - 169/159](https://www.tcgplayer.com/product/623596)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.07 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623554_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Noibat - 127/159](https://www.tcgplayer.com/product/623554)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610445_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noibat (Master Ball Pattern) 090/131](https://www.tcgplayer.com/product/610704)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.09 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610445_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noibat (Poke Ball Pattern) 090/131](https://www.tcgplayer.com/product/610603)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610445_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noibat (Poke Ball Pattern) 090/131](https://www.tcgplayer.com/product/610603)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610445_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noibat 090/131](https://www.tcgplayer.com/product/610445)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/535155_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Noibat - 194/091](https://www.tcgplayer.com/product/535155)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.75 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534430_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Noibat - 068/091](https://www.tcgplayer.com/product/534430)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.07 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497570_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Noibat 152/193](https://www.tcgplayer.com/product/497570)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497570_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Noibat 152/193](https://www.tcgplayer.com/product/497570)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451785_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Noibat 132/195](https://www.tcgplayer.com/product/451785)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197815_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Noibat SV43/SV94](https://www.tcgplayer.com/product/197815)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.25 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/195156_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Noibat 158/236](https://www.tcgplayer.com/product/195156)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.28 |

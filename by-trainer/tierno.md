@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -17,5 +17,5 @@ Unique designs: **8**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/111640_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tierno 112/122](https://www.tcgplayer.com/product/111640)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98203_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tierno (Wigglytuff) 26/30](https://www.tcgplayer.com/product/98203)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98167_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tierno (Bisharp) 19/30](https://www.tcgplayer.com/product/98167)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.40 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/94675_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tierno 107/119](https://www.tcgplayer.com/product/94675)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/94675_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tierno 107/119](https://www.tcgplayer.com/product/94675)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89911_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tierno 39/39](https://www.tcgplayer.com/product/89911)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |

@@ -4,16 +4,16 @@ English products: **17** across **13** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zweilous 098/128](https://www.tcgplayer.com/product/716491)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zweilous 098/128](https://www.tcgplayer.com/product/716491)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642176_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zweilous (Poke Ball Pattern) 066/086](https://www.tcgplayer.com/product/642418)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642176_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zweilous (Master Ball Pattern) 066/086](https://www.tcgplayer.com/product/642346)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $10.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642176_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zweilous 066/086](https://www.tcgplayer.com/product/642176)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642258_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zweilous - 147/086](https://www.tcgplayer.com/product/642258)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.87 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590101_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zweilous 118/191](https://www.tcgplayer.com/product/590101)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642258_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zweilous - 147/086](https://www.tcgplayer.com/product/642258)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.91 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590101_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zweilous 118/191](https://www.tcgplayer.com/product/590101)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497643_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zweilous 139/193](https://www.tcgplayer.com/product/497643)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246912_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zweilous 114/203](https://www.tcgplayer.com/product/246912)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219422_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zweilous 109/189](https://www.tcgplayer.com/product/219422)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |

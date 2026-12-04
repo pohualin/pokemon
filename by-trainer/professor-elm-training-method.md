@@ -6,13 +6,13 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88392_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Training Method - 2011 (Christopher Kan) 100/123](https://www.tcgplayer.com/product/480449)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88392_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Training Method - 100/123 (League Promo)](https://www.tcgplayer.com/product/123187)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.99 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88392_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Training Method 100/123](https://www.tcgplayer.com/product/88392)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88392_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Training Method 100/123](https://www.tcgplayer.com/product/88392)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Elm's Training Method - 2007 (Jun Hasebe) 79/101](https://www.tcgplayer.com/product/479719)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Elm's Training Method - 2007 (Jeremy Scharff-Kim) 79/101](https://www.tcgplayer.com/product/479718)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.63 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Elm's Training Method - 2007 (Tom Roos) 79/101](https://www.tcgplayer.com/product/479717)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |

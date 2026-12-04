@@ -4,7 +4,7 @@ English products: **14** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -20,5 +20,5 @@ Unique designs: **12**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183884_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ferroseed 102/181](https://www.tcgplayer.com/product/183884)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/111612_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ferroseed 79/122](https://www.tcgplayer.com/product/111612)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85427_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ferroseed 77/99](https://www.tcgplayer.com/product/85427)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85426_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ferroseed (71)](https://www.tcgplayer.com/product/85426)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85426_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ferroseed (71)](https://www.tcgplayer.com/product/85426)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85425_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ferroseed (70)](https://www.tcgplayer.com/product/85425)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.31 |

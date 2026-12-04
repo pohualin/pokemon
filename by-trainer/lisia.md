@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/171016_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lisia (Full Art) 164/168](https://www.tcgplayer.com/product/171016)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $203.58 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/171016_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lisia (Full Art) 164/168](https://www.tcgplayer.com/product/171016)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $203.71 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170998_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lisia 137/168](https://www.tcgplayer.com/product/170998)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |

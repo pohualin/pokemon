@@ -4,11 +4,11 @@ English products: **13** across **13** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Walrein 045/191](https://www.tcgplayer.com/product/590093)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Walrein 045/191](https://www.tcgplayer.com/product/590093)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241692_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Walrein 039/198](https://www.tcgplayer.com/product/241692)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201228_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Walrein 52/236](https://www.tcgplayer.com/product/201228)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/97051_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Aqua's Walrein 5/34](https://www.tcgplayer.com/product/97051)<br>**Set:** Double Crisis<br>**Rarity:** Holo Rare ★<br>**Market:** $2.32 |

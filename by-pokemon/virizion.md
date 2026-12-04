@@ -4,20 +4,20 @@ English products: **27** across **18** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726511_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Virizion 009/103](https://www.tcgplayer.com/product/726511)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642125_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Virizion (Poke Ball Pattern) 010/086](https://www.tcgplayer.com/product/642370)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726511_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Virizion 009/103](https://www.tcgplayer.com/product/726511)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642125_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Virizion (Poke Ball Pattern) 010/086](https://www.tcgplayer.com/product/642370)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.57 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642125_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Virizion (Master Ball Pattern) 010/086](https://www.tcgplayer.com/product/642298)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $12.29 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642125_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Virizion 010/086](https://www.tcgplayer.com/product/642125)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642210_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Virizion - 095/086](https://www.tcgplayer.com/product/642210)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.89 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623442_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Virizion 015/159](https://www.tcgplayer.com/product/623442)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623442_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Virizion 015/159](https://www.tcgplayer.com/product/623442)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90393_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Virizion EX - 2014 (Andrew Estrada) 9/101](https://www.tcgplayer.com/product/481015)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90393_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Virizion EX 9/101](https://www.tcgplayer.com/product/90393)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.98 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451642_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Virizion 014/195](https://www.tcgplayer.com/product/451642)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/449515_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Virizion V - SWSH295](https://www.tcgplayer.com/product/449515)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.84 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/449515_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Virizion V - SWSH295](https://www.tcgplayer.com/product/449515)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.87 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272416_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Virizion V (Full Art) 164/189](https://www.tcgplayer.com/product/272416)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.04 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253092_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Virizion 015/264](https://www.tcgplayer.com/product/253092)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/220180_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Virizion - 13/101 (Cosmos Holo) 013/101](https://www.tcgplayer.com/product/220180)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $9.99 |

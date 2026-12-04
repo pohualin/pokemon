@@ -4,12 +4,12 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wingull 038/159](https://www.tcgplayer.com/product/623465)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535196_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wingull 203/091](https://www.tcgplayer.com/product/535196)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.39 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wingull 038/159](https://www.tcgplayer.com/product/623465)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535196_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wingull 203/091](https://www.tcgplayer.com/product/535196)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.46 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497576_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wingull 158/193](https://www.tcgplayer.com/product/497576)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wingull 041/192](https://www.tcgplayer.com/product/213119)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170940_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wingull 111/168](https://www.tcgplayer.com/product/170940)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.26 |

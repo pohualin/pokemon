@@ -6,12 +6,12 @@ Unique designs: **8**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/129720_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gym Badge (Sabrina) XY208](https://www.tcgplayer.com/product/129720)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $37.73 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/129719_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gym Badge (Giovanni) XY210](https://www.tcgplayer.com/product/129719)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $26.35 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/129719_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gym Badge (Giovanni) XY210](https://www.tcgplayer.com/product/129719)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $26.34 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/129718_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gym Badge (Blaine) XY209](https://www.tcgplayer.com/product/129718)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $16.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/127145_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gym Badge (Koga) XY207](https://www.tcgplayer.com/product/127145)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $19.82 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/127144_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gym Badge (Erika) XY206](https://www.tcgplayer.com/product/127144)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $34.46 |

@@ -4,7 +4,7 @@ English products: **15** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -21,5 +21,5 @@ Unique designs: **14**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84442_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Corsola 013/017](https://www.tcgplayer.com/product/84442)<br>**Set:** POP Series 7<br>**Rarity:** Common ●<br>**Market:** $2.48 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84441_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Corsola 84/132](https://www.tcgplayer.com/product/84441)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84439_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Corsola 32/101](https://www.tcgplayer.com/product/84439)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $3.15 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84438_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Corsola 102/165](https://www.tcgplayer.com/product/84438)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $4.08 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84438_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Corsola 102/165](https://www.tcgplayer.com/product/84438)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $4.01 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84437_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Corsola 37/75](https://www.tcgplayer.com/product/84437)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $29.96 |

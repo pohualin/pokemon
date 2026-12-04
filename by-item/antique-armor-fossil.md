@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Antique Armor Fossil 072/084](https://www.tcgplayer.com/product/704829)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Antique Armor Fossil 072/084](https://www.tcgplayer.com/product/704829)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.19 |

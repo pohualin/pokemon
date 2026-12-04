@@ -4,14 +4,14 @@ English products: **27** across **19** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677094)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Dusk Ball)](https://www.tcgplayer.com/product/676954)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677094)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Dusk Ball)](https://www.tcgplayer.com/product/676954)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217](https://www.tcgplayer.com/product/675941)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mightyena - 243/217](https://www.tcgplayer.com/product/676055)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.06 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mightyena - 243/217](https://www.tcgplayer.com/product/676055)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.28 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550158_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mightyena 114/167](https://www.tcgplayer.com/product/550158)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542850_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mightyena 106/162](https://www.tcgplayer.com/product/542850)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mightyena TG09/TG30](https://www.tcgplayer.com/product/272480)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.19 |

@@ -4,12 +4,12 @@ English products: **8** across **4** sets
 
 Unique designs: **7**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197888_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stakataka - SM209](https://www.tcgplayer.com/product/197888)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.02 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/197828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stakataka GX SV74/SV94](https://www.tcgplayer.com/product/197828)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.93 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/197828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stakataka GX SV74/SV94](https://www.tcgplayer.com/product/197828)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stakataka - SM180 (Prerelease) [Staff]](https://www.tcgplayer.com/product/189456)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $34.82 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stakataka - SM180 (Prerelease)](https://www.tcgplayer.com/product/189012)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $7.76 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189205_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stakataka 106/214](https://www.tcgplayer.com/product/189205)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $6.46 |

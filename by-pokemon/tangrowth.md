@@ -4,7 +4,7 @@ English products: **20** across **17** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **20**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tangrowth 6/236](https://www.tcgplayer.com/product/201142)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189059_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tangrowth 17/214](https://www.tcgplayer.com/product/189059)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178799_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tangrowth 2/214](https://www.tcgplayer.com/product/178799)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138278_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tangrowth 8/147](https://www.tcgplayer.com/product/138278)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138278_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tangrowth 8/147](https://www.tcgplayer.com/product/138278)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/125064_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tangrowth - 34/95 (Call of Legends) 034/095](https://www.tcgplayer.com/product/125064)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $5.52 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125056_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tangrowth - 10/99 (DPPt Arceus) 010/099](https://www.tcgplayer.com/product/125056)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.76 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/120991_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tangrowth 2/114](https://www.tcgplayer.com/product/120991)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

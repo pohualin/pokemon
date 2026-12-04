@@ -4,11 +4,11 @@ English products: **16** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth (Cosmos Holo) 161/193](https://www.tcgplayer.com/product/617570)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth (Cosmos Holo) 161/193](https://www.tcgplayer.com/product/617570)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth 161/193](https://www.tcgplayer.com/product/497579)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590088_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vigoroth 146/191](https://www.tcgplayer.com/product/590088)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246859_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vigoroth 130/203](https://www.tcgplayer.com/product/246859)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |

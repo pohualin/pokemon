@@ -4,12 +4,12 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mandibuzz 050/084](https://www.tcgplayer.com/product/704807)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675951_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mandibuzz ex 139/217](https://www.tcgplayer.com/product/675951)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mandibuzz 050/084](https://www.tcgplayer.com/product/704807)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675951_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mandibuzz ex 139/217](https://www.tcgplayer.com/product/675951)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz (Poke Ball Pattern) 064/086](https://www.tcgplayer.com/product/642755)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz (Master Ball Pattern) 064/086](https://www.tcgplayer.com/product/642682)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $13.86 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz 064/086](https://www.tcgplayer.com/product/642513)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |

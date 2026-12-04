@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/183923_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Black Market Prism Star 134/181](https://www.tcgplayer.com/product/183923)<br>**Set:** SM - Team Up<br>**Rarity:** Prism Rare ★<br>**Market:** $2.66 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/183923_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Black Market Prism Star 134/181](https://www.tcgplayer.com/product/183923)<br>**Set:** SM - Team Up<br>**Rarity:** Prism Rare ★<br>**Market:** $2.65 |

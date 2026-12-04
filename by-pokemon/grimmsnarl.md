@@ -4,19 +4,19 @@ English products: **16** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex - 136/182](https://www.tcgplayer.com/product/704429)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.36 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex 136/182](https://www.tcgplayer.com/product/630823)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.58 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567322_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grimmsnarl - 096/142 (Non-Holo)](https://www.tcgplayer.com/product/693137)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.93 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex 136/182](https://www.tcgplayer.com/product/630823)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567322_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grimmsnarl - 096/142 (Non-Holo)](https://www.tcgplayer.com/product/693137)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.96 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567322_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grimmsnarl 096/142](https://www.tcgplayer.com/product/567322)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676099_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie's Grimmsnarl ex 287/217](https://www.tcgplayer.com/product/676099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.95 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676099_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie's Grimmsnarl ex 287/217](https://www.tcgplayer.com/product/676099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $31.05 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623500_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grimmsnarl 073/159](https://www.tcgplayer.com/product/623500)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263812_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grimmsnarl 094/172](https://www.tcgplayer.com/product/263812)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Grimmsnarl 178/264](https://www.tcgplayer.com/product/253392)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.19 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232511_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grimmsnarl VMAX SV117/SV122](https://www.tcgplayer.com/product/232511)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.18 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232511_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grimmsnarl VMAX SV117/SV122](https://www.tcgplayer.com/product/232511)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grimmsnarl V SV116/SV122](https://www.tcgplayer.com/product/232510)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.36 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232466_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grimmsnarl SV085/SV122](https://www.tcgplayer.com/product/232466)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.52 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/223758_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grimmsnarl V - SWSH057](https://www.tcgplayer.com/product/223758)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.06 |

@@ -4,12 +4,12 @@ English products: **9** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card                                                                                  | Summary                                                                                                                                                                                  |
 | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623536_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cufant 109/159](https://www.tcgplayer.com/product/623536)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.09                  |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560387_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cufant 076/064](https://www.tcgplayer.com/product/560387)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare ★<br>**Market:** $14.60          |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560387_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cufant 076/064](https://www.tcgplayer.com/product/560387)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare ★<br>**Market:** $14.77          |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560351_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cufant 041/064](https://www.tcgplayer.com/product/560351)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.09                      |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497566_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cufant 149/193](https://www.tcgplayer.com/product/497566)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12                    |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253345_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cufant 191/264](https://www.tcgplayer.com/product/253345)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.08                   |

@@ -4,11 +4,11 @@ English products: **19** across **18** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon2 154/182](https://www.tcgplayer.com/product/630827)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon2 154/182](https://www.tcgplayer.com/product/630827)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/585577_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Porygon2 - 138 (Cosmos Holo)](https://www.tcgplayer.com/product/585577)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.41 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523824_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon2 143/182](https://www.tcgplayer.com/product/523824)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284064_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Porygon2 141/196](https://www.tcgplayer.com/product/284064)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
@@ -24,6 +24,6 @@ Unique designs: **17**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88327_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Porygon2 49/102](https://www.tcgplayer.com/product/88327)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $0.88 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88325_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Porygon2 25/113](https://www.tcgplayer.com/product/88325)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $3.60 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88324_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Porygon2 12/115](https://www.tcgplayer.com/product/88324)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $32.31 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88323_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Porygon2 028/147](https://www.tcgplayer.com/product/88323)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $18.01 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88323_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Porygon2 028/147](https://www.tcgplayer.com/product/88323)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $18.86 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88322_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Porygon2 12/64](https://www.tcgplayer.com/product/88322)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $180.00 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84640_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dark Porygon2 008/105](https://www.tcgplayer.com/product/84640)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $90.00 |

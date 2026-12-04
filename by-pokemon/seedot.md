@@ -4,12 +4,12 @@ English products: **20** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654352_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seedot 013/132](https://www.tcgplayer.com/product/654352)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542648_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seedot 003/162](https://www.tcgplayer.com/product/542648)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542648_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seedot 003/162](https://www.tcgplayer.com/product/542648)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seedot 011/196](https://www.tcgplayer.com/product/283875)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246820_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seedot 005/203](https://www.tcgplayer.com/product/246820)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226372_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seedot 010/185](https://www.tcgplayer.com/product/226372)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.12 |

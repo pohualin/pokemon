@@ -6,7 +6,7 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **1**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Seal Stone - 2023 (Vance Kelley) 156/195](https://www.tcgplayer.com/product/542035)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Seal Stone 156/195](https://www.tcgplayer.com/product/527882)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Seal Stone - 156/195](https://www.tcgplayer.com/product/515472)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Seal Stone 156/195](https://www.tcgplayer.com/product/451804)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.42 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Seal Stone 156/195](https://www.tcgplayer.com/product/451804)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.43 |

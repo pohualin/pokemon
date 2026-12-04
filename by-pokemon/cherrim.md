@@ -4,11 +4,11 @@ English products: **14** across **14** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherrim 007/128](https://www.tcgplayer.com/product/716441)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherrim 007/128](https://www.tcgplayer.com/product/716441)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim - 008/163](https://www.tcgplayer.com/product/475974)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim - 008/163](https://www.tcgplayer.com/product/234558)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.72 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim 008/163](https://www.tcgplayer.com/product/234054)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.77 |

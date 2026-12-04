@@ -4,14 +4,14 @@ English products: **18** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Energy Symbol Pattern) 168/217](https://www.tcgplayer.com/product/677122)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Poke Ball) 168/217](https://www.tcgplayer.com/product/676982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly 168/217](https://www.tcgplayer.com/product/675980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Starly - 221/198](https://www.tcgplayer.com/product/490079)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.77 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Starly - 221/198](https://www.tcgplayer.com/product/490079)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.45 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488037_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Starly - 148/198](https://www.tcgplayer.com/product/488037)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478137_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Starly 110/159](https://www.tcgplayer.com/product/478137)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starly 117/172](https://www.tcgplayer.com/product/263842)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.13 |

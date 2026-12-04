@@ -4,14 +4,14 @@ English products: **17** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642423)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642423)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642351)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.75 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang 063/086](https://www.tcgplayer.com/product/642182)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642263_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klinklang - 141/086](https://www.tcgplayer.com/product/642263)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $30.52 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642263_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klinklang - 141/086](https://www.tcgplayer.com/product/642263)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $30.66 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Klinklang - 101/142 (Cosmos Holo)](https://www.tcgplayer.com/product/625325)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.81 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Klinklang 101/142](https://www.tcgplayer.com/product/567327)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623532_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Klinklang 105/159](https://www.tcgplayer.com/product/623532)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |

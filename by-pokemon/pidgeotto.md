@@ -4,12 +4,12 @@ English products: **23** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/535165_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidgeotto 197/091](https://www.tcgplayer.com/product/535165)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.99 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509956_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidgeotto - 208/197](https://www.tcgplayer.com/product/509956)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.95 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509956_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidgeotto - 208/197](https://www.tcgplayer.com/product/509956)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.57 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509669_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pidgeotto 163/197](https://www.tcgplayer.com/product/509669)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502566_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pidgeotto 017/165](https://www.tcgplayer.com/product/502566)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88040_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pidgeotto - 2006 (Jimmy Ballard) 45/112](https://www.tcgplayer.com/product/477886)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $12.90 |
@@ -25,9 +25,9 @@ Unique designs: **18**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91213_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pidgeotto 76/106](https://www.tcgplayer.com/product/91213)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88044_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pidgeotto (Delta Species) 49/110](https://www.tcgplayer.com/product/88044)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $4.76 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88043_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pidgeotto 48/95](https://www.tcgplayer.com/product/88043)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.14 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88042_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pidgeotto 47/102](https://www.tcgplayer.com/product/88042)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $1.44 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88042_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pidgeotto 47/102](https://www.tcgplayer.com/product/88042)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $1.45 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88041_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pidgeotto 58/132](https://www.tcgplayer.com/product/88041)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88039_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pidgeotto 088/165](https://www.tcgplayer.com/product/88039)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $17.45 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88038_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pidgeotto 034/110](https://www.tcgplayer.com/product/88038)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $10.23 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86515_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Koga's Pidgeotto 027/132](https://www.tcgplayer.com/product/86515)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $21.14 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42500_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pidgeotto 028/130](https://www.tcgplayer.com/product/42500)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $5.87 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42500_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pidgeotto 028/130](https://www.tcgplayer.com/product/42500)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $5.90 |

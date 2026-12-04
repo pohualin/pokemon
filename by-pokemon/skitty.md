@@ -4,7 +4,7 @@ English products: **29** across **22** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -30,7 +30,7 @@ Unique designs: **24**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89270_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Skitty 109/135](https://www.tcgplayer.com/product/89270)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89269_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Skitty 113/149](https://www.tcgplayer.com/product/89269)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89268_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Skitty 93/127](https://www.tcgplayer.com/product/89268)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.83 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89267_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Skitty 119/146](https://www.tcgplayer.com/product/89267)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $2.80 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89267_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Skitty 119/146](https://www.tcgplayer.com/product/89267)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $2.81 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89266_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Skitty 62/108](https://www.tcgplayer.com/product/89266)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $3.34 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89265_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Skitty 41/100](https://www.tcgplayer.com/product/89265)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $2.16 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89264_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Skitty 64/92](https://www.tcgplayer.com/product/89264)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.64 |

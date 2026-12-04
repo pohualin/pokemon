@@ -4,7 +4,7 @@ English products: **9** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **9**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84454_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cradily 21/146](https://www.tcgplayer.com/product/84454)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $2.77 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84453_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cradily 7/108](https://www.tcgplayer.com/product/84453)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $11.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84452_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cradily 3/92](https://www.tcgplayer.com/product/84452)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $15.90 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84451_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cradily 3/100](https://www.tcgplayer.com/product/84451)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $13.64 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84451_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cradily 3/100](https://www.tcgplayer.com/product/84451)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $13.72 |

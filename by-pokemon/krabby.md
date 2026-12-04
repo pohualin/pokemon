@@ -4,11 +4,11 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516667_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krabby 098/165](https://www.tcgplayer.com/product/516667)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516667_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krabby 098/165](https://www.tcgplayer.com/product/516667)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krabby (043) 043/202](https://www.tcgplayer.com/product/208342)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208341_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Krabby (042) 042/202](https://www.tcgplayer.com/product/208341)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189145_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Krabby 46/214](https://www.tcgplayer.com/product/189145)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.31 |

@@ -4,7 +4,7 @@ English products: **17** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -15,7 +15,7 @@ Unique designs: **16**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246830_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lombre 033/203](https://www.tcgplayer.com/product/246830)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213078_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lombre 008/192](https://www.tcgplayer.com/product/213078)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170854_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lombre 37/168](https://www.tcgplayer.com/product/170854)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98339_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lombre (#21) 21/30](https://www.tcgplayer.com/product/98339)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98339_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lombre (#21) 21/30](https://www.tcgplayer.com/product/98339)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98330_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lombre (#6) 6/30](https://www.tcgplayer.com/product/98330)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95895_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lombre 11/160](https://www.tcgplayer.com/product/95895)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86821_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lombre 30/135](https://www.tcgplayer.com/product/86821)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |

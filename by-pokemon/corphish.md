@@ -4,7 +4,7 @@ English products: **18** across **13** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -19,7 +19,7 @@ Unique designs: **18**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89781_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Aqua's Corphish - 50/95](https://www.tcgplayer.com/product/89781)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.21 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89780_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Team Aqua's Corphish - 26/95](https://www.tcgplayer.com/product/89780)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.68 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84436_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Corphish 100](https://www.tcgplayer.com/product/84436)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.24 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84435_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Corphish 89/146](https://www.tcgplayer.com/product/84435)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84435_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Corphish 89/146](https://www.tcgplayer.com/product/84435)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84434_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Corphish - 063/110](https://www.tcgplayer.com/product/84434)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84433_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Corphish - 062/110](https://www.tcgplayer.com/product/84433)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84432_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Corphish 57/107](https://www.tcgplayer.com/product/84432)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.75 |

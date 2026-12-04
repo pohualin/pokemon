@@ -4,13 +4,13 @@ English products: **10** across **6** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589948_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flittle 094/191](https://www.tcgplayer.com/product/589948)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567294_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Flittle 068/142](https://www.tcgplayer.com/product/567294)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flittle - 164/091](https://www.tcgplayer.com/product/534694)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.89 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flittle - 164/091](https://www.tcgplayer.com/product/534694)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.79 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534187_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Flittle - 041/091](https://www.tcgplayer.com/product/534187)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523746_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Flittle - 080/182](https://www.tcgplayer.com/product/523746)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523745_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flittle - 079/182](https://www.tcgplayer.com/product/523745)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.15 |

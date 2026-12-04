@@ -4,22 +4,22 @@ English products: **22** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cresselia 074/128](https://www.tcgplayer.com/product/716470)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662145_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cresselia 039/094](https://www.tcgplayer.com/product/662145)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560382_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cresselia - 071/064](https://www.tcgplayer.com/product/560382)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cresselia 074/128](https://www.tcgplayer.com/product/716470)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662145_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cresselia 039/094](https://www.tcgplayer.com/product/662145)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560382_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cresselia - 071/064](https://www.tcgplayer.com/product/560382)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.29 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560331_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cresselia - 021/064](https://www.tcgplayer.com/product/560331)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283953_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cresselia - 074/196](https://www.tcgplayer.com/product/549392)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283953_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cresselia - 2023 (Tord Reklev) 074/196](https://www.tcgplayer.com/product/542049)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $0.89 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283953_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cresselia 074/196](https://www.tcgplayer.com/product/283953)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia - 064/198](https://www.tcgplayer.com/product/476023)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia - 064/198](https://www.tcgplayer.com/product/281094)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia - 064/198](https://www.tcgplayer.com/product/281094)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia 064/198](https://www.tcgplayer.com/product/241725)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246803_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cresselia (Secret) 228/203](https://www.tcgplayer.com/product/246803)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.81 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/240893_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cresselia - SWSH114 (Prerelease)](https://www.tcgplayer.com/product/240893)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.11 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/240893_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cresselia - SWSH114 (Prerelease)](https://www.tcgplayer.com/product/240893)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219180_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cresselia - 87/236 (Mewtwo Stamped) 087/236](https://www.tcgplayer.com/product/219180)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.19 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/195019_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cresselia 87/236](https://www.tcgplayer.com/product/195019)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157676_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cresselia 59/156](https://www.tcgplayer.com/product/157676)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $1.17 |

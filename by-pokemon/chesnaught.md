@@ -4,13 +4,13 @@ English products: **11** across **7** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chesnaught 007/086](https://www.tcgplayer.com/product/693460)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chesnaught 007/086](https://www.tcgplayer.com/product/693460)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chesnaught V (Full Art) 171/195](https://www.tcgplayer.com/product/451819)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451643_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chesnaught V 015/195](https://www.tcgplayer.com/product/451643)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.71 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451643_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chesnaught V 015/195](https://www.tcgplayer.com/product/451643)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.68 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/141245_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chesnaught - 14/146 (Cosmos Holo) 014/146](https://www.tcgplayer.com/product/141245)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.91 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/108597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chesnaught - XY68 (Prerelease [Staff]](https://www.tcgplayer.com/product/108598)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $47.55 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/108597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chesnaught (Prerelease) XY68](https://www.tcgplayer.com/product/108597)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $13.98 |

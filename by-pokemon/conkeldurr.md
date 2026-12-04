@@ -4,7 +4,7 @@ English products: **15** across **8** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -16,8 +16,8 @@ Unique designs: **11**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550149_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Conkeldurr 105/167](https://www.tcgplayer.com/product/550149)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642582_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Conkeldurr - 127/086](https://www.tcgplayer.com/product/642582)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/277004_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Conkeldurr V (Alternate Full Art) 074/078](https://www.tcgplayer.com/product/277004)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.39 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277001_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Conkeldurr V (Full Art) 073/078](https://www.tcgplayer.com/product/277001)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.41 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276999_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Conkeldurr V 040/078](https://www.tcgplayer.com/product/276999)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.78 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277001_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Conkeldurr V (Full Art) 073/078](https://www.tcgplayer.com/product/277001)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.40 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276999_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Conkeldurr V 040/078](https://www.tcgplayer.com/product/276999)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.77 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234251_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Conkeldurr 075/163](https://www.tcgplayer.com/product/234251)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84421_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Conkeldurr 67/146](https://www.tcgplayer.com/product/84421)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $1.05 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84420_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Conkeldurr 81/135](https://www.tcgplayer.com/product/84420)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $1.11 |

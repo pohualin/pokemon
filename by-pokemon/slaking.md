@@ -4,18 +4,18 @@ English products: **18** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slaking (Cosmos Holo) 162/193](https://www.tcgplayer.com/product/617569)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slaking 162/193](https://www.tcgplayer.com/product/497580)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slaking ex - 227/191](https://www.tcgplayer.com/product/590055)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590054_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slaking ex - 147/191](https://www.tcgplayer.com/product/590054)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slaking (Cosmos Holo) 162/193](https://www.tcgplayer.com/product/617569)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slaking 162/193](https://www.tcgplayer.com/product/497580)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slaking ex - 227/191](https://www.tcgplayer.com/product/590055)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.98 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590054_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slaking ex - 147/191](https://www.tcgplayer.com/product/590054)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276980_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slaking V - 2023 (Gabriel Fernandez) 058/078](https://www.tcgplayer.com/product/541774)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.32 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276980_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slaking V 058/078](https://www.tcgplayer.com/product/276980)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.64 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slaking V (Full Art) 077/078](https://www.tcgplayer.com/product/277008)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.59 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246861_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slaking 131/203](https://www.tcgplayer.com/product/246861)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276980_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slaking V 058/078](https://www.tcgplayer.com/product/276980)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slaking V (Full Art) 077/078](https://www.tcgplayer.com/product/277008)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.57 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246861_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slaking 131/203](https://www.tcgplayer.com/product/246861)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195170_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slaking 170/236](https://www.tcgplayer.com/product/195170)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.77 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/186026_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slaking 18/18](https://www.tcgplayer.com/product/186026)<br>**Set:** Detective Pikachu<br>**Rarity:** Rare ★<br>**Market:** $1.36 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/170944_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slaking 115/168](https://www.tcgplayer.com/product/170944)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $5.15 |

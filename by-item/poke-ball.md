@@ -6,11 +6,11 @@ Unique designs: **19**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Ball 080/088](https://www.tcgplayer.com/product/684321)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Ball 080/088](https://www.tcgplayer.com/product/684321)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/528018_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poke Ball (CLB) 023/034](https://www.tcgplayer.com/product/528018)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.27 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poke Ball (CLC) 021/034](https://www.tcgplayer.com/product/527958)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poke Ball (CLV) 021/034](https://www.tcgplayer.com/product/527910)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.27 |
@@ -29,4 +29,4 @@ Unique designs: **19**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88190_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Poke Ball (Gyarados) 23/30](https://www.tcgplayer.com/product/88190)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88184_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Poke Ball 87/115](https://www.tcgplayer.com/product/88184)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.63 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88183_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Poke Ball 95/112](https://www.tcgplayer.com/product/88183)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $1.22 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88182_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Poke Ball 86/109](https://www.tcgplayer.com/product/88182)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88182_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Poke Ball 86/109](https://www.tcgplayer.com/product/88182)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |

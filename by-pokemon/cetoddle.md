@@ -4,11 +4,11 @@ English products: **8** across **6** sets
 
 Unique designs: **7**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632877_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cetoddle 064/182](https://www.tcgplayer.com/product/632877)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632877_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cetoddle 064/182](https://www.tcgplayer.com/product/632877)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589895_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cetoddle 053/191](https://www.tcgplayer.com/product/589895)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497464_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cetoddle - 053/193 (Holiday Calendar)](https://www.tcgplayer.com/product/565438)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.99 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497464_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cetoddle - 053/193](https://www.tcgplayer.com/product/497464)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12 |

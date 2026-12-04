@@ -4,7 +4,7 @@ English products: **29** across **9** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -31,9 +31,9 @@ Unique designs: **27**
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/157777_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dawn Wings Necrozma GX (Secret Rare) 161/156](https://www.tcgplayer.com/product/157777)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $27.88 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/157761_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dusk Mane Necrozma GX (Full Art) 145/156](https://www.tcgplayer.com/product/157761)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.99 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/157759_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Dawn Wings Necrozma GX (Full Art) 143/156](https://www.tcgplayer.com/product/157759)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.39 |
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/157707_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dusk Mane Necrozma GX 90/156](https://www.tcgplayer.com/product/157707)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.71 |
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/157680_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dawn Wings Necrozma GX 63/156](https://www.tcgplayer.com/product/157680)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.18 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/157707_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dusk Mane Necrozma GX 90/156](https://www.tcgplayer.com/product/157707)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.78 |
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/157680_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dawn Wings Necrozma GX 63/156](https://www.tcgplayer.com/product/157680)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.01 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/148423_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Necrozma GX - SM58](https://www.tcgplayer.com/product/148423)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $1.87 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/138547_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Necrozma GX (Secret) 153/147](https://www.tcgplayer.com/product/138547)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $25.94 |
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/138546_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Necrozma GX (Full Art) 134/147](https://www.tcgplayer.com/product/138546)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.89 |
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/138545_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Necrozma GX 63/147](https://www.tcgplayer.com/product/138545)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.36 |
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/138546_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Necrozma GX (Full Art) 134/147](https://www.tcgplayer.com/product/138546)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.93 |
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/138545_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Necrozma GX 63/147](https://www.tcgplayer.com/product/138545)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.27 |

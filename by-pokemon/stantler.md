@@ -4,13 +4,13 @@ English products: **13** across **13** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527950_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stantler 016/034](https://www.tcgplayer.com/product/527950)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.01 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272362_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stantler - 125/189 (Holiday Calendar)](https://www.tcgplayer.com/product/514445)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.38 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272362_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stantler 125/189](https://www.tcgplayer.com/product/272362)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272362_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stantler - 125/189 (Holiday Calendar)](https://www.tcgplayer.com/product/514445)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272362_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stantler 125/189](https://www.tcgplayer.com/product/272362)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253304_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stantler 208/264](https://www.tcgplayer.com/product/253304)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178977_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stantler 156/214](https://www.tcgplayer.com/product/178977)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111625_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stantler 91/122](https://www.tcgplayer.com/product/111625)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |

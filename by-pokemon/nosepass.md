@@ -4,12 +4,12 @@ English products: **18** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684422_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nosepass 037/088](https://www.tcgplayer.com/product/684422)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.05 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632905_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nosepass 097/182](https://www.tcgplayer.com/product/632905)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684422_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nosepass 037/088](https://www.tcgplayer.com/product/684422)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632905_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nosepass 097/182](https://www.tcgplayer.com/product/632905)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550145_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nosepass 101/167](https://www.tcgplayer.com/product/550145)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509795_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nosepass 107/197](https://www.tcgplayer.com/product/509795)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263789_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nosepass 073/172](https://www.tcgplayer.com/product/263789)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.12 |

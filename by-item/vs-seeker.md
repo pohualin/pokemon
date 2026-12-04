@@ -6,11 +6,11 @@ Unique designs: **4**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLV) 031/034](https://www.tcgplayer.com/product/528225)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLV) 031/034](https://www.tcgplayer.com/product/528225)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLC) 031/034](https://www.tcgplayer.com/product/528207)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLB) 031/034](https://www.tcgplayer.com/product/528200)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Kabu Fukase) 109/119](https://www.tcgplayer.com/product/481927)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
@@ -25,6 +25,6 @@ Unique designs: **4**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Patrick Martinez) 109/119](https://www.tcgplayer.com/product/481273)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Alejandro Ng-Guzman) 109/119](https://www.tcgplayer.com/product/481272)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Jacob Van Wagner) 109/119](https://www.tcgplayer.com/product/481271)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.31 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker 109/119](https://www.tcgplayer.com/product/94677)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.60 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/98146_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [VS Seeker 110/108](https://www.tcgplayer.com/product/98146)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.74 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker 109/119](https://www.tcgplayer.com/product/94677)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.64 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/98146_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [VS Seeker 110/108](https://www.tcgplayer.com/product/98146)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.28 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [VS Seeker 100/112](https://www.tcgplayer.com/product/90426)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $5.36 |

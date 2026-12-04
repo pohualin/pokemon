@@ -4,11 +4,11 @@ English products: **7** across **7** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716475_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cosmoem 079/128](https://www.tcgplayer.com/product/716475)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716475_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cosmoem 079/128](https://www.tcgplayer.com/product/716475)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201276_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cosmoem 101/236](https://www.tcgplayer.com/product/520084)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** — |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201276_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cosmoem 101/236](https://www.tcgplayer.com/product/201276)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/250297_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cosmoem 014/025](https://www.tcgplayer.com/product/250297)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |

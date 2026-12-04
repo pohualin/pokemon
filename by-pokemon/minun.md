@@ -4,15 +4,15 @@ English products: **20** across **19** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Minun - 194/182](https://www.tcgplayer.com/product/523875)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $39.02 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523674_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Minun - 061/182](https://www.tcgplayer.com/product/523674)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253246_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Minun 090/264](https://www.tcgplayer.com/product/253246)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253246_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Minun 090/264](https://www.tcgplayer.com/product/253246)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/170873_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Minun 54/168](https://www.tcgplayer.com/product/170873)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.46 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/146686_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Minun 34/73](https://www.tcgplayer.com/product/146686)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/146686_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Minun 34/73](https://www.tcgplayer.com/product/146686)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/92207_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Minun 32/111](https://www.tcgplayer.com/product/92207)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.56 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87494_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Minun 48/113](https://www.tcgplayer.com/product/87494)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $3.49 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87493_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Minun 40/108](https://www.tcgplayer.com/product/87493)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $6.91 |

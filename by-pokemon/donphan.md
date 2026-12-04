@@ -4,15 +4,15 @@ English products: **24** across **22** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Donphan 045/086](https://www.tcgplayer.com/product/693478)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Donphan 045/086](https://www.tcgplayer.com/product/693478)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589919_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Donphan 103/191](https://www.tcgplayer.com/product/589919)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534210_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Donphan 049/091](https://www.tcgplayer.com/product/534210)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534210_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Donphan 049/091](https://www.tcgplayer.com/product/534210)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84878_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Donphan - 2011 (Ross Cawthon) 107/123](https://www.tcgplayer.com/product/480374)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.09 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84878_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Donphan (Prime) 107/123](https://www.tcgplayer.com/product/250336)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.03 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84878_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Donphan (Prime) 107/123](https://www.tcgplayer.com/product/250336)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.01 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84878_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Donphan (Prime) 107/123](https://www.tcgplayer.com/product/84878)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $46.31 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451746_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Donphan 092/195](https://www.tcgplayer.com/product/451746)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226519_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Donphan 087/185](https://www.tcgplayer.com/product/226519)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.17 |

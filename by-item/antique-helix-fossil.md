@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516715_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Antique Helix Fossil 153/165](https://www.tcgplayer.com/product/516715)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516715_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Antique Helix Fossil 153/165](https://www.tcgplayer.com/product/516715)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |

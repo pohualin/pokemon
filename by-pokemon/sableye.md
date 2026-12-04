@@ -4,15 +4,15 @@ English products: **40** across **31** sets
 
 Unique designs: **32**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726533_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sableye 060/103](https://www.tcgplayer.com/product/726533)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726533_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sableye 060/103](https://www.tcgplayer.com/product/726533)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/660412_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sableye 059/094](https://www.tcgplayer.com/product/660412)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497632_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sableye (Cosmos Holo) 136/193](https://www.tcgplayer.com/product/617566)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497632_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sableye 136/193](https://www.tcgplayer.com/product/497632)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542851_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sableye 107/162](https://www.tcgplayer.com/product/542851)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542851_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sableye 107/162](https://www.tcgplayer.com/product/542851)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283946_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sableye - 2023 (Shao Tong Yen) 070/196](https://www.tcgplayer.com/product/542071)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $0.67 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283946_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sableye - 070/196](https://www.tcgplayer.com/product/515452)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.84 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283946_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sableye 070/196](https://www.tcgplayer.com/product/283946)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
@@ -28,7 +28,7 @@ Unique designs: **32**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246842_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sableye 067/203](https://www.tcgplayer.com/product/246842)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226557_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sableye 105/185](https://www.tcgplayer.com/product/226557)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208431_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sableye V (Full Art) 194/202](https://www.tcgplayer.com/product/208431)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.40 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/208430_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sableye V 120/202](https://www.tcgplayer.com/product/208430)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.35 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/208430_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sableye V 120/202](https://www.tcgplayer.com/product/208430)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/195290_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Mega Sableye & Tyranitar GX (Alternate Full Art) 226/236](https://www.tcgplayer.com/product/195290)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $430.66 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/195104_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sableye 133/236](https://www.tcgplayer.com/product/195104)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/195090_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Mega Sableye & Tyranitar GX (Secret) 245/236](https://www.tcgplayer.com/product/195090)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $88.90 |

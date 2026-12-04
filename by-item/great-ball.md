@@ -6,7 +6,7 @@ Unique designs: **14**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -19,7 +19,7 @@ Unique designs: **14**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Great Ball - Pikachu 38 183/193](https://www.tcgplayer.com/product/556914)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Great Ball - Pikachu 29 183/193](https://www.tcgplayer.com/product/556913)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Great Ball - Darkrai Deck 183/193](https://www.tcgplayer.com/product/556829)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Great Ball 183/193](https://www.tcgplayer.com/product/497555)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Great Ball 183/193](https://www.tcgplayer.com/product/497555)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/85896_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Great Ball - 2006 (Miska Saari) 90/113](https://www.tcgplayer.com/product/528163)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/85896_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Great Ball 90/113](https://www.tcgplayer.com/product/85896)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $0.74 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478184_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Great Ball 132/159](https://www.tcgplayer.com/product/478184)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
@@ -36,7 +36,7 @@ Unique designs: **14**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208490_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Great Ball - 164/202 (#43 Cinderace Stamped)](https://www.tcgplayer.com/product/268112)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208490_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Great Ball - 164/202 (#33 Cinderace Stamped)](https://www.tcgplayer.com/product/268111)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208490_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Great Ball 164/202](https://www.tcgplayer.com/product/208490)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/223052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Great Ball 52/73](https://www.tcgplayer.com/product/223052)<br>**Set:** Champion's Path<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/223052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Great Ball 52/73](https://www.tcgplayer.com/product/223052)<br>**Set:** Champion's Path<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball - 119/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219185)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball - 119/149 (#57 Pikachu Stamped)](https://www.tcgplayer.com/product/219133)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball - 119/149 (#49 Pikachu Stamped)](https://www.tcgplayer.com/product/219132)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.19 |
@@ -56,7 +56,7 @@ Unique designs: **14**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/152845_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Great Ball (#25) (Lycanroc Half-Deck) 25/30](https://www.tcgplayer.com/product/152847)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/152845_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Great Ball (#25) (Alolan Raichu Half-Deck) 25/30](https://www.tcgplayer.com/product/152845)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/146723_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Great Ball 60/73](https://www.tcgplayer.com/product/146723)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111631_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Great Ball 100/122](https://www.tcgplayer.com/product/111631)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111631_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Great Ball 100/122](https://www.tcgplayer.com/product/111631)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85901_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Great Ball 118/146](https://www.tcgplayer.com/product/85901)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85900_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Great Ball 129/149](https://www.tcgplayer.com/product/85900)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85899_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Great Ball 93/98](https://www.tcgplayer.com/product/85899)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |

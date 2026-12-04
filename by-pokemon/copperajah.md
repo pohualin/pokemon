@@ -4,7 +4,7 @@ English products: **15** across **11** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -12,8 +12,8 @@ Unique designs: **13**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560352_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copperajah - 042/064 (Cosmos Holo)](https://www.tcgplayer.com/product/619071)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560352_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copperajah 042/064](https://www.tcgplayer.com/product/560352)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497655_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Copperajah ex - 245/193](https://www.tcgplayer.com/product/497655)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.49 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497568_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copperajah ex 150/193](https://www.tcgplayer.com/product/497568)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253347_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copperajah 192/264](https://www.tcgplayer.com/product/253347)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497568_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copperajah ex 150/193](https://www.tcgplayer.com/product/497568)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253347_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copperajah 192/264](https://www.tcgplayer.com/product/253347)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232476_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Copperajah SV091/SV122](https://www.tcgplayer.com/product/232476)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.49 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208448_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copperajah - 137/202 (Non-Holo Gamestop Exclusive)](https://www.tcgplayer.com/product/222223)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.74 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208448_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copperajah 137/202](https://www.tcgplayer.com/product/208448)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |

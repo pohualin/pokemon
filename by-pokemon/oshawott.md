@@ -4,16 +4,16 @@ English products: **22** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oshawott - 051](https://www.tcgplayer.com/product/699875)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott - 021/086 (Unova Poster Collection)](https://www.tcgplayer.com/product/645572)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oshawott - 051](https://www.tcgplayer.com/product/699875)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.26 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott - 021/086 (Unova Poster Collection)](https://www.tcgplayer.com/product/645572)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott (Poke Ball Pattern) 021/086](https://www.tcgplayer.com/product/642377)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.56 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott (Master Ball Pattern) 021/086](https://www.tcgplayer.com/product/642305)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $8.91 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott (Master Ball Pattern) 021/086](https://www.tcgplayer.com/product/642305)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $8.98 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott 021/086](https://www.tcgplayer.com/product/642133)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oshawott - 105/086](https://www.tcgplayer.com/product/642217)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $66.22 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oshawott - 105/086](https://www.tcgplayer.com/product/642217)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $66.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/268707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oshawott - SWSH222 (Cosmo Holo)](https://www.tcgplayer.com/product/594750)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.44 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/268707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oshawott - SWSH222](https://www.tcgplayer.com/product/268707)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.66 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272241_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Oshawott 041/189](https://www.tcgplayer.com/product/272241)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |

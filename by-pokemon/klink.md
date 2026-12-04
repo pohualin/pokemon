@@ -4,14 +4,14 @@ English products: **17** across **14** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink (Poke Ball Pattern) 061/086](https://www.tcgplayer.com/product/642421)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink (Master Ball Pattern) 061/086](https://www.tcgplayer.com/product/642349)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.57 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink 061/086](https://www.tcgplayer.com/product/642180)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642261_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klink - 139/086](https://www.tcgplayer.com/product/642261)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.44 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642261_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klink - 139/086](https://www.tcgplayer.com/product/642261)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.49 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623530_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Klink 103/159](https://www.tcgplayer.com/product/623530)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567325_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klink 099/142](https://www.tcgplayer.com/product/567325)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451776_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Klink 123/195](https://www.tcgplayer.com/product/451776)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.05 |
@@ -24,4 +24,4 @@ Unique designs: **15**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86482_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Klink 75/108](https://www.tcgplayer.com/product/86482)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $0.52 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86481_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Klink 74/98](https://www.tcgplayer.com/product/86481)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86480_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Klink - 10/12 010/012](https://www.tcgplayer.com/product/86480)<br>**Set:** McDonald's Promos 2011<br>**Rarity:** Promo<br>**Market:** $3.71 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86479_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Klink 74/114](https://www.tcgplayer.com/product/86479)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86479_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Klink 74/114](https://www.tcgplayer.com/product/86479)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.34 |

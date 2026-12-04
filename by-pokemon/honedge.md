@@ -4,11 +4,11 @@ English products: **21** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684378_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Honedge 056/088](https://www.tcgplayer.com/product/684378)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684378_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Honedge 056/088](https://www.tcgplayer.com/product/684378)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523808_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Honedge - 131/182 (Cosmos Holo)](https://www.tcgplayer.com/product/643130)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $49.99 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523808_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Honedge - 131/182](https://www.tcgplayer.com/product/523808)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523807_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Honedge - 130/182](https://www.tcgplayer.com/product/523807)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.14 |
@@ -27,5 +27,5 @@ Unique designs: **19**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98160_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Honedge (#11) 11/30](https://www.tcgplayer.com/product/98160)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.55 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/96373_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Honedge - XY12](https://www.tcgplayer.com/product/96373)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $3.14 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/95996_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Honedge 98/160](https://www.tcgplayer.com/product/95996)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86167_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Honedge 21/39](https://www.tcgplayer.com/product/86167)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.92 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86167_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Honedge 21/39](https://www.tcgplayer.com/product/86167)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.93 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86166_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Honedge 83/146](https://www.tcgplayer.com/product/86166)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |

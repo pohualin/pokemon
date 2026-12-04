@@ -4,7 +4,7 @@ English products: **24** across **19** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -13,9 +13,9 @@ Unique designs: **22**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Purrloin (Master Ball Pattern) 055/086](https://www.tcgplayer.com/product/642337)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.39 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Purrloin 055/086](https://www.tcgplayer.com/product/642167)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642249_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Purrloin - 136/086](https://www.tcgplayer.com/product/642249)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.51 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632938_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marnie's Purrloin 130/182](https://www.tcgplayer.com/product/632938)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623523_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Purrloin 096/159](https://www.tcgplayer.com/product/623523)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523788_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Purrloin 114/182](https://www.tcgplayer.com/product/523788)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632938_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marnie's Purrloin 130/182](https://www.tcgplayer.com/product/632938)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623523_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Purrloin 096/159](https://www.tcgplayer.com/product/623523)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523788_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Purrloin 114/182](https://www.tcgplayer.com/product/523788)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478215_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Purrloin 077/159](https://www.tcgplayer.com/product/478215)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263807_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Purrloin 090/172](https://www.tcgplayer.com/product/263807)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/223039_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Purrloin 39/73](https://www.tcgplayer.com/product/223039)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.15 |

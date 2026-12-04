@@ -4,12 +4,12 @@ English products: **10** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623595_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furret - 168/159](https://www.tcgplayer.com/product/623595)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.10 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623546_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furret - 119/159](https://www.tcgplayer.com/product/623546)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623595_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furret - 168/159](https://www.tcgplayer.com/product/623595)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623546_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furret - 119/159](https://www.tcgplayer.com/product/623546)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219333_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Furret 136/189](https://www.tcgplayer.com/product/219333)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/91219_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Furret 82/106](https://www.tcgplayer.com/product/91219)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $2.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85594_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Furret 21/123](https://www.tcgplayer.com/product/85594)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $9.82 |

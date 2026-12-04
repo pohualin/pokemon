@@ -4,11 +4,11 @@ English products: **17** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716480_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seismitoad 084/128](https://www.tcgplayer.com/product/716480)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716480_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seismitoad 084/128](https://www.tcgplayer.com/product/716480)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad (Poke Ball Pattern) 021/086](https://www.tcgplayer.com/product/642718)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad (Master Ball Pattern) 021/086](https://www.tcgplayer.com/product/642646)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $10.40 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad 021/086](https://www.tcgplayer.com/product/642473)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
@@ -23,5 +23,5 @@ Unique designs: **14**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92289_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Seismitoad EX (106 Full Art) 106/111](https://www.tcgplayer.com/product/92289)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.83 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89060_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Seismitoad (Team Plasma) 26/116](https://www.tcgplayer.com/product/89060)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89059_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Seismitoad 42/113](https://www.tcgplayer.com/product/89059)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89058_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Seismitoad 36/124](https://www.tcgplayer.com/product/89058)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89058_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Seismitoad 36/124](https://www.tcgplayer.com/product/89058)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.60 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89057_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Seismitoad 24/101](https://www.tcgplayer.com/product/89057)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $0.78 |

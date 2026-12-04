@@ -4,15 +4,15 @@ English products: **15** across **11** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops - 051 (Fossil Museum Exclusive) 051/086](https://www.tcgplayer.com/product/695136)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $20.15 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Poke Ball Pattern) 051/086](https://www.tcgplayer.com/product/642405)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops - 051 (Fossil Museum Exclusive) 051/086](https://www.tcgplayer.com/product/695136)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $19.91 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Poke Ball Pattern) 051/086](https://www.tcgplayer.com/product/642405)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.52 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Master Ball Pattern) 051/086](https://www.tcgplayer.com/product/642333)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $11.44 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops 051/086](https://www.tcgplayer.com/product/642163)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642245_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Archeops - 132/086](https://www.tcgplayer.com/product/642245)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.66 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops 051/086](https://www.tcgplayer.com/product/642163)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642245_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Archeops - 132/086](https://www.tcgplayer.com/product/642245)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.46 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/450294_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Archeops - 2023 (Gabriel Fernandez) 147/195](https://www.tcgplayer.com/product/541768)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/450294_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Archeops - 147/195](https://www.tcgplayer.com/product/514014)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/450294_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Archeops - 147/195](https://www.tcgplayer.com/product/453486)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.20 |

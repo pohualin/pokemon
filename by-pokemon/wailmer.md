@@ -4,12 +4,12 @@ English products: **15** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704772_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wailmer 015/084](https://www.tcgplayer.com/product/704772)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wailmer 040/159](https://www.tcgplayer.com/product/623467)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704772_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wailmer 015/084](https://www.tcgplayer.com/product/704772)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wailmer 040/159](https://www.tcgplayer.com/product/623467)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478130_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wailmer 031/159](https://www.tcgplayer.com/product/478130)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451671_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wailmer 037/195](https://www.tcgplayer.com/product/451671)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226409_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wailmer 031/185](https://www.tcgplayer.com/product/226409)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.17 |

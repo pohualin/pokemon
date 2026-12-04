@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry - 235/182](https://www.tcgplayer.com/product/523916)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.95 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry - 235/182](https://www.tcgplayer.com/product/523916)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.90 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523846_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Larry 165/182](https://www.tcgplayer.com/product/523846)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.20 |

@@ -4,11 +4,11 @@ English products: **34** across **24** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Claydol - 092/086](https://www.tcgplayer.com/product/693467)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.40 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Claydol - 092/086](https://www.tcgplayer.com/product/693467)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.47 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693466_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Claydol - 047/086](https://www.tcgplayer.com/product/693466)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Claydol 084/182](https://www.tcgplayer.com/product/632894)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509924_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Claydol - 095/197](https://www.tcgplayer.com/product/538720)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
@@ -21,16 +21,16 @@ Unique designs: **24**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84337_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Claydol - 2008 (Jason Klaczynski) 15/106](https://www.tcgplayer.com/product/479769)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.01 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84337_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Claydol - 2008 (Dylan Lefavour) 15/106](https://www.tcgplayer.com/product/479768)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84337_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Claydol 15/106](https://www.tcgplayer.com/product/250333)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $0.35 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84337_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Claydol 15/106](https://www.tcgplayer.com/product/84337)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $5.68 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84337_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Claydol 15/106](https://www.tcgplayer.com/product/84337)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $5.63 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89825_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Claydol - 2004 (Tsuguyoshi Yamato) 8/95](https://www.tcgplayer.com/product/477450)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.56 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89825_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Claydol - 8/95](https://www.tcgplayer.com/product/89825)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $45.73 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451748_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Claydol 094/195](https://www.tcgplayer.com/product/451748)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.06 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263775_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Claydol 059/172](https://www.tcgplayer.com/product/263775)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253359_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Claydol 145/264](https://www.tcgplayer.com/product/253359)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234230_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Claydol 058/163](https://www.tcgplayer.com/product/234230)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234230_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Claydol 058/163](https://www.tcgplayer.com/product/234230)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208413_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Claydol 103/202](https://www.tcgplayer.com/product/208413)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/170901_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Claydol 79/168](https://www.tcgplayer.com/product/170901)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/164289_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Claydol - 15/106 (League Promo) 015/106](https://www.tcgplayer.com/product/164289)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.89 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/164289_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Claydol - 15/106 (League Promo) 015/106](https://www.tcgplayer.com/product/164289)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.93 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/101456_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Claydol 33/98](https://www.tcgplayer.com/product/101456)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/97057_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Team Magma's Claydol 11/34](https://www.tcgplayer.com/product/97057)<br>**Set:** Double Crisis<br>**Rarity:** Holo Rare ★<br>**Market:** $3.01 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89826_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Team Magma's Claydol - 33/95](https://www.tcgplayer.com/product/89826)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $0.84 |

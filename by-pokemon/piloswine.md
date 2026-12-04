@@ -4,15 +4,15 @@ English products: **18** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Piloswine 024/094](https://www.tcgplayer.com/product/662213)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623505_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Piloswine 078/159](https://www.tcgplayer.com/product/623505)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623505_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Piloswine 078/159](https://www.tcgplayer.com/product/623505)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272232_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Piloswine 032/189](https://www.tcgplayer.com/product/272232)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213016)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease)](https://www.tcgplayer.com/product/213015)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $14.18 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease)](https://www.tcgplayer.com/product/213015)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $14.49 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine 46/100](https://www.tcgplayer.com/product/88119)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/149041_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Piloswine 20/111](https://www.tcgplayer.com/product/149041)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107200_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Piloswine 81/162](https://www.tcgplayer.com/product/107200)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |

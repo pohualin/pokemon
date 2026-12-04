@@ -4,12 +4,12 @@ English products: **9** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589960_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grapploct 113/191](https://www.tcgplayer.com/product/589960)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534414_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grapploct 052/091](https://www.tcgplayer.com/product/534414)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534414_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grapploct 052/091](https://www.tcgplayer.com/product/534414)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253367_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grapploct 153/264](https://www.tcgplayer.com/product/253367)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241761_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grapploct 092/198](https://www.tcgplayer.com/product/241761)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232445_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grapploct SV073/SV122](https://www.tcgplayer.com/product/232445)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.98 |

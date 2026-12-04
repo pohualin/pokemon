@@ -4,14 +4,14 @@ English products: **11** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567328_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meltan - 102/142 (Stellar Crown Stamped)](https://www.tcgplayer.com/product/664144)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.66 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567328_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meltan - 102/142](https://www.tcgplayer.com/product/567328)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567328_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meltan - 102/142](https://www.tcgplayer.com/product/567328)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567329_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Meltan - 103/142](https://www.tcgplayer.com/product/567329)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542900_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Meltan - 179/162](https://www.tcgplayer.com/product/542900)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.62 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542900_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Meltan - 179/162](https://www.tcgplayer.com/product/542900)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.59 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542860_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Meltan - 116/162](https://www.tcgplayer.com/product/542860)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509939_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Meltan 152/197](https://www.tcgplayer.com/product/509939)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/277027_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Meltan 045/078](https://www.tcgplayer.com/product/277027)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.17 |

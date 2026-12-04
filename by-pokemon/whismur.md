@@ -4,14 +4,14 @@ English products: **15** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whismur 148/182](https://www.tcgplayer.com/product/523829)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232877_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Whismur - 73/106 (City Championships) 073/106](https://www.tcgplayer.com/product/232877)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $10.64 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226591_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Whismur 135/185](https://www.tcgplayer.com/product/226591)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/170975_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Whismur (117)](https://www.tcgplayer.com/product/170975)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $1.80 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226591_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Whismur 135/185](https://www.tcgplayer.com/product/226591)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/170975_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Whismur (117)](https://www.tcgplayer.com/product/170975)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $1.79 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170974_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Whismur (116)](https://www.tcgplayer.com/product/170974)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90579_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Whismur - 019 (Target Promo)](https://www.tcgplayer.com/product/145343)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $43.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90579_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Whismur - 019 (EX Deck Tin)](https://www.tcgplayer.com/product/90579)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $17.36 |

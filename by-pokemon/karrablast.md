@@ -4,7 +4,7 @@ English products: **15** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -19,7 +19,7 @@ Unique designs: **12**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/163858_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Karrablast - 8/101 (Championship Series) [Staff] 008/101](https://www.tcgplayer.com/product/163859)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $31.97 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/163858_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Karrablast - 8/101 (Championship Series) 008/101](https://www.tcgplayer.com/product/163858)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149028_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Karrablast 7/111](https://www.tcgplayer.com/product/149028)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94141_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Karrablast 8/119](https://www.tcgplayer.com/product/94141)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94141_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Karrablast 8/119](https://www.tcgplayer.com/product/94141)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86427_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Karrablast 6/101](https://www.tcgplayer.com/product/86427)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86426_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Karrablast 9/108](https://www.tcgplayer.com/product/86426)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86425_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Karrablast 8/101](https://www.tcgplayer.com/product/86425)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.24 |

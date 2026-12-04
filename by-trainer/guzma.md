@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -16,7 +16,7 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2018 (Naohito Inoue) 115/147](https://www.tcgplayer.com/product/481973)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.55 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2017 (Kabu Fukase) 115/147](https://www.tcgplayer.com/product/481881)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.26 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2017 (Diego Cassiraga) 115/147](https://www.tcgplayer.com/product/481879)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.74 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2017 (Zachary Bokhari) 115/147](https://www.tcgplayer.com/product/481878)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2017 (Zachary Bokhari) 115/147](https://www.tcgplayer.com/product/481878)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.32 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2017 (Naoto Suzuki) 115/147](https://www.tcgplayer.com/product/481877)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.82 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 115/147 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/273901)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $30.12 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 115/147 (Regional Championships)](https://www.tcgplayer.com/product/145259)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $11.06 |

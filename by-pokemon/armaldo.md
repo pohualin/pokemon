@@ -4,12 +4,12 @@ English products: **11** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451750_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armaldo 096/195](https://www.tcgplayer.com/product/451750)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/282797_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Armaldo - 1/100 (Prerelease) 001/100](https://www.tcgplayer.com/product/282797)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $99.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451750_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armaldo 096/195](https://www.tcgplayer.com/product/451750)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/282797_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Armaldo - 1/100 (Prerelease) 001/100](https://www.tcgplayer.com/product/282797)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $98.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201144_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Armaldo 112/236](https://www.tcgplayer.com/product/201144)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/121187_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Armaldo 57/114](https://www.tcgplayer.com/product/121187)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83623_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Armaldo ex (Holo) 016/017](https://www.tcgplayer.com/product/97806)<br>**Set:** POP Series 1<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $150.00 |

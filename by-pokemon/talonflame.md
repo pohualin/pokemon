@@ -4,13 +4,13 @@ English products: **21** across **17** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Talonflame ex - 124/103](https://www.tcgplayer.com/product/728055)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.68 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728050_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Talonflame ex - 088/103](https://www.tcgplayer.com/product/728050)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.93 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684406_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Talonflame - 091/088](https://www.tcgplayer.com/product/684406)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.60 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Talonflame ex - 124/103](https://www.tcgplayer.com/product/728055)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.94 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728050_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Talonflame ex - 088/103](https://www.tcgplayer.com/product/728050)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.83 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684406_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Talonflame - 091/088](https://www.tcgplayer.com/product/684406)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.49 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684405_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Talonflame - 014/088](https://www.tcgplayer.com/product/684405)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567356_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Talonflame 123/142](https://www.tcgplayer.com/product/567356)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497442_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Talonflame 030/193](https://www.tcgplayer.com/product/497442)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
@@ -19,7 +19,7 @@ Unique designs: **20**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451660_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Talonflame 029/195](https://www.tcgplayer.com/product/451660)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246885_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Talonflame 140/203](https://www.tcgplayer.com/product/246885)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226403_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Talonflame V (Full Art) 168/185](https://www.tcgplayer.com/product/226403)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.93 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226401_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Talonflame V 029/185](https://www.tcgplayer.com/product/226401)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.73 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226401_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Talonflame V 029/185](https://www.tcgplayer.com/product/226401)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.72 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219246_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Talonflame 032/189](https://www.tcgplayer.com/product/219246)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/194950_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Talonflame 32/236](https://www.tcgplayer.com/product/194950)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/173116_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Talonflame - 28/146 (Cosmos Holo) 028/146](https://www.tcgplayer.com/product/173116)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $8.46 |

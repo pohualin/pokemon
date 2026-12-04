@@ -4,15 +4,15 @@ English products: **14** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amoonguss (Poke Ball Pattern) 011/086](https://www.tcgplayer.com/product/642705)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amoonguss (Master Ball Pattern) 011/086](https://www.tcgplayer.com/product/642633)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $15.69 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amoonguss 011/086](https://www.tcgplayer.com/product/642460)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Amoonguss 011/086](https://www.tcgplayer.com/product/642460)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642545_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Amoonguss - 096/086](https://www.tcgplayer.com/product/642545)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $36.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623438_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Amoonguss ex 011/159](https://www.tcgplayer.com/product/623438)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623438_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Amoonguss ex 011/159](https://www.tcgplayer.com/product/623438)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509700_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Amoonguss 010/197](https://www.tcgplayer.com/product/509700)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451633_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Amoonguss 012/195](https://www.tcgplayer.com/product/451633)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/196715_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Amoonguss - SM202 (Prerelease) [Staff]](https://www.tcgplayer.com/product/199609)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $46.13 |

@@ -4,12 +4,12 @@ English products: **8** across **6** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675930_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rolycoly (Energy Symbol Pattern) 118/217](https://www.tcgplayer.com/product/677085)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675930_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rolycoly (Dusk Ball) 118/217](https://www.tcgplayer.com/product/676945)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675930_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rolycoly (Dusk Ball) 118/217](https://www.tcgplayer.com/product/676945)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675930_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rolycoly 118/217](https://www.tcgplayer.com/product/675930)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542837_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rolycoly 093/162](https://www.tcgplayer.com/product/542837)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234254_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rolycoly 078/163](https://www.tcgplayer.com/product/234254)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.13 |

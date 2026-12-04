@@ -4,7 +4,7 @@ English products: **15** across **7** sets
 
 Unique designs: **7**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -18,8 +18,8 @@ Unique designs: **7**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Okidogi - 111/167](https://www.tcgplayer.com/product/551683)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Okidogi 111/167](https://www.tcgplayer.com/product/550155)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610412_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Okidogi (Master Ball Pattern) 057/131](https://www.tcgplayer.com/product/610678)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $5.92 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610412_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Okidogi (Poke Ball Pattern) 057/131](https://www.tcgplayer.com/product/610577)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610412_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Okidogi 057/131](https://www.tcgplayer.com/product/610412)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560401_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Okidogi ex - 090/064](https://www.tcgplayer.com/product/560401)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.48 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560393_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Okidogi ex - 082/064](https://www.tcgplayer.com/product/560393)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.03 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610412_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Okidogi (Poke Ball Pattern) 057/131](https://www.tcgplayer.com/product/610577)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610412_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Okidogi 057/131](https://www.tcgplayer.com/product/610412)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560401_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Okidogi ex - 090/064](https://www.tcgplayer.com/product/560401)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.54 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560393_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Okidogi ex - 082/064](https://www.tcgplayer.com/product/560393)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.06 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/560385_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Okidogi 074/064](https://www.tcgplayer.com/product/560385)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.99 |

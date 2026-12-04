@@ -4,14 +4,14 @@ English products: **13** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642164_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mienfoo (Poke Ball Pattern) 052/086](https://www.tcgplayer.com/product/642406)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642164_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mienfoo (Master Ball Pattern) 052/086](https://www.tcgplayer.com/product/642334)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.08 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642164_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mienfoo 052/086](https://www.tcgplayer.com/product/642164)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642246_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mienfoo - 133/086](https://www.tcgplayer.com/product/642246)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.27 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642246_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mienfoo - 133/086](https://www.tcgplayer.com/product/642246)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567309_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mienfoo 083/142](https://www.tcgplayer.com/product/567309)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523766_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mienfoo 096/182](https://www.tcgplayer.com/product/523766)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283997_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mienfoo 103/196](https://www.tcgplayer.com/product/283997)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.07 |

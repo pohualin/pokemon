@@ -6,11 +6,11 @@ Unique designs: **8**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/503454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Champions Festival - SWSH296 (World Championships 2022)](https://www.tcgplayer.com/product/575154)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $352.49 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/503454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Champions Festival - SWSH296 (World Championships 2022)](https://www.tcgplayer.com/product/575154)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $319.99 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/503454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Champions Festival - SWSH296 (World Championships 2022) [Staff]](https://www.tcgplayer.com/product/503454)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $448.58 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/175064_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Champions Festival - SM148 (World Championships 2018) [Champion]](https://www.tcgplayer.com/product/199336)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/175064_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Champions Festival - SM148 (World Championships 2018) [Finalist]](https://www.tcgplayer.com/product/199335)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
@@ -43,7 +43,7 @@ Unique designs: **8**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019) [Top Sixteen]](https://www.tcgplayer.com/product/198363)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019) [Top Thirty-Two]](https://www.tcgplayer.com/product/198362)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019) [Staff]](https://www.tcgplayer.com/product/198361)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019)](https://www.tcgplayer.com/product/198360)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $275.00 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019)](https://www.tcgplayer.com/product/198360)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Champion]](https://www.tcgplayer.com/product/179435)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Finalist]](https://www.tcgplayer.com/product/179434)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Semi-Finalist]](https://www.tcgplayer.com/product/179433)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |

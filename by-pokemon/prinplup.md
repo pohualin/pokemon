@@ -4,17 +4,17 @@ English products: **16** across **14** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662216_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Prinplup 028/094](https://www.tcgplayer.com/product/662216)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662216_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Prinplup 028/094](https://www.tcgplayer.com/product/662216)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup (58) - 2008 (Dylan Lefavour)](https://www.tcgplayer.com/product/479807)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.05 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup - 2007 (Akira Miyazaki) 58/130](https://www.tcgplayer.com/product/479716)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup 58/130](https://www.tcgplayer.com/product/88368)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88370_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Prinplup (44) - 2008 (Dylan Lefavour)](https://www.tcgplayer.com/product/479806)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $14.98 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88370_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Prinplup 44/100](https://www.tcgplayer.com/product/88370)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263735_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Prinplup 036/172](https://www.tcgplayer.com/product/263735)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263735_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Prinplup 036/172](https://www.tcgplayer.com/product/263735)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Prinplup - 58/130 [Diamond & Pearl] 058/130](https://www.tcgplayer.com/product/213008)<br>**Set:** Burger King Promos<br>**Rarity:** Promo<br>**Market:** $18.03 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201231_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Prinplup 55/236](https://www.tcgplayer.com/product/201231)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157650_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prinplup (13) 33/156](https://www.tcgplayer.com/product/168206)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $1.01 |

@@ -4,7 +4,7 @@ English products: **26** across **25** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -20,7 +20,7 @@ Unique designs: **25**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253337_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Primeape 134/264](https://www.tcgplayer.com/product/253337)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234243_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Primeape 067/163](https://www.tcgplayer.com/product/234243)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/183850_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Primeape 72/181](https://www.tcgplayer.com/product/183850)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149074_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Primeape 51/111](https://www.tcgplayer.com/product/149074)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $1.21 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149074_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Primeape 51/111](https://www.tcgplayer.com/product/149074)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $1.20 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/121183_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Primeape 53/114](https://www.tcgplayer.com/product/121183)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88367_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Primeape (Delta Species) 50/110](https://www.tcgplayer.com/product/88367)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $3.63 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88366_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Primeape 60/116](https://www.tcgplayer.com/product/88366)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.39 |
@@ -33,4 +33,4 @@ Unique designs: **25**
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84641_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Primeape 43/82](https://www.tcgplayer.com/product/84641)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $6.62 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83976_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Brock's Primeape 035/132](https://www.tcgplayer.com/product/83976)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $7.62 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/46475_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Primeape 18/18](https://www.tcgplayer.com/product/46475)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $44.01 |
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/45146_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Primeape 43/64](https://www.tcgplayer.com/product/45146)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.28 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/45146_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Primeape 43/64](https://www.tcgplayer.com/product/45146)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.25 |

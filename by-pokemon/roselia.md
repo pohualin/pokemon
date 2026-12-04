@@ -4,12 +4,12 @@ English products: **17** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630803_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roselia 007/182](https://www.tcgplayer.com/product/630803)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542655_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roselia 008/162](https://www.tcgplayer.com/product/542655)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630803_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roselia 007/182](https://www.tcgplayer.com/product/630803)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542655_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roselia 008/162](https://www.tcgplayer.com/product/542655)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia - 2006 (Jason Klaczynski) 42/92](https://www.tcgplayer.com/product/477928)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia 42/92](https://www.tcgplayer.com/product/88818)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roselia 014/196](https://www.tcgplayer.com/product/283881)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.13 |
@@ -22,6 +22,6 @@ Unique designs: **16**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88823_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Roselia 61/95](https://www.tcgplayer.com/product/88823)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88822_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Roselia 123](https://www.tcgplayer.com/product/88822)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88821_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Roselia 72/100](https://www.tcgplayer.com/product/88821)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.32 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88820_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Roselia 62/132](https://www.tcgplayer.com/product/88820)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88820_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Roselia 62/132](https://www.tcgplayer.com/product/88820)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88819_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Roselia 96/130](https://www.tcgplayer.com/product/88819)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.58 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88817_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Roselia 9/97](https://www.tcgplayer.com/product/88817)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $22.13 |

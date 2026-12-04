@@ -4,7 +4,7 @@ English products: **13** across **6** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -13,9 +13,9 @@ Unique designs: **13**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Naganadel & Guzzlord GX (Full Art) 223/236](https://www.tcgplayer.com/product/201340)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.47 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201208_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Naganadel & Guzzlord GX 158/236](https://www.tcgplayer.com/product/201208)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.54 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201180_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Guzzlord 136/236](https://www.tcgplayer.com/product/201180)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $7.37 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197825_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Guzzlord GX SV71/SV94](https://www.tcgplayer.com/product/197825)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $15.99 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197786_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Guzzlord SV26/SV94](https://www.tcgplayer.com/product/197786)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.84 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/169669_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Guzzlord - 80/131 (Pokemon League) 080/131](https://www.tcgplayer.com/product/169669)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.21 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197825_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Guzzlord GX SV71/SV94](https://www.tcgplayer.com/product/197825)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.02 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197786_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Guzzlord SV26/SV94](https://www.tcgplayer.com/product/197786)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.79 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/169669_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Guzzlord - 80/131 (Pokemon League) 080/131](https://www.tcgplayer.com/product/169669)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.14 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/165736_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Guzzlord 80/131](https://www.tcgplayer.com/product/165736)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $4.17 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/155599_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Guzzlord GX - 63a/111 063a/111](https://www.tcgplayer.com/product/155599)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $19.49 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/149135_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Guzzlord GX (Secret) 116/111](https://www.tcgplayer.com/product/149135)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.52 |

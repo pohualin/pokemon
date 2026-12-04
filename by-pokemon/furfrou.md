@@ -4,11 +4,11 @@ English products: **18** across **13** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furfrou 067/088](https://www.tcgplayer.com/product/684443)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.05 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furfrou 067/088](https://www.tcgplayer.com/product/684443)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.06 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Master Ball Pattern) 088/131](https://www.tcgplayer.com/product/610702)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $7.60 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Poke Ball Pattern) 088/131](https://www.tcgplayer.com/product/610601)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou 088/131](https://www.tcgplayer.com/product/610443)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.05 |

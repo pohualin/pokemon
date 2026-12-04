@@ -4,16 +4,16 @@ English products: **28** across **17** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blitzle (Poke Ball Pattern) 031/086](https://www.tcgplayer.com/product/642386)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blitzle (Master Ball Pattern) 031/086](https://www.tcgplayer.com/product/642314)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.42 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blitzle (Poke Ball Pattern) 031/086](https://www.tcgplayer.com/product/642386)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blitzle (Master Ball Pattern) 031/086](https://www.tcgplayer.com/product/642314)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.43 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blitzle 031/086](https://www.tcgplayer.com/product/642143)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642226_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blitzle - 114/086](https://www.tcgplayer.com/product/642226)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.66 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642226_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blitzle - 114/086](https://www.tcgplayer.com/product/642226)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.59 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589876_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blitzle 062/191](https://www.tcgplayer.com/product/589876)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523876_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blitzle - 195/182](https://www.tcgplayer.com/product/523876)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.07 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523876_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blitzle - 195/182](https://www.tcgplayer.com/product/523876)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.08 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523675_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blitzle - 062/182](https://www.tcgplayer.com/product/523675)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226449_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blitzle - 053/185 (#55 Pikachu Stamped)](https://www.tcgplayer.com/product/268172)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.22 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226449_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blitzle - 053/185 (#30 Pikachu Stamped)](https://www.tcgplayer.com/product/268171)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
@@ -27,7 +27,7 @@ Unique designs: **20**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219108_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Blitzle - 81/214 (#1 Pikachu Stamped) 081/214](https://www.tcgplayer.com/product/219108)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.21 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183819_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Blitzle 44/181](https://www.tcgplayer.com/product/183819)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/178890_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Blitzle 81/214](https://www.tcgplayer.com/product/178890)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/118816_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blitzle (26)](https://www.tcgplayer.com/product/118816)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/118816_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blitzle (26)](https://www.tcgplayer.com/product/118816)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/118815_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Blitzle (12)](https://www.tcgplayer.com/product/118815)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/111555_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Blitzle 48/122](https://www.tcgplayer.com/product/111555)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83932_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Blitzle 56/149](https://www.tcgplayer.com/product/83932)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.30 |

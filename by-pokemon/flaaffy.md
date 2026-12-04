@@ -4,22 +4,22 @@ English products: **35** across **32** sets
 
 Unique designs: **32**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693487_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flaaffy 028/086](https://www.tcgplayer.com/product/693487)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Flaaffy 073/182](https://www.tcgplayer.com/product/632883)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693487_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flaaffy 028/086](https://www.tcgplayer.com/product/693487)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Flaaffy 073/182](https://www.tcgplayer.com/product/632883)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flaaffy - Pikachu 53 108](https://www.tcgplayer.com/product/556912)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.76 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flaaffy - Pikachu 37 108](https://www.tcgplayer.com/product/556911)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.71 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flaaffy - Pikachu 5 108](https://www.tcgplayer.com/product/556910)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $2.55 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/496972_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Flaaffy - 015](https://www.tcgplayer.com/product/496972)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.34 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487920_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Flaaffy 067/198](https://www.tcgplayer.com/product/487920)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy - 055/203](https://www.tcgplayer.com/product/476011)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy 055/203](https://www.tcgplayer.com/product/246897)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452017_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flaaffy TG03/TG30](https://www.tcgplayer.com/product/452017)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.76 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy 055/203](https://www.tcgplayer.com/product/246897)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452017_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flaaffy TG03/TG30](https://www.tcgplayer.com/product/452017)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.74 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/281478_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Flaaffy - 9/15 009/015](https://www.tcgplayer.com/product/281478)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.35 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253284_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flaaffy (Secret) 280/264](https://www.tcgplayer.com/product/253284)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.65 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253284_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flaaffy (Secret) 280/264](https://www.tcgplayer.com/product/253284)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.55 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246931_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Flaaffy - SWSH122 (Prerelease)](https://www.tcgplayer.com/product/246931)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.48 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241705_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Flaaffy 048/198](https://www.tcgplayer.com/product/241705)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219394_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Flaaffy 056/189](https://www.tcgplayer.com/product/219394)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |

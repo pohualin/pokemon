@@ -4,15 +4,15 @@ English products: **22** across **19** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chimchar - 041](https://www.tcgplayer.com/product/684465)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.96 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chimchar - 041](https://www.tcgplayer.com/product/684465)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.86 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84287_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chimchar (Cracked Ice Holo) 012/017](https://www.tcgplayer.com/product/616999)<br>**Set:** POP Series 8<br>**Rarity:** Common ●<br>**Market:** $59.99 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84287_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chimchar 012/017](https://www.tcgplayer.com/product/84287)<br>**Set:** POP Series 8<br>**Rarity:** Common ●<br>**Market:** $3.55 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550075_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chimchar 031/167](https://www.tcgplayer.com/product/550075)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263723_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chimchar 024/172](https://www.tcgplayer.com/product/263723)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84287_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chimchar 012/017](https://www.tcgplayer.com/product/84287)<br>**Set:** POP Series 8<br>**Rarity:** Common ●<br>**Market:** $3.09 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550075_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chimchar 031/167](https://www.tcgplayer.com/product/550075)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263723_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chimchar 024/172](https://www.tcgplayer.com/product/263723)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232327_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chimchar - 12/25 012/025](https://www.tcgplayer.com/product/232327)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.43 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/153231_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chimchar 076/130](https://www.tcgplayer.com/product/231454)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.60 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/153231_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chimchar - 76/130 (Cosmos Holo) 076/130](https://www.tcgplayer.com/product/153231)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $34.92 |
@@ -28,5 +28,5 @@ Unique designs: **20**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84286_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Chimchar - DP02](https://www.tcgplayer.com/product/84286)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $28.74 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84285_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Chimchar (57)](https://www.tcgplayer.com/product/84285)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $1.26 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84284_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Chimchar (56)](https://www.tcgplayer.com/product/84284)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.60 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84283_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Chimchar 014/017](https://www.tcgplayer.com/product/84283)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $5.28 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84283_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Chimchar 014/017](https://www.tcgplayer.com/product/84283)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $5.45 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84282_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Chimchar 76/130](https://www.tcgplayer.com/product/84282)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.60 |

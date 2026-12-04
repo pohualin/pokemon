@@ -4,11 +4,11 @@ English products: **14** across **14** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675860_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regice ex 048/217](https://www.tcgplayer.com/product/675860)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675860_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regice ex 048/217](https://www.tcgplayer.com/product/675860)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.72 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regice 042/159](https://www.tcgplayer.com/product/623469)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regice - 037/189](https://www.tcgplayer.com/product/515439)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regice 037/189](https://www.tcgplayer.com/product/272237)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.23 |

@@ -4,7 +4,7 @@ English products: **8** across **7** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-04 06:30
 
 | Card | Summary |
 | --- | --- |
@@ -15,4 +15,4 @@ Unique designs: **8**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/152836_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pikipek 15/30](https://www.tcgplayer.com/product/152836)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/152692_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pikipek - 11/12 011/012](https://www.tcgplayer.com/product/152692)<br>**Set:** McDonald's Promos 2017<br>**Rarity:** Promo<br>**Market:** $6.52 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/127512_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pikipek - SM07](https://www.tcgplayer.com/product/127512)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $0.67 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126978_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pikipek 106/149](https://www.tcgplayer.com/product/126978)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126978_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pikipek 106/149](https://www.tcgplayer.com/product/126978)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
