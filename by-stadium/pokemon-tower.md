@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88240_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Tower 42/53](https://www.tcgplayer.com/product/88240)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $13.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88240_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Tower 42/53](https://www.tcgplayer.com/product/88240)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $13.18 |

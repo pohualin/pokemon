@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Undersea Ruins 138/147](https://www.tcgplayer.com/product/90158)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $6.86 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Undersea Ruins 138/147](https://www.tcgplayer.com/product/90158)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $6.66 |

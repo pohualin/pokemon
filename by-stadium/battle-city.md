@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83739_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Battle City - BW39](https://www.tcgplayer.com/product/83739)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $17.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83739_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Battle City - BW39](https://www.tcgplayer.com/product/83739)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $18.08 |

@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Item
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
@@ -15,4 +15,4 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90479_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Warp Point 93/115](https://www.tcgplayer.com/product/90479)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/125129_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Warp Point 88](https://www.tcgplayer.com/product/125129)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $1.75 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90478_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Warp Point 85/95](https://www.tcgplayer.com/product/90478)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.54 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Warp Point 152/165](https://www.tcgplayer.com/product/90477)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $3.22 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Warp Point 152/165](https://www.tcgplayer.com/product/90477)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $3.30 |

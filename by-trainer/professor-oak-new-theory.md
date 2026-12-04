@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
@@ -18,7 +18,7 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88400_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Oak's New Theory 101/123](https://www.tcgplayer.com/product/88400)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $0.66 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory - 2012 (Shuto Itagaki) 83/95](https://www.tcgplayer.com/product/480612)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory - 2012 (Chase Moloney) 83/95](https://www.tcgplayer.com/product/480604)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory - 2012 (Zachary Bokhari) 83/95](https://www.tcgplayer.com/product/480603)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory - 2012 (Zachary Bokhari) 83/95](https://www.tcgplayer.com/product/480603)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory - 2011 (David Cohen) 83/95](https://www.tcgplayer.com/product/480454)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory - 2011 (Ross Cawthon) 83/95](https://www.tcgplayer.com/product/480453)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88401_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's New Theory 83/95](https://www.tcgplayer.com/product/88401)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |

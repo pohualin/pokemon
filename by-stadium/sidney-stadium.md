@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89203_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sidney's Stadium 82/108](https://www.tcgplayer.com/product/89203)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89203_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sidney's Stadium 82/108](https://www.tcgplayer.com/product/89203)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |

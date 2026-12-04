@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hiker SV85/SV94](https://www.tcgplayer.com/product/197839)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170994_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hiker 133/168](https://www.tcgplayer.com/product/170994)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hiker SV85/SV94](https://www.tcgplayer.com/product/197839)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170994_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hiker 133/168](https://www.tcgplayer.com/product/170994)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |

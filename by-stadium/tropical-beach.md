@@ -6,14 +6,14 @@ Unique designs: **2**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2014 (Trent Orndorff) BW50](https://www.tcgplayer.com/product/481005)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $43.86 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2014 (Trent Orndorff) BW50](https://www.tcgplayer.com/product/481005)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $44.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2014 (Haruto Kobayashi) BW50](https://www.tcgplayer.com/product/481004)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $24.68 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2013 (Clement Lamberton) BW50](https://www.tcgplayer.com/product/480755)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $51.05 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2013 (Ian Whiton) BW50](https://www.tcgplayer.com/product/480754)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $38.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2013 (Ian Whiton) BW50](https://www.tcgplayer.com/product/480754)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $45.60 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12) [Staff]](https://www.tcgplayer.com/product/96880)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12) [Finalist]](https://www.tcgplayer.com/product/96879)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12) [Semi-Finalist]](https://www.tcgplayer.com/product/96878)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |

@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195262_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Research Lab 205/236](https://www.tcgplayer.com/product/195262)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195262_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Research Lab 205/236](https://www.tcgplayer.com/product/195262)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |

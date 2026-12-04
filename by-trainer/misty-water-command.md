@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197720_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Water Command 63/68](https://www.tcgplayer.com/product/197720)<br>**Set:** Hidden Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.81 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197720_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Water Command 63/68](https://www.tcgplayer.com/product/197720)<br>**Set:** Hidden Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.82 |

@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86729_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Life Dew 107/116](https://www.tcgplayer.com/product/86729)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $5.01 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86729_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Life Dew 107/116](https://www.tcgplayer.com/product/86729)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $5.17 |

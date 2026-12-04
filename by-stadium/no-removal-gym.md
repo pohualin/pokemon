@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [No Removal Gym 103/132](https://www.tcgplayer.com/product/87789)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $10.87 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [No Removal Gym 103/132](https://www.tcgplayer.com/product/87789)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $11.38 |

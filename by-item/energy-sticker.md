@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516721_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Sticker 159/165](https://www.tcgplayer.com/product/516721)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516721_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Sticker 159/165](https://www.tcgplayer.com/product/516721)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

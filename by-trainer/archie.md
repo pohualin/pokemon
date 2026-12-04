@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83612_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archie 71/95](https://www.tcgplayer.com/product/83612)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $4.01 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83612_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archie 71/95](https://www.tcgplayer.com/product/83612)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $4.05 |

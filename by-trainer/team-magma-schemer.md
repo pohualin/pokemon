@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Magma Schemer 70/95](https://www.tcgplayer.com/product/89816)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Magma Schemer 70/95](https://www.tcgplayer.com/product/89816)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.48 |

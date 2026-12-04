@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528020_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Oak (CLB) 025/034](https://www.tcgplayer.com/product/528020)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.40 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528020_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Oak (CLB) 025/034](https://www.tcgplayer.com/product/528020)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.37 |

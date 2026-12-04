@@ -4,18 +4,18 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-03 17:14
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palpitoad (Poke Ball Pattern) 020/086](https://www.tcgplayer.com/product/642717)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.37 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palpitoad (Master Ball Pattern) 020/086](https://www.tcgplayer.com/product/642645)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $14.26 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palpitoad 020/086](https://www.tcgplayer.com/product/642472)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642557_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Palpitoad - 104/086](https://www.tcgplayer.com/product/642557)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.44 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509794_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Palpitoad 051/197](https://www.tcgplayer.com/product/509794)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palpitoad (Poke Ball Pattern) 020/086](https://www.tcgplayer.com/product/642717)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palpitoad (Master Ball Pattern) 020/086](https://www.tcgplayer.com/product/642645)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $14.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palpitoad 020/086](https://www.tcgplayer.com/product/642472)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642557_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Palpitoad - 104/086](https://www.tcgplayer.com/product/642557)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.23 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509794_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Palpitoad 051/197](https://www.tcgplayer.com/product/509794)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246890_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Palpitoad 089/203](https://www.tcgplayer.com/product/246890)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213124_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Palpitoad 045/192](https://www.tcgplayer.com/product/213124)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201148_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Palpitoad 116/236](https://www.tcgplayer.com/product/201148)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213124_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Palpitoad 045/192](https://www.tcgplayer.com/product/213124)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201148_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Palpitoad 116/236](https://www.tcgplayer.com/product/201148)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111541_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Palpitoad 34/122](https://www.tcgplayer.com/product/111541)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87926_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Palpitoad 41/113](https://www.tcgplayer.com/product/87926)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.58 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87925_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Palpitoad 25/116](https://www.tcgplayer.com/product/87925)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
