@@ -2,7 +2,63 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10,25 +66,207 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-05 02:06
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 | Card | Summary |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632841_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Blipbug 015/182](https://www.tcgplayer.com/product/632841)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523609_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blipbug 010/182](https://www.tcgplayer.com/product/523609)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.06 |
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283885_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blipbug 018/196](https://www.tcgplayer.com/product/283885)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283885_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blipbug 018/196](https://www.tcgplayer.com/product/283885)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234085_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blipbug 017/163](https://www.tcgplayer.com/product/234085)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232351_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blipbug SV007/SV122](https://www.tcgplayer.com/product/232351)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232351_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blipbug SV007/SV122](https://www.tcgplayer.com/product/232351)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208296_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blipbug (017) 017/202](https://www.tcgplayer.com/product/208296)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208295_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Blipbug (016) 016/202](https://www.tcgplayer.com/product/208295)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208295_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Blipbug (016) 016/202](https://www.tcgplayer.com/product/208295)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

@@ -2,7 +2,63 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10,39 +66,319 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-05 02:06
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 | Card | Summary |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cofagrigus (Poke Ball Pattern) 040/086](https://www.tcgplayer.com/product/642395)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cofagrigus (Master Ball Pattern) 040/086](https://www.tcgplayer.com/product/642323)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $9.69 |
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cofagrigus 040/086](https://www.tcgplayer.com/product/642152)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642235_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cofagrigus - 123/086](https://www.tcgplayer.com/product/642235)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.24 |
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589905_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cofagrigus 083/191](https://www.tcgplayer.com/product/589905)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523905_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cofagrigus ex - 224/182](https://www.tcgplayer.com/product/523905)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.73 |
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523736_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cofagrigus ex 076/182](https://www.tcgplayer.com/product/523736)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.78 |
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/210884_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cofagrigus - 52/108 (Cracked Ice Holo) 052/108](https://www.tcgplayer.com/product/210884)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.22 |
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cofagrigus (Poke Ball Pattern) 040/086](https://www.tcgplayer.com/product/642395)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cofagrigus (Master Ball Pattern) 040/086](https://www.tcgplayer.com/product/642323)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $9.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cofagrigus 040/086](https://www.tcgplayer.com/product/642152)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642235_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cofagrigus - 123/086](https://www.tcgplayer.com/product/642235)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589905_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cofagrigus 083/191](https://www.tcgplayer.com/product/589905)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523905_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cofagrigus ex - 224/182](https://www.tcgplayer.com/product/523905)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523736_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cofagrigus ex 076/182](https://www.tcgplayer.com/product/523736)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/210884_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cofagrigus - 52/108 (Cracked Ice Holo) 052/108](https://www.tcgplayer.com/product/210884)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178913_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cofagrigus 100/214](https://www.tcgplayer.com/product/178913)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.16 |
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84388_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cofagrigus (Team Plasma) (57)](https://www.tcgplayer.com/product/84388)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.69 |
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84387_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cofagrigus (Team Plasma) (56)](https://www.tcgplayer.com/product/84387)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $4.98 |
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84386_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cofagrigus 52/108](https://www.tcgplayer.com/product/84386)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.36 |
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84385_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cofagrigus (47)](https://www.tcgplayer.com/product/84385)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $3.04 |
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84384_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cofagrigus (46)](https://www.tcgplayer.com/product/84384)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84388_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cofagrigus (Team Plasma) (57)](https://www.tcgplayer.com/product/84388)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84387_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cofagrigus (Team Plasma) (56)](https://www.tcgplayer.com/product/84387)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $4.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84386_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cofagrigus 52/108](https://www.tcgplayer.com/product/84386)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84385_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cofagrigus (47)](https://www.tcgplayer.com/product/84385)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84384_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cofagrigus (46)](https://www.tcgplayer.com/product/84384)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $2.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

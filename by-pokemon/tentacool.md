@@ -2,7 +2,63 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10,43 +66,351 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-05 02:06
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 | Card | Summary |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tentacool 072/165](https://www.tcgplayer.com/product/516565)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tentacool 072/165](https://www.tcgplayer.com/product/516565)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tentacool 026/203](https://www.tcgplayer.com/product/246819)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189116_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tentacool 40/214](https://www.tcgplayer.com/product/189116)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183838_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tentacool 60/181](https://www.tcgplayer.com/product/183838)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/130923_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tentacool 23/145](https://www.tcgplayer.com/product/130923)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/95969_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tentacool (Alpha) 71/160](https://www.tcgplayer.com/product/95969)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $2.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183838_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tentacool 60/181](https://www.tcgplayer.com/product/183838)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/130923_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tentacool 23/145](https://www.tcgplayer.com/product/130923)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/95969_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tentacool (Alpha) 71/160](https://www.tcgplayer.com/product/95969)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $2.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/95968_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tentacool 70/160](https://www.tcgplayer.com/product/95968)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89869_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tentacool 80/102](https://www.tcgplayer.com/product/89869)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.73 |
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89868_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tentacool 125/146](https://www.tcgplayer.com/product/89868)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89868_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tentacool 125/146](https://www.tcgplayer.com/product/89868)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89867_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tentacool 66/92](https://www.tcgplayer.com/product/89867)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89866_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tentacool 77/101](https://www.tcgplayer.com/product/89866)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89865_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tentacool 113/147](https://www.tcgplayer.com/product/89865)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89865_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tentacool 113/147](https://www.tcgplayer.com/product/89865)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $3.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89864_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Tentacool 096/110](https://www.tcgplayer.com/product/89864)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.79 |
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87551_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Misty's Tentacool (57) 057/132](https://www.tcgplayer.com/product/87551)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $14.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87550_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Misty's Tentacool (32) 032/132](https://www.tcgplayer.com/product/87550)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $16.07 |
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/44458_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Tentacool 56/62](https://www.tcgplayer.com/product/44458)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/44458_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Tentacool 56/62](https://www.tcgplayer.com/product/44458)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $1.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
