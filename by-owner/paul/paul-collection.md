@@ -31,7 +31,7 @@
 | Furret | 2 | 1 of 10 | $8.96 | $12.06 |
 | Gholdengo | 2 | 1 of 9 | $0.88 | $1.72 |
 | Giacomo | 1 | 1 of 4 | $0.50 | $0.46 |
-| Greedent | 1 | 1 of 18 | $1.66 | $2.74 |
+| Greedent | 1 | 1 of 18 | $1.63 | $2.74 |
 | Gumshoos | 1 | 1 of 10 | $1.37 | $2.50 |
 | Hitmontop | 1 | 1 of 16 | $1.99 | $4.14 |
 | Inteleon | 1 | 1 of 18 | $1.24 | $2.42 |
@@ -52,7 +52,7 @@
 | Raticate | 2 | 2 of 30 | $3.75 | $5.76 |
 | Rosa's Encouragement | 1 | 1 of 3 | $0.99 | $3.90 |
 | Rose | 1 | 1 of 4 | $0.75 | $0.83 |
-| Scraggy | 1 | 1 of 21 | $0.57 | $1.01 |
+| Scraggy | 1 | 1 of 21 | $0.39 | $1.01 |
 | Shedinja | 1 | 1 of 11 | $1.70 | $3.01 |
 | Snover | 1 | 1 of 15 | $1.49 | $2.14 |
 | Spidops | 1 | 1 of 8 | $2.50 | $3.98 |
@@ -66,9 +66,9 @@
 | Xerneas | 1 | 1 of 25 | $2.98 | $4.39 |
 | Zamazenta | 1 | 1 of 20 | $2.29 | $3.28 |
 | Zapdos | 1 | 1 of 58 | $2.00 | $1.96 |
-| **Total** | **73** | **61 of 1072** | **$128.66** | **$197.84** |
+| **Total** | **73** | **61 of 1111** | **$128.45** | **$197.84** |
 
-Market value is a marketplace snapshot — catalogue 2026-12-08 for every card — not what was paid.
+Market value is a marketplace snapshot — 2026-12-08 for every card — not what was paid.
 
 **Paid** is the card price from the orders for the owned copies, before shipping and tax.
 
@@ -99,7 +99,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-08 for every card �
 | ![Furret 168/159\|300](https://tcgplayer-cdn.tcgplayer.com/product/623595_in_1000x1000.jpg) | **Design:** A of 10<br>**Card #:** [Furret 168/159](https://www.tcgplayer.com/product/623595)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 2<br>**Paid:** $8.96<br>**Market:** $6.03<br>**All printings:** [Furret](../../by-pokemon/furret.md) |
 | ![Gholdengo 142/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716227_in_1000x1000.jpg) | **Design:** B of 9<br>**Card #:** [Gholdengo 142/128](https://www.tcgplayer.com/product/716227)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 2<br>**Paid:** $0.88<br>**Market:** $0.86<br>**All printings:** [Gholdengo](../../by-pokemon/gholdengo.md) |
 | ![Giacomo 138/131\|300](https://tcgplayer-cdn.tcgplayer.com/product/610493_in_1000x1000.jpg) | **Design:** A of 4<br>**Card #:** [Giacomo 138/131](https://www.tcgplayer.com/product/610493)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.46<br>**All printings:** [Giacomo](../../by-trainer/giacomo.md) |
-| ![Arven's Greedent 205/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/633005_in_1000x1000.jpg) | **Design:** B of 18<br>**Card #:** [Arven's Greedent 205/182](https://www.tcgplayer.com/product/633005)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.66<br>**Market:** $2.74<br>**All printings:** [Greedent](../../by-pokemon/greedent.md) |
+| ![Arven's Greedent 205/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/633005_in_1000x1000.jpg) | **Design:** B of 18<br>**Card #:** [Arven's Greedent 205/182](https://www.tcgplayer.com/product/633005)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.63<br>**Market:** $2.74<br>**All printings:** [Greedent](../../by-pokemon/greedent.md) |
 | ![Gumshoos 153/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654492_in_1000x1000.jpg) | **Design:** A of 10<br>**Card #:** [Gumshoos 153/132](https://www.tcgplayer.com/product/654492)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.37<br>**Market:** $2.50<br>**All printings:** [Gumshoos](../../by-pokemon/gumshoos.md) |
 | ![Hitmontop 240/217\|300](https://tcgplayer-cdn.tcgplayer.com/product/676052_in_1000x1000.jpg) | **Design:** B of 16<br>**Card #:** [Hitmontop 240/217](https://www.tcgplayer.com/product/676052)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.99<br>**Market:** $4.14<br>**All printings:** [Hitmontop](../../by-pokemon/hitmontop.md) |
 | ![Inteleon 142/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654481_in_1000x1000.jpg) | **Design:** B of 18<br>**Card #:** [Inteleon 142/132](https://www.tcgplayer.com/product/654481)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.24<br>**Market:** $2.42<br>**All printings:** [Inteleon](../../by-pokemon/inteleon.md) |
@@ -123,7 +123,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-08 for every card �
 | ![Team Rocket's Raticate 202/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/633002_in_1000x1000.jpg) | **Design:** C of 30<br>**Card #:** [Team Rocket's Raticate 202/182](https://www.tcgplayer.com/product/633002)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.75<br>**Market:** $3.97<br>**All printings:** [Raticate](../../by-pokemon/raticate.md) |
 | ![Rosa's Encouragement 114/088\|300](https://tcgplayer-cdn.tcgplayer.com/product/684391_in_1000x1000.jpg) | **Design:** C of 3<br>**Card #:** [Rosa's Encouragement 114/088](https://www.tcgplayer.com/product/684391)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.99<br>**Market:** $3.90<br>**All printings:** [Rosa's Encouragement](../../by-trainer/rosa-encouragement.md) |
 | ![Rose (Full Art) 071/072\|300](https://tcgplayer-cdn.tcgplayer.com/product/232529_in_1000x1000.jpg) | **Design:** A of 4<br>**Card #:** [Rose (Full Art) 071/072](https://www.tcgplayer.com/product/232529)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.75<br>**Market:** $0.83<br>**All printings:** [Rose](../../by-trainer/rose.md) |
-| ![Scraggy 140/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B of 21<br>**Card #:** [Scraggy 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.57<br>**Market:** $1.01<br>**All printings:** [Scraggy](../../by-pokemon/scraggy.md) |
+| ![Scraggy 140/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B of 21<br>**Card #:** [Scraggy 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.39<br>**Market:** $1.01<br>**All printings:** [Scraggy](../../by-pokemon/scraggy.md) |
 | ![Shedinja 144/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654483_in_1000x1000.jpg) | **Design:** A of 11<br>**Card #:** [Shedinja 144/132](https://www.tcgplayer.com/product/654483)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.70<br>**Market:** $3.01<br>**All printings:** [Shedinja](../../by-pokemon/shedinja.md) |
 | ![Snover 140/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654479_in_1000x1000.jpg) | **Design:** A of 15<br>**Card #:** [Snover 140/132](https://www.tcgplayer.com/product/654479)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.49<br>**Market:** $2.14<br>**All printings:** [Snover](../../by-pokemon/snover.md) |
 | ![Team Rocket's Spidops 187/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632987_in_1000x1000.jpg) | **Design:** C of 8<br>**Card #:** [Team Rocket's Spidops 187/182](https://www.tcgplayer.com/product/632987)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.50<br>**Market:** $3.98<br>**All printings:** [Spidops](../../by-pokemon/spidops.md) |
