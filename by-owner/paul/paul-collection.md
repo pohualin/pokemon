@@ -49,13 +49,13 @@
 | Wigglytuff | 1 | 1 of 31 | $3.48 | $5.07 |
 | Wooloo | 1 | 1 of 11 | $2.59 | $3.76 |
 | Zapdos | 1 | 1 of 58 | $2.00 | $1.96 |
-| **Total** | **46** | **39 of 1111** | **$78.00** | **$122.44** |
+| **Total** | **46** | **41 of 806** | **$78.00** | **$122.44** |
 
-Market value is a marketplace snapshot — catalogue 2026-12-08 for every card — not what was paid.
+Market value is a marketplace snapshot — 2026-12-08 for every card — not what was paid.
 
 **Paid** is the card price from the orders for the owned copies, before shipping and tax.
 
-Cards ordered for Paul but not yet arrived are tracked in [paul-in-transit.md](paul-in-transit.md) until their order is marked received.
+Cards from orders not yet marked received are tracked in [paul-in-transit.md](paul-in-transit.md).
 
 ---
 

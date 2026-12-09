@@ -4,11 +4,8 @@
 
 **Last updated:** 2026-12-08
 
-Cards recorded under Paul's name whose orders have not been marked
-received. When an order arrives, its rows move into
-[paul-collection.md](paul-collection.md) and the order is marked received
-in the [order ledger](../../order/orders.md). Ordered cards no other
-collector is named for default here.
+Cards from orders that have not been marked received. When an order
+arrives, its copies move into [paul-collection.md](paul-collection.md). Orders never assign ownership.
 
 **Paid** is the order line price, before shipping and tax.
 
@@ -16,6 +13,7 @@ collector is named for default here.
 
 | Order | Date | Seller | Status | Cards | Paid |
 |---|---|---|---|---|---|
+| B497C627-52BA2E-F4D87 | 2026-12-08 | Atomic Gaming | Shipping Not Confirmed | 6 | $5.27 |
 | A0573095-B774BF-C8BAE | 2026-12-07 | CardOroGaming | Shipped With Tracking | 5 | $5.76 |
 | 840C56DE-2ED958-9C2E8 | 2026-12-05 | The Collection Realm | Shipped With Tracking | 6 | $11.03 |
 | 45634A8B-9145FA-39211 | 2026-12-05 | Mosswood TCG | Shipped With Tracking | 5 | $6.39 |
@@ -25,7 +23,22 @@ collector is named for default here.
 | 19D6DE03-D6A16C-5AF52 | 2026-12-01 | PlutarchTCG | Shipped Without Tracking | 3 | $5.04 |
 | FDF5CB8F-7745DD-7C6ED | 2026-11-25 | TCG Michigan Pulls | Shipped With Tracking | 2 | $8.10 |
 | 4390932A-92CEDD-0F3A4 | 2026-11-21 | Chase and Cask | Shipped Without Tracking | 7 | $17.68 |
-| **Total** | | | | **43** | **$73.63** |
+| **Total** | | | | **49** | **$78.90** |
+
+---
+
+## 2026-12-08 · B497C627-52BA2E-F4D87 — Atomic Gaming
+
+**Status:** Shipping Not Confirmed
+
+| Card | Set | Rarity | Condition | Price | Qty |
+|---|---|---|---|---|---|
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/654483_in_400x400.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/654483_in_400x400.jpg" width="55"></a><br>Shedinja 144/132 | ME01: Mega Evolution | Illustration Rare | Near Mint Holofoil | $1.87 | 1 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/662224_in_400x400.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/662224_in_400x400.jpg" width="55"></a><br>Sacred Charm 122/094 | ME02: Phantasmal Flames | Ultra Rare | Near Mint Holofoil | $0.50 | 1 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/662233_in_400x400.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/662233_in_400x400.jpg" width="55"></a><br>Togedemaru 104/094 | ME02: Phantasmal Flames | Illustration Rare | Near Mint Holofoil | $0.98 | 1 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/693524_in_400x400.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/693524_in_400x400.jpg" width="55"></a><br>Metang 094/086 | ME04: Chaos Rising | Illustration Rare | Near Mint Holofoil | $0.92 | 1 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/619587_in_400x400.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/619587_in_400x400.jpg" width="55"></a><br>Dialga ex 180 | SV: Scarlet & Violet Promo Cards | Promo | Near Mint Holofoil | $0.50 | 1 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/234262_in_400x400.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/234262_in_400x400.jpg" width="55"></a><br>Single Strike Urshifu V | SWSH05: Battle Styles | Ultra Rare | Near Mint Holofoil | $0.50 | 1 |
 
 ---
 
