@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478224_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aron 087/159](https://www.tcgplayer.com/product/478224)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478224_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aron 087/159](https://www.tcgplayer.com/product/478224)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219378_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aron 121/189](https://www.tcgplayer.com/product/219378)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149088_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Aron (18) 65/111](https://www.tcgplayer.com/product/168214)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149088_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Aron 65/111](https://www.tcgplayer.com/product/149088)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149088_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Aron 65/111](https://www.tcgplayer.com/product/149088)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89820_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Magma's Aron - 59/95](https://www.tcgplayer.com/product/89820)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89820_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Magma's Aron - 59/95](https://www.tcgplayer.com/product/89820)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83641_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Aron 57/101](https://www.tcgplayer.com/product/83641)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83639_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Aron 56/102](https://www.tcgplayer.com/product/83639)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83637_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Aron 57/111](https://www.tcgplayer.com/product/83637)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83635_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Aron 42/108](https://www.tcgplayer.com/product/83635)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **23**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83633_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Aron 58/110](https://www.tcgplayer.com/product/83633)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83633_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Aron 58/110](https://www.tcgplayer.com/product/83633)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,6 @@ Unique designs: **23**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83631_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Aron 56/100](https://www.tcgplayer.com/product/83631)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.71 |
 
 
 
@@ -494,7 +957,56 @@ Unique designs: **23**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83630_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Aron - 50/109](https://www.tcgplayer.com/product/83630)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83631_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Aron 56/100](https://www.tcgplayer.com/product/83631)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83630_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Aron - 50/109](https://www.tcgplayer.com/product/83630)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83628_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Aron - 25/109](https://www.tcgplayer.com/product/83628)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $3.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

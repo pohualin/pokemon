@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple (Energy Symbol Pattern) 011/217](https://www.tcgplayer.com/product/677000)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple (Energy Symbol Pattern) 011/217](https://www.tcgplayer.com/product/677000)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple 011/217](https://www.tcgplayer.com/product/675823)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wurmple 011/217](https://www.tcgplayer.com/product/675823)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178825_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wurmple (24)](https://www.tcgplayer.com/product/178825)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178825_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wurmple (24)](https://www.tcgplayer.com/product/178825)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/162269_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wurmple - 2/5 002/005](https://www.tcgplayer.com/product/162269)<br>**Set:** Kids WB Promos<br>**Rarity:** Promo<br>**Market:** — |
 
 
@@ -270,7 +526,39 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98039_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wurmple 3/108](https://www.tcgplayer.com/product/98039)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98039_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wurmple 3/108](https://www.tcgplayer.com/product/98039)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90652_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wurmple 103/127](https://www.tcgplayer.com/product/90652)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $4.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90650_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wurmple 70/92](https://www.tcgplayer.com/product/90650)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90648_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wurmple 81/97](https://www.tcgplayer.com/product/90648)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.80 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **13**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90647_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Wurmple 78/109](https://www.tcgplayer.com/product/90647)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90647_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Wurmple 78/109](https://www.tcgplayer.com/product/90647)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Backup 148/172](https://www.tcgplayer.com/product/677790)<br>**Set:** Professor Program Promos<br>**Rarity:** Uncommon ◆<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Backup 148/172](https://www.tcgplayer.com/product/677790)<br>**Set:** Professor Program Promos<br>**Rarity:** Uncommon ◆<br>**Market:** $3.26 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +214,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Backup 148/172](https://www.tcgplayer.com/product/263868)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -118,7 +221,8 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263900_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roseanne's Backup (Secret) 180/172](https://www.tcgplayer.com/product/263900)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.38 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Backup 148/172](https://www.tcgplayer.com/product/263868)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -126,7 +230,39 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263891_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roseanne's Backup (Full Art) 172/172](https://www.tcgplayer.com/product/263891)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263900_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roseanne's Backup (Secret) 180/172](https://www.tcgplayer.com/product/263900)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263891_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roseanne's Backup (Full Art) 172/172](https://www.tcgplayer.com/product/263891)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
 
 
 

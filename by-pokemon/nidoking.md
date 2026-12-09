@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/671694)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.90 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/632927)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/671694)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.92 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/653258_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoking ex - 217](https://www.tcgplayer.com/product/653258)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.95 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **25**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633033_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Nidoking ex - 233/182](https://www.tcgplayer.com/product/633033)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $66.81 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/632927)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **25**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Nidoking ex - 216/182](https://www.tcgplayer.com/product/633016)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.95 |
 
 
 
@@ -238,7 +379,122 @@ Unique designs: **25**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517029_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoking - 174/165](https://www.tcgplayer.com/product/517029)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.07 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/653258_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoking ex - 217](https://www.tcgplayer.com/product/653258)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633033_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Nidoking ex - 233/182](https://www.tcgplayer.com/product/633033)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $67.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Nidoking ex - 216/182](https://www.tcgplayer.com/product/633016)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517029_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoking - 174/165](https://www.tcgplayer.com/product/517029)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183837_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nidoking 59/181](https://www.tcgplayer.com/product/183837)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125071_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nidoking - 6/102 006/102](https://www.tcgplayer.com/product/125072)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,6 @@ Unique designs: **25**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124059_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nidoking BREAK 46/108](https://www.tcgplayer.com/product/124059)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.89 |
 
 
 
@@ -350,7 +669,56 @@ Unique designs: **25**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/124058_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidoking 45/108](https://www.tcgplayer.com/product/124058)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $6.39 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124059_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nidoking BREAK 46/108](https://www.tcgplayer.com/product/124059)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/124058_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidoking 45/108](https://www.tcgplayer.com/product/124058)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $6.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/42351_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Nidoking 011/102](https://www.tcgplayer.com/product/107006)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Holo Rare ★<br>**Market:** $228.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87701_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nidoking (Delta Species) 6/101](https://www.tcgplayer.com/product/87701)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Holo Rare ★<br>**Market:** $74.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87699_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nidoking 6/102](https://www.tcgplayer.com/product/87699)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $13.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87697_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nidoking 34/132](https://www.tcgplayer.com/product/87697)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $4.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87695_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Nidoking (150)](https://www.tcgplayer.com/product/87695)<br>**Set:** Aquapolis<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $554.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87693_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Nidoking (24) 024/147](https://www.tcgplayer.com/product/87693)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $17.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85718_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Giovanni's Nidoking 007/132](https://www.tcgplayer.com/product/85718)<br>**Set:** Gym Challenge<br>**Rarity:** Holo Rare ★<br>**Market:** $324.99 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/42448_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Nidoking 011/130](https://www.tcgplayer.com/product/42448)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $42.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

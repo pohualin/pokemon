@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516652_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Farfetch'd 083/165](https://www.tcgplayer.com/product/516652)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263838_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Farfetch'd 115/172](https://www.tcgplayer.com/product/263838)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516652_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Farfetch'd 083/165](https://www.tcgplayer.com/product/516652)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263838_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Farfetch'd 115/172](https://www.tcgplayer.com/product/263838)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232431_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Farfetch'd SV063/SV122](https://www.tcgplayer.com/product/232431)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **20**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197689_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Farfetch'd 45/68](https://www.tcgplayer.com/product/197689)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **20**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183916_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Farfetch'd 127/181](https://www.tcgplayer.com/product/183916)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197689_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Farfetch'd 45/68](https://www.tcgplayer.com/product/197689)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183916_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Farfetch'd 127/181](https://www.tcgplayer.com/product/183916)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42368_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Farfetch'd 027/102](https://www.tcgplayer.com/product/107024)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $72.55 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **20**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42368_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Farfetch'd 027/102](https://www.tcgplayer.com/product/42368)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42368_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Farfetch'd 027/102](https://www.tcgplayer.com/product/42368)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85389_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Farfetch'd 107/149](https://www.tcgplayer.com/product/85389)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85387_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Farfetch'd 38/100](https://www.tcgplayer.com/product/85387)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85385_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Farfetch'd (Secret Rare) 107/106](https://www.tcgplayer.com/product/85385)<br>**Set:** EX Emerald<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $75.00 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **20**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85384_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Farfetch'd 23/112](https://www.tcgplayer.com/product/85384)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85384_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Farfetch'd 23/112](https://www.tcgplayer.com/product/85384)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85382_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Farfetch'd 43/64](https://www.tcgplayer.com/product/85382)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $4.30 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42480_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Farfetch'd 040/130](https://www.tcgplayer.com/product/42480)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42480_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Farfetch'd 040/130](https://www.tcgplayer.com/product/42480)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

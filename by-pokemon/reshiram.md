@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **64** across **30** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **46**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **46**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716447_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Reshiram 014/128](https://www.tcgplayer.com/product/716447)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **46**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram - 017/094](https://www.tcgplayer.com/product/704455)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716447_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Reshiram 014/128](https://www.tcgplayer.com/product/716447)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **46**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram - 017/094 (Cosmos Holo)](https://www.tcgplayer.com/product/696441)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.71 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **46**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram (Phantasmal Flames Stamped) 017/094](https://www.tcgplayer.com/product/664098)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $9.46 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram - 017/094](https://www.tcgplayer.com/product/704455)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **46**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram 017/094](https://www.tcgplayer.com/product/662219)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -238,7 +379,122 @@ Unique designs: **46**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623543_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Reshiram - 116/159 (Cosmos Holo)](https://www.tcgplayer.com/product/703846)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.20 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram - 017/094 (Cosmos Holo)](https://www.tcgplayer.com/product/696441)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram (Phantasmal Flames Stamped) 017/094](https://www.tcgplayer.com/product/664098)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $9.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reshiram 017/094](https://www.tcgplayer.com/product/662219)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623543_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Reshiram - 116/159 (Cosmos Holo)](https://www.tcgplayer.com/product/703846)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623543_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Reshiram - 116/159](https://www.tcgplayer.com/product/623543)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **46**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex - 020/086 (Great Ball League)](https://www.tcgplayer.com/product/680953)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Double Rare Black ★★<br>**Market:** $57.07 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **46**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex - 020/086](https://www.tcgplayer.com/product/671676)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex - 020/086 (Great Ball League)](https://www.tcgplayer.com/product/680953)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Double Rare Black ★★<br>**Market:** $60.34 |
 
 
 
@@ -318,7 +590,6 @@ Unique designs: **46**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex (White Flare Stamped) 020/086](https://www.tcgplayer.com/product/668958)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
 
 
 
@@ -334,7 +605,8 @@ Unique designs: **46**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex 020/086](https://www.tcgplayer.com/product/642132)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex - 020/086](https://www.tcgplayer.com/product/671676)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.77 |
 
 
 
@@ -350,7 +622,103 @@ Unique designs: **46**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675966_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Reshiram (Energy Symbol Pattern) 154/217](https://www.tcgplayer.com/product/677112)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex (White Flare Stamped) 020/086](https://www.tcgplayer.com/product/668958)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram ex 020/086](https://www.tcgplayer.com/product/642132)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675966_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Reshiram (Energy Symbol Pattern) 154/217](https://www.tcgplayer.com/product/677112)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675966_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Reshiram 154/217](https://www.tcgplayer.com/product/675966)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,6 @@ Unique designs: **46**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567248_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Reshiram 022/142](https://www.tcgplayer.com/product/567248)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -430,8 +829,8 @@ Unique designs: **46**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/623457_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Reshiram ex (Journey Together Stamped) 030/159](https://www.tcgplayer.com/product/660436)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567248_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Reshiram 022/142](https://www.tcgplayer.com/product/567248)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -446,7 +845,6 @@ Unique designs: **46**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/623457_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Reshiram ex 030/159](https://www.tcgplayer.com/product/623457)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
 
 
 
@@ -462,9 +860,9 @@ Unique designs: **46**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642289_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Reshiram ex - 173/086](https://www.tcgplayer.com/product/642289)<br>**Set:** SV: White Flare<br>**Rarity:** Black White Rare<br>**Market:** $400.23 |
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/623457_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Reshiram ex (Journey Together Stamped) 030/159](https://www.tcgplayer.com/product/660436)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
 
 
 
@@ -478,7 +876,6 @@ Unique designs: **46**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642283_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Reshiram ex - 166/086](https://www.tcgplayer.com/product/642283)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $142.86 |
 
 
 
@@ -494,10 +891,10 @@ Unique designs: **46**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/642275_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Reshiram ex - 158/086](https://www.tcgplayer.com/product/642275)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.21 |
 
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/623457_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Reshiram ex 030/159](https://www.tcgplayer.com/product/623457)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
 
 
 
@@ -510,7 +907,138 @@ Unique designs: **46**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/623594_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [N's Reshiram - 167/159](https://www.tcgplayer.com/product/624677)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642289_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Reshiram ex - 173/086](https://www.tcgplayer.com/product/642289)<br>**Set:** SV: White Flare<br>**Rarity:** Black White Rare<br>**Market:** $400.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642283_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Reshiram ex - 166/086](https://www.tcgplayer.com/product/642283)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $142.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/642275_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Reshiram ex - 158/086](https://www.tcgplayer.com/product/642275)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/623594_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [N's Reshiram - 167/159](https://www.tcgplayer.com/product/624677)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/188409_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Reshiram & Charizard GX - 2019 (Henry Brand) 20/214](https://www.tcgplayer.com/product/482107)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $35.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **46**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/188409_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Reshiram & Charizard GX 20/214](https://www.tcgplayer.com/product/188409)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/188409_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Reshiram & Charizard GX 20/214](https://www.tcgplayer.com/product/188409)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88704_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Reshiram - 2011 (Christopher Kan) 26/114](https://www.tcgplayer.com/product/480482)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,6 @@ Unique designs: **46**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451820_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Reshiram V (Full Art) 172/195](https://www.tcgplayer.com/product/451820)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.81 |
 
 
 
@@ -654,8 +1277,8 @@ Unique designs: **46**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/451655_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Reshiram V 024/195](https://www.tcgplayer.com/product/451655)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.18 |
 
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451820_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Reshiram V (Full Art) 172/195](https://www.tcgplayer.com/product/451820)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.63 |
 
 
 
@@ -670,7 +1293,6 @@ Unique designs: **46**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/253394_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Reshiram & Charizard GX - SM247](https://www.tcgplayer.com/product/253394)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $40.32 |
 
 
 
@@ -686,9 +1308,9 @@ Unique designs: **46**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88710_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Reshiram 113/114](https://www.tcgplayer.com/product/250337)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $12.56 |
 
 
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/451655_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Reshiram V 024/195](https://www.tcgplayer.com/product/451655)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
 
 
 
@@ -702,7 +1324,6 @@ Unique designs: **46**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88710_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Reshiram (113 Full Art) 113/114](https://www.tcgplayer.com/product/88710)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $109.23 |
 
 
 
@@ -718,10 +1339,10 @@ Unique designs: **46**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/250301_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Reshiram 002/025](https://www.tcgplayer.com/product/250301)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 
 
 
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/253394_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Reshiram & Charizard GX - SM247](https://www.tcgplayer.com/product/253394)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $40.50 |
 
 
 
@@ -734,7 +1355,6 @@ Unique designs: **46**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/232402_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Reshiram 017/072](https://www.tcgplayer.com/product/232402)<br>**Set:** Shining Fates<br>**Rarity:** Amazing Rare ✦<br>**Market:** $2.50 |
 
 
 
@@ -750,7 +1370,155 @@ Unique designs: **46**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/227477_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Reshiram - 17/116 (Cosmos Holo) 017/116](https://www.tcgplayer.com/product/227477)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $18.87 |
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88710_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Reshiram 113/114](https://www.tcgplayer.com/product/250337)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $12.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88710_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Reshiram (113 Full Art) 113/114](https://www.tcgplayer.com/product/88710)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $109.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/250301_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Reshiram 002/025](https://www.tcgplayer.com/product/250301)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/232402_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Reshiram 017/072](https://www.tcgplayer.com/product/232402)<br>**Set:** Shining Fates<br>**Rarity:** Amazing Rare ✦<br>**Market:** $2.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/227477_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Reshiram - 17/116 (Cosmos Holo) 017/116](https://www.tcgplayer.com/product/227477)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $17.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,6 +1550,22 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/201339_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Reshiram & Zekrom GX (Full Art) 222/236](https://www.tcgplayer.com/product/201339)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $415.50 |
 
 
@@ -798,7 +1582,39 @@ Unique designs: **46**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/201205_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Reshiram & Zekrom GX 157/236](https://www.tcgplayer.com/product/201205)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $112.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/201205_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Reshiram & Zekrom GX 157/236](https://www.tcgplayer.com/product/201205)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $111.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/196347_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Reshiram & Charizard GX - SM201](https://www.tcgplayer.com/product/196347)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $166.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,6 @@ Unique designs: **46**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/189318_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Reshiram & Charizard GX (Full Art) 194/214](https://www.tcgplayer.com/product/189318)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $98.90 |
 
 
 
@@ -878,7 +1725,56 @@ Unique designs: **46**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/179034_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Reshiram GX - SM137](https://www.tcgplayer.com/product/179034)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $11.14 |
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/189318_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Reshiram & Charizard GX (Full Art) 194/214](https://www.tcgplayer.com/product/189318)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $100.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/179034_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Reshiram GX - SM137](https://www.tcgplayer.com/product/179034)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $11.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/175495_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Reshiram GX (Full Art) 65/70](https://www.tcgplayer.com/product/175495)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,6 @@ Unique designs: **46**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/146667_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Reshiram 14/73](https://www.tcgplayer.com/product/146667)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.63 |
 
 
 
@@ -958,7 +1885,56 @@ Unique designs: **46**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/108604_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Reshiram (Full Art Promo) XY74](https://www.tcgplayer.com/product/108604)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $76.51 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/146667_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Reshiram 14/73](https://www.tcgplayer.com/product/146667)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/108604_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Reshiram (Full Art Promo) XY74](https://www.tcgplayer.com/product/108604)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $76.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/91398_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Reshiram - 21/99 (Tinsel Holo) 021/099](https://www.tcgplayer.com/product/91398)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $8.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2030,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/88715_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Reshiram EX 29/113](https://www.tcgplayer.com/product/88715)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2094,22 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/88713_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Reshiram EX 22/99](https://www.tcgplayer.com/product/88713)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.82 |
 
 
@@ -1070,7 +2126,39 @@ Unique designs: **46**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88712_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Reshiram (Full Art) RC22/RC25](https://www.tcgplayer.com/product/88712)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $205.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88712_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Reshiram (Full Art) RC22/RC25](https://www.tcgplayer.com/product/88712)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $205.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1102,7 +2190,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/88709_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Reshiram 28/113](https://www.tcgplayer.com/product/88709)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $37.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1134,7 +2254,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/88707_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Reshiram 21/99](https://www.tcgplayer.com/product/88707)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1166,7 +2318,39 @@ Unique designs: **46**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/88705_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Reshiram - BW004](https://www.tcgplayer.com/product/88705)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $6.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

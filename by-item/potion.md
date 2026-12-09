@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **54** across **31** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,39 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684320_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Potion 083/088](https://www.tcgplayer.com/product/684320)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684320_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Potion 083/088](https://www.tcgplayer.com/product/684320)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion - Armarouge 25 188/198](https://www.tcgplayer.com/product/557065)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion 188/198](https://www.tcgplayer.com/product/488094)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion 188/198](https://www.tcgplayer.com/product/488094)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556920_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Potion - Pikachu 15 188/192](https://www.tcgplayer.com/product/556920)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88347_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Potion 100/114](https://www.tcgplayer.com/product/88347)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88330_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Potion - 2004 (Reed Weichler) 91/109](https://www.tcgplayer.com/product/477417)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#40 Pikachu Stamped)](https://www.tcgplayer.com/product/268218)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#42 Cinderace Stamped)](https://www.tcgplayer.com/product/268154)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **30**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/223061_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Potion 61/73](https://www.tcgplayer.com/product/223061)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/223061_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Potion 61/73](https://www.tcgplayer.com/product/223061)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion - 127/149 (#40 Pikachu Stamped)](https://www.tcgplayer.com/product/219161)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion - 127/149 (#37 Charizard Stamped)](https://www.tcgplayer.com/product/219089)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion (15) 127/149](https://www.tcgplayer.com/product/168243)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **30**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion 127/149](https://www.tcgplayer.com/product/126999)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion 127/149](https://www.tcgplayer.com/product/126999)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (15 - Suicune Deck) 15/30](https://www.tcgplayer.com/product/118852)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (Latias) 15/30](https://www.tcgplayer.com/product/98400)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (#15 - Noivern) 15/30](https://www.tcgplayer.com/product/98010)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124096_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Potion 83/108](https://www.tcgplayer.com/product/124096)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/98376_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Potion (Latios) 21/30](https://www.tcgplayer.com/product/98376)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98730_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Potion (#23) 23/30](https://www.tcgplayer.com/product/98730)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97985_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Potion (#20 - Sylveon) 20/30](https://www.tcgplayer.com/product/97985)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/98171_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Potion (#25 - Bisharp) 25/30](https://www.tcgplayer.com/product/98171)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $1.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/97989_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Potion (#24 - Sylveon) 24/30](https://www.tcgplayer.com/product/97989)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88348_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Potion 132/149](https://www.tcgplayer.com/product/88348)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88339_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Potion (Plusle) 9/12](https://www.tcgplayer.com/product/88339)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88340_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Potion (Minun) 10/12](https://www.tcgplayer.com/product/88340)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/88337_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Potion 95/115](https://www.tcgplayer.com/product/88337)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88335_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Potion (Latias) 8/10](https://www.tcgplayer.com/product/88335)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,7 +2062,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88332_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Potion 110/110](https://www.tcgplayer.com/product/88332)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

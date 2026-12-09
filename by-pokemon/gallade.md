@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Gallade ex 048/086](https://www.tcgplayer.com/product/693514)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Gallade ex 048/086](https://www.tcgplayer.com/product/693514)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272263_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gallade 062/189](https://www.tcgplayer.com/product/272263)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/107203_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gallade 84/162](https://www.tcgplayer.com/product/107203)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/479786_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gallade - 2008 (Jason Klaczynski) 2/17](https://www.tcgplayer.com/product/479786)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284286_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gallade V TG19/TG30](https://www.tcgplayer.com/product/284286)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.77 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **24**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284124_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gallade V (Full Art) 181/196](https://www.tcgplayer.com/product/284124)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.78 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284286_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gallade V TG19/TG30](https://www.tcgplayer.com/product/284286)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284124_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gallade V (Full Art) 181/196](https://www.tcgplayer.com/product/284124)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/216754_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gallade - 84/162 (Cosmos Holo) 084/162](https://www.tcgplayer.com/product/216754)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.09 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **24**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201355_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gallade (Secret) 244/236](https://www.tcgplayer.com/product/201355)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201355_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gallade (Secret) 244/236](https://www.tcgplayer.com/product/201355)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/144668_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gallade - 61/135 (Cosmos Holo) 061/135](https://www.tcgplayer.com/product/144668)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $17.52 |
 
 
@@ -398,7 +782,6 @@ Unique designs: **24**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/125052_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gallade E4 - 20/111 (DPPt Rising Rivals) 020/111](https://www.tcgplayer.com/product/125052)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $14.98 |
 
 
 
@@ -414,7 +797,56 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98136_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [M Gallade EX (100 Full Art) 100/108](https://www.tcgplayer.com/product/98136)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.75 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/125052_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gallade E4 - 20/111 (DPPt Rising Rivals) 020/111](https://www.tcgplayer.com/product/125052)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $15.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98136_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [M Gallade EX (100 Full Art) 100/108](https://www.tcgplayer.com/product/98136)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/98071_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [M Gallade EX 35/108](https://www.tcgplayer.com/product/98071)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.98 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98070_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gallade EX 34/108](https://www.tcgplayer.com/product/98070)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98070_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gallade EX 34/108](https://www.tcgplayer.com/product/98070)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85609_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gallade E4 Lv.X 106/111](https://www.tcgplayer.com/product/85609)<br>**Set:** Rising Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $150.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85607_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Gallade 81/113](https://www.tcgplayer.com/product/85607)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,6 +1102,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85605_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Gallade 002/017](https://www.tcgplayer.com/product/85605)<br>**Set:** POP Series 7<br>**Rarity:** Rare ★<br>**Market:** $13.36 |
 
 
@@ -574,7 +1134,39 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85604_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Gallade 6/132](https://www.tcgplayer.com/product/85604)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $18.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85604_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Gallade 6/132](https://www.tcgplayer.com/product/85604)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $19.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

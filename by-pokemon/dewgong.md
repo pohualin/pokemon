@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684373_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dewgong 019/088](https://www.tcgplayer.com/product/684373)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662152_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dewgong - 097/094](https://www.tcgplayer.com/product/662152)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.60 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662151_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dewgong - 022/094](https://www.tcgplayer.com/product/662151)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662152_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dewgong - 097/094](https://www.tcgplayer.com/product/662152)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.87 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516656_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dewgong 087/165](https://www.tcgplayer.com/product/516656)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662151_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dewgong - 022/094](https://www.tcgplayer.com/product/662151)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516656_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dewgong 087/165](https://www.tcgplayer.com/product/516656)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189144_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dewgong 45/214](https://www.tcgplayer.com/product/189144)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/117778_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dewgong 16/124](https://www.tcgplayer.com/product/117778)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42366_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dewgong 025/102](https://www.tcgplayer.com/product/107022)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $30.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42366_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dewgong 025/102](https://www.tcgplayer.com/product/107022)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $30.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87526_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Misty's Dewgong 054/132](https://www.tcgplayer.com/product/87526)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $8.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84792_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dewgong (Delta Species) 15/101](https://www.tcgplayer.com/product/84792)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $4.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84790_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dewgong 45/123](https://www.tcgplayer.com/product/84790)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84788_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Dewgong 040/110](https://www.tcgplayer.com/product/84788)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84785_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dewgong (H6) H06/H32](https://www.tcgplayer.com/product/84785)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $449.99 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42475_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dewgong 036/130](https://www.tcgplayer.com/product/42475)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42475_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dewgong 036/130](https://www.tcgplayer.com/product/42475)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590003_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mesprit - 204/191](https://www.tcgplayer.com/product/590003)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.31 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590002_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mesprit - 079/191](https://www.tcgplayer.com/product/590002)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590003_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mesprit - 204/191](https://www.tcgplayer.com/product/590003)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590002_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mesprit - 079/191](https://www.tcgplayer.com/product/590002)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87331_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mesprit 14/123](https://www.tcgplayer.com/product/87331)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $29.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219179_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mesprit - 84/236 (Mewtwo Stamped) 084/236](https://www.tcgplayer.com/product/219179)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165693_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mesprit 42/131](https://www.tcgplayer.com/product/165693)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **10**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87334_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mesprit LV.X 143/146](https://www.tcgplayer.com/product/87334)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $73.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87334_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mesprit LV.X 143/146](https://www.tcgplayer.com/product/87334)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $99.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87332_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mesprit 34/146](https://www.tcgplayer.com/product/87332)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $11.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

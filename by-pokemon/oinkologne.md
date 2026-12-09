@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oinkologne 140/159](https://www.tcgplayer.com/product/623567)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oinkologne 140/159](https://www.tcgplayer.com/product/623567)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534434_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oinkologne 072/091](https://www.tcgplayer.com/product/534434)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534434_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oinkologne 072/091](https://www.tcgplayer.com/product/534434)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488053_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oinkologne ex - 158/198](https://www.tcgplayer.com/product/488053)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488053_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oinkologne ex - 158/198](https://www.tcgplayer.com/product/488053)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509769_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oinkologne - 183/197](https://www.tcgplayer.com/product/509769)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
@@ -270,7 +526,6 @@ Unique designs: **8**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490092_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oinkologne ex - 234/198](https://www.tcgplayer.com/product/490092)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.26 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/488052_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oinkologne 157/198](https://www.tcgplayer.com/product/488052)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490092_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oinkologne ex - 234/198](https://www.tcgplayer.com/product/490092)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/488052_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oinkologne 157/198](https://www.tcgplayer.com/product/488052)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

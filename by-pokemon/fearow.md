@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fearow 103/132](https://www.tcgplayer.com/product/654442)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fearow 022/165](https://www.tcgplayer.com/product/502589)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fearow 103/132](https://www.tcgplayer.com/product/654442)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fearow 022/165](https://www.tcgplayer.com/product/502589)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85400_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fearow (Delta Species) 18/100](https://www.tcgplayer.com/product/85400)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $2.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189246_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fearow 146/214](https://www.tcgplayer.com/product/189246)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126970_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fearow 98/149](https://www.tcgplayer.com/product/126970)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126970_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fearow 98/149](https://www.tcgplayer.com/product/126970)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98102_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fearow 66/108](https://www.tcgplayer.com/product/98102)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86854_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lt. Surge's Fearow 007/132](https://www.tcgplayer.com/product/86854)<br>**Set:** Gym Heroes<br>**Rarity:** Holo Rare ★<br>**Market:** $200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85398_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fearow 36/100](https://www.tcgplayer.com/product/85398)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85396_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Fearow (45) 045/165](https://www.tcgplayer.com/product/85396)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $13.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85394_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fearow 37/100](https://www.tcgplayer.com/product/85394)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $3.42 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85392_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fearow (11) 011/165](https://www.tcgplayer.com/product/85392)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $74.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85392_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fearow (11) 011/165](https://www.tcgplayer.com/product/85392)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $74.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42481_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Fearow 041/130](https://www.tcgplayer.com/product/42481)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42481_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Fearow 041/130](https://www.tcgplayer.com/product/42481)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

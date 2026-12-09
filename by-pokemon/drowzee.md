@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728023_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drowzee 043/103](https://www.tcgplayer.com/product/728023)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632889_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Drowzee 079/182](https://www.tcgplayer.com/product/632889)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728023_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drowzee 043/103](https://www.tcgplayer.com/product/728023)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560326_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drowzee 016/064](https://www.tcgplayer.com/product/560326)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632889_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Drowzee 079/182](https://www.tcgplayer.com/product/632889)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560326_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drowzee 016/064](https://www.tcgplayer.com/product/560326)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516665_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drowzee 096/165](https://www.tcgplayer.com/product/516665)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **27**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490070_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drowzee - 210/198](https://www.tcgplayer.com/product/490070)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $47.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490070_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drowzee - 210/198](https://www.tcgplayer.com/product/490070)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $47.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451714_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drowzee 060/195](https://www.tcgplayer.com/product/451714)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **27**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246827_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drowzee 061/203](https://www.tcgplayer.com/product/246827)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246827_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drowzee 061/203](https://www.tcgplayer.com/product/246827)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/152875_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Drowzee 22/30](https://www.tcgplayer.com/product/152875)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/124062_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Drowzee 49/108](https://www.tcgplayer.com/product/124062)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42392_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Drowzee 049/102](https://www.tcgplayer.com/product/107046)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $25.73 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **27**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42392_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Drowzee 049/102](https://www.tcgplayer.com/product/42392)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42392_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Drowzee 049/102](https://www.tcgplayer.com/product/42392)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **27**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88868_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Sabrina's Drowzee 095/132](https://www.tcgplayer.com/product/88868)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88868_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Sabrina's Drowzee 095/132](https://www.tcgplayer.com/product/88868)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **27**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84977_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Drowzee 62/123](https://www.tcgplayer.com/product/84977)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84977_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Drowzee 62/123](https://www.tcgplayer.com/product/84977)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **27**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84975_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Drowzee 67/113](https://www.tcgplayer.com/product/84975)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $5.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84975_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Drowzee 67/113](https://www.tcgplayer.com/product/84975)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $5.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,6 @@ Unique designs: **27**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84972_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Drowzee (74b) 074b/147](https://www.tcgplayer.com/product/84972)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.84 |
 
 
 
@@ -542,7 +1053,56 @@ Unique designs: **27**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84971_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Drowzee (74a) 074a/147](https://www.tcgplayer.com/product/84971)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $6.91 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84972_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Drowzee (74b) 074b/147](https://www.tcgplayer.com/product/84972)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84971_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Drowzee (74a) 074a/147](https://www.tcgplayer.com/product/84971)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $6.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,6 @@ Unique designs: **27**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84969_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Drowzee 54/82](https://www.tcgplayer.com/product/84969)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.34 |
 
 
 
@@ -590,7 +1149,56 @@ Unique designs: **27**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42493_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Drowzee 073/130](https://www.tcgplayer.com/product/42493)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84969_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Drowzee 54/82](https://www.tcgplayer.com/product/84969)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42493_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Drowzee 073/130](https://www.tcgplayer.com/product/42493)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

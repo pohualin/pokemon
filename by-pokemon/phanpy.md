@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phanpy 044/086](https://www.tcgplayer.com/product/693530)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590024_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Phanpy - 205/191](https://www.tcgplayer.com/product/590024)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.95 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phanpy 044/086](https://www.tcgplayer.com/product/693530)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590023_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phanpy - 102/191](https://www.tcgplayer.com/product/590023)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590024_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Phanpy - 205/191](https://www.tcgplayer.com/product/590024)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590023_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phanpy - 102/191](https://www.tcgplayer.com/product/590023)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88003_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Phanpy - 2011 (Ross Cawthon) 77/123](https://www.tcgplayer.com/product/480431)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451745_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Phanpy 091/195](https://www.tcgplayer.com/product/451745)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **20**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226517_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Phanpy 086/185](https://www.tcgplayer.com/product/226517)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **20**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178924_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Phanpy 111/214](https://www.tcgplayer.com/product/178924)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $3.70 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226517_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Phanpy 086/185](https://www.tcgplayer.com/product/226517)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **20**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170894_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Phanpy 72/168](https://www.tcgplayer.com/product/170894)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178924_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Phanpy 111/214](https://www.tcgplayer.com/product/178924)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170894_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Phanpy 72/168](https://www.tcgplayer.com/product/170894)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **20**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88004_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Phanpy 66/95](https://www.tcgplayer.com/product/88004)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88004_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Phanpy 66/95](https://www.tcgplayer.com/product/88004)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88001_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Phanpy 75/110](https://www.tcgplayer.com/product/88001)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87999_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Phanpy 69/107](https://www.tcgplayer.com/product/87999)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $9.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87997_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Phanpy 076/105](https://www.tcgplayer.com/product/87997)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87995_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Phanpy 043/111](https://www.tcgplayer.com/product/87995)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **53** across **34** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **43**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **43**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/713286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Victini - 102 (30th Celebration)](https://www.tcgplayer.com/product/713286)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.62 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **43**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/696830_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Victini 013/128](https://www.tcgplayer.com/product/696830)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/713286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Victini - 102 (30th Celebration)](https://www.tcgplayer.com/product/713286)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.58 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **43**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victini (Black Bolt Stamped) 012/086](https://www.tcgplayer.com/product/668956)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/696830_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Victini 013/128](https://www.tcgplayer.com/product/696830)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victini (Black Bolt Stamped) 012/086](https://www.tcgplayer.com/product/668956)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victini (Master Ball Pattern) 012/086](https://www.tcgplayer.com/product/642634)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $40.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **43**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/646169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Victini - 208](https://www.tcgplayer.com/product/646169)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/646169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Victini - 208](https://www.tcgplayer.com/product/646169)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **43**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/642546_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Victini - 171/086](https://www.tcgplayer.com/product/642546)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $563.13 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **43**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/590087_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Victini 021/191](https://www.tcgplayer.com/product/590087)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/642546_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Victini - 171/086](https://www.tcgplayer.com/product/642546)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $561.51 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **43**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/586179_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Victini ex - 142](https://www.tcgplayer.com/product/586179)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/590087_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Victini 021/191](https://www.tcgplayer.com/product/590087)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/586179_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Victini ex - 142](https://www.tcgplayer.com/product/586179)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **43**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509731_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Victini ex 033/197](https://www.tcgplayer.com/product/509731)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509731_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Victini ex 033/197](https://www.tcgplayer.com/product/509731)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **43**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/206048_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Victini V 025/202](https://www.tcgplayer.com/product/206048)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/206048_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Victini V 025/202](https://www.tcgplayer.com/product/206048)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **43**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/175275_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Victini Prism Star 7/70](https://www.tcgplayer.com/product/175275)<br>**Set:** Dragon Majesty<br>**Rarity:** Prism Rare ★<br>**Market:** $32.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/175275_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Victini Prism Star 7/70](https://www.tcgplayer.com/product/175275)<br>**Set:** Dragon Majesty<br>**Rarity:** Prism Rare ★<br>**Market:** $32.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90344_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Victini (15)](https://www.tcgplayer.com/product/90344)<br>**Set:** Noble Victories<br>**Rarity:** Holo Rare ★<br>**Market:** $5.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/234110_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Victini VMAX 022/163](https://www.tcgplayer.com/product/234110)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/281493_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Victini - 5/15 005/015](https://www.tcgplayer.com/product/281493)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/268162_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Victini - 007/073 (#4 Cinderace Stamped)](https://www.tcgplayer.com/product/268162)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.15 |
 
 
@@ -558,7 +1102,6 @@ Unique designs: **43**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/253136_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Victini 036/264](https://www.tcgplayer.com/product/253136)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -574,7 +1117,8 @@ Unique designs: **43**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/246836_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Victini 020/203](https://www.tcgplayer.com/product/246836)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/253136_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Victini 036/264](https://www.tcgplayer.com/product/253136)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
 
@@ -590,7 +1134,6 @@ Unique designs: **43**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/238546_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Victini V - SWSH104](https://www.tcgplayer.com/product/238546)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.28 |
 
 
 
@@ -606,7 +1149,8 @@ Unique designs: **43**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/234102_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Victini V 021/163](https://www.tcgplayer.com/product/234102)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/246836_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Victini 020/203](https://www.tcgplayer.com/product/246836)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 
 
 
@@ -622,7 +1166,103 @@ Unique designs: **43**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/234080_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Victini VMAX (Secret) 165/163](https://www.tcgplayer.com/product/234080)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/238546_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Victini V - SWSH104](https://www.tcgplayer.com/product/238546)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/234102_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Victini V 021/163](https://www.tcgplayer.com/product/234102)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/234080_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Victini VMAX (Secret) 165/163](https://www.tcgplayer.com/product/234080)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90345_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Victini - 43/101 (Prerelease) [Staff]](https://www.tcgplayer.com/product/228500)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90345_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Victini (43)](https://www.tcgplayer.com/product/90345)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $11.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **43**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/204966_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Victini - SM225](https://www.tcgplayer.com/product/204966)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/204966_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Victini - SM225](https://www.tcgplayer.com/product/204966)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/194944_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Victini 26/236](https://www.tcgplayer.com/product/194944)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/130756_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Victini 10/145](https://www.tcgplayer.com/product/130756)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/123627_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Victini - 23/113 (BW Legendary Treasures) 023/113](https://www.tcgplayer.com/product/123627)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,6 @@ Unique designs: **43**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/123437_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Victini - XY117](https://www.tcgplayer.com/product/123437)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $53.55 |
 
 
 
@@ -862,7 +1693,56 @@ Unique designs: **43**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/98049_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Victini 13/108](https://www.tcgplayer.com/product/98049)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/123437_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Victini - XY117](https://www.tcgplayer.com/product/123437)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $54.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/98049_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Victini 13/108](https://www.tcgplayer.com/product/98049)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1774,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90351_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Victini EX 24/113](https://www.tcgplayer.com/product/90351)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1838,39 @@ Unique designs: **43**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/90349_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Victini (98 Full Art) 98/101](https://www.tcgplayer.com/product/90349)<br>**Set:** Noble Victories<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $213.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/90349_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Victini (98 Full Art) 98/101](https://www.tcgplayer.com/product/90349)<br>**Set:** Noble Victories<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $214.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1902,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/90347_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Victini 23/149](https://www.tcgplayer.com/product/90347)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare ★<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90343_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Victini (14)](https://www.tcgplayer.com/product/90343)<br>**Set:** Noble Victories<br>**Rarity:** Holo Rare ★<br>**Market:** $14.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **40** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675836_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Magcargo - 024/217 (Poke Ball)](https://www.tcgplayer.com/product/676872)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675836_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Magcargo - 024/217](https://www.tcgplayer.com/product/675836)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Magcargo - 222/217](https://www.tcgplayer.com/product/676034)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.65 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675836_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Magcargo - 024/217](https://www.tcgplayer.com/product/675836)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Magcargo - 222/217](https://www.tcgplayer.com/product/676034)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **31**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/630811_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ethan's Magcargo - 036/182 (Cosmo Holo)](https://www.tcgplayer.com/product/668437)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.63 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **31**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/630811_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ethan's Magcargo 036/182](https://www.tcgplayer.com/product/630811)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/630811_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ethan's Magcargo - 036/182 (Cosmo Holo)](https://www.tcgplayer.com/product/668437)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.64 |
 
 
 
@@ -270,7 +494,6 @@ Unique designs: **31**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550235_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magcargo ex - 191/167](https://www.tcgplayer.com/product/550235)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.68 |
 
 
 
@@ -286,7 +509,8 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550073_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magcargo ex - 029/167](https://www.tcgplayer.com/product/550073)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.59 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/630811_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ethan's Magcargo 036/182](https://www.tcgplayer.com/product/630811)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -302,7 +526,103 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542773_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magcargo 029/162](https://www.tcgplayer.com/product/542773)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550235_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magcargo ex - 191/167](https://www.tcgplayer.com/product/550235)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550073_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magcargo ex - 029/167](https://www.tcgplayer.com/product/550073)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542773_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magcargo 029/162](https://www.tcgplayer.com/product/542773)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178847_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magcargo GX 44/214](https://www.tcgplayer.com/product/178847)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178847_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magcargo GX 44/214](https://www.tcgplayer.com/product/178847)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87013_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magcargo - 020/107](https://www.tcgplayer.com/product/87013)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $2.50 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **31**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/283893_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magcargo 022/196](https://www.tcgplayer.com/product/283893)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/283893_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magcargo 022/196](https://www.tcgplayer.com/product/283893)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226399_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magcargo 028/185](https://www.tcgplayer.com/product/226399)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178849_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magcargo GX (Secret) 218/214](https://www.tcgplayer.com/product/178849)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/174505_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magcargo - 24/168 (League Challenge) [4th Place] 024/168](https://www.tcgplayer.com/product/174508)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/174505_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magcargo - 24/168 (League Challenge) [2nd Place] 024/168](https://www.tcgplayer.com/product/174506)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $8.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/170837_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Magcargo 24/168](https://www.tcgplayer.com/product/170837)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/95907_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Magcargo 23/160](https://www.tcgplayer.com/product/95907)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87018_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magcargo 21/146](https://www.tcgplayer.com/product/87018)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87016_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Magcargo 45/106](https://www.tcgplayer.com/product/87016)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87014_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Magcargo - 037/107](https://www.tcgplayer.com/product/87014)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87011_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Magcargo (18) 018/144](https://www.tcgplayer.com/product/87011)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $17.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87009_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Magcargo (17) 017/144](https://www.tcgplayer.com/product/87009)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $20.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84623_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Magcargo 38/109](https://www.tcgplayer.com/product/84623)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $4.26 |
 
 
@@ -782,7 +1550,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84622_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dark Magcargo 018/105](https://www.tcgplayer.com/product/84622)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $18.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

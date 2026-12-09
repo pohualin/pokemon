@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516667_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krabby 098/165](https://www.tcgplayer.com/product/516667)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krabby (043) 043/202](https://www.tcgplayer.com/product/208342)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516667_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krabby 098/165](https://www.tcgplayer.com/product/516667)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krabby (043) 043/202](https://www.tcgplayer.com/product/208342)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189145_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Krabby 46/214](https://www.tcgplayer.com/product/189145)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189145_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Krabby 46/214](https://www.tcgplayer.com/product/189145)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94146_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Krabby 13/119](https://www.tcgplayer.com/product/94146)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Krabby 54/100](https://www.tcgplayer.com/product/86525)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **11**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86523_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Krabby 115/165](https://www.tcgplayer.com/product/86523)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86523_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Krabby 115/165](https://www.tcgplayer.com/product/86523)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -319,6 +639,22 @@ Unique designs: **11**
 
 
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/44453_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Krabby 51/62](https://www.tcgplayer.com/product/44453)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

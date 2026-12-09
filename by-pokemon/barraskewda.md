@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,6 +134,14 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -78,7 +150,23 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632876_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Barraskewda 063/182](https://www.tcgplayer.com/product/632876)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632876_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Barraskewda 063/182](https://www.tcgplayer.com/product/632876)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +182,23 @@ Unique designs: **5**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232385_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Barraskewda SV032/SV122](https://www.tcgplayer.com/product/232385)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232385_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Barraskewda SV032/SV122](https://www.tcgplayer.com/product/232385)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +214,23 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213134_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Barraskewda 053/192](https://www.tcgplayer.com/product/213134)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
 
 
 

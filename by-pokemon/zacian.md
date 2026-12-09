@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **39** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **29**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662244_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zacian - 045/094 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729914)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **29**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662244_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zacian - 045/094 (Cosmos Holo)](https://www.tcgplayer.com/product/696145)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.66 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662244_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zacian - 045/094 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729914)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662244_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zacian - 045/094 (Cosmos Holo)](https://www.tcgplayer.com/product/696145)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **29**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662244_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zacian - 045/094](https://www.tcgplayer.com/product/662244)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **29**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716499_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zacian 106/128](https://www.tcgplayer.com/product/716499)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662244_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zacian - 045/094](https://www.tcgplayer.com/product/662244)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **29**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/206055_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zacian V 138/202](https://www.tcgplayer.com/product/716209)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $5.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716499_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zacian 106/128](https://www.tcgplayer.com/product/716499)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/206055_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zacian V 138/202](https://www.tcgplayer.com/product/716209)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/206055_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zacian V 138/202](https://www.tcgplayer.com/product/206055)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **29**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/663189_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zacian - 015 [Staff]](https://www.tcgplayer.com/product/663190)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $29.84 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **29**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/663189_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zacian - 015](https://www.tcgplayer.com/product/663189)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $9.17 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/663189_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zacian - 015 [Staff]](https://www.tcgplayer.com/product/663190)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $29.72 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **29**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/662245_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zacian - 100/094](https://www.tcgplayer.com/product/662245)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/663189_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zacian - 015](https://www.tcgplayer.com/product/663189)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $9.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/662245_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zacian - 100/094](https://www.tcgplayer.com/product/662245)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **29**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623538_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hop's Zacian ex - 111/159](https://www.tcgplayer.com/product/623538)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.59 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **29**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/632678_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zacian ex - 198](https://www.tcgplayer.com/product/632678)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.62 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623538_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hop's Zacian ex - 111/159](https://www.tcgplayer.com/product/623538)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 
 
 
@@ -382,7 +718,6 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/625631_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hop's Zacian ex - 193](https://www.tcgplayer.com/product/625631)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.50 |
 
 
 
@@ -398,7 +733,8 @@ Unique designs: **29**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/623613_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hop's Zacian ex - 186/159](https://www.tcgplayer.com/product/623613)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.80 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/632678_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zacian ex - 198](https://www.tcgplayer.com/product/632678)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.59 |
 
 
 
@@ -414,7 +750,103 @@ Unique designs: **29**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/623603_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hop's Zacian ex - 176/159](https://www.tcgplayer.com/product/623603)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/625631_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hop's Zacian ex - 193](https://www.tcgplayer.com/product/625631)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/623613_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hop's Zacian ex - 186/159](https://www.tcgplayer.com/product/623613)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/623603_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hop's Zacian ex - 176/159](https://www.tcgplayer.com/product/623603)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,6 @@ Unique designs: **29**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/523815_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zacian 136/182](https://www.tcgplayer.com/product/523815)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -462,8 +893,8 @@ Unique designs: **29**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/250313_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zacian V 016/025](https://www.tcgplayer.com/product/542053)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.52 |
 
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/523815_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zacian 136/182](https://www.tcgplayer.com/product/523815)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -478,7 +909,6 @@ Unique designs: **29**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/250313_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zacian V 016/025](https://www.tcgplayer.com/product/250313)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.59 |
 
 
 
@@ -494,9 +924,9 @@ Unique designs: **29**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/478233_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zacian V 095/159](https://www.tcgplayer.com/product/478233)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
 
 
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/250313_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zacian V 016/025](https://www.tcgplayer.com/product/542053)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.51 |
 
 
 
@@ -510,7 +940,6 @@ Unique designs: **29**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/478232_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zacian 094/159](https://www.tcgplayer.com/product/478232)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
 
 
 
@@ -526,10 +955,10 @@ Unique designs: **29**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/478075_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zacian V GG48/GG70](https://www.tcgplayer.com/product/478075)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.62 |
 
 
 
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/250313_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zacian V 016/025](https://www.tcgplayer.com/product/250313)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.62 |
 
 
 
@@ -542,7 +971,6 @@ Unique designs: **29**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/477469_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Zacian VSTAR 096/159](https://www.tcgplayer.com/product/477469)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
 
 
 
@@ -558,7 +986,155 @@ Unique designs: **29**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/477063_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zacian V (Shiny) - SWSH292](https://www.tcgplayer.com/product/477063)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.72 |
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/478233_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zacian V 095/159](https://www.tcgplayer.com/product/478233)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/478232_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zacian 094/159](https://www.tcgplayer.com/product/478232)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/478075_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zacian V GG48/GG70](https://www.tcgplayer.com/product/478075)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/477469_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Zacian VSTAR 096/159](https://www.tcgplayer.com/product/477469)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/477063_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zacian V (Shiny) - SWSH292](https://www.tcgplayer.com/product/477063)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/247367_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zacian V-UNION - SWSH166](https://www.tcgplayer.com/product/247367)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/247365_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Zacian V-UNION - SWSH164](https://www.tcgplayer.com/product/247365)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,6 @@ Unique designs: **29**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/228595_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Zacian V - SWSH076](https://www.tcgplayer.com/product/228595)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.38 |
 
 
 
@@ -670,7 +1309,56 @@ Unique designs: **29**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/226490_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zacian 082/185](https://www.tcgplayer.com/product/226490)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Amazing Rare ✦<br>**Market:** $5.31 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/228595_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Zacian V - SWSH076](https://www.tcgplayer.com/product/228595)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/226490_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zacian 082/185](https://www.tcgplayer.com/product/226490)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Amazing Rare ✦<br>**Market:** $5.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **29**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/214233_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Zacian V - SWSH018](https://www.tcgplayer.com/product/214233)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/214233_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Zacian V - SWSH018](https://www.tcgplayer.com/product/214233)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,6 @@ Unique designs: **29**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/213237_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Zacian 139/192](https://www.tcgplayer.com/product/213237)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
 
 
 
@@ -750,7 +1469,56 @@ Unique designs: **29**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/208450_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zacian V (Secret) 211/202](https://www.tcgplayer.com/product/208450)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.11 |
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/213237_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Zacian 139/192](https://www.tcgplayer.com/product/213237)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/208450_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zacian V (Secret) 211/202](https://www.tcgplayer.com/product/208450)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -767,6 +1535,22 @@ Unique designs: **29**
 
 
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/208449_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Zacian V (Full Art) 195/202](https://www.tcgplayer.com/product/208449)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

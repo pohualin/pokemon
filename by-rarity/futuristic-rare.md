@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/713254_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Basic Darkness Energy - 015 (30th Celebration)](https://www.tcgplayer.com/product/713254)<br>**Set:** MEE: Mega Evolution Energies<br>**Rarity:** Futuristic Rare<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/713252_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Basic Psychic Energy - 013 (30th Celebration)](https://www.tcgplayer.com/product/713252)<br>**Set:** MEE: Mega Evolution Energies<br>**Rarity:** Futuristic Rare<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/713250_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Basic Water Energy - 011 (30th Celebration)](https://www.tcgplayer.com/product/713250)<br>**Set:** MEE: Mega Evolution Energies<br>**Rarity:** Futuristic Rare<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/713248_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Basic Grass Energy - 009 (30th Celebration)](https://www.tcgplayer.com/product/713248)<br>**Set:** MEE: Mega Evolution Energies<br>**Rarity:** Futuristic Rare<br>**Market:** $0.13 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **10**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/696688_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mew ex - 158/128](https://www.tcgplayer.com/product/696688)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Futuristic Rare<br>**Market:** $32.80 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/696687_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mewtwo ex - 157/128](https://www.tcgplayer.com/product/696687)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Futuristic Rare<br>**Market:** $24.63 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/696688_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mew ex - 158/128](https://www.tcgplayer.com/product/696688)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Futuristic Rare<br>**Market:** $33.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/696687_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mewtwo ex - 157/128](https://www.tcgplayer.com/product/696687)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Futuristic Rare<br>**Market:** $22.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

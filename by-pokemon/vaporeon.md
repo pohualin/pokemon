@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **52** across **33** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **34**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon - 022/131 (Cosmos Holo) 022/131](https://www.tcgplayer.com/product/654776)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon - 022/131 (Cosmos Holo) 022/131](https://www.tcgplayer.com/product/654776)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon (Poke Ball Pattern) 022/131](https://www.tcgplayer.com/product/610552)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $1.59 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon 022/131](https://www.tcgplayer.com/product/610377)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 
 
 
@@ -222,8 +413,8 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon 134/165](https://www.tcgplayer.com/product/516697)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon 022/131](https://www.tcgplayer.com/product/610377)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
 
 
@@ -238,7 +429,6 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610378_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vaporeon ex 023/131](https://www.tcgplayer.com/product/649174)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $17.49 |
 
 
 
@@ -254,9 +444,9 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610378_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vaporeon ex - 023/131 (Prismatic Evolutions Stamp) 023/131](https://www.tcgplayer.com/product/618093)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.27 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vaporeon 134/165](https://www.tcgplayer.com/product/516697)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
 
 
 
@@ -270,7 +460,6 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610378_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vaporeon ex 023/131](https://www.tcgplayer.com/product/610378)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.10 |
 
 
 
@@ -286,10 +475,10 @@ Unique designs: **34**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/611827_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vaporeon - 168 (Cosmos Holo) 168](https://www.tcgplayer.com/product/611827)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.70 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610378_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vaporeon ex 023/131](https://www.tcgplayer.com/product/649174)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $17.35 |
 
 
 
@@ -302,7 +491,138 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610504_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vaporeon ex 149/131](https://www.tcgplayer.com/product/610504)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $183.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610378_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vaporeon ex - 023/131 (Prismatic Evolutions Stamp) 023/131](https://www.tcgplayer.com/product/618093)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610378_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vaporeon ex 023/131](https://www.tcgplayer.com/product/610378)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/611827_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vaporeon - 168 (Cosmos Holo) 168](https://www.tcgplayer.com/product/611827)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610504_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vaporeon ex 149/131](https://www.tcgplayer.com/product/610504)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $184.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90293_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vaporeon ex - 2007 (Jun Hasebe) 110/113](https://www.tcgplayer.com/product/479739)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **34**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90293_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vaporeon ex 110/113](https://www.tcgplayer.com/product/90293)<br>**Set:** EX Delta Species<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $334.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90293_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vaporeon ex 110/113](https://www.tcgplayer.com/product/90293)<br>**Set:** EX Delta Species<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $338.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246736_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vaporeon VMAX 030/203](https://www.tcgplayer.com/product/246736)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246736_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vaporeon VMAX 030/203](https://www.tcgplayer.com/product/246736)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,6 @@ Unique designs: **34**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/247296_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vaporeon V SWSH150](https://www.tcgplayer.com/product/247296)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.54 |
 
 
 
@@ -446,8 +861,8 @@ Unique designs: **34**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/264211_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Vaporeon TG02/TG30](https://www.tcgplayer.com/product/264211)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.49 |
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/247296_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vaporeon V SWSH150](https://www.tcgplayer.com/product/247296)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.44 |
 
 
 
@@ -462,7 +877,6 @@ Unique designs: **34**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253417_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Vaporeon VMAX SWSH182](https://www.tcgplayer.com/product/253417)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $65.01 |
 
 
 
@@ -478,9 +892,9 @@ Unique designs: **34**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253416_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Vaporeon V SWSH181](https://www.tcgplayer.com/product/253416)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $84.49 |
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/264211_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Vaporeon TG02/TG30](https://www.tcgplayer.com/product/264211)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.23 |
 
 
 
@@ -494,7 +908,6 @@ Unique designs: **34**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226405_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Vaporeon - 030/185 (Cosmos Holo) 030/185](https://www.tcgplayer.com/product/250290)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.85 |
 
 
 
@@ -510,7 +923,122 @@ Unique designs: **34**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226405_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Vaporeon 030/185](https://www.tcgplayer.com/product/226405)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253417_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Vaporeon VMAX SWSH182](https://www.tcgplayer.com/product/253417)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $65.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253416_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Vaporeon V SWSH181](https://www.tcgplayer.com/product/253416)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $83.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226405_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Vaporeon - 030/185 (Cosmos Holo) 030/185](https://www.tcgplayer.com/product/250290)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226405_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Vaporeon 030/185](https://www.tcgplayer.com/product/226405)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **34**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/101443_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Vaporeon - 22/98 (Cosmos Holo) 022/098](https://www.tcgplayer.com/product/246484)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $24.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/101443_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Vaporeon - 22/98 (Cosmos Holo) 022/098](https://www.tcgplayer.com/product/246484)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $24.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/221753_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Vaporeon SWSH072](https://www.tcgplayer.com/product/221753)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90288_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Vaporeon - 25/108 (State Championships) [Staff] 025/108](https://www.tcgplayer.com/product/211976)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $449.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,6 @@ Unique designs: **34**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/201218_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Vaporeon 42/236](https://www.tcgplayer.com/product/201218)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.89 |
 
 
 
@@ -654,7 +1277,8 @@ Unique designs: **34**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/197662_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vaporeon 18/68](https://www.tcgplayer.com/product/197662)<br>**Set:** Hidden Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $1.23 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/201218_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Vaporeon 42/236](https://www.tcgplayer.com/product/201218)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.93 |
 
 
 
@@ -670,7 +1294,71 @@ Unique designs: **34**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/183567_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Vaporeon GX SM172](https://www.tcgplayer.com/product/183567)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $10.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/197662_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vaporeon 18/68](https://www.tcgplayer.com/product/197662)<br>**Set:** Hidden Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/183567_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Vaporeon GX SM172](https://www.tcgplayer.com/product/183567)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $10.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/45123_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Vaporeon (28) 28/64](https://www.tcgplayer.com/product/106990)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $44.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90292_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Vaporeon Star 102/108](https://www.tcgplayer.com/product/90292)<br>**Set:** EX Power Keepers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1399.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90290_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Vaporeon (Delta Species) 18/113](https://www.tcgplayer.com/product/90290)<br>**Set:** EX Delta Species<br>**Rarity:** Holo Rare ★<br>**Market:** $172.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **34**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/90286_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Vaporeon 52/95](https://www.tcgplayer.com/product/90287)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $7.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/90286_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Vaporeon 52/95](https://www.tcgplayer.com/product/90287)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $7.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/90285_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Vaporeon 34/111](https://www.tcgplayer.com/product/90285)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $12.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **34**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/90283_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Vaporeon 006/017](https://www.tcgplayer.com/product/90283)<br>**Set:** POP Series 3<br>**Rarity:** Rare ★<br>**Market:** $33.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/90283_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Vaporeon 006/017](https://www.tcgplayer.com/product/90283)<br>**Set:** POP Series 3<br>**Rarity:** Rare ★<br>**Market:** $36.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1774,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/90281_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Vaporeon 033/144](https://www.tcgplayer.com/product/90281)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $94.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1838,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/90278_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Vaporeon 25/100](https://www.tcgplayer.com/product/90278)<br>**Set:** EX Sandstorm<br>**Rarity:** Rare ★<br>**Market:** $21.15 |
 
 
@@ -942,7 +1870,6 @@ Unique designs: **34**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86751_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Light Vaporeon 052/105](https://www.tcgplayer.com/product/86751)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $100.80 |
 
 
 
@@ -958,7 +1885,56 @@ Unique designs: **34**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/84664_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Dark Vaporeon 45/82](https://www.tcgplayer.com/product/84665)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $27.18 |
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86751_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Light Vaporeon 052/105](https://www.tcgplayer.com/product/86751)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $102.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/84664_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Dark Vaporeon 45/82](https://www.tcgplayer.com/product/84665)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $27.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -975,6 +1951,22 @@ Unique designs: **34**
 
 
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/84664_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Dark Vaporeon 009/110](https://www.tcgplayer.com/product/84664)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $136.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

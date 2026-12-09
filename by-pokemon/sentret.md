@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219331_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sentret 135/189](https://www.tcgplayer.com/product/219331)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219331_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sentret 135/189](https://www.tcgplayer.com/product/219331)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/91218_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sentret 81/106](https://www.tcgplayer.com/product/91218)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89067_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sentret 016/017](https://www.tcgplayer.com/product/89067)<br>**Set:** POP Series 7<br>**Rarity:** Common ●<br>**Market:** $4.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89065_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sentret 62/92](https://www.tcgplayer.com/product/89065)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89065_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sentret 62/92](https://www.tcgplayer.com/product/89065)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89063_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sentret 107/147](https://www.tcgplayer.com/product/89063)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $9.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89061_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sentret 63/75](https://www.tcgplayer.com/product/89061)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89061_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sentret 63/75](https://www.tcgplayer.com/product/89061)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

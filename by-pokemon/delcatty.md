@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty 5/109](https://www.tcgplayer.com/product/716156)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $2.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty 5/109](https://www.tcgplayer.com/product/716156)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty - 2004 (Reed Weichler) 5/109](https://www.tcgplayer.com/product/477376)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84734_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delcatty - 5/109](https://www.tcgplayer.com/product/84734)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $33.53 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Energy Symbol Pattern) 166/217](https://www.tcgplayer.com/product/677121)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -254,8 +477,8 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Love Ball) 166/217](https://www.tcgplayer.com/product/676981)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Energy Symbol Pattern) 166/217](https://www.tcgplayer.com/product/677121)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -270,7 +493,6 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty 166/217](https://www.tcgplayer.com/product/675978)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
 
@@ -286,9 +508,9 @@ Unique designs: **22**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delcatty 131/162](https://www.tcgplayer.com/product/542875)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty (Love Ball) 166/217](https://www.tcgplayer.com/product/676981)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -302,7 +524,6 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253307_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delcatty 211/264](https://www.tcgplayer.com/product/253307)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -318,7 +539,122 @@ Unique designs: **22**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219342_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delcatty 142/189](https://www.tcgplayer.com/product/219342)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675978_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delcatty 166/217](https://www.tcgplayer.com/product/675978)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delcatty 131/162](https://www.tcgplayer.com/product/542875)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253307_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delcatty 211/264](https://www.tcgplayer.com/product/253307)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219342_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delcatty 142/189](https://www.tcgplayer.com/product/219342)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170980_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Delcatty - 121/168 (SM Celestial Storm)](https://www.tcgplayer.com/product/173064)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **22**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/172936_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Delcatty - SM132 (Prerelease)](https://www.tcgplayer.com/product/172937)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $9.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/172936_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Delcatty - SM132 (Prerelease)](https://www.tcgplayer.com/product/172937)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $10.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125133_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Delcatty 29](https://www.tcgplayer.com/product/125133)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98373_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Delcatty (#19) 19/30](https://www.tcgplayer.com/product/98373)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84744_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Delcatty ex 91/100](https://www.tcgplayer.com/product/84744)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $117.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84742_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Delcatty 114/149](https://www.tcgplayer.com/product/84742)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84740_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Delcatty 23/146](https://www.tcgplayer.com/product/84740)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $1.57 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **22**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84739_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Delcatty 8/108](https://www.tcgplayer.com/product/84739)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $10.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84739_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Delcatty 8/108](https://www.tcgplayer.com/product/84739)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $10.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **22**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84737_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Delcatty 3/10](https://www.tcgplayer.com/product/84737)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84737_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Delcatty 3/10](https://www.tcgplayer.com/product/84737)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84735_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Delcatty - 29/109](https://www.tcgplayer.com/product/84735)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

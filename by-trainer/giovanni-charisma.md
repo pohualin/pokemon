@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516723_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Giovanni's Charisma - 161/165](https://www.tcgplayer.com/product/516723)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517050_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giovanni's Charisma - 204/165](https://www.tcgplayer.com/product/517050)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.80 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/517043_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giovanni's Charisma - 197/165](https://www.tcgplayer.com/product/517043)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.51 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517050_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giovanni's Charisma - 204/165](https://www.tcgplayer.com/product/517050)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/517043_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giovanni's Charisma - 197/165](https://www.tcgplayer.com/product/517043)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoothoot (Poke Ball Pattern) 077/131](https://www.tcgplayer.com/product/610591)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoothoot (Poke Ball Pattern) 077/131](https://www.tcgplayer.com/product/610591)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542870_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoothoot - 126 (Cosmos Holo) 126/162](https://www.tcgplayer.com/product/595475)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.56 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542870_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoothoot 126/162](https://www.tcgplayer.com/product/542870)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -238,7 +445,8 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hoothoot 114/142](https://www.tcgplayer.com/product/567340)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542870_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoothoot 126/162](https://www.tcgplayer.com/product/542870)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -254,7 +462,71 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272483_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hoothoot TG12/TG30](https://www.tcgplayer.com/product/272483)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hoothoot 114/142](https://www.tcgplayer.com/product/567340)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272483_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hoothoot TG12/TG30](https://www.tcgplayer.com/product/272483)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208461_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hoothoot 143/202](https://www.tcgplayer.com/product/208461)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208461_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hoothoot 143/202](https://www.tcgplayer.com/product/208461)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138602_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hoothoot (1) 106/147](https://www.tcgplayer.com/product/168146)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **16**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107238_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hoothoot 119/162](https://www.tcgplayer.com/product/107238)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107238_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hoothoot 119/162](https://www.tcgplayer.com/product/107238)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86174_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hoothoot - HGSS05](https://www.tcgplayer.com/product/86174)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $16.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86172_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hoothoot 85/130](https://www.tcgplayer.com/product/86172)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86170_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hoothoot 065/144](https://www.tcgplayer.com/product/86170)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $19.76 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **16**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86169_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hoothoot 060/111](https://www.tcgplayer.com/product/86169)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86169_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hoothoot 060/111](https://www.tcgplayer.com/product/86169)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ferrothorn 104/128](https://www.tcgplayer.com/product/716497)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ferrothorn 104/128](https://www.tcgplayer.com/product/716497)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642420)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642420)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn 069/086](https://www.tcgplayer.com/product/642179)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523890_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ferrothorn - 209/182](https://www.tcgplayer.com/product/523890)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523890_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ferrothorn - 209/182](https://www.tcgplayer.com/product/523890)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451775_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ferrothorn 122/195](https://www.tcgplayer.com/product/451775)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208442_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ferrothorn 131/202](https://www.tcgplayer.com/product/208442)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111616_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ferrothorn 80/122](https://www.tcgplayer.com/product/111616)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85428_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ferrothorn (72)](https://www.tcgplayer.com/product/85428)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

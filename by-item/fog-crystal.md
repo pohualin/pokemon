@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fog Crystal - 140/198](https://www.tcgplayer.com/product/476117)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fog Crystal (Secret) 227/198](https://www.tcgplayer.com/product/241836)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.38 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fog Crystal (Secret) 227/198](https://www.tcgplayer.com/product/241836)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.42 |
+
+
+
+
+
+
+
+
 
 
 

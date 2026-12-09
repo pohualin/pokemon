@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623534_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magearna 107/159](https://www.tcgplayer.com/product/623534)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/121204_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magearna EX 75/114](https://www.tcgplayer.com/product/121204)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.52 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451830_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magearna V (Full Art) 182/195](https://www.tcgplayer.com/product/451830)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.56 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/121204_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magearna EX 75/114](https://www.tcgplayer.com/product/121204)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.54 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451781_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magearna V 128/195](https://www.tcgplayer.com/product/451781)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451830_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magearna V (Full Art) 182/195](https://www.tcgplayer.com/product/451830)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451781_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magearna V 128/195](https://www.tcgplayer.com/product/451781)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226584_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magearna - 128/185](https://www.tcgplayer.com/product/282153)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226584_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magearna - 128/185](https://www.tcgplayer.com/product/282153)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178948_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magearna 131/214](https://www.tcgplayer.com/product/178948)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178948_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magearna 131/214](https://www.tcgplayer.com/product/178948)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,6 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/127138_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magearna - XY186](https://www.tcgplayer.com/product/127138)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $31.30 |
 
 
 
@@ -350,7 +669,56 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125252_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magearna - XY165](https://www.tcgplayer.com/product/125252)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $4.28 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/127138_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magearna - XY186](https://www.tcgplayer.com/product/127138)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $31.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125252_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magearna - XY165](https://www.tcgplayer.com/product/125252)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $4.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/121234_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magearna EX (Full Art) 110/114](https://www.tcgplayer.com/product/121234)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/121234_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magearna EX (Full Art) 110/114](https://www.tcgplayer.com/product/121234)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

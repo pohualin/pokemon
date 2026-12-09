@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630828_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon-Z 155/182](https://www.tcgplayer.com/product/630828)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Porygon-Z - 144/182 (Cosmos Holo)](https://www.tcgplayer.com/product/557146)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.65 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630828_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon-Z 155/182](https://www.tcgplayer.com/product/630828)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Porygon-Z 144/182](https://www.tcgplayer.com/product/523825)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523895_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon-Z - 214/182](https://www.tcgplayer.com/product/523895)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.59 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Porygon-Z - 144/182 (Cosmos Holo)](https://www.tcgplayer.com/product/557146)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Porygon-Z 144/182](https://www.tcgplayer.com/product/523825)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523895_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon-Z - 214/182](https://www.tcgplayer.com/product/523895)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241795_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Porygon-Z 118/198](https://www.tcgplayer.com/product/241795)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.86 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/198531_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon-Z GX - SM216](https://www.tcgplayer.com/product/198531)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $9.94 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241795_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Porygon-Z 118/198](https://www.tcgplayer.com/product/241795)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.84 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189259_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon-Z 157/214](https://www.tcgplayer.com/product/189259)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/198531_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon-Z GX - SM216](https://www.tcgplayer.com/product/198531)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $9.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189259_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon-Z 157/214](https://www.tcgplayer.com/product/189259)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $1.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/161362_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Porygon-Z - 105a/147](https://www.tcgplayer.com/product/161362)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $1.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **19**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/101489_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon-Z (67)](https://www.tcgplayer.com/product/101489)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Holo Rare ★<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/101489_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon-Z (67)](https://www.tcgplayer.com/product/101489)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Holo Rare ★<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88318_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Porygon-Z (Team Plasma) - BW84 (Prerelease) [Staff]](https://www.tcgplayer.com/product/97091)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $299.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88321_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Porygon-Z LV.X 100/100](https://www.tcgplayer.com/product/88321)<br>**Set:** Majestic Dawn<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $173.34 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **19**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88320_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Porygon-Z G 26/99](https://www.tcgplayer.com/product/88320)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $2.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88320_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Porygon-Z G 26/99](https://www.tcgplayer.com/product/88320)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $2.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,6 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88317_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Porygon-Z 7/102](https://www.tcgplayer.com/product/88317)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $10.60 |
 
 
 
@@ -462,7 +893,8 @@ Unique designs: **19**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88316_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Porygon-Z - DP35](https://www.tcgplayer.com/product/88316)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $10.04 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88317_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Porygon-Z 7/102](https://www.tcgplayer.com/product/88317)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $10.82 |
 
 
 
@@ -478,7 +910,71 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88315_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Porygon-Z 6/106](https://www.tcgplayer.com/product/88315)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $11.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88316_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Porygon-Z - DP35](https://www.tcgplayer.com/product/88316)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $9.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88315_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Porygon-Z 6/106](https://www.tcgplayer.com/product/88315)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $11.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

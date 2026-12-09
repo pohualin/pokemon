@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662240_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wigglytuff - 105/094](https://www.tcgplayer.com/product/662240)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.07 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wigglytuff - 077/094](https://www.tcgplayer.com/product/662239)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662240_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wigglytuff - 105/094](https://www.tcgplayer.com/product/662240)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wigglytuff - 077/094](https://www.tcgplayer.com/product/662239)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **31**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534616_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wigglytuff 147/091](https://www.tcgplayer.com/product/534616)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.00 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517039_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wigglytuff ex - 187/165](https://www.tcgplayer.com/product/517039)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.32 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534616_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wigglytuff 147/091](https://www.tcgplayer.com/product/534616)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.99 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516145_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wigglytuff ex - 040/165](https://www.tcgplayer.com/product/516145)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517039_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wigglytuff ex - 187/165](https://www.tcgplayer.com/product/517039)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516145_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wigglytuff ex - 040/165](https://www.tcgplayer.com/product/516145)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **31**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253269_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wigglytuff 111/264](https://www.tcgplayer.com/product/253269)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253269_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wigglytuff 111/264](https://www.tcgplayer.com/product/253269)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **31**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197686_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wigglytuff GX 42/68](https://www.tcgplayer.com/product/197686)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197686_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wigglytuff GX 42/68](https://www.tcgplayer.com/product/197686)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178953_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wigglytuff 134/214](https://www.tcgplayer.com/product/178953)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **31**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/117841_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wigglytuff 66/124](https://www.tcgplayer.com/product/117841)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/117841_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wigglytuff 66/124](https://www.tcgplayer.com/product/117841)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/98206_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Wigglytuff (#30 Holo) 30/30](https://www.tcgplayer.com/product/98206)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $2.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/91400_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Wigglytuff - 79/99 (Cosmos Holo) 079/099](https://www.tcgplayer.com/product/91400)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90602_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Wigglytuff (90)](https://www.tcgplayer.com/product/90602)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90600_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Wigglytuff 79/99](https://www.tcgplayer.com/product/90600)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90598_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Wigglytuff 32/106](https://www.tcgplayer.com/product/90598)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $3.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/90596_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Wigglytuff 52/112](https://www.tcgplayer.com/product/90596)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $7.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86753_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Light Wigglytuff 054/105](https://www.tcgplayer.com/product/86753)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $40.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,6 +1230,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/45127_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Wigglytuff (16)](https://www.tcgplayer.com/product/45127)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $104.69 |
 
 
@@ -638,7 +1262,39 @@ Unique designs: **31**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42463_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Wigglytuff 019/130](https://www.tcgplayer.com/product/42463)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $22.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42463_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Wigglytuff 019/130](https://www.tcgplayer.com/product/42463)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $22.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

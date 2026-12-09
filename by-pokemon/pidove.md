@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove (Poke Ball Pattern) 071/086](https://www.tcgplayer.com/product/642763)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove (Poke Ball Pattern) 071/086](https://www.tcgplayer.com/product/642763)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove 071/086](https://www.tcgplayer.com/product/642522)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642602_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidove - 148/086](https://www.tcgplayer.com/product/642602)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $26.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642602_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidove - 148/086](https://www.tcgplayer.com/product/642602)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276985_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pidove 061/078](https://www.tcgplayer.com/product/276985)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276985_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pidove 061/078](https://www.tcgplayer.com/product/276985)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195174_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pidove 174/236](https://www.tcgplayer.com/product/195174)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98712_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pidove (#14) 14/30](https://www.tcgplayer.com/product/98712)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **15**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88059_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pidove 123/149](https://www.tcgplayer.com/product/88059)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88059_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pidove 123/149](https://www.tcgplayer.com/product/88059)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88057_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pidove - BW15](https://www.tcgplayer.com/product/88057)<br>**Set:** Black and White Promos<br>**Rarity:** Rare ★<br>**Market:** $115.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88055_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pidove - 11/12 011/012](https://www.tcgplayer.com/product/88055)<br>**Set:** McDonald's Promos 2011<br>**Rarity:** Promo<br>**Market:** $11.11 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88054_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pidove 84/114](https://www.tcgplayer.com/product/88054)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

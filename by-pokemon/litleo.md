@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693505_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litleo 014/086](https://www.tcgplayer.com/product/693505)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654478_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litleo - 139/132](https://www.tcgplayer.com/product/654478)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.78 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693505_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litleo 014/086](https://www.tcgplayer.com/product/693505)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litleo - 023/132](https://www.tcgplayer.com/product/654362)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610370_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litleo (Master Ball Pattern) 015/131](https://www.tcgplayer.com/product/610647)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654478_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litleo - 139/132](https://www.tcgplayer.com/product/654478)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litleo - 023/132](https://www.tcgplayer.com/product/654362)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610370_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litleo (Master Ball Pattern) 015/131](https://www.tcgplayer.com/product/610647)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610370_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litleo 015/131](https://www.tcgplayer.com/product/610370)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283899_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Litleo 028/196](https://www.tcgplayer.com/product/283899)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **14**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246838_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Litleo 022/203](https://www.tcgplayer.com/product/246838)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246838_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Litleo 022/203](https://www.tcgplayer.com/product/246838)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **14**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178855_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Litleo 50/214](https://www.tcgplayer.com/product/178855)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178855_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Litleo 50/214](https://www.tcgplayer.com/product/178855)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121010_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Litleo 22/114](https://www.tcgplayer.com/product/121010)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121010_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Litleo 22/114](https://www.tcgplayer.com/product/121010)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **14**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/91152_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Litleo (19)](https://www.tcgplayer.com/product/91152)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
 
@@ -398,7 +765,56 @@ Unique designs: **14**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/91151_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Litleo (18)](https://www.tcgplayer.com/product/91151)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/91152_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Litleo (19)](https://www.tcgplayer.com/product/91152)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/91151_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Litleo (18)](https://www.tcgplayer.com/product/91151)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

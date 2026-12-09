@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478205_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trekking Shoes - 145/159 (Cosmos Holo)](https://www.tcgplayer.com/product/703881)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478205_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trekking Shoes - 145/159 (Cosmos Holo)](https://www.tcgplayer.com/product/703881)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +214,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478205_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trekking Shoes 145/159](https://www.tcgplayer.com/product/478205)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
 
 
 
@@ -126,7 +246,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trekking Shoes 156/189](https://www.tcgplayer.com/product/272408)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
 
 
 

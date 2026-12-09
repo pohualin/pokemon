@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550153_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Glimmora 109/167](https://www.tcgplayer.com/product/550153)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497542_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Glimmora 126/193](https://www.tcgplayer.com/product/497542)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535534_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glimmora ex 218/091](https://www.tcgplayer.com/product/535534)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.03 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **6**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509962_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Glimmora ex - 213/197](https://www.tcgplayer.com/product/509962)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.86 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535534_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glimmora ex 218/091](https://www.tcgplayer.com/product/535534)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509962_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Glimmora ex - 213/197](https://www.tcgplayer.com/product/509962)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -255,6 +511,22 @@ Unique designs: **6**
 
 
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509877_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Glimmora ex 123/197](https://www.tcgplayer.com/product/509877)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

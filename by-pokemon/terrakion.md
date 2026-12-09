@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion (Poke Ball Pattern) 054/086](https://www.tcgplayer.com/product/642408)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion 054/086](https://www.tcgplayer.com/product/642166)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion 054/086](https://www.tcgplayer.com/product/642166)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Terrakion - 2012 (Shuto Itagaki) 73/101](https://www.tcgplayer.com/product/480640)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Terrakion - 2012 (Zachary Bokhari) 73/101](https://www.tcgplayer.com/product/480638)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451751_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Terrakion 097/195](https://www.tcgplayer.com/product/451751)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226531_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Terrakion 092/185](https://www.tcgplayer.com/product/226531)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451751_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Terrakion 097/195](https://www.tcgplayer.com/product/451751)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226531_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Terrakion 092/185](https://www.tcgplayer.com/product/226531)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/204984_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Terrakion - SM223](https://www.tcgplayer.com/product/204984)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **16**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/196717_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Terrakion - SM205 (Prerelease)](https://www.tcgplayer.com/product/196717)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/196717_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Terrakion - SM205 (Prerelease)](https://www.tcgplayer.com/product/196717)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89893_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Terrakion EX (121 Full Art) 121/124](https://www.tcgplayer.com/product/89893)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $55.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89891_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Terrakion (99 Full Art) 99/101](https://www.tcgplayer.com/product/89891)<br>**Set:** Noble Victories<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $48.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89889_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Terrakion - BW71](https://www.tcgplayer.com/product/89889)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $3.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89886_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Terrakion 63/98](https://www.tcgplayer.com/product/89886)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 - 084/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729923)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 (Poke Ball Pattern) 084/086](https://www.tcgplayer.com/product/644830)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $2.92 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 - 084/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729923)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 084/086](https://www.tcgplayer.com/product/642530)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 (Poke Ball Pattern) 084/086](https://www.tcgplayer.com/product/644830)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 084/086](https://www.tcgplayer.com/product/642530)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 - 2024 (Fernando Cifuentes) 186/198](https://www.tcgplayer.com/product/637577)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 - 186/198](https://www.tcgplayer.com/product/515501)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $3.89 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 186/198](https://www.tcgplayer.com/product/488092)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 186/198](https://www.tcgplayer.com/product/488092)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokegear 3.0 182/214](https://www.tcgplayer.com/product/189289)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208504_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pokegear 3.0 174/202](https://www.tcgplayer.com/product/208504)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208504_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pokegear 3.0 174/202](https://www.tcgplayer.com/product/208504)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/200192_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokegear 3.0 - 182a/214 (League Cup)](https://www.tcgplayer.com/product/200192)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $26.74 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189290_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokegear 3.0 (Secret) 233/214](https://www.tcgplayer.com/product/189290)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189290_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokegear 3.0 (Secret) 233/214](https://www.tcgplayer.com/product/189290)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

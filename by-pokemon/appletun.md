@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Appletun - 211/191](https://www.tcgplayer.com/product/589865)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Appletun - 211/191](https://www.tcgplayer.com/product/589865)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253120_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Appletun V 026/264](https://www.tcgplayer.com/product/253120)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.95 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246921_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Appletun 121/203](https://www.tcgplayer.com/product/246921)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253120_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Appletun V 026/264](https://www.tcgplayer.com/product/253120)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246921_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Appletun 121/203](https://www.tcgplayer.com/product/246921)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **6**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213098_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Appletun 023/192](https://www.tcgplayer.com/product/213098)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213098_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Appletun 023/192](https://www.tcgplayer.com/product/213098)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **40** across **36** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haunter - 049/088](https://www.tcgplayer.com/product/704423)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haunter 049/088](https://www.tcgplayer.com/product/684430)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haunter - 049/088](https://www.tcgplayer.com/product/704423)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675936_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Haunter (Energy Symbol Pattern) 124/217](https://www.tcgplayer.com/product/677090)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675936_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Haunter (Dusk Ball) 124/217](https://www.tcgplayer.com/product/676950)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haunter 049/088](https://www.tcgplayer.com/product/684430)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675936_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Haunter (Energy Symbol Pattern) 124/217](https://www.tcgplayer.com/product/677090)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675936_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Haunter (Dusk Ball) 124/217](https://www.tcgplayer.com/product/676950)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/660408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Haunter - 055/094](https://www.tcgplayer.com/product/660408)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/659232_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Haunter - 027](https://www.tcgplayer.com/product/659232)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $39.42 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/660408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Haunter - 055/094](https://www.tcgplayer.com/product/660408)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/659232_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Haunter - 027](https://www.tcgplayer.com/product/659232)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $39.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542847_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Haunter 103/162](https://www.tcgplayer.com/product/542847)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516662_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Haunter 093/165](https://www.tcgplayer.com/product/516662)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516662_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Haunter 093/165](https://www.tcgplayer.com/product/516662)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283939_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Haunter 065/196](https://www.tcgplayer.com/product/283939)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86028_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Haunter 40/100](https://www.tcgplayer.com/product/86028)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $5.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86028_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Haunter 40/100](https://www.tcgplayer.com/product/86028)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $5.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,6 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241715_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Haunter 056/198](https://www.tcgplayer.com/product/241715)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -430,7 +829,56 @@ Unique designs: **32**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208390_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Haunter 084/202](https://www.tcgplayer.com/product/208390)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241715_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Haunter 056/198](https://www.tcgplayer.com/product/241715)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208390_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Haunter 084/202](https://www.tcgplayer.com/product/208390)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,6 @@ Unique designs: **32**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149060_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Haunter 37/111](https://www.tcgplayer.com/product/149060)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 
 
 
@@ -478,7 +925,8 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124060_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Haunter 48/108](https://www.tcgplayer.com/product/124060)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149060_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Haunter 37/111](https://www.tcgplayer.com/product/149060)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 
 
 
@@ -494,7 +942,71 @@ Unique designs: **32**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/113692_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Haunter 34/83](https://www.tcgplayer.com/product/113692)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124060_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Haunter 48/108](https://www.tcgplayer.com/product/124060)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/113692_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Haunter 34/83](https://www.tcgplayer.com/product/113692)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42370_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Haunter 029/102](https://www.tcgplayer.com/product/107026)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $56.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/106522_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Haunter (6) 06/62](https://www.tcgplayer.com/product/106522)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $188.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88877_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Sabrina's Haunter 055/132](https://www.tcgplayer.com/product/88877)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $45.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **32**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86030_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Haunter (42)](https://www.tcgplayer.com/product/86030)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86030_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Haunter (42)](https://www.tcgplayer.com/product/86030)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $3.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86027_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Haunter 50/130](https://www.tcgplayer.com/product/86027)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $5.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86025_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Haunter 34/112](https://www.tcgplayer.com/product/86025)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $8.95 |
 
 
@@ -702,7 +1390,39 @@ Unique designs: **32**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86024_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Haunter 080/165](https://www.tcgplayer.com/product/86024)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $20.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86024_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Haunter 080/165](https://www.tcgplayer.com/product/86024)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $22.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1454,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86022_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Haunter 046/110](https://www.tcgplayer.com/product/86022)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $8.06 |
 
 
@@ -750,7 +1486,39 @@ Unique designs: **32**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84609_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Haunter 036/105](https://www.tcgplayer.com/product/84609)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $91.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84609_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Haunter 036/105](https://www.tcgplayer.com/product/84609)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $91.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/42506_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Haunter 043/130](https://www.tcgplayer.com/product/42506)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

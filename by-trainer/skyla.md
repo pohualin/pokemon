@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla - 2014 (Haruto Kobayashi) 134/149](https://www.tcgplayer.com/product/480978)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla - 2013 (Yugo Sato) 134/149](https://www.tcgplayer.com/product/480742)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla - 134/149 (Pokemon League)](https://www.tcgplayer.com/product/126200)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **6**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232527_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skyla (Full Art) 072/072](https://www.tcgplayer.com/product/232527)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.60 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/213274_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skyla 166/192](https://www.tcgplayer.com/product/213274)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232527_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skyla (Full Art) 072/072](https://www.tcgplayer.com/product/232527)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/213274_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skyla 166/192](https://www.tcgplayer.com/product/213274)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/107266_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skyla 148/162](https://www.tcgplayer.com/product/107266)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89287_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skyla (149 Full Art) 149/149](https://www.tcgplayer.com/product/89287)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $222.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

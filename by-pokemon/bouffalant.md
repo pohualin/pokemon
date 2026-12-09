@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant - 119/142](https://www.tcgplayer.com/product/619068)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant - 119/142](https://www.tcgplayer.com/product/619068)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant 119/142](https://www.tcgplayer.com/product/567345)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant 119/142](https://www.tcgplayer.com/product/567345)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642279_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bouffalant ex - 162/086](https://www.tcgplayer.com/product/642279)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642279_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bouffalant ex - 162/086](https://www.tcgplayer.com/product/642279)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589877_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bouffalant 151/191](https://www.tcgplayer.com/product/589877)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/576976_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bouffalant - 136](https://www.tcgplayer.com/product/576976)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.22 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **16**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509718_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bouffalant 174/197](https://www.tcgplayer.com/product/509718)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/576976_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bouffalant - 136](https://www.tcgplayer.com/product/576976)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509718_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bouffalant 174/197](https://www.tcgplayer.com/product/509718)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/234160_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Bouffalant 118/163](https://www.tcgplayer.com/product/234160)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **16**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138604_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bouffalant 108/147](https://www.tcgplayer.com/product/138604)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138604_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bouffalant 108/147](https://www.tcgplayer.com/product/138604)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83946_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bouffalant (Team Plasma) 114/135](https://www.tcgplayer.com/product/83946)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83944_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bouffalant 110/124](https://www.tcgplayer.com/product/83944)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83942_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bouffalant (90)](https://www.tcgplayer.com/product/83942)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

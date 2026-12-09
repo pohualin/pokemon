@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **41** across **34** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **36**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632881_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electabuzz 068/182](https://www.tcgplayer.com/product/632881)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **36**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542797_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electabuzz 053/162](https://www.tcgplayer.com/product/542797)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **36**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electabuzz - 125/165 (Cosmos Holo)](https://www.tcgplayer.com/product/520726)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.48 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542797_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electabuzz 053/162](https://www.tcgplayer.com/product/542797)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **36**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electabuzz 125/165](https://www.tcgplayer.com/product/516688)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electabuzz - 125/165 (Cosmos Holo)](https://www.tcgplayer.com/product/520726)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electabuzz 125/165](https://www.tcgplayer.com/product/516688)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234192_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Electabuzz 044/163](https://www.tcgplayer.com/product/234192)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219123_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Electabuzz - 43/156 (#41 Pikachu Stamped) 043/156](https://www.tcgplayer.com/product/219125)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213139_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Electabuzz 058/192](https://www.tcgplayer.com/product/213139)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **36**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178880_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Electabuzz 71/214](https://www.tcgplayer.com/product/178880)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178880_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Electabuzz 71/214](https://www.tcgplayer.com/product/178880)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85106_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Electabuzz - 1 001/009](https://www.tcgplayer.com/product/85106)<br>**Set:** Best of Promos<br>**Rarity:** Promo<br>**Market:** $44.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/153288_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Electabuzz - 41/108 (Toys R Us Promo) 041/108](https://www.tcgplayer.com/product/153288)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $31.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/124054_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Electabuzz 41/108](https://www.tcgplayer.com/product/124054)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/118821_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Electabuzz (15)](https://www.tcgplayer.com/product/118821)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42361_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electabuzz 020/102](https://www.tcgplayer.com/product/107015)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Rare ★<br>**Market:** $161.14 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **36**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42361_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electabuzz 020/102](https://www.tcgplayer.com/product/42361)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $8.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42361_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electabuzz 020/102](https://www.tcgplayer.com/product/42361)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $8.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86852_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lt. Surge's Electabuzz (27) 027/132](https://www.tcgplayer.com/product/86852)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $19.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85120_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Electabuzz ex 97/109](https://www.tcgplayer.com/product/85120)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $115.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85118_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Electabuzz 53/149](https://www.tcgplayer.com/product/85118)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85116_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Electabuzz 128/127](https://www.tcgplayer.com/product/85116)<br>**Set:** Platinum<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $24.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85114_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Electabuzz 81/130](https://www.tcgplayer.com/product/85114)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 
 
@@ -702,7 +1390,6 @@ Unique designs: **36**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85113_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Electabuzz 22/115](https://www.tcgplayer.com/product/85113)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $2.95 |
 
 
 
@@ -718,7 +1405,56 @@ Unique designs: **36**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85112_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electabuzz 076/165](https://www.tcgplayer.com/product/85112)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $4.11 |
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85113_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Electabuzz 22/115](https://www.tcgplayer.com/product/85113)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85112_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electabuzz 076/165](https://www.tcgplayer.com/product/85112)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $5.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85110_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electabuzz 35/100](https://www.tcgplayer.com/product/85110)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,6 +1550,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85107_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Electabuzz (Movie Promo) 02/53](https://www.tcgplayer.com/product/85107)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $13.01 |
 
 
@@ -798,7 +1582,39 @@ Unique designs: **36**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42469_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Electabuzz 024/130](https://www.tcgplayer.com/product/42469)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $3.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42469_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Electabuzz 024/130](https://www.tcgplayer.com/product/42469)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $3.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

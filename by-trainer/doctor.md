@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Doctor (Secret) 214/198](https://www.tcgplayer.com/product/241826)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.12 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Doctor (Full Art) 190/198](https://www.tcgplayer.com/product/241825)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.08 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Doctor (Secret) 214/198](https://www.tcgplayer.com/product/241826)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Doctor (Full Art) 190/198](https://www.tcgplayer.com/product/241825)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -223,6 +447,22 @@ Unique designs: **3**
 
 
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241824_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Doctor 134/198](https://www.tcgplayer.com/product/241824)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

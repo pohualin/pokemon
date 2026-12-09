@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675849_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raboot (Friend Ball) 037/217](https://www.tcgplayer.com/product/676883)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675849_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raboot (Friend Ball) 037/217](https://www.tcgplayer.com/product/676883)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654366_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raboot 027/132](https://www.tcgplayer.com/product/654366)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567427_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Raboot - 147/142](https://www.tcgplayer.com/product/567427)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567427_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Raboot - 147/142](https://www.tcgplayer.com/product/567427)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241680_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Raboot 027/198](https://www.tcgplayer.com/product/241680)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208311_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Raboot (033) 033/202](https://www.tcgplayer.com/product/208311)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208310_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Raboot (032) 032/202](https://www.tcgplayer.com/product/208310)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

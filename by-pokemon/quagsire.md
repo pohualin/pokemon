@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/614376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Quagsire 007/015](https://www.tcgplayer.com/product/614376)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $0.24 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quagsire - 156](https://www.tcgplayer.com/product/594403)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.03 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/614376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Quagsire 007/015](https://www.tcgplayer.com/product/614376)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $0.25 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226492_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quagsire 084/185](https://www.tcgplayer.com/product/226492)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quagsire - 156](https://www.tcgplayer.com/product/594403)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226492_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quagsire 084/185](https://www.tcgplayer.com/product/226492)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189196_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Quagsire 97/214](https://www.tcgplayer.com/product/189196)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.70 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **17**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/175392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quagsire 26/70](https://www.tcgplayer.com/product/175392)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/175392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quagsire 26/70](https://www.tcgplayer.com/product/175392)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88476_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Quagsire GL 76/111](https://www.tcgplayer.com/product/88476)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $1.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88474_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Quagsire 22/116](https://www.tcgplayer.com/product/88474)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $5.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88472_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Quagsire 60/132](https://www.tcgplayer.com/product/88472)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $4.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88470_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Quagsire 26/109](https://www.tcgplayer.com/product/88470)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $9.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88468_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Quagsire 045/111](https://www.tcgplayer.com/product/88468)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $8.94 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88467_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Quagsire 030/147](https://www.tcgplayer.com/product/88467)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $123.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

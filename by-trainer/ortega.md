@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610496_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ortega 141/131](https://www.tcgplayer.com/product/610496)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.54 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ortega - 219/197](https://www.tcgplayer.com/product/509970)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.09 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610496_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ortega 141/131](https://www.tcgplayer.com/product/610496)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ortega - 219/197](https://www.tcgplayer.com/product/509970)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -223,6 +447,22 @@ Unique designs: **3**
 
 
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509782_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ortega 190/197](https://www.tcgplayer.com/product/509782)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

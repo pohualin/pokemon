@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 [Staff]](https://www.tcgplayer.com/product/707702)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $16.07 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 (Pitch Black Stamped)](https://www.tcgplayer.com/product/706133)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.54 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 [Staff]](https://www.tcgplayer.com/product/707702)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $15.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706133_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bastiodon - 085 (Pitch Black Stamped)](https://www.tcgplayer.com/product/706133)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bastiodon - 062/084](https://www.tcgplayer.com/product/704819)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704850_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bastiodon - 093/084](https://www.tcgplayer.com/product/704850)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.21 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bastiodon - 062/084](https://www.tcgplayer.com/product/704819)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704850_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bastiodon - 093/084](https://www.tcgplayer.com/product/704850)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157702_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bastiodon 85/156](https://www.tcgplayer.com/product/157702)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $1.06 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/121199_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bastiodon 70/114](https://www.tcgplayer.com/product/121199)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/121199_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bastiodon 70/114](https://www.tcgplayer.com/product/121199)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83738_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bastiodon GL 2/111](https://www.tcgplayer.com/product/83738)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $12.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83736_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bastiodon 20/127](https://www.tcgplayer.com/product/83736)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83734_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bastiodon - 21/123 (DP Mysterious Treasures) 021/123](https://www.tcgplayer.com/product/83734)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $6.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

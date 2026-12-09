@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **61** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **42**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **42**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Greninja ex - 148/128](https://www.tcgplayer.com/product/716230)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.76 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **42**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/111548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Greninja BREAK 41/122](https://www.tcgplayer.com/product/716162)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $6.75 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Greninja ex - 148/128](https://www.tcgplayer.com/product/716230)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/111548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Greninja BREAK 41/122](https://www.tcgplayer.com/product/716162)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $6.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/111548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Greninja BREAK 41/122](https://www.tcgplayer.com/product/111548)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $22.77 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **42**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713268_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Greninja ex - 099 (30th Celebration)](https://www.tcgplayer.com/product/713268)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.57 |
 
 
 
@@ -238,8 +445,8 @@ Unique designs: **42**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/704879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Greninja ex - 081](https://www.tcgplayer.com/product/704879)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.70 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713268_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Greninja ex - 099 (30th Celebration)](https://www.tcgplayer.com/product/713268)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.48 |
 
 
 
@@ -254,7 +461,6 @@ Unique designs: **42**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/696676_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Greninja ex - 021/128](https://www.tcgplayer.com/product/696676)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
 
 
 
@@ -270,9 +476,9 @@ Unique designs: **42**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/693518_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Greninja ex - 122/086](https://www.tcgplayer.com/product/693518)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Mega Hyper Rare Gold ◇<br>**Market:** $103.32 |
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/704879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Greninja ex - 081](https://www.tcgplayer.com/product/704879)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.72 |
 
 
 
@@ -286,7 +492,6 @@ Unique designs: **42**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/693517_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mega Greninja ex - 116/086](https://www.tcgplayer.com/product/693517)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $125.88 |
 
 
 
@@ -302,10 +507,10 @@ Unique designs: **42**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/693516_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Greninja ex - 100/086](https://www.tcgplayer.com/product/693516)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.22 |
 
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/696676_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Greninja ex - 021/128](https://www.tcgplayer.com/product/696676)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.41 |
 
 
 
@@ -318,7 +523,138 @@ Unique designs: **42**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/693515_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mega Greninja ex - 022/086](https://www.tcgplayer.com/product/693515)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/693518_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Greninja ex - 122/086](https://www.tcgplayer.com/product/693518)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Mega Hyper Rare Gold ◇<br>**Market:** $106.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/693517_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mega Greninja ex - 116/086](https://www.tcgplayer.com/product/693517)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $127.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/693516_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Greninja ex - 100/086](https://www.tcgplayer.com/product/693516)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/693515_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mega Greninja ex - 022/086](https://www.tcgplayer.com/product/693515)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja - 2024 (Jesse Parker) 046/189](https://www.tcgplayer.com/product/637534)<br>**Set:** World Championship Decks<br>**Rarity:** Radiant Rare ★<br>**Market:** $9.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja - 2023 (Shao Tong Yen) 046/189](https://www.tcgplayer.com/product/542076)<br>**Set:** World Championship Decks<br>**Rarity:** Radiant Rare ★<br>**Market:** $6.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,6 @@ Unique designs: **42**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja - 046/189](https://www.tcgplayer.com/product/513807)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Radiant Rare ★<br>**Market:** $136.62 |
 
 
 
@@ -430,8 +829,8 @@ Unique designs: **42**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja - 2022 (Rikuto Ohashi) 046/189](https://www.tcgplayer.com/product/485019)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.30 |
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja - 046/189](https://www.tcgplayer.com/product/513807)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Radiant Rare ★<br>**Market:** $136.27 |
 
 
 
@@ -446,7 +845,6 @@ Unique designs: **42**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja 046/189](https://www.tcgplayer.com/product/272246)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Radiant Rare ★<br>**Market:** $2.99 |
 
 
 
@@ -462,9 +860,9 @@ Unique designs: **42**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/567267_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Greninja ex (Stellar Crown Stamped) 041/142](https://www.tcgplayer.com/product/664056)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.37 |
 
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja - 2022 (Rikuto Ohashi) 046/189](https://www.tcgplayer.com/product/485019)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.18 |
 
 
 
@@ -478,7 +876,6 @@ Unique designs: **42**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/567267_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Greninja ex 041/142](https://www.tcgplayer.com/product/567267)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.41 |
 
 
 
@@ -494,7 +891,122 @@ Unique designs: **42**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/550150_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Greninja ex - 106/167](https://www.tcgplayer.com/product/648648)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $7.86 |
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272246_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Radiant Greninja 046/189](https://www.tcgplayer.com/product/272246)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Radiant Rare ★<br>**Market:** $3.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/567267_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Greninja ex (Stellar Crown Stamped) 041/142](https://www.tcgplayer.com/product/664056)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/567267_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Greninja ex 041/142](https://www.tcgplayer.com/product/567267)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/550150_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Greninja ex - 106/167](https://www.tcgplayer.com/product/648648)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $8.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,6 @@ Unique designs: **42**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/550150_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Greninja ex - 106/167](https://www.tcgplayer.com/product/550150)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.30 |
 
 
 
@@ -542,7 +1053,8 @@ Unique designs: **42**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/562018_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Greninja ex - 132](https://www.tcgplayer.com/product/562018)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $71.17 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/550150_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Greninja ex - 106/167](https://www.tcgplayer.com/product/550150)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.01 |
 
 
 
@@ -558,7 +1070,6 @@ Unique designs: **42**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253223_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Greninja V - 073/264 (Non-Holo)](https://www.tcgplayer.com/product/559103)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $4.58 |
 
 
 
@@ -574,7 +1085,88 @@ Unique designs: **42**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253223_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Greninja V 073/264](https://www.tcgplayer.com/product/253223)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.28 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/562018_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Greninja ex - 132](https://www.tcgplayer.com/product/562018)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $71.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253223_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Greninja V - 073/264 (Non-Holo)](https://www.tcgplayer.com/product/559103)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $4.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253223_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Greninja V 073/264](https://www.tcgplayer.com/product/253223)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **42**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/550242_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Greninja ex - 198/167](https://www.tcgplayer.com/product/550242)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/550242_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Greninja ex - 198/167](https://www.tcgplayer.com/product/550242)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/485845_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Greninja (Illustration Contest 2022) SWSH305](https://www.tcgplayer.com/product/485845)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $67.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85902_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Greninja 41/146](https://www.tcgplayer.com/product/85902)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $13.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **42**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/111547_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Greninja 40/122](https://www.tcgplayer.com/product/111547)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/111547_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Greninja 40/122](https://www.tcgplayer.com/product/111547)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/248889_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Greninja V-UNION - SWSH157](https://www.tcgplayer.com/product/248889)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/248887_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Greninja V-UNION - SWSH155](https://www.tcgplayer.com/product/248887)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.60 |
 
 
@@ -782,7 +1550,6 @@ Unique designs: **42**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/248731_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Greninja Star SWSH144](https://www.tcgplayer.com/product/248731)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $18.03 |
 
 
 
@@ -798,7 +1565,56 @@ Unique designs: **42**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/197797_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Greninja GX SV56/SV94](https://www.tcgplayer.com/product/197797)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $107.43 |
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/248731_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Greninja Star SWSH144](https://www.tcgplayer.com/product/248731)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $17.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/197797_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Greninja GX SV56/SV94](https://www.tcgplayer.com/product/197797)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $106.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/189310_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Greninja & Zoroark GX (201) (Alternate Full Art)](https://www.tcgplayer.com/product/189310)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $393.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/189217_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Greninja 117/214](https://www.tcgplayer.com/product/189217)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $34.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1774,22 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/186013_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Greninja 9/18](https://www.tcgplayer.com/product/186013)<br>**Set:** Detective Pikachu<br>**Rarity:** Holo Rare ★<br>**Market:** $8.34 |
 
 
@@ -910,7 +1806,39 @@ Unique designs: **42**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/185250_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Greninja GX - SM197](https://www.tcgplayer.com/product/185250)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $31.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/185250_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Greninja GX - SM197](https://www.tcgplayer.com/product/185250)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $31.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/165674_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Greninja GX (Full Art) 120/131](https://www.tcgplayer.com/product/165674)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/141248_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Greninja - 41/146 (Cosmos Holo) 041/146](https://www.tcgplayer.com/product/141248)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $30.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/123469_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Greninja - 40/122 (Pokemon League) [3rd Place] 040/122](https://www.tcgplayer.com/product/133416)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $42.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,6 +2062,22 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/123469_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Greninja - 40/122 (Pokemon League) [1st Place] 040/122](https://www.tcgplayer.com/product/133414)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $173.48 |
 
 
@@ -1054,7 +2094,39 @@ Unique designs: **42**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/123469_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Greninja - 40/122 (XY BREAKpoint) 040/122](https://www.tcgplayer.com/product/123469)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $17.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/123469_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Greninja - 40/122 (XY BREAKpoint) 040/122](https://www.tcgplayer.com/product/123469)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $17.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2158,39 @@ Unique designs: **42**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/96387_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Greninja - XY24](https://www.tcgplayer.com/product/96387)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $173.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/96387_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Greninja - XY24](https://www.tcgplayer.com/product/96387)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $157.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2222,39 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/85903_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Greninja 14/39](https://www.tcgplayer.com/product/85903)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $5.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

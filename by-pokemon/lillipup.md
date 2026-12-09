@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup (Poke Ball Pattern) 074/086](https://www.tcgplayer.com/product/642428)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup (Poke Ball Pattern) 074/086](https://www.tcgplayer.com/product/642428)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup 074/086](https://www.tcgplayer.com/product/642187)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642187_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillipup 074/086](https://www.tcgplayer.com/product/642187)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509707_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lillipup 170/197](https://www.tcgplayer.com/product/509707)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509707_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lillipup 170/197](https://www.tcgplayer.com/product/509707)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201296_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lillipup 174/236](https://www.tcgplayer.com/product/201296)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126975_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lillipup 103/149](https://www.tcgplayer.com/product/126975)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126975_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lillipup 103/149](https://www.tcgplayer.com/product/126975)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98671_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lillipup (#1) 1/30](https://www.tcgplayer.com/product/98671)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86801_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lillipup - BW52](https://www.tcgplayer.com/product/86801)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $10.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86799_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lillipup 86/108](https://www.tcgplayer.com/product/86799)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86797_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lillipup (80)](https://www.tcgplayer.com/product/86797)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

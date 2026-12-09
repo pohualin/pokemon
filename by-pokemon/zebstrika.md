@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika (Poke Ball Pattern) 032/086](https://www.tcgplayer.com/product/642387)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika (Poke Ball Pattern) 032/086](https://www.tcgplayer.com/product/642387)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika 032/086](https://www.tcgplayer.com/product/642144)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika 032/086](https://www.tcgplayer.com/product/642144)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/637669_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zebstrika - 201 (Cosmos Holo)](https://www.tcgplayer.com/product/637669)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/637669_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zebstrika - 201 (Cosmos Holo)](https://www.tcgplayer.com/product/637669)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523679_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zebstrika 063/182](https://www.tcgplayer.com/product/523679)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523679_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zebstrika 063/182](https://www.tcgplayer.com/product/523679)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226451_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zebstrika - 054/185 (#34 Pikachu Stamped)](https://www.tcgplayer.com/product/268235)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226451_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zebstrika 054/185](https://www.tcgplayer.com/product/226451)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241708_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zebstrika 051/198](https://www.tcgplayer.com/product/241708)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226451_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zebstrika 054/185](https://www.tcgplayer.com/product/226451)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241708_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zebstrika 051/198](https://www.tcgplayer.com/product/241708)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219168_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zebstrika - 45/181 (#16 Pikachu Stamped) 045/181](https://www.tcgplayer.com/product/219168)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/181193_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Zebstrika - 82/214 (League Challenge) [4th Place] 082/214](https://www.tcgplayer.com/product/181196)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/181193_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Zebstrika - 82/214 (League Challenge) [1st Place] 082/214](https://www.tcgplayer.com/product/181193)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **19**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178891_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zebstrika 82/214](https://www.tcgplayer.com/product/178891)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178891_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zebstrika 82/214](https://www.tcgplayer.com/product/178891)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,6 @@ Unique designs: **19**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/111556_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zebstrika 49/122](https://www.tcgplayer.com/product/111556)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -510,7 +989,56 @@ Unique designs: **19**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90731_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zebstrika 57/149](https://www.tcgplayer.com/product/90731)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $2.24 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/111556_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zebstrika 49/122](https://www.tcgplayer.com/product/111556)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90731_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zebstrika 57/149](https://www.tcgplayer.com/product/90731)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90729_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zebstrika 36/101](https://www.tcgplayer.com/product/90729)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90727_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zebstrika (42)](https://www.tcgplayer.com/product/90727)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

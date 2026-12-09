@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon - 079/086 (GYM)](https://www.tcgplayer.com/product/714875)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon - 079/086 (Cosmos Holo)](https://www.tcgplayer.com/product/675552)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.80 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon (Poke Ball Pattern) 079/086](https://www.tcgplayer.com/product/642771)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon - 079/086 (Cosmos Holo)](https://www.tcgplayer.com/product/675552)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.79 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon 079/086](https://www.tcgplayer.com/product/642531)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon (Poke Ball Pattern) 079/086](https://www.tcgplayer.com/product/642771)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Air Balloon 079/086](https://www.tcgplayer.com/product/642531)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/690279_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Air Balloon - 2025 (Liao Fu Guan)](https://www.tcgplayer.com/product/690279)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

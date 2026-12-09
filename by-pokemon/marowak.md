@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Marowak 057/159](https://www.tcgplayer.com/product/623484)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567299_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marowak 073/142](https://www.tcgplayer.com/product/567299)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Marowak 057/159](https://www.tcgplayer.com/product/623484)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516674_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marowak 105/165](https://www.tcgplayer.com/product/516674)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567299_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marowak 073/142](https://www.tcgplayer.com/product/567299)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516674_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marowak 105/165](https://www.tcgplayer.com/product/516674)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195003_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Marowak 75/236](https://www.tcgplayer.com/product/195003)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **24**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/185987_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Marowak GX - SM187](https://www.tcgplayer.com/product/185987)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $24.55 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183842_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Marowak 64/181](https://www.tcgplayer.com/product/183842)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/185987_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Marowak GX - SM187](https://www.tcgplayer.com/product/185987)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $24.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183842_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Marowak 64/181](https://www.tcgplayer.com/product/183842)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149033_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Marowak 12/111](https://www.tcgplayer.com/product/149033)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126188_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marowak - 78/162 (Pokemon League) [3rd Place] 078/162](https://www.tcgplayer.com/product/126190)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $18.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126188_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marowak - 78/162 (Pokemon League) [1st Place] 078/162](https://www.tcgplayer.com/product/126188)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $40.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/117797_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marowak 37/124](https://www.tcgplayer.com/product/117797)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/107197_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Marowak 78/162](https://www.tcgplayer.com/product/107197)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87229_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Marowak 61/124](https://www.tcgplayer.com/product/87229)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $3.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87227_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Marowak 63/146](https://www.tcgplayer.com/product/87227)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87225_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Marowak 054/147](https://www.tcgplayer.com/product/87225)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $14.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,6 +1102,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/45142_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Marowak 39/64](https://www.tcgplayer.com/product/45142)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $12.02 |
 
 
@@ -574,7 +1134,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/42515_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Marowak 052/130](https://www.tcgplayer.com/product/42515)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $3.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

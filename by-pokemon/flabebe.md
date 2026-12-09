@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487958_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Flabebe 091/198](https://www.tcgplayer.com/product/487958)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246849_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flabebe 071/203](https://www.tcgplayer.com/product/246849)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246849_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flabebe 071/203](https://www.tcgplayer.com/product/246849)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201193_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Flabebe - 149/236](https://www.tcgplayer.com/product/201193)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/165742_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flabebe (84)](https://www.tcgplayer.com/product/165742)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/165742_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flabebe (84)](https://www.tcgplayer.com/product/165742)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107220_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Flabebe - 101/162 (Pokemon League)](https://www.tcgplayer.com/product/153305)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **11**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113759_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flabebe RC17/RC32](https://www.tcgplayer.com/product/113759)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.61 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **11**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91200_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Flabebe (63)](https://www.tcgplayer.com/product/91200)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113759_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flabebe RC17/RC32](https://www.tcgplayer.com/product/113759)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91200_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Flabebe (63)](https://www.tcgplayer.com/product/91200)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -335,6 +671,22 @@ Unique designs: **11**
 
 
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/91199_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Flabebe (62)](https://www.tcgplayer.com/product/91199)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642122_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sawsbuck (Poke Ball Pattern) 007/086](https://www.tcgplayer.com/product/642367)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642122_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sawsbuck (Poke Ball Pattern) 007/086](https://www.tcgplayer.com/product/642367)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642122_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sawsbuck 007/086](https://www.tcgplayer.com/product/642122)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sawsbuck - 166/162](https://www.tcgplayer.com/product/542887)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $46.06 |
 
 
 
@@ -238,7 +445,8 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542762_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sawsbuck - 017/162](https://www.tcgplayer.com/product/542762)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sawsbuck - 166/162](https://www.tcgplayer.com/product/542887)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $46.01 |
 
 
 
@@ -254,7 +462,71 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241661_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sawsbuck 012/198](https://www.tcgplayer.com/product/241661)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542762_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sawsbuck - 017/162](https://www.tcgplayer.com/product/542762)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241661_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sawsbuck 012/198](https://www.tcgplayer.com/product/241661)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201925_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sawsbuck 16/236](https://www.tcgplayer.com/product/201925)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88941_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sawsbuck 14/114](https://www.tcgplayer.com/product/88941)<br>**Set:** Black and White<br>**Rarity:** Rare ★<br>**Market:** $7.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

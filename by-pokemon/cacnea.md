@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cacnea 004/103](https://www.tcgplayer.com/product/727565)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487834_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cacnea - 005/198](https://www.tcgplayer.com/product/487834)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cacnea 004/103](https://www.tcgplayer.com/product/727565)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/282798_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Aqua's Cacnea - 24/95 (Prerelease) 024/095](https://www.tcgplayer.com/product/282798)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $71.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487834_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cacnea - 005/198](https://www.tcgplayer.com/product/487834)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/282798_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Aqua's Cacnea - 24/95 (Prerelease) 024/095](https://www.tcgplayer.com/product/282798)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $73.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232355_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cacnea 004/072](https://www.tcgplayer.com/product/232355)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149026_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cacnea 5/111](https://www.tcgplayer.com/product/149026)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107123_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cacnea 4/162](https://www.tcgplayer.com/product/107123)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107123_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cacnea 4/162](https://www.tcgplayer.com/product/107123)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84077_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cacnea 9/116](https://www.tcgplayer.com/product/84077)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84075_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cacnea 62/106](https://www.tcgplayer.com/product/84075)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84073_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cacnea 47/100](https://www.tcgplayer.com/product/84073)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84071_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Cacnea 44/106](https://www.tcgplayer.com/product/84071)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84069_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Cacnea - 57/100](https://www.tcgplayer.com/product/84069)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

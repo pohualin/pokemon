@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **52** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **37**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **37**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727569_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shaymin 008/103](https://www.tcgplayer.com/product/727569)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727569_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shaymin 008/103](https://www.tcgplayer.com/product/727569)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **37**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shaymin - 010/182](https://www.tcgplayer.com/product/671679)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shaymin - 010/182](https://www.tcgplayer.com/product/671679)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684399_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shaymin 003/088](https://www.tcgplayer.com/product/684399)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **37**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632985_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shaymin - 185/182](https://www.tcgplayer.com/product/632985)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.78 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **37**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610442_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shaymin (Master Ball Pattern) 087/131](https://www.tcgplayer.com/product/610701)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $6.91 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632985_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shaymin - 185/182](https://www.tcgplayer.com/product/632985)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610442_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shaymin (Master Ball Pattern) 087/131](https://www.tcgplayer.com/product/610701)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $6.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610442_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shaymin 087/131](https://www.tcgplayer.com/product/610442)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **37**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shaymin 013/162](https://www.tcgplayer.com/product/542761)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shaymin 013/162](https://www.tcgplayer.com/product/542761)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **37**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226379_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shaymin 015/185](https://www.tcgplayer.com/product/226379)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226379_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shaymin 015/185](https://www.tcgplayer.com/product/226379)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **37**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263611_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shaymin VSTAR 014/172](https://www.tcgplayer.com/product/263611)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263611_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shaymin VSTAR 014/172](https://www.tcgplayer.com/product/263611)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263608_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Shaymin V 013/172](https://www.tcgplayer.com/product/263608)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98113_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shaymin EX - 2016 (Shunto Sadahiro) 77/108](https://www.tcgplayer.com/product/481797)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98113_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shaymin EX - 2015 (Rowan Stavenow) 77/108](https://www.tcgplayer.com/product/481249)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,6 +974,22 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98113_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shaymin EX - 2015 (Jacob Van Wagner) 77/108](https://www.tcgplayer.com/product/481247)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.25 |
 
 
@@ -510,7 +1006,39 @@ Unique designs: **37**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98113_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shaymin EX 77/108](https://www.tcgplayer.com/product/98113)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98113_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shaymin EX 77/108](https://www.tcgplayer.com/product/98113)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89109_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Shaymin - 2012 (Zachary Bokhari) 8/95](https://www.tcgplayer.com/product/480625)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **37**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/478149_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shaymin 115/159](https://www.tcgplayer.com/product/478149)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/478149_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shaymin 115/159](https://www.tcgplayer.com/product/478149)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,6 @@ Unique designs: **37**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263892_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shaymin VSTAR (Secret) 173/172](https://www.tcgplayer.com/product/263892)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.51 |
 
 
 
@@ -622,7 +1213,56 @@ Unique designs: **37**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/263871_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shaymin V (Full Art) 152/172](https://www.tcgplayer.com/product/263871)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263892_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shaymin VSTAR (Secret) 173/172](https://www.tcgplayer.com/product/263892)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/263871_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shaymin V (Full Art) 152/172](https://www.tcgplayer.com/product/263871)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/183781_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shaymin Prism Star 10/181](https://www.tcgplayer.com/product/183781)<br>**Set:** SM - Team Up<br>**Rarity:** Prism Rare ★<br>**Market:** $12.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/157728_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shaymin (111)](https://www.tcgplayer.com/product/157728)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/148350_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Shaymin EX - 77a/108 077a/108](https://www.tcgplayer.com/product/148350)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $296.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/127136_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Shaymin - XY188](https://www.tcgplayer.com/product/127136)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $14.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/121947_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Shaymin EX XY148](https://www.tcgplayer.com/product/121947)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $81.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/98142_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Shaymin EX (106 Full Art) 106/108](https://www.tcgplayer.com/product/98142)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/89115_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Shaymin Lv.X (Sky Forme) 127/127](https://www.tcgplayer.com/product/89115)<br>**Set:** Platinum<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $105.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **37**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/89113_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Shaymin EX (Full Art) RC21/RC25](https://www.tcgplayer.com/product/89113)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $48.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/89113_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Shaymin EX (Full Art) RC21/RC25](https://www.tcgplayer.com/product/89113)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/89111_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Shaymin EX 5/99](https://www.tcgplayer.com/product/89111)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/89108_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Shaymin (14)](https://www.tcgplayer.com/product/89108)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $36.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **37**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/89106_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Shaymin (38)](https://www.tcgplayer.com/product/89106)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $8.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

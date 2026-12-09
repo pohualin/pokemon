@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **31** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **33**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **33**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684463_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Squirtle - 039](https://www.tcgplayer.com/product/684463)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $21.51 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Squirtle - 007/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587937)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $2.74 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684463_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Squirtle - 039](https://www.tcgplayer.com/product/684463)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $21.94 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Squirtle - 007/165 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/520796)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $92.67 |
 
 
 
@@ -206,7 +349,8 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Squirtle - 007/165](https://www.tcgplayer.com/product/502548)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Squirtle - 007/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587937)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $2.75 |
 
 
 
@@ -222,7 +366,103 @@ Unique designs: **33**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567429_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Squirtle 148/142](https://www.tcgplayer.com/product/567429)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $88.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Squirtle - 007/165 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/520796)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $92.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Squirtle - 007/165](https://www.tcgplayer.com/product/502548)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567429_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Squirtle 148/142](https://www.tcgplayer.com/product/567429)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $89.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **33**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517273_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Squirtle - 048 (Cosmos Holo)](https://www.tcgplayer.com/product/517273)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.99 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **33**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/502549_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Squirtle - 170/165](https://www.tcgplayer.com/product/502549)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $81.15 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517273_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Squirtle - 048 (Cosmos Holo)](https://www.tcgplayer.com/product/517273)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/502549_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Squirtle - 170/165](https://www.tcgplayer.com/product/502549)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $83.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **33**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89490_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Squirtle - 083/112](https://www.tcgplayer.com/product/89490)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $53.06 |
 
 
 
@@ -318,7 +605,8 @@ Unique designs: **33**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/275830_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Squirtle - SWSH233](https://www.tcgplayer.com/product/275830)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $20.26 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89490_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Squirtle - 083/112](https://www.tcgplayer.com/product/89490)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $52.71 |
 
 
 
@@ -334,7 +622,6 @@ Unique designs: **33**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/274445_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Squirtle 015/078](https://www.tcgplayer.com/product/274445)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 
 
 
@@ -350,7 +637,88 @@ Unique designs: **33**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232331_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Squirtle - 17/25 017/025](https://www.tcgplayer.com/product/232331)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $1.44 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/275830_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Squirtle - SWSH233](https://www.tcgplayer.com/product/275830)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $20.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/274445_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Squirtle 015/078](https://www.tcgplayer.com/product/274445)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232331_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Squirtle - 17/25 017/025](https://www.tcgplayer.com/product/232331)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $1.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42408_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Squirtle 063/102](https://www.tcgplayer.com/product/107060)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $143.67 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **33**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42408_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Squirtle 063/102](https://www.tcgplayer.com/product/42408)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $5.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42408_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Squirtle 063/102](https://www.tcgplayer.com/product/42408)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $5.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/193275_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Squirtle - 33/214 (Premium Collection Promo) 033/214](https://www.tcgplayer.com/product/193275)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $11.11 |
 
 
@@ -446,7 +878,6 @@ Unique designs: **33**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/189088_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Squirtle 33/214](https://www.tcgplayer.com/product/189088)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.70 |
 
 
 
@@ -462,7 +893,8 @@ Unique designs: **33**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183794_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Squirtle (23)](https://www.tcgplayer.com/product/183794)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $1.78 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/189088_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Squirtle 33/214](https://www.tcgplayer.com/product/189088)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.71 |
 
 
 
@@ -478,7 +910,71 @@ Unique designs: **33**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/183793_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Squirtle (22)](https://www.tcgplayer.com/product/183793)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $2.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183794_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Squirtle (23)](https://www.tcgplayer.com/product/183794)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/183793_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Squirtle (22)](https://www.tcgplayer.com/product/183793)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $2.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89499_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Squirtle 14/101](https://www.tcgplayer.com/product/89499)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $3.47 |
 
 
@@ -526,7 +1038,6 @@ Unique designs: **33**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89498_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Squirtle 24/135](https://www.tcgplayer.com/product/89498)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $2.84 |
 
 
 
@@ -542,7 +1053,56 @@ Unique designs: **33**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89497_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Squirtle 29/149](https://www.tcgplayer.com/product/89497)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $3.65 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89498_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Squirtle 24/135](https://www.tcgplayer.com/product/89498)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89497_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Squirtle 29/149](https://www.tcgplayer.com/product/89497)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89495_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Squirtle 96/127](https://www.tcgplayer.com/product/89495)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $7.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89493_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Squirtle 014/017](https://www.tcgplayer.com/product/89493)<br>**Set:** POP Series 4<br>**Rarity:** Common ●<br>**Market:** $71.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89491_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Squirtle - 063/100](https://www.tcgplayer.com/product/89491)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89488_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Squirtle 46/95](https://www.tcgplayer.com/product/89488)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $41.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/89486_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Squirtle (131)](https://www.tcgplayer.com/product/89486)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $70.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,6 @@ Unique designs: **33**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/89484_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Squirtle 68/82](https://www.tcgplayer.com/product/89484)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $10.72 |
 
 
 
@@ -750,7 +1469,56 @@ Unique designs: **33**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/42544_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Squirtle 093/130](https://www.tcgplayer.com/product/42544)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $1.64 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/89484_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Squirtle 68/82](https://www.tcgplayer.com/product/89484)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $10.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/42544_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Squirtle 093/130](https://www.tcgplayer.com/product/42544)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

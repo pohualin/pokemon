@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **61** across **36** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/713258_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Espeon ex - 108 (30th Celebration) 108](https://www.tcgplayer.com/product/713258)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $30.16 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **40**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/696834_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Espeon ex 070/128](https://www.tcgplayer.com/product/696834)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.47 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/713258_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Espeon ex - 108 (30th Celebration) 108](https://www.tcgplayer.com/product/713258)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $29.08 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/696678_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Espeon 069/128](https://www.tcgplayer.com/product/696678)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -206,7 +349,8 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/655095_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Espeon ex 175](https://www.tcgplayer.com/product/655095)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $16.47 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/696834_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Espeon ex 070/128](https://www.tcgplayer.com/product/696834)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
 
 
 
@@ -222,7 +366,103 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Espeon - 033/131 (Cosmos Holo) 033/131](https://www.tcgplayer.com/product/654639)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $5.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/696678_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Espeon 069/128](https://www.tcgplayer.com/product/696678)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/655095_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Espeon ex 175](https://www.tcgplayer.com/product/655095)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $16.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Espeon - 033/131 (Cosmos Holo) 033/131](https://www.tcgplayer.com/product/654639)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $5.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Espeon (Poke Ball Pattern) 033/131](https://www.tcgplayer.com/product/610557)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $1.68 |
 
 
 
@@ -270,8 +509,8 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Espeon 033/131](https://www.tcgplayer.com/product/610388)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Espeon (Poke Ball Pattern) 033/131](https://www.tcgplayer.com/product/610557)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $1.74 |
 
 
 
@@ -286,7 +525,6 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/610389_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon ex 034/131](https://www.tcgplayer.com/product/648636)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $14.83 |
 
 
 
@@ -302,9 +540,9 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/610389_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon ex - 034/131 (Prismatic Evolutions Stamp) 034/131](https://www.tcgplayer.com/product/618101)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.66 |
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Espeon 033/131](https://www.tcgplayer.com/product/610388)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -318,7 +556,6 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/610389_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon ex 034/131](https://www.tcgplayer.com/product/610389)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.27 |
 
 
 
@@ -334,7 +571,122 @@ Unique designs: **40**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610510_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Espeon ex 155/131](https://www.tcgplayer.com/product/610510)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $182.79 |
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/610389_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon ex 034/131](https://www.tcgplayer.com/product/648636)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $14.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/610389_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon ex - 034/131 (Prismatic Evolutions Stamp) 034/131](https://www.tcgplayer.com/product/618101)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/610389_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon ex 034/131](https://www.tcgplayer.com/product/610389)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610510_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Espeon ex 155/131](https://www.tcgplayer.com/product/610510)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $182.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509848_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Espeon 086/197](https://www.tcgplayer.com/product/509848)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **40**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/195000_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Espeon & Deoxys GX 72/236](https://www.tcgplayer.com/product/195000)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/195000_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Espeon & Deoxys GX 72/236](https://www.tcgplayer.com/product/195000)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/111557_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Espeon EX 52/122](https://www.tcgplayer.com/product/111557)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85331_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Espeon ex - 2006 (Jimmy Ballard) 102/115](https://www.tcgplayer.com/product/477615)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,6 +974,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246690_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Espeon VMAX 065/203](https://www.tcgplayer.com/product/476021)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $227.99 |
 
 
@@ -510,7 +1006,39 @@ Unique designs: **40**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246690_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Espeon VMAX 065/203](https://www.tcgplayer.com/product/246690)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246690_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Espeon VMAX 065/203](https://www.tcgplayer.com/product/246690)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246684_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Espeon V 064/203](https://www.tcgplayer.com/product/246684)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **40**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253410_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Espeon SWSH174](https://www.tcgplayer.com/product/253410)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $22.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253410_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Espeon SWSH174](https://www.tcgplayer.com/product/253410)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $24.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/246689_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Espeon V (Alternate Full Art) 180/203](https://www.tcgplayer.com/product/246689)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $203.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85325_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Espeon - 48/108 (National Championships) [Staff] 048/108](https://www.tcgplayer.com/product/231415)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **40**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85325_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Espeon 48/108](https://www.tcgplayer.com/product/85325)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $10.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85325_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Espeon 48/108](https://www.tcgplayer.com/product/85325)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $10.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **40**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/178900_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Espeon - 89/214 (Mewtwo Stamped) 089/214](https://www.tcgplayer.com/product/219172)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/178900_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Espeon - 89/214 (Mewtwo Stamped) 089/214](https://www.tcgplayer.com/product/219172)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **40**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/211455_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Espeon & Deoxys GX SM240](https://www.tcgplayer.com/product/211455)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $114.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/211455_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Espeon & Deoxys GX SM240](https://www.tcgplayer.com/product/211455)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $114.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/137525_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Espeon GX SM35](https://www.tcgplayer.com/product/137525)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $34.26 |
 
 
@@ -782,7 +1550,39 @@ Unique designs: **40**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/127012_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Espeon GX (Secret) 152/149](https://www.tcgplayer.com/product/127191)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $54.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/127012_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Espeon GX (Secret) 152/149](https://www.tcgplayer.com/product/127191)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $55.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/126932_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Espeon GX 61/149](https://www.tcgplayer.com/product/126932)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85319_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Espeon 16/100](https://www.tcgplayer.com/product/85319)<br>**Set:** EX Sandstorm<br>**Rarity:** Rare ★<br>**Market:** $26.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85322_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Espeon - 2/90 (HGSS Undaunted - Cracked Ice Holo) 002/090](https://www.tcgplayer.com/product/125042)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $67.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85322_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Espeon 2/90](https://www.tcgplayer.com/product/85322)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $94.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85330_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Espeon E4 18/111](https://www.tcgplayer.com/product/85330)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $19.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85328_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Espeon (Team Plasma) 48/116](https://www.tcgplayer.com/product/85328)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $9.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85326_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Espeon BW92](https://www.tcgplayer.com/product/85326)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $108.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,7 +2062,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85321_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Espeon 18/100](https://www.tcgplayer.com/product/85321)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $17.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1070,7 +2126,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/85318_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Espeon 011/147](https://www.tcgplayer.com/product/85318)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $169.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1102,6 +2190,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/85316_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Espeon (1) 01/75](https://www.tcgplayer.com/product/85316)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $152.50 |
 
 
@@ -1118,7 +2222,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/84592_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Dark Espeon 004/105](https://www.tcgplayer.com/product/84592)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $201.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

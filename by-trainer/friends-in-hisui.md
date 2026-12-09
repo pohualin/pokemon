@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478118_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Friends in Hisui (Full Art) 148/159](https://www.tcgplayer.com/product/478118)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.65 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478118_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Friends in Hisui (Full Art) 148/159](https://www.tcgplayer.com/product/478118)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.67 |
+
+
+
+
+
+
+
+
 
 
 

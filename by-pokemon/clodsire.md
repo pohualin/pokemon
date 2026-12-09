@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **7**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535537_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Paldean Clodsire ex - 219/091](https://www.tcgplayer.com/product/535537)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $2.51 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Paldean Clodsire ex - 059/091](https://www.tcgplayer.com/product/534421)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535537_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Paldean Clodsire ex - 219/091](https://www.tcgplayer.com/product/535537)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $2.53 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509887_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Paldean Clodsire - 129/197](https://www.tcgplayer.com/product/509887)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -222,7 +381,88 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Paldean Clodsire - 128/197](https://www.tcgplayer.com/product/509884)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Paldean Clodsire ex - 059/091](https://www.tcgplayer.com/product/534421)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509887_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Paldean Clodsire - 129/197](https://www.tcgplayer.com/product/509887)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Paldean Clodsire - 128/197](https://www.tcgplayer.com/product/509884)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497589_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Paldean Clodsire ex 130/193](https://www.tcgplayer.com/product/497589)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497589_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Paldean Clodsire ex 130/193](https://www.tcgplayer.com/product/497589)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

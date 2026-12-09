@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560370_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Janine's Secret Art - 059/064](https://www.tcgplayer.com/product/560370)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Janine's Secret Art - 112/131](https://www.tcgplayer.com/product/610467)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Janine's Secret Art - 112/131](https://www.tcgplayer.com/product/610467)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Janine's Secret Art - 088/064](https://www.tcgplayer.com/product/560399)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Janine's Secret Art - 088/064](https://www.tcgplayer.com/product/560399)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

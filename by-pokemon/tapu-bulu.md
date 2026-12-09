@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Bulu - 065/064](https://www.tcgplayer.com/product/560376)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.88 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560316_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Bulu - 006/064](https://www.tcgplayer.com/product/560316)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Bulu - 065/064](https://www.tcgplayer.com/product/560376)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560316_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Bulu - 006/064](https://www.tcgplayer.com/product/560316)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234082_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Bulu 016/163](https://www.tcgplayer.com/product/234082)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tapu Bulu GX SV91/SV94](https://www.tcgplayer.com/product/197845)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.95 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234082_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Bulu 016/163](https://www.tcgplayer.com/product/234082)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tapu Bulu GX SV91/SV94](https://www.tcgplayer.com/product/197845)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/173382_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tapu Bulu - SM61](https://www.tcgplayer.com/product/173382)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138638_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tapu Bulu GX (Full Art) 130/147](https://www.tcgplayer.com/product/138638)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.98 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/131727_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tapu Bulu GX - SM32](https://www.tcgplayer.com/product/131727)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642118_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leavanny (Poke Ball Pattern) 003/086](https://www.tcgplayer.com/product/642364)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642118_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leavanny (Poke Ball Pattern) 003/086](https://www.tcgplayer.com/product/642364)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642118_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leavanny 003/086](https://www.tcgplayer.com/product/642118)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642204_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Leavanny - 089/086](https://www.tcgplayer.com/product/642204)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $26.71 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253081_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Leavanny 011/264](https://www.tcgplayer.com/product/253081)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642204_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Leavanny - 089/086](https://www.tcgplayer.com/product/642204)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $26.72 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194925_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Leavanny 9/236](https://www.tcgplayer.com/product/194925)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253081_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Leavanny 011/264](https://www.tcgplayer.com/product/253081)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194925_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Leavanny 9/236](https://www.tcgplayer.com/product/194925)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94140_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Leavanny 7/119](https://www.tcgplayer.com/product/94140)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86688_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Leavanny 10/135](https://www.tcgplayer.com/product/86688)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86686_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Leavanny (8)](https://www.tcgplayer.com/product/86686)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $1.24 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **11**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86685_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Leavanny (7)](https://www.tcgplayer.com/product/86685)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86685_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Leavanny (7)](https://www.tcgplayer.com/product/86685)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451801_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Capturing Aroma - 2023 (Vance Kelley) 153/195](https://www.tcgplayer.com/product/637455)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451801_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Capturing Aroma - 153/195](https://www.tcgplayer.com/product/538756)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451801_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Capturing Aroma 153/195](https://www.tcgplayer.com/product/451801)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451801_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Capturing Aroma 153/195](https://www.tcgplayer.com/product/451801)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

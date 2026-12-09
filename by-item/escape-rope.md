@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope - 2023 (Vance Kelley) 125/163](https://www.tcgplayer.com/product/542041)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope 125/163](https://www.tcgplayer.com/product/234117)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escape Rope 125/163](https://www.tcgplayer.com/product/234117)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/485000_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Escape Rope - 2022 (Rikuto Ohashi)](https://www.tcgplayer.com/product/485040)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/138625_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Escape Rope - 2018 (Pedro Eugenio Torres) 114/147](https://www.tcgplayer.com/product/481954)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/96025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escape Rope - 2016 (Shintaro Ito) 127/160](https://www.tcgplayer.com/product/481743)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/96025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escape Rope 127/160](https://www.tcgplayer.com/product/96025)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85312_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Escape Rope - 120/135 (Pokemon League)](https://www.tcgplayer.com/product/126178)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.17 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85312_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Escape Rope 120/135](https://www.tcgplayer.com/product/85312)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

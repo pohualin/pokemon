@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stufful - 154/132](https://www.tcgplayer.com/product/654493)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stufful - 154/132](https://www.tcgplayer.com/product/654493)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stufful 052/064](https://www.tcgplayer.com/product/560363)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stufful 052/064](https://www.tcgplayer.com/product/560363)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213249_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stufful 149/192](https://www.tcgplayer.com/product/213249)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138606_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stufful (12) 110/147](https://www.tcgplayer.com/product/168205)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **11**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138606_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stufful 110/147](https://www.tcgplayer.com/product/138606)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138606_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stufful 110/147](https://www.tcgplayer.com/product/138606)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149078_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Stufful 55/111](https://www.tcgplayer.com/product/149078)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **11**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126983_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Stufful 111/149](https://www.tcgplayer.com/product/126983)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126983_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Stufful 111/149](https://www.tcgplayer.com/product/126983)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

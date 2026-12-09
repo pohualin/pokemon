@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253089_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Adventurer's Discovery 224/264](https://www.tcgplayer.com/product/253089)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284296_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Adventurer's Discovery TG23/TG30](https://www.tcgplayer.com/product/284296)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284296_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Adventurer's Discovery TG23/TG30](https://www.tcgplayer.com/product/284296)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

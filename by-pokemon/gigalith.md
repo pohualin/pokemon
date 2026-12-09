@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642160_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gigalith (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642330)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $10.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642242_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gigalith - 129/086](https://www.tcgplayer.com/product/642242)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642242_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gigalith - 129/086](https://www.tcgplayer.com/product/642242)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/173103_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gigalith - 71/149 (Cosmos Holo) 071/149](https://www.tcgplayer.com/product/173103)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith - 53/98 (Prerelease)](https://www.tcgplayer.com/product/173095)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $10.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith - 53/98 (Prerelease)](https://www.tcgplayer.com/product/173095)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $10.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/173094_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gigalith - 53/98 (Cracked Ice Holo) 053/098](https://www.tcgplayer.com/product/173094)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $8.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/94508_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gigalith 50/119](https://www.tcgplayer.com/product/94508)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85706_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gigalith 61/101](https://www.tcgplayer.com/product/85706)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

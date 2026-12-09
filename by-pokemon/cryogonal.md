@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589909_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cryogonal (Holiday Calendar) 047/191](https://www.tcgplayer.com/product/650959)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589909_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cryogonal 047/191](https://www.tcgplayer.com/product/589909)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589909_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cryogonal (Holiday Calendar) 047/191](https://www.tcgplayer.com/product/650959)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589909_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cryogonal 047/191](https://www.tcgplayer.com/product/589909)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal (Master Ball Pattern) 027/086](https://www.tcgplayer.com/product/642652)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $13.36 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal 027/086](https://www.tcgplayer.com/product/642479)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642564_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cryogonal - 111/086](https://www.tcgplayer.com/product/642564)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.28 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal 027/086](https://www.tcgplayer.com/product/642479)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642564_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cryogonal - 111/086](https://www.tcgplayer.com/product/642564)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246865_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cryogonal 043/203](https://www.tcgplayer.com/product/246865)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/194967_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cryogonal 46/236](https://www.tcgplayer.com/product/194967)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **11**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/147240_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cryogonal - 32/101 (League Promo) 032/101](https://www.tcgplayer.com/product/147240)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.80 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/194967_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cryogonal 46/236](https://www.tcgplayer.com/product/194967)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/147240_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cryogonal - 32/101 (League Promo) 032/101](https://www.tcgplayer.com/product/147240)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84514_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cryogonal 46/149](https://www.tcgplayer.com/product/84514)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84512_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cryogonal (32)](https://www.tcgplayer.com/product/84512)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

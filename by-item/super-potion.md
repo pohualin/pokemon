@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623585_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Potion 158/159](https://www.tcgplayer.com/product/623585)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623585_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Potion 158/159](https://www.tcgplayer.com/product/623585)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +214,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89630_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Super Potion 128/146](https://www.tcgplayer.com/product/89630)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
 
 
 

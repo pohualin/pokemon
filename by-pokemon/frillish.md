@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frillish 027/103](https://www.tcgplayer.com/product/727579)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642156_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frillish (Poke Ball Pattern) 044/086](https://www.tcgplayer.com/product/642399)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frillish 027/103](https://www.tcgplayer.com/product/727579)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642156_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frillish (Poke Ball Pattern) 044/086](https://www.tcgplayer.com/product/642399)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642156_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frillish 044/086](https://www.tcgplayer.com/product/642156)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642239_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Frillish - 126/086](https://www.tcgplayer.com/product/642239)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642239_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Frillish - 126/086](https://www.tcgplayer.com/product/642239)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/94153_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frillish 20/119](https://www.tcgplayer.com/product/94153)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85565_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Frillish 44/149](https://www.tcgplayer.com/product/85565)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85563_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Frillish 30/101](https://www.tcgplayer.com/product/85563)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85563_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Frillish 30/101](https://www.tcgplayer.com/product/85563)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

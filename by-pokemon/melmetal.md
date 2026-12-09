@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567331_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Melmetal ex (Stellar Crown Stamped) 105/142](https://www.tcgplayer.com/product/664145)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567331_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Melmetal ex 105/142](https://www.tcgplayer.com/product/567331)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567331_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Melmetal ex (Stellar Crown Stamped) 105/142](https://www.tcgplayer.com/product/664145)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567331_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Melmetal ex 105/142](https://www.tcgplayer.com/product/567331)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567330_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Melmetal 104/142](https://www.tcgplayer.com/product/567330)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567330_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Melmetal 104/142](https://www.tcgplayer.com/product/567330)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542861_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Melmetal 117/162](https://www.tcgplayer.com/product/542861)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 
 
@@ -254,7 +494,6 @@ Unique designs: **20**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509940_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Melmetal ex 153/197](https://www.tcgplayer.com/product/509940)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.83 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **20**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/277023_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Melmetal VMAX 048/078](https://www.tcgplayer.com/product/277023)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.45 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509940_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Melmetal ex 153/197](https://www.tcgplayer.com/product/509940)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.79 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **20**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/277019_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Melmetal V 047/078](https://www.tcgplayer.com/product/277019)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/277023_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Melmetal VMAX 048/078](https://www.tcgplayer.com/product/277023)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/277019_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Melmetal V 047/078](https://www.tcgplayer.com/product/277019)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **20**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/277013_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Melmetal VMAX (Secret) 080/078](https://www.tcgplayer.com/product/277013)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.06 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **20**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/277005_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Melmetal V (Full Art) 075/078](https://www.tcgplayer.com/product/277005)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.36 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/277013_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Melmetal VMAX (Secret) 080/078](https://www.tcgplayer.com/product/277013)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/277005_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Melmetal V (Full Art) 075/078](https://www.tcgplayer.com/product/277005)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189228_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Melmetal - 129/214 (Cosmos Holo)](https://www.tcgplayer.com/product/264434)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.19 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **20**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189228_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Melmetal 129/214](https://www.tcgplayer.com/product/189228)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189228_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Melmetal 129/214](https://www.tcgplayer.com/product/189228)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253340_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Melmetal 189/264](https://www.tcgplayer.com/product/253340)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.19 |
 
 
@@ -430,7 +846,6 @@ Unique designs: **20**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/219392_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Melmetal 130/189](https://www.tcgplayer.com/product/219392)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -446,7 +861,56 @@ Unique designs: **20**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197872_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lucario & Melmetal GX - SM192](https://www.tcgplayer.com/product/197872)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $58.71 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/219392_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Melmetal 130/189](https://www.tcgplayer.com/product/219392)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197872_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lucario & Melmetal GX - SM192](https://www.tcgplayer.com/product/197872)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $58.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/189021_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Melmetal - SM181 (Prerelease)](https://www.tcgplayer.com/product/189021)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/189313_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lucario & Melmetal GX (Full Art) 203/214](https://www.tcgplayer.com/product/189313)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.00 |
 
 
@@ -526,7 +1038,6 @@ Unique designs: **20**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/188406_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lucario & Melmetal GX 120/214](https://www.tcgplayer.com/product/188406)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.11 |
 
 
 
@@ -542,7 +1053,56 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/185248_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Melmetal GX - SM178](https://www.tcgplayer.com/product/185248)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.04 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/188406_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lucario & Melmetal GX 120/214](https://www.tcgplayer.com/product/188406)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/185248_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Melmetal GX - SM178](https://www.tcgplayer.com/product/185248)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

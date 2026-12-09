@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mankey 042/084](https://www.tcgplayer.com/product/704799)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632899_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mankey 090/182](https://www.tcgplayer.com/product/632899)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mankey 042/084](https://www.tcgplayer.com/product/704799)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632899_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mankey 090/182](https://www.tcgplayer.com/product/632899)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **27**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534728_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mankey - 169/091](https://www.tcgplayer.com/product/534728)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.00 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **27**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534192_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mankey - 045/091](https://www.tcgplayer.com/product/534192)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534728_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mankey - 169/091](https://www.tcgplayer.com/product/534728)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534192_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mankey - 045/091](https://www.tcgplayer.com/product/534192)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **27**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497521_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mankey - 106/193 (Cosmos Holo)](https://www.tcgplayer.com/product/504791)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497521_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mankey - 106/193 (Cosmos Holo)](https://www.tcgplayer.com/product/504791)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **27**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487993_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mankey 107/198](https://www.tcgplayer.com/product/487993)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **27**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253334_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mankey 133/264](https://www.tcgplayer.com/product/253334)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487993_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mankey 107/198](https://www.tcgplayer.com/product/487993)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253334_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mankey 133/264](https://www.tcgplayer.com/product/253334)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/200971_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mankey - 8/12 008/012](https://www.tcgplayer.com/product/200971)<br>**Set:** McDonald's Promos 2019<br>**Rarity:** Promo<br>**Market:** $11.23 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **27**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183849_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mankey 71/181](https://www.tcgplayer.com/product/183849)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183849_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mankey 71/181](https://www.tcgplayer.com/product/183849)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/121141_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Mankey 52/114](https://www.tcgplayer.com/product/121141)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87177_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Mankey 59/116](https://www.tcgplayer.com/product/87177)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **27**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87175_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Mankey 112](https://www.tcgplayer.com/product/87175)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87175_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Mankey 112](https://www.tcgplayer.com/product/87175)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87173_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Mankey 38/112](https://www.tcgplayer.com/product/87173)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87171_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Mankey 081/110](https://www.tcgplayer.com/product/87171)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.52 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **27**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87170_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Mankey 61/82](https://www.tcgplayer.com/product/87170)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87170_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Mankey 61/82](https://www.tcgplayer.com/product/87170)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **27**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83971_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Brock's Mankey (67) 067/132](https://www.tcgplayer.com/product/83971)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $4.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83971_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Brock's Mankey (67) 067/132](https://www.tcgplayer.com/product/83971)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $4.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **27**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/45158_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Mankey 55/64](https://www.tcgplayer.com/product/45158)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/45158_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Mankey 55/64](https://www.tcgplayer.com/product/45158)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
 
 
 
@@ -42,11 +82,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/148351_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Flare Grunt - 73a/83 073a/083](https://www.tcgplayer.com/product/148351)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $21.45 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/148351_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Flare Grunt - 73a/83 073a/083](https://www.tcgplayer.com/product/148351)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $21.51 |
+
+
+
+
 
 
 
@@ -54,7 +106,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89804_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Flare Grunt 129/146](https://www.tcgplayer.com/product/89804)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632833_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shroomish 005/182](https://www.tcgplayer.com/product/632833)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632833_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shroomish 005/182](https://www.tcgplayer.com/product/632833)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shroomish 003/198](https://www.tcgplayer.com/product/487832)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shroomish 003/198](https://www.tcgplayer.com/product/487832)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253074_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shroomish 004/264](https://www.tcgplayer.com/product/253074)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/194921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shroomish 5/236](https://www.tcgplayer.com/product/194921)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/194921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shroomish 5/236](https://www.tcgplayer.com/product/194921)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **16**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/113743_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shroomish RC2/RC32](https://www.tcgplayer.com/product/113743)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $4.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/113743_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shroomish RC2/RC32](https://www.tcgplayer.com/product/113743)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $4.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92175_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shroomish 6/111](https://www.tcgplayer.com/product/92175)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89185_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shroomish 108/132](https://www.tcgplayer.com/product/89185)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89183_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shroomish 72/107](https://www.tcgplayer.com/product/89183)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $1.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **16**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89181_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shroomish 69/109](https://www.tcgplayer.com/product/89181)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89181_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shroomish 69/109](https://www.tcgplayer.com/product/89181)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

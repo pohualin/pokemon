@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675977_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skitty (Love Ball) 165/217](https://www.tcgplayer.com/product/676980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542874_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skitty 130/162](https://www.tcgplayer.com/product/542874)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542874_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skitty 130/162](https://www.tcgplayer.com/product/542874)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89262_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skitty 79/100](https://www.tcgplayer.com/product/89262)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $6.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89259_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skitty - 2004 (Chris Fulop) 44/109](https://www.tcgplayer.com/product/477430)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $6.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253306_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skitty 210/264](https://www.tcgplayer.com/product/253306)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170978_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skitty 120/168](https://www.tcgplayer.com/product/170978)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/110432_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skitty - 12/12 012/012](https://www.tcgplayer.com/product/110432)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $20.93 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **24**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skitty (#27) 27/30](https://www.tcgplayer.com/product/98348)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skitty (#27) 27/30](https://www.tcgplayer.com/product/98348)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96011_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skitty 113/160](https://www.tcgplayer.com/product/96011)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96011_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skitty 113/160](https://www.tcgplayer.com/product/96011)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89271_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Skitty 104/146](https://www.tcgplayer.com/product/89271)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89269_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Skitty 113/149](https://www.tcgplayer.com/product/89269)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89268_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Skitty 93/127](https://www.tcgplayer.com/product/89268)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89268_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Skitty 93/127](https://www.tcgplayer.com/product/89268)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89266_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Skitty 62/108](https://www.tcgplayer.com/product/89266)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $3.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89264_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Skitty 64/92](https://www.tcgplayer.com/product/89264)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,6 @@ Unique designs: **24**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89261_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Skitty - 71/109](https://www.tcgplayer.com/product/89261)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $2.28 |
 
 
 
@@ -606,7 +1181,56 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89260_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Skitty - 70/109](https://www.tcgplayer.com/product/89260)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.94 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89261_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Skitty - 71/109](https://www.tcgplayer.com/product/89261)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $2.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89260_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Skitty - 70/109](https://www.tcgplayer.com/product/89260)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

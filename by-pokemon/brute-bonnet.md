@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Brute Bonnet - 123/182 (Cosmos Holo)](https://www.tcgplayer.com/product/528477)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Brute Bonnet - 123/182](https://www.tcgplayer.com/product/523799)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550162_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Brute Bonnet 118/167](https://www.tcgplayer.com/product/550162)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Brute Bonnet - 123/182](https://www.tcgplayer.com/product/523799)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523888_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Brute Bonnet - 207/182](https://www.tcgplayer.com/product/523888)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550162_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Brute Bonnet 118/167](https://www.tcgplayer.com/product/550162)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523888_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Brute Bonnet - 207/182](https://www.tcgplayer.com/product/523888)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

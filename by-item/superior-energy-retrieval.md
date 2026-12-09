@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,39 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193 (Cosmos Holo)](https://www.tcgplayer.com/product/703813)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193 (Cosmos Holo)](https://www.tcgplayer.com/product/703813)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193 - 2024 (Sakuya O.)](https://www.tcgplayer.com/product/637548)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193](https://www.tcgplayer.com/product/497562)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497562_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Superior Energy Retrieval - 189/193](https://www.tcgplayer.com/product/497562)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497699_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Superior Energy Retrieval - 277/193](https://www.tcgplayer.com/product/497699)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89642_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Superior Energy Retrieval 103/116](https://www.tcgplayer.com/product/89642)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

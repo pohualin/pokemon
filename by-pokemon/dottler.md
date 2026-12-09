@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632897_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dottler 088/182](https://www.tcgplayer.com/product/632897)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **7**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523865_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dottler - 184/182](https://www.tcgplayer.com/product/523865)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.72 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632897_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dottler 088/182](https://www.tcgplayer.com/product/632897)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523865_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dottler - 184/182](https://www.tcgplayer.com/product/523865)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283887_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dottler 019/196](https://www.tcgplayer.com/product/283887)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234238_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dottler 064/163](https://www.tcgplayer.com/product/234238)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234238_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dottler 064/163](https://www.tcgplayer.com/product/234238)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208297_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dottler 018/202](https://www.tcgplayer.com/product/208297)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

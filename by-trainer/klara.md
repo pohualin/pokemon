@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klara - 145/198 (Cosmos Holo)](https://www.tcgplayer.com/product/491203)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klara 145/198](https://www.tcgplayer.com/product/241844)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/489692_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klara (Full Art) SWSH302](https://www.tcgplayer.com/product/489692)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/489692_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klara (Full Art) SWSH302](https://www.tcgplayer.com/product/489692)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klara (Full Art) 194/198](https://www.tcgplayer.com/product/241845)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klara (Full Art) 194/198](https://www.tcgplayer.com/product/241845)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

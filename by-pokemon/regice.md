@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regice 042/159](https://www.tcgplayer.com/product/623469)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regice 042/159](https://www.tcgplayer.com/product/623469)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regice 037/189](https://www.tcgplayer.com/product/272237)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regice 037/189](https://www.tcgplayer.com/product/272237)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149050_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regice 28/111](https://www.tcgplayer.com/product/149050)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.56 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170862_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regice 45/168](https://www.tcgplayer.com/product/170862)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149050_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regice 28/111](https://www.tcgplayer.com/product/149050)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170862_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regice 45/168](https://www.tcgplayer.com/product/170862)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101445_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Regice 24/98](https://www.tcgplayer.com/product/101445)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88659_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Regice ex 97/101](https://www.tcgplayer.com/product/88659)<br>**Set:** EX Hidden Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $326.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88657_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Regice 36/146](https://www.tcgplayer.com/product/88657)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $6.46 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88656_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Regice 27/110](https://www.tcgplayer.com/product/88656)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $7.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88656_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Regice 27/110](https://www.tcgplayer.com/product/88656)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $7.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

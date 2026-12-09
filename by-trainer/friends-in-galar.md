@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263862_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Friends in Galar 140/172](https://www.tcgplayer.com/product/263862)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/452039_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Friends in Galar TG23/TG30](https://www.tcgplayer.com/product/452039)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/452039_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Friends in Galar TG23/TG30](https://www.tcgplayer.com/product/452039)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

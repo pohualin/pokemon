@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213272_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scoop Up Net - 2022 (Sebastian Lashmet) 165/192](https://www.tcgplayer.com/product/484993)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213272_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scoop Up Net 165/192](https://www.tcgplayer.com/product/213272)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/213273_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scoop Up Net (Secret) 207/192](https://www.tcgplayer.com/product/213273)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.28 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213272_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scoop Up Net 165/192](https://www.tcgplayer.com/product/213272)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/213273_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scoop Up Net (Secret) 207/192](https://www.tcgplayer.com/product/213273)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

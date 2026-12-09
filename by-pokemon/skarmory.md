@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **36** across **30** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704817_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skarmory 060/084](https://www.tcgplayer.com/product/704817)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704817_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skarmory 060/084](https://www.tcgplayer.com/product/704817)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Skarmory ex - 055/088](https://www.tcgplayer.com/product/684351)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.61 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **35**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684352_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Skarmory ex - 106/088](https://www.tcgplayer.com/product/684352)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.78 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **35**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632949_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Steven's Skarmory 142/182](https://www.tcgplayer.com/product/632949)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684352_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Skarmory ex - 106/088](https://www.tcgplayer.com/product/684352)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.05 |
 
 
 
@@ -238,7 +430,6 @@ Unique designs: **35**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/632948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skarmory 141/182](https://www.tcgplayer.com/product/632948)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -254,7 +445,88 @@ Unique designs: **35**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skarmory - 209/191](https://www.tcgplayer.com/product/590052)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.89 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632949_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Steven's Skarmory 142/182](https://www.tcgplayer.com/product/632949)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/632948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skarmory 141/182](https://www.tcgplayer.com/product/632948)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skarmory - 209/191](https://www.tcgplayer.com/product/590052)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550163_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skarmory 119/167](https://www.tcgplayer.com/product/550163)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **35**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253329_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skarmory 182/264](https://www.tcgplayer.com/product/253329)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **35**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219376_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Skarmory 120/189](https://www.tcgplayer.com/product/219376)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253329_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skarmory 182/264](https://www.tcgplayer.com/product/253329)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219376_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Skarmory 120/189](https://www.tcgplayer.com/product/219376)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178010_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Skarmory FB - 83/147 (League Promo) 083/147](https://www.tcgplayer.com/product/178010)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $8.98 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **35**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126960_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Skarmory 88/149](https://www.tcgplayer.com/product/126960)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126960_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Skarmory 88/149](https://www.tcgplayer.com/product/126960)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/94627_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Skarmory 59/119](https://www.tcgplayer.com/product/94627)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89249_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Skarmory EX (145 Full Art) 145/146](https://www.tcgplayer.com/product/89249)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89247_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Skarmory ex 98/108](https://www.tcgplayer.com/product/89247)<br>**Set:** EX Power Keepers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $86.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **35**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89245_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Skarmory (96)](https://www.tcgplayer.com/product/89245)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89245_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Skarmory (96)](https://www.tcgplayer.com/product/89245)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89243_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Skarmory 31/95](https://www.tcgplayer.com/product/89243)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89241_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Skarmory 51/100](https://www.tcgplayer.com/product/89241)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89239_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Skarmory 55/113](https://www.tcgplayer.com/product/89239)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $2.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/89237_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Skarmory 21/97](https://www.tcgplayer.com/product/89237)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $2.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/89235_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Skarmory (63) 063/165](https://www.tcgplayer.com/product/89235)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $15.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1390,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/89233_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Skarmory 23/64](https://www.tcgplayer.com/product/89233)<br>**Set:** Neo Revelation<br>**Rarity:** Rare ★<br>**Market:** $32.54 |
 
 
@@ -718,7 +1422,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/89232_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Skarmory 013/111](https://www.tcgplayer.com/product/89232)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $141.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

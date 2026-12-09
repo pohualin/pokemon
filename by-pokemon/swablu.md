@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swablu 081/103](https://www.tcgplayer.com/product/728046)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swablu 081/103](https://www.tcgplayer.com/product/728046)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swablu - 213/182](https://www.tcgplayer.com/product/523894)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.60 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swablu - 152/182](https://www.tcgplayer.com/product/523833)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swablu - 152/182](https://www.tcgplayer.com/product/523833)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478046_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swablu GG27/GG70](https://www.tcgplayer.com/product/478046)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.76 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451792_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Swablu 142/195](https://www.tcgplayer.com/product/451792)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478046_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swablu GG27/GG70](https://www.tcgplayer.com/product/478046)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.56 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **28**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246863_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swablu 132/203](https://www.tcgplayer.com/product/246863)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451792_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Swablu 142/195](https://www.tcgplayer.com/product/451792)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246863_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swablu 132/203](https://www.tcgplayer.com/product/246863)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197813_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Swablu SV42/SV94](https://www.tcgplayer.com/product/197813)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.97 |
 
 
@@ -318,7 +622,6 @@ Unique designs: **28**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/175487_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Swablu (57)](https://www.tcgplayer.com/product/175487)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.70 |
 
 
 
@@ -334,7 +637,8 @@ Unique designs: **28**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/175486_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Swablu (56)](https://www.tcgplayer.com/product/175486)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/175487_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Swablu (57)](https://www.tcgplayer.com/product/175487)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 
 
 
@@ -350,7 +654,6 @@ Unique designs: **28**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149105_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Swablu 79/111](https://www.tcgplayer.com/product/149105)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -366,7 +669,88 @@ Unique designs: **28**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113766_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Swablu RC23/RC32](https://www.tcgplayer.com/product/113766)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $6.95 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/175486_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Swablu (56)](https://www.tcgplayer.com/product/175486)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149105_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Swablu 79/111](https://www.tcgplayer.com/product/149105)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113766_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Swablu RC23/RC32](https://www.tcgplayer.com/product/113766)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $6.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/98109_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Swablu 73/108](https://www.tcgplayer.com/product/98109)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89663_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Swablu 103/113](https://www.tcgplayer.com/product/89663)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89661_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Swablu (104)](https://www.tcgplayer.com/product/89661)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89659_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Swablu (Shiny) SH5](https://www.tcgplayer.com/product/89659)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $77.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89657_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Swablu 86/106](https://www.tcgplayer.com/product/89657)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89655_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Swablu 67/106](https://www.tcgplayer.com/product/89655)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $2.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89653_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Swablu 75/97](https://www.tcgplayer.com/product/89653)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

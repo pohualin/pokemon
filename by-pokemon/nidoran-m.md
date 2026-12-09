@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632925_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoran M 117/182](https://www.tcgplayer.com/product/632925)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632925_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoran M 117/182](https://www.tcgplayer.com/product/632925)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/183835_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidoran M 57/181](https://www.tcgplayer.com/product/183835)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/124056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoran M 43/108](https://www.tcgplayer.com/product/124056)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121132_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoran M 43/114](https://www.tcgplayer.com/product/121132)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/124056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoran M 43/108](https://www.tcgplayer.com/product/124056)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121132_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoran M 43/114](https://www.tcgplayer.com/product/121132)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42399_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoran M 055/102](https://www.tcgplayer.com/product/42399)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42399_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoran M 055/102](https://www.tcgplayer.com/product/42399)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87730_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nidoran M 43/116](https://www.tcgplayer.com/product/87730)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87728_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nidoran M 72/111](https://www.tcgplayer.com/product/87728)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87726_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Nidoran M 71/112](https://www.tcgplayer.com/product/87726)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87724_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nidoran M 083/110](https://www.tcgplayer.com/product/87724)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **16**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/42534_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nidoran M 083/130](https://www.tcgplayer.com/product/42534)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/42534_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nidoran M 083/130](https://www.tcgplayer.com/product/42534)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

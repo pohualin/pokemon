@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642761)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Master Ball Pattern) 069/086](https://www.tcgplayer.com/product/642688)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $13.67 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642761)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Master Ball Pattern) 069/086](https://www.tcgplayer.com/product/642688)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $13.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642600_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fraxure - 146/086](https://www.tcgplayer.com/product/642600)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.00 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560388_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fraxure - 077/064](https://www.tcgplayer.com/product/560388)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.44 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642600_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fraxure - 146/086](https://www.tcgplayer.com/product/642600)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.78 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560355_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fraxure - 045/064](https://www.tcgplayer.com/product/560355)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560388_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fraxure - 077/064](https://www.tcgplayer.com/product/560388)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560355_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fraxure - 045/064](https://www.tcgplayer.com/product/560355)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195153_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fraxure 155/236](https://www.tcgplayer.com/product/195153)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107229_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fraxure 110/162](https://www.tcgplayer.com/product/107229)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107229_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fraxure 110/162](https://www.tcgplayer.com/product/107229)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85560_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Fraxure (15)](https://www.tcgplayer.com/product/85560)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85558_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fraxure 87/101](https://www.tcgplayer.com/product/85558)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

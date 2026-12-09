@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Vitality (Regional Championships) 080/084](https://www.tcgplayer.com/product/735424)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $44.90 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Vitality - 080/084](https://www.tcgplayer.com/product/704837)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704868_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misty's Vitality - 111/084](https://www.tcgplayer.com/product/704868)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.69 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Vitality - 080/084](https://www.tcgplayer.com/product/704837)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704868_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misty's Vitality - 111/084](https://www.tcgplayer.com/product/704868)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

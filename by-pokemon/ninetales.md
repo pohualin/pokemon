@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **70** across **49** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **49**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **49**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716444_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/716444)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716444_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/716444)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **49**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654359_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/654359)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **49**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590010_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/590010)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654359_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/654359)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **49**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550071_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/550071)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590010_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/590010)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550071_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/550071)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **49**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/517030_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ninetales ex](https://www.tcgplayer.com/product/517030)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.62 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **49**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516072_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ninetales ex](https://www.tcgplayer.com/product/516072)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.87 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/517030_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ninetales ex](https://www.tcgplayer.com/product/517030)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.85 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **49**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509945_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/509945)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $31.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516072_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ninetales ex](https://www.tcgplayer.com/product/516072)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509945_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/509945)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $33.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/484495_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Ninetales (SM-P Japanese Exclusive)](https://www.tcgplayer.com/product/484495)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **49**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183787_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/183787)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183787_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/183787)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **49**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130920_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Ninetales GX](https://www.tcgplayer.com/product/130920)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130920_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Ninetales GX](https://www.tcgplayer.com/product/130920)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **49**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253126_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ninetales (#23 Cinderace Stamped)](https://www.tcgplayer.com/product/268151)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253126_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ninetales (#23 Cinderace Stamped)](https://www.tcgplayer.com/product/268151)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253126_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ninetales (30)](https://www.tcgplayer.com/product/253126)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **49**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87774_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ninetales (Call of Legends)](https://www.tcgplayer.com/product/125062)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $27.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87774_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ninetales (Call of Legends)](https://www.tcgplayer.com/product/125062)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $24.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87774_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87774)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Holo Rare ★<br>**Market:** $70.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138508_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Alolan Ninetales (Water Web Holo)](https://www.tcgplayer.com/product/216514)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $9.65 |
 
 
@@ -558,7 +1102,6 @@ Unique designs: **49**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138508_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Alolan Ninetales (Cracked Ice Holo)](https://www.tcgplayer.com/product/173088)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $12.23 |
 
 
 
@@ -574,7 +1117,8 @@ Unique designs: **49**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138508_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Alolan Ninetales](https://www.tcgplayer.com/product/138508)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $1.88 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138508_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Alolan Ninetales (Cracked Ice Holo)](https://www.tcgplayer.com/product/173088)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $12.75 |
 
 
 
@@ -590,7 +1134,6 @@ Unique designs: **49**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/213102_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Ninetales V (Full Art)](https://www.tcgplayer.com/product/213102)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.28 |
 
 
 
@@ -606,7 +1149,88 @@ Unique designs: **49**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/213101_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Ninetales V](https://www.tcgplayer.com/product/213101)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.53 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138508_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Alolan Ninetales](https://www.tcgplayer.com/product/138508)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/213102_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Ninetales V (Full Art)](https://www.tcgplayer.com/product/213102)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/213101_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Ninetales V](https://www.tcgplayer.com/product/213101)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/208302_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/208302)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
 
 
@@ -654,7 +1294,6 @@ Unique designs: **49**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/201965_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Alolan Ninetales](https://www.tcgplayer.com/product/201965)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $6.52 |
 
 
 
@@ -670,7 +1309,56 @@ Unique designs: **49**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/130921_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Alolan Ninetales GX](https://www.tcgplayer.com/product/197789)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $53.47 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/201965_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Alolan Ninetales](https://www.tcgplayer.com/product/201965)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $6.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/130921_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Alolan Ninetales GX](https://www.tcgplayer.com/product/197789)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $53.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **49**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/130921_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Alolan Ninetales GX (Full Art)](https://www.tcgplayer.com/product/130921)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/130921_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Alolan Ninetales GX (Full Art)](https://www.tcgplayer.com/product/130921)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/178950_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Alolan Ninetales GX (Secret)](https://www.tcgplayer.com/product/178951)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $100.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/178949_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Alolan Ninetales GX](https://www.tcgplayer.com/product/178949)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/168245_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Alolan Ninetales (17)](https://www.tcgplayer.com/product/168246)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Promo<br>**Market:** $5.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,6 @@ Unique designs: **49**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales (XY Evolutions) (Non-Holo)](https://www.tcgplayer.com/product/141260)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $25.90 |
 
 
 
@@ -846,7 +1661,56 @@ Unique designs: **49**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/124028)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $6.89 |
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales (XY Evolutions) (Non-Holo)](https://www.tcgplayer.com/product/141260)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $25.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/124028)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $6.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,6 +1742,22 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87764)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $71.76 |
 
 
@@ -894,7 +1774,6 @@ Unique designs: **49**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/42457)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $35.32 |
 
 
 
@@ -910,7 +1789,8 @@ Unique designs: **49**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/42352)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $39.92 |
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/42457)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $35.33 |
 
 
 
@@ -926,7 +1806,71 @@ Unique designs: **49**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124029_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Ninetales BREAK](https://www.tcgplayer.com/product/124029)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $6.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42457_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/42352)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $39.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124029_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Ninetales BREAK](https://www.tcgplayer.com/product/124029)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $6.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1902,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/95905_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/95905)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $2.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/87781_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Ninetales (Delta Species)](https://www.tcgplayer.com/product/87781)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Holo Rare ★<br>**Market:** $176.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2030,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/87779_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87779)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $38.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2094,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/87776_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87776)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $16.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2158,39 @@ Unique designs: **49**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/87773_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87773)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $7.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/87773_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87773)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $7.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2222,39 @@ Unique designs: **49**
 
 
 
-| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/87771_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87771)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $17.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/87771_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87771)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $17.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2286,22 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/87769_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87769)<br>**Set:** EX Hidden Legends<br>**Rarity:** Rare ★<br>**Market:** $12.17 |
 
 
@@ -1166,7 +2318,39 @@ Unique designs: **49**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/87768_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87768)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $51.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/87768_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Ninetales](https://www.tcgplayer.com/product/87768)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $52.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1198,7 +2382,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/87765_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Ninetales (57)](https://www.tcgplayer.com/product/87766)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $30.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1230,7 +2446,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/86746_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Light Ninetales](https://www.tcgplayer.com/product/86746)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $70.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1262,7 +2510,39 @@ Unique designs: **49**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/83876_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Blaine's Ninetales](https://www.tcgplayer.com/product/83876)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $54.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

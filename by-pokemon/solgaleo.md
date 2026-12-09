@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/126961_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Solgaleo GX 89/149](https://www.tcgplayer.com/product/716197)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $5.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/126961_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Solgaleo GX 89/149](https://www.tcgplayer.com/product/716197)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201187_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Solgaleo 142/236](https://www.tcgplayer.com/product/520091)<br>**Set:** League & Championship Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $123.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201187_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Solgaleo 142/236](https://www.tcgplayer.com/product/201187)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/177900_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Solgaleo GX - SM104](https://www.tcgplayer.com/product/177900)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $15.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/131295_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Solgaleo - 87/145 (SM Guardians Rising) 087/145](https://www.tcgplayer.com/product/131295)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/202637_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Solgaleo GX - SM104a](https://www.tcgplayer.com/product/202637)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $12.16 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **17**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201614_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Solgaleo & Lunala GX (Secret) 254/236](https://www.tcgplayer.com/product/201614)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $121.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201614_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Solgaleo & Lunala GX (Secret) 254/236](https://www.tcgplayer.com/product/201614)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $120.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201249_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Solgaleo & Lunala GX 75/236](https://www.tcgplayer.com/product/201249)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $35.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/157789_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Solgaleo GX (Secret Rare) 173/156](https://www.tcgplayer.com/product/157789)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $66.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **17**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131001_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Solgaleo 87/145](https://www.tcgplayer.com/product/131001)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131001_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Solgaleo 87/145](https://www.tcgplayer.com/product/131001)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/127194_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Solgaleo GX (Secret) 155/149](https://www.tcgplayer.com/product/127194)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $20.13 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **17**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/127015_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Solgaleo GX (Full Art) 143/149](https://www.tcgplayer.com/product/127015)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/127015_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Solgaleo GX (Full Art) 143/149](https://www.tcgplayer.com/product/127015)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

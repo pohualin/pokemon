@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676097_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Scrafty ex - 285/217](https://www.tcgplayer.com/product/676097)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.92 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676082_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Scrafty ex - 270/217](https://www.tcgplayer.com/product/676082)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $2.85 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676097_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Scrafty ex - 285/217](https://www.tcgplayer.com/product/676097)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.15 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675947_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Scrafty ex - 135/217](https://www.tcgplayer.com/product/675947)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.71 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642170_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scrafty (Poke Ball Pattern) 058/086](https://www.tcgplayer.com/product/642412)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676082_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Scrafty ex - 270/217](https://www.tcgplayer.com/product/676082)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $2.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675947_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Scrafty ex - 135/217](https://www.tcgplayer.com/product/675947)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642170_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scrafty (Poke Ball Pattern) 058/086](https://www.tcgplayer.com/product/642412)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642170_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scrafty 058/086](https://www.tcgplayer.com/product/642170)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
@@ -254,7 +494,6 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642252_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scrafty - 139/086](https://www.tcgplayer.com/product/642252)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.42 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/632941_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marnie's Scrafty 133/182](https://www.tcgplayer.com/product/632941)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642252_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scrafty - 139/086](https://www.tcgplayer.com/product/642252)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/632941_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marnie's Scrafty 133/182](https://www.tcgplayer.com/product/632941)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/534423_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Scrafty 061/091](https://www.tcgplayer.com/product/534423)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246905_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Scrafty 099/203](https://www.tcgplayer.com/product/246905)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246905_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Scrafty 099/203](https://www.tcgplayer.com/product/246905)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/195113_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Scrafty 138/236](https://www.tcgplayer.com/product/195113)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/92244_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Scrafty 67/111](https://www.tcgplayer.com/product/92244)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/91196_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Scrafty 59/106](https://www.tcgplayer.com/product/91196)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88980_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Scrafty (Team Plasma) 86/135](https://www.tcgplayer.com/product/88980)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $4.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88980_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Scrafty (Team Plasma) 86/135](https://www.tcgplayer.com/product/88980)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $4.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88978_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Scrafty 74/99](https://www.tcgplayer.com/product/88978)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $1.34 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88977_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Scrafty 69/114](https://www.tcgplayer.com/product/88977)<br>**Set:** Black and White<br>**Rarity:** Rare ★<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

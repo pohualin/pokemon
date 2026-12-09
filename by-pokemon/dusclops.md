@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064 (GYM)](https://www.tcgplayer.com/product/683198)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Promo<br>**Market:** — |
 
 
@@ -190,7 +366,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops  - 019/064](https://www.tcgplayer.com/product/648349)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064](https://www.tcgplayer.com/product/560329)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops  - 019/064](https://www.tcgplayer.com/product/648349)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064](https://www.tcgplayer.com/product/560329)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops (Poke Ball Pattern) 036/131](https://www.tcgplayer.com/product/610559)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops 036/131](https://www.tcgplayer.com/product/610391)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops (Poke Ball Pattern) 036/131](https://www.tcgplayer.com/product/610559)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560380_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dusclops - 069/064](https://www.tcgplayer.com/product/560380)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops 036/131](https://www.tcgplayer.com/product/610391)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560380_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dusclops - 069/064](https://www.tcgplayer.com/product/560380)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusclops 070/185](https://www.tcgplayer.com/product/226476)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/91172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dusclops 39/106](https://www.tcgplayer.com/product/91172)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85030_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dusclops (35)](https://www.tcgplayer.com/product/85030)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263777_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dusclops 061/172](https://www.tcgplayer.com/product/283822)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201259_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dusclops 84/236](https://www.tcgplayer.com/product/201259)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/138534_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dusclops 52/147](https://www.tcgplayer.com/product/138534)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85031_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dusclops 62/149](https://www.tcgplayer.com/product/85031)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85028_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Dusclops 47/130](https://www.tcgplayer.com/product/85028)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,6 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85026_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dusclops 17/100](https://www.tcgplayer.com/product/85026)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $1.24 |
 
 
 
@@ -574,7 +1117,56 @@ Unique designs: **19**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85025_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dusclops 7/107](https://www.tcgplayer.com/product/85025)<br>**Set:** EX Deoxys<br>**Rarity:** Holo Rare ★<br>**Market:** $33.50 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85026_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dusclops 17/100](https://www.tcgplayer.com/product/85026)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85025_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dusclops 7/107](https://www.tcgplayer.com/product/85025)<br>**Set:** EX Deoxys<br>**Rarity:** Holo Rare ★<br>**Market:** $35.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -591,6 +1183,22 @@ Unique designs: **19**
 
 
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85024_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dusclops 4/100](https://www.tcgplayer.com/product/85024)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $47.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

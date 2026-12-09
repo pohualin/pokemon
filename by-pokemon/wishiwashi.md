@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726520_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wishiwashi ex - 029/103](https://www.tcgplayer.com/product/726520)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716454_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wishiwashi 022/128](https://www.tcgplayer.com/product/716454)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726520_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wishiwashi ex - 029/103](https://www.tcgplayer.com/product/726520)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.46 |
 
 
 
@@ -206,7 +366,71 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246873_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wishiwashi 046/203](https://www.tcgplayer.com/product/246873)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716454_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wishiwashi 022/128](https://www.tcgplayer.com/product/716454)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246873_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wishiwashi 046/203](https://www.tcgplayer.com/product/246873)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **14**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201643_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wishiwashi GX 63/236](https://www.tcgplayer.com/product/201643)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.69 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **14**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201351_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wishiwashi (Secret) 240/236](https://www.tcgplayer.com/product/201351)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.34 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201643_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wishiwashi GX 63/236](https://www.tcgplayer.com/product/201643)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.68 |
 
 
 
@@ -270,7 +494,6 @@ Unique designs: **14**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201238_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wishiwashi 62/236](https://www.tcgplayer.com/product/201238)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $3.24 |
 
 
 
@@ -286,7 +509,88 @@ Unique designs: **14**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/175417_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wishiwashi 31/70](https://www.tcgplayer.com/product/175417)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201351_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wishiwashi (Secret) 240/236](https://www.tcgplayer.com/product/201351)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201238_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wishiwashi 62/236](https://www.tcgplayer.com/product/201238)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/175417_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wishiwashi 31/70](https://www.tcgplayer.com/product/175417)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/130939_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wishiwashi GX (Full Art) 133/145](https://www.tcgplayer.com/product/130939)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.22 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130938_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wishiwashi GX 38/145](https://www.tcgplayer.com/product/130938)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130938_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wishiwashi GX 38/145](https://www.tcgplayer.com/product/130938)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126915_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wishiwashi 44/149](https://www.tcgplayer.com/product/126915)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

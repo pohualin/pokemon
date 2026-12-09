@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **41** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **34**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kyogre - 117 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/732872)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $67.05 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kyogre - 117](https://www.tcgplayer.com/product/731799)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.69 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kyogre - 117 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/732872)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $66.74 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kyogre (What's Your Favorite Stamp) 026/103](https://www.tcgplayer.com/product/728528)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $38.20 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kyogre 026/103](https://www.tcgplayer.com/product/726519)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731799_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kyogre - 117](https://www.tcgplayer.com/product/731799)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.52 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **34**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716452_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kyogre 019/128](https://www.tcgplayer.com/product/716452)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -238,10 +379,10 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654373_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kyogre (Cosmos Holo) 034/132](https://www.tcgplayer.com/product/670787)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kyogre (What's Your Favorite Stamp) 026/103](https://www.tcgplayer.com/product/728528)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $40.06 |
 
 
 
@@ -254,7 +395,6 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654373_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kyogre 034/132](https://www.tcgplayer.com/product/654373)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -270,11 +410,11 @@ Unique designs: **34**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/619580_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kyogre ex - 178](https://www.tcgplayer.com/product/619580)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.03 |
 
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kyogre 026/103](https://www.tcgplayer.com/product/726519)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 
 
 
@@ -286,7 +426,6 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478135_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kyogre - 036/159 (Pixel Holo)](https://www.tcgplayer.com/product/575895)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.83 |
 
 
 
@@ -302,7 +441,188 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478135_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kyogre - 036/159 (Cosmos Holo)](https://www.tcgplayer.com/product/538731)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.96 |
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716452_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kyogre 019/128](https://www.tcgplayer.com/product/716452)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654373_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kyogre (Cosmos Holo) 034/132](https://www.tcgplayer.com/product/670787)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654373_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kyogre 034/132](https://www.tcgplayer.com/product/654373)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/619580_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kyogre ex - 178](https://www.tcgplayer.com/product/619580)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478135_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kyogre - 036/159 (Pixel Holo)](https://www.tcgplayer.com/product/575895)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478135_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kyogre - 036/159 (Cosmos Holo)](https://www.tcgplayer.com/product/538731)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/250298_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kyogre - 2023 (Shao Tong Yen) 003/025](https://www.tcgplayer.com/product/542074)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $5.08 |
 
 
@@ -350,7 +686,6 @@ Unique designs: **34**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/250298_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kyogre 003/025](https://www.tcgplayer.com/product/250298)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **34**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/477053_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kyogre V 037/159](https://www.tcgplayer.com/product/477053)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/250298_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kyogre 003/025](https://www.tcgplayer.com/product/250298)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
 
 
 
@@ -382,7 +718,71 @@ Unique designs: **34**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232414_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kyogre 021/072](https://www.tcgplayer.com/product/232414)<br>**Set:** Shining Fates<br>**Rarity:** Amazing Rare ✦<br>**Market:** $4.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/477053_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kyogre V 037/159](https://www.tcgplayer.com/product/477053)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232414_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kyogre 021/072](https://www.tcgplayer.com/product/232414)<br>**Set:** Shining Fates<br>**Rarity:** Amazing Rare ✦<br>**Market:** $4.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201229_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kyogre 53/236](https://www.tcgplayer.com/product/201229)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/172930_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kyogre - SM129 (Prerelease)](https://www.tcgplayer.com/product/172930)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $41.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131320_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kyogre - 53/160 (Cracked Ice Holo) 053/160](https://www.tcgplayer.com/product/131320)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $9.04 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **34**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Team Aqua's Kyogre - 3/95 (EX Team Magma vs Team Aqua) 003/095](https://www.tcgplayer.com/product/125256)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $14.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Team Aqua's Kyogre - 3/95 (EX Team Magma vs Team Aqua) 003/095](https://www.tcgplayer.com/product/125256)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $14.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98732_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Kyogre - XY51](https://www.tcgplayer.com/product/98732)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $42.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,6 +1102,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/96046_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Kyogre EX (148 Full Art) 148/160](https://www.tcgplayer.com/product/96046)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $191.72 |
 
 
@@ -574,7 +1134,39 @@ Unique designs: **34**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/95952_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Kyogre EX 54/160](https://www.tcgplayer.com/product/95952)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/95952_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Kyogre EX 54/160](https://www.tcgplayer.com/product/95952)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89788_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Team Aqua's Kyogre 3/95](https://www.tcgplayer.com/product/89788)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $518.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86559_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Kyogre EX 26/108](https://www.tcgplayer.com/product/86559)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $99.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86557_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Kyogre ex 95/100](https://www.tcgplayer.com/product/86557)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $349.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86555_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Kyogre ex - 001 (Nintendo Power Magazine)](https://www.tcgplayer.com/product/86555)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $73.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86551_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Kyogre (Shiny) SL6](https://www.tcgplayer.com/product/86551)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $371.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86549_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Kyogre 032/146](https://www.tcgplayer.com/product/86549)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $14.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/86547_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Kyogre - 006/106](https://www.tcgplayer.com/product/86547)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $69.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aggron 122/167](https://www.tcgplayer.com/product/550166)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aggron 122/167](https://www.tcgplayer.com/product/550166)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **25**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263815_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Aggron VMAX 097/172](https://www.tcgplayer.com/product/263815)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **25**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263814_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aggron V 096/172](https://www.tcgplayer.com/product/263814)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263815_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Aggron VMAX 097/172](https://www.tcgplayer.com/product/263815)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263814_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aggron V 096/172](https://www.tcgplayer.com/product/263814)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241786_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Aggron 111/198](https://www.tcgplayer.com/product/241786)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189224_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Aggron 125/214](https://www.tcgplayer.com/product/189224)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/97060_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Team Magma's Aggron 14/34](https://www.tcgplayer.com/product/97060)<br>**Set:** Double Crisis<br>**Rarity:** Holo Rare ★<br>**Market:** $3.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **25**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96051_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Aggron EX (153 Full Art) 153/160](https://www.tcgplayer.com/product/96051)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96051_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Aggron EX (153 Full Art) 153/160](https://www.tcgplayer.com/product/96051)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **25**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/95991_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Aggron EX 93/160](https://www.tcgplayer.com/product/95991)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/95991_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Aggron EX 93/160](https://www.tcgplayer.com/product/95991)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83484_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Aggron ex 89/100](https://www.tcgplayer.com/product/83484)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $78.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83482_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Aggron 59/101](https://www.tcgplayer.com/product/83482)<br>**Set:** Plasma Blast<br>**Rarity:** Rare ★<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83480_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Aggron 1/102](https://www.tcgplayer.com/product/83480)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $9.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83478_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Aggron 1/123](https://www.tcgplayer.com/product/83478)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $21.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83476_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Aggron 2/92](https://www.tcgplayer.com/product/83476)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $29.28 |
 
 
@@ -542,7 +1070,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83475_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Aggron 1/109](https://www.tcgplayer.com/product/83475)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $37.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

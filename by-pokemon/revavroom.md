@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/554296_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Revavroom - 121 (Cosmos Holo)](https://www.tcgplayer.com/product/560618)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560392_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Revavroom ex - 081/064](https://www.tcgplayer.com/product/560392)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.73 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560325_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Revavroom ex - 015/064](https://www.tcgplayer.com/product/560325)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.72 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560392_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Revavroom ex - 081/064](https://www.tcgplayer.com/product/560392)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560325_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Revavroom ex - 015/064](https://www.tcgplayer.com/product/560325)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/535153_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Revavroom - 193/091](https://www.tcgplayer.com/product/535153)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/488030_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Revavroom - 142/198](https://www.tcgplayer.com/product/515449)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/488030_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Revavroom - 142/198](https://www.tcgplayer.com/product/515449)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/488030_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Revavroom 142/198](https://www.tcgplayer.com/product/488030)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/487756_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Revavroom - 008 (Prerelease)](https://www.tcgplayer.com/product/487756)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.13 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509982_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Revavroom ex - 224/197](https://www.tcgplayer.com/product/509982)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.30 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/487756_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Revavroom - 008 (Prerelease)](https://www.tcgplayer.com/product/487756)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.16 |
 
 
 
@@ -382,7 +718,6 @@ Unique designs: **12**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/509965_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Revavroom ex - 216/197](https://www.tcgplayer.com/product/509965)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.81 |
 
 
 
@@ -398,7 +733,88 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/509943_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Revavroom ex 156/197](https://www.tcgplayer.com/product/509943)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.70 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509982_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Revavroom ex - 224/197](https://www.tcgplayer.com/product/509982)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/509965_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Revavroom ex - 216/197](https://www.tcgplayer.com/product/509965)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/509943_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Revavroom ex 156/197](https://www.tcgplayer.com/product/509943)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

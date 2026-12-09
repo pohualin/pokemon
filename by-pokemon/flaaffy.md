@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **32** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693487_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flaaffy 028/086](https://www.tcgplayer.com/product/693487)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Flaaffy 073/182](https://www.tcgplayer.com/product/632883)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693487_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flaaffy 028/086](https://www.tcgplayer.com/product/693487)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Flaaffy 073/182](https://www.tcgplayer.com/product/632883)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flaaffy - Pikachu 37 108](https://www.tcgplayer.com/product/556911)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/496972_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Flaaffy - 015](https://www.tcgplayer.com/product/496972)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy - 055/203](https://www.tcgplayer.com/product/476011)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
 
 
 
@@ -286,7 +541,8 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy 055/203](https://www.tcgplayer.com/product/246897)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy - 055/203](https://www.tcgplayer.com/product/476011)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
 
 
 
@@ -302,7 +558,71 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452017_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flaaffy TG03/TG30](https://www.tcgplayer.com/product/452017)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246897_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flaaffy 055/203](https://www.tcgplayer.com/product/246897)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452017_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flaaffy TG03/TG30](https://www.tcgplayer.com/product/452017)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253284_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flaaffy (Secret) 280/264](https://www.tcgplayer.com/product/253284)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253284_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flaaffy (Secret) 280/264](https://www.tcgplayer.com/product/253284)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241705_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Flaaffy 048/198](https://www.tcgplayer.com/product/241705)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
@@ -382,7 +750,6 @@ Unique designs: **32**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219394_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Flaaffy 056/189](https://www.tcgplayer.com/product/219394)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
 
@@ -398,7 +765,56 @@ Unique designs: **32**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/183815_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Flaaffy 42/181](https://www.tcgplayer.com/product/183815)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219394_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Flaaffy 056/189](https://www.tcgplayer.com/product/219394)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/183815_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Flaaffy 42/181](https://www.tcgplayer.com/product/183815)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/121128_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Flaaffy 39/114](https://www.tcgplayer.com/product/121128)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85486_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Flaaffy 39/124](https://www.tcgplayer.com/product/85486)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **32**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85485_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Flaaffy 43/95](https://www.tcgplayer.com/product/85485)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85485_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Flaaffy 43/95](https://www.tcgplayer.com/product/85485)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85483_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Flaaffy (#3) 3/30](https://www.tcgplayer.com/product/85483)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85481_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Flaaffy 48/127](https://www.tcgplayer.com/product/85481)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85479_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Flaaffy 50/132](https://www.tcgplayer.com/product/85479)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **32**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85477_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Flaaffy 047/147](https://www.tcgplayer.com/product/85477)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $16.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85477_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Flaaffy 047/147](https://www.tcgplayer.com/product/85477)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $15.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/85475_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Flaaffy 077/165](https://www.tcgplayer.com/product/85475)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $10.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **32**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85473_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Flaaffy 28/64](https://www.tcgplayer.com/product/85473)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $8.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85473_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Flaaffy 28/64](https://www.tcgplayer.com/product/85473)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $8.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/84595_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Dark Flaaffy 034/105](https://www.tcgplayer.com/product/84595)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $20.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

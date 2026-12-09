@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goldeen - 087/084](https://www.tcgplayer.com/product/704844)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goldeen - 087/084](https://www.tcgplayer.com/product/704844)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen (Master Ball Pattern) 020/131](https://www.tcgplayer.com/product/610651)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen (Master Ball Pattern) 020/131](https://www.tcgplayer.com/product/610651)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen 020/131](https://www.tcgplayer.com/product/610375)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550088_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goldeen 044/167](https://www.tcgplayer.com/product/550088)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen 020/131](https://www.tcgplayer.com/product/610375)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550088_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goldeen 044/167](https://www.tcgplayer.com/product/550088)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208345_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Goldeen (046) 046/202](https://www.tcgplayer.com/product/208345)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189147_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Goldeen 48/214](https://www.tcgplayer.com/product/189147)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/118849_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Goldeen (26)](https://www.tcgplayer.com/product/118849)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107146_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Goldeen 27/162](https://www.tcgplayer.com/product/107146)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87528_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Misty's Goldeen (30) 030/132](https://www.tcgplayer.com/product/87528)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $15.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87528_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Misty's Goldeen (30) 030/132](https://www.tcgplayer.com/product/87528)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $15.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85808_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Goldeen 3/12](https://www.tcgplayer.com/product/85808)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85806_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Goldeen 61/107](https://www.tcgplayer.com/product/85806)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85804_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Goldeen 078/147](https://www.tcgplayer.com/product/85804)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $7.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,6 @@ Unique designs: **24**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85801_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Goldeen 45/64](https://www.tcgplayer.com/product/85801)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $8.17 |
 
 
 
@@ -542,7 +1053,8 @@ Unique designs: **24**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/45156_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Goldeen 53/64](https://www.tcgplayer.com/product/45156)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.36 |
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85801_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Goldeen 45/64](https://www.tcgplayer.com/product/85801)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $8.26 |
 
 
 
@@ -558,7 +1070,71 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/42528_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Goldeen 076/130](https://www.tcgplayer.com/product/42528)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/45156_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Goldeen 53/64](https://www.tcgplayer.com/product/45156)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/42528_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Goldeen 076/130](https://www.tcgplayer.com/product/42528)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

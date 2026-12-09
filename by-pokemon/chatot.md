@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542902_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chatot - 181/162](https://www.tcgplayer.com/product/542902)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542902_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chatot - 181/162](https://www.tcgplayer.com/product/542902)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84240_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chatot - 2009 (Stephen Silvestro) 55/100](https://www.tcgplayer.com/product/479870)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84240_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chatot - 2008 (Dylan Lefavour) 55/100](https://www.tcgplayer.com/product/479766)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84240_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chatot 55/100](https://www.tcgplayer.com/product/84240)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $1.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272370_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chatot 129/189](https://www.tcgplayer.com/product/272370)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213242_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chatot 142/192](https://www.tcgplayer.com/product/213242)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107247_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chatot 128/162](https://www.tcgplayer.com/product/107247)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107247_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chatot 128/162](https://www.tcgplayer.com/product/107247)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84244_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chatot (Team Plasma) 77/101](https://www.tcgplayer.com/product/84244)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84242_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Chatot 95](https://www.tcgplayer.com/product/84242)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84239_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Chatot 74/130](https://www.tcgplayer.com/product/84239)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

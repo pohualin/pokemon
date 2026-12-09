@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **57** across **38** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **47**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **47**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magneton 046/132](https://www.tcgplayer.com/product/654385)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **47**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589993_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magneton - 059/191](https://www.tcgplayer.com/product/648690)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magneton 046/132](https://www.tcgplayer.com/product/654385)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589993_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magneton - 059/191](https://www.tcgplayer.com/product/648690)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/594385_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magneton - 153 (Staff)](https://www.tcgplayer.com/product/607015)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $39.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **47**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/594386_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magneton - 159 (Pokémon Center Exclusive)](https://www.tcgplayer.com/product/594468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $37.89 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **47**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/594386_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magneton - 159](https://www.tcgplayer.com/product/594386)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.57 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/594386_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magneton - 159 (Pokémon Center Exclusive)](https://www.tcgplayer.com/product/594468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $37.90 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **47**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516649_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magneton 082/165](https://www.tcgplayer.com/product/516649)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/594386_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magneton - 159](https://www.tcgplayer.com/product/594386)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516649_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magneton 082/165](https://www.tcgplayer.com/product/516649)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487917_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magneton 064/198](https://www.tcgplayer.com/product/487917)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87110_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magneton - 2011 (Gustavo Wada) 43/102](https://www.tcgplayer.com/product/480423)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $8.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86157_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Holon's Magneton - 2007 (Jeremy Scharff-Kim) 22/113](https://www.tcgplayer.com/product/479693)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86157_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Holon's Magneton - 2006 (Jason Klaczynski) 22/113](https://www.tcgplayer.com/product/477770)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/477400_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magneton - 2004 (Kevin Nguyen) 17/097](https://www.tcgplayer.com/product/477401)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,6 @@ Unique designs: **47**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272307_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magneton 106/189](https://www.tcgplayer.com/product/272307)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -478,7 +925,8 @@ Unique designs: **47**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201243_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magneton 69/236](https://www.tcgplayer.com/product/201243)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $1.11 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272307_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magneton 106/189](https://www.tcgplayer.com/product/272307)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -494,7 +942,71 @@ Unique designs: **47**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197790_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magneton SV28/SV94](https://www.tcgplayer.com/product/197790)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201243_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magneton 69/236](https://www.tcgplayer.com/product/201243)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197790_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magneton SV28/SV94](https://www.tcgplayer.com/product/197790)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/165686_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magneton 35/131](https://www.tcgplayer.com/product/165686)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,6 @@ Unique designs: **47**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/131310_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Magneton - 38/108 (XY Evolutions) 038/108](https://www.tcgplayer.com/product/131310)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.19 |
 
 
 
@@ -574,7 +1117,8 @@ Unique designs: **47**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/124051_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Magneton 38/108](https://www.tcgplayer.com/product/124051)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $2.67 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/131310_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Magneton - 38/108 (XY Evolutions) 038/108](https://www.tcgplayer.com/product/131310)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.20 |
 
 
 
@@ -590,7 +1134,71 @@ Unique designs: **47**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/107172_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Magneton 53/162](https://www.tcgplayer.com/product/107172)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/124051_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Magneton 38/108](https://www.tcgplayer.com/product/124051)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/107172_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Magneton 53/162](https://www.tcgplayer.com/product/107172)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,6 @@ Unique designs: **47**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42433_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magneton 009/102](https://www.tcgplayer.com/product/42433)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $31.08 |
 
 
 
@@ -638,7 +1245,56 @@ Unique designs: **47**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/106528_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Magneton (26)](https://www.tcgplayer.com/product/106528)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $13.72 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42433_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magneton 009/102](https://www.tcgplayer.com/product/42433)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $31.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/106528_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Magneton (26)](https://www.tcgplayer.com/product/106528)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $13.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87111_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Magneton (44)](https://www.tcgplayer.com/product/87111)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87108_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Magneton (42)](https://www.tcgplayer.com/product/87108)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87106_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Magneton 16/108](https://www.tcgplayer.com/product/87106)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/87104_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Magneton 48/113](https://www.tcgplayer.com/product/87104)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
 
 
@@ -782,7 +1550,39 @@ Unique designs: **47**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87103_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Magneton 5/10](https://www.tcgplayer.com/product/87103)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87103_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Magneton 5/10](https://www.tcgplayer.com/product/87103)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,6 @@ Unique designs: **47**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/87101_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Magneton - 35/97](https://www.tcgplayer.com/product/87101)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
 
 
 
@@ -830,7 +1629,56 @@ Unique designs: **47**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87100_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Magneton - 17/97](https://www.tcgplayer.com/product/87100)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.96 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/87101_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Magneton - 35/97](https://www.tcgplayer.com/product/87101)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87100_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Magneton - 17/97](https://www.tcgplayer.com/product/87100)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **47**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87097_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Magneton 022/147](https://www.tcgplayer.com/product/87097)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $26.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87097_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Magneton 022/147](https://www.tcgplayer.com/product/87097)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $27.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1774,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87095_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Magneton (H18)](https://www.tcgplayer.com/product/87095)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $250.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1838,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87092_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Magneton 10/64](https://www.tcgplayer.com/product/87092)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $94.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1902,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/87089_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Magneton (19) 019/144](https://www.tcgplayer.com/product/87089)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $51.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1966,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84626_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Dark Magneton 39/109](https://www.tcgplayer.com/product/84626)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $4.61 |
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **47**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/84625_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Dark Magneton (28)](https://www.tcgplayer.com/product/84625)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $15.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/84625_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Dark Magneton (28)](https://www.tcgplayer.com/product/84625)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $15.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,6 +2062,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/44420_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Magneton (11)](https://www.tcgplayer.com/product/44420)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $68.01 |
 
 
@@ -1054,7 +2094,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/42497_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Magneton 009/130](https://www.tcgplayer.com/product/42497)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $26.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

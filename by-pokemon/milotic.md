@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **34** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632866_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Milotic 053/182](https://www.tcgplayer.com/product/632866)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590006_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Milotic ex - 237/191](https://www.tcgplayer.com/product/590006)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $97.64 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632866_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Milotic 053/182](https://www.tcgplayer.com/product/632866)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590005_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Milotic ex - 217/191](https://www.tcgplayer.com/product/590005)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590004_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Milotic ex - 042/191](https://www.tcgplayer.com/product/590004)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.71 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590006_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Milotic ex - 237/191](https://www.tcgplayer.com/product/590006)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $97.43 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **30**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550094_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Milotic 050/167](https://www.tcgplayer.com/product/550094)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -238,7 +379,122 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523645_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Milotic 036/182](https://www.tcgplayer.com/product/523645)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590005_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Milotic ex - 217/191](https://www.tcgplayer.com/product/590005)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590004_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Milotic ex - 042/191](https://www.tcgplayer.com/product/590004)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550094_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Milotic 050/167](https://www.tcgplayer.com/product/550094)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523645_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Milotic 036/182](https://www.tcgplayer.com/product/523645)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87452_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Milotic 12/101](https://www.tcgplayer.com/product/87452)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $85.09 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **30**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/452016_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Milotic TG02/TG30](https://www.tcgplayer.com/product/452016)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.25 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **30**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451675_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Milotic 040/195](https://www.tcgplayer.com/product/451675)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/452016_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Milotic TG02/TG30](https://www.tcgplayer.com/product/452016)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.49 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **30**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246851_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Milotic 038/203](https://www.tcgplayer.com/product/246851)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451675_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Milotic 040/195](https://www.tcgplayer.com/product/451675)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246851_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Milotic 038/203](https://www.tcgplayer.com/product/246851)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/91393_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Milotic - 28/124 028/124](https://www.tcgplayer.com/product/91393)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213122_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Milotic V (Full Art) 179/192](https://www.tcgplayer.com/product/213122)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/175412_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Milotic 29/70](https://www.tcgplayer.com/product/175412)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/164213_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Milotic - 70/147 (Prerelease)](https://www.tcgplayer.com/product/164213)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $49.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **30**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/125074_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Milotic C - 35/147 (DPPt Supreme Victors) 035/147](https://www.tcgplayer.com/product/125074)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $12.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/125074_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Milotic C - 35/147 (DPPt Supreme Victors) 035/147](https://www.tcgplayer.com/product/125074)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $12.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/131326_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Milotic - 23/106 (XY Flashfire) 023/106](https://www.tcgplayer.com/product/131326)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **30**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95941_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Milotic 44/160](https://www.tcgplayer.com/product/95941)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $2.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95941_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Milotic 44/160](https://www.tcgplayer.com/product/95941)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87460_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Milotic ex 96/106](https://www.tcgplayer.com/product/87460)<br>**Set:** EX Emerald<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87458_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Milotic (Delta Species) 5/101](https://www.tcgplayer.com/product/87458)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Holo Rare ★<br>**Market:** $104.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87456_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Milotic (Shiny) SH7](https://www.tcgplayer.com/product/87456)<br>**Set:** Supreme Victors<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $298.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1326,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/87454_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Milotic 25/106](https://www.tcgplayer.com/product/87454)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $15.64 |
 
 
@@ -686,7 +1358,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87453_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Milotic 8/106](https://www.tcgplayer.com/product/87453)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $29.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

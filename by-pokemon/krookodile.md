@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693504_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krookodile ex 055/086](https://www.tcgplayer.com/product/693504)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693504_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krookodile ex 055/086](https://www.tcgplayer.com/product/693504)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Krookodile (Poke Ball Pattern) 059/086](https://www.tcgplayer.com/product/642753)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Krookodile 059/086](https://www.tcgplayer.com/product/642511)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/488006_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Krookodile 117/198](https://www.tcgplayer.com/product/488006)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/247288_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Krookodile - 65/114 (Cracked Ice Holo) 065/114](https://www.tcgplayer.com/product/247288)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $24.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/217632_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Krookodile - 66/108 (Cosmos Holo) 066/108](https://www.tcgplayer.com/product/220179)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $28.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/189216_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Krookodile 116/214](https://www.tcgplayer.com/product/189216)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/173098_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Krookodile - 62/98 (BW Emerging Powers) 062/098](https://www.tcgplayer.com/product/173098)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/173098_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Krookodile - 62/98 (BW Emerging Powers) 062/098](https://www.tcgplayer.com/product/173098)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/96388_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Krookodile EX - XY25](https://www.tcgplayer.com/product/96388)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $8.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86545_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Krookodile 71/146](https://www.tcgplayer.com/product/86545)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86545_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Krookodile 71/146](https://www.tcgplayer.com/product/86545)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86543_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Krookodile 66/108](https://www.tcgplayer.com/product/86543)<br>**Set:** Dark Explorers<br>**Rarity:** Holo Rare ★<br>**Market:** $2.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86541_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Krookodile 65/114](https://www.tcgplayer.com/product/86541)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $5.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

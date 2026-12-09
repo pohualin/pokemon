@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654383_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eiscue 044/132](https://www.tcgplayer.com/product/654383)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654383_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eiscue 044/132](https://www.tcgplayer.com/product/654383)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509753_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eiscue ex 042/197](https://www.tcgplayer.com/product/509753)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.76 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509979_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eiscue ex - 222/197](https://www.tcgplayer.com/product/509979)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.15 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509753_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eiscue ex 042/197](https://www.tcgplayer.com/product/509753)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509959_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eiscue ex - 210/197](https://www.tcgplayer.com/product/509959)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509979_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eiscue ex - 222/197](https://www.tcgplayer.com/product/509979)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509959_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eiscue ex - 210/197](https://www.tcgplayer.com/product/509959)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497459_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Eiscue - 048/193](https://www.tcgplayer.com/product/497459)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263745_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Eiscue 044/172](https://www.tcgplayer.com/product/263745)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213136_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Eiscue V - 055/192 (Holiday Calendar)](https://www.tcgplayer.com/product/283298)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.28 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263745_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Eiscue 044/172](https://www.tcgplayer.com/product/263745)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213136_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Eiscue V - 055/192 (Holiday Calendar)](https://www.tcgplayer.com/product/283298)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213135_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Eiscue - 054/192 (Cosmos Holo)](https://www.tcgplayer.com/product/268051)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213135_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Eiscue 054/192](https://www.tcgplayer.com/product/213135)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213135_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Eiscue 054/192](https://www.tcgplayer.com/product/213135)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **12**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246876_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Eiscue 047/203](https://www.tcgplayer.com/product/246876)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246876_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Eiscue 047/203](https://www.tcgplayer.com/product/246876)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -399,6 +799,22 @@ Unique designs: **12**
 
 
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232390_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Eiscue SV035/SV122](https://www.tcgplayer.com/product/232390)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

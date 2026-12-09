@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **40** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mawile 032/088](https://www.tcgplayer.com/product/684416)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675956_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mawile - 144/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677105)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mawile 032/088](https://www.tcgplayer.com/product/684416)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675956_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mawile - 144/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677105)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675956_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mawile - 144/217](https://www.tcgplayer.com/product/675956)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **35**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676058_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mawile - 246/217](https://www.tcgplayer.com/product/676058)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.79 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675956_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mawile - 144/217](https://www.tcgplayer.com/product/675956)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **35**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654433_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Mawile ex - 094/132](https://www.tcgplayer.com/product/671667)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676058_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mawile - 246/217](https://www.tcgplayer.com/product/676058)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654433_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Mawile ex - 094/132](https://www.tcgplayer.com/product/671667)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **35**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654501_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Mawile ex - 162/132](https://www.tcgplayer.com/product/654501)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654501_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Mawile ex - 162/132](https://www.tcgplayer.com/product/654501)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **35**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/513428_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mawile - 039 (Prerelease) [Staff]](https://www.tcgplayer.com/product/513429)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $51.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/513428_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mawile - 039 (Prerelease) [Staff]](https://www.tcgplayer.com/product/513429)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $51.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/511758_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mawile - 089/197](https://www.tcgplayer.com/product/511758)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **35**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509922_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mawile - 143/197](https://www.tcgplayer.com/product/509922)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509922_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mawile - 143/197](https://www.tcgplayer.com/product/509922)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **35**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451826_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mawile V (Full Art) 178/195](https://www.tcgplayer.com/product/451826)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.36 |
 
 
 
@@ -398,7 +765,8 @@ Unique designs: **35**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451725_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mawile VSTAR 071/195](https://www.tcgplayer.com/product/451725)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.08 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451826_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mawile V (Full Art) 178/195](https://www.tcgplayer.com/product/451826)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.37 |
 
 
 
@@ -414,7 +782,6 @@ Unique designs: **35**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/451724_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mawile V 070/195](https://www.tcgplayer.com/product/451724)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
 
 
 
@@ -430,7 +797,88 @@ Unique designs: **35**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/450295_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Mawile V TG17/TG30](https://www.tcgplayer.com/product/450295)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.59 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451725_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mawile VSTAR 071/195](https://www.tcgplayer.com/product/451725)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/451724_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mawile V 070/195](https://www.tcgplayer.com/product/451724)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/450295_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Mawile V TG17/TG30](https://www.tcgplayer.com/product/450295)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/253290_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Mawile 119/264](https://www.tcgplayer.com/product/253290)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/208440_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Mawile 129/202](https://www.tcgplayer.com/product/208440)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/195125_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Mawile GX (Secret) 246/236](https://www.tcgplayer.com/product/195125)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $27.03 |
 
 
@@ -542,7 +1070,39 @@ Unique designs: **35**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/195124_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Mawile GX (Full Art) 227/236](https://www.tcgplayer.com/product/195124)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/195124_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Mawile GX (Full Art) 227/236](https://www.tcgplayer.com/product/195124)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/170916_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Mawile 91/168](https://www.tcgplayer.com/product/170916)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **35**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/149087_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Mawile 64/111](https://www.tcgplayer.com/product/149087)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/149087_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Mawile 64/111](https://www.tcgplayer.com/product/149087)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/118859_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Mawile EX XY103](https://www.tcgplayer.com/product/118859)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $13.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **35**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87265_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Mawile 80/116](https://www.tcgplayer.com/product/87265)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87265_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Mawile 80/116](https://www.tcgplayer.com/product/87265)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87263_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Mawile 56/90](https://www.tcgplayer.com/product/87263)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.47 |
 
 
@@ -702,7 +1390,39 @@ Unique designs: **35**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87262_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Mawile 33](https://www.tcgplayer.com/product/87262)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $4.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87262_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Mawile 33](https://www.tcgplayer.com/product/87262)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $4.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87260_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Mawile 17/108](https://www.tcgplayer.com/product/87260)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/87257_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Mawile 9/100](https://www.tcgplayer.com/product/87257)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $64.40 |
 
 
@@ -782,7 +1550,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87258_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Mawile 23/110](https://www.tcgplayer.com/product/87258)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $6.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

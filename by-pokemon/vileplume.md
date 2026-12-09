@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662238_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vileplume 003/094](https://www.tcgplayer.com/product/662238)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675815_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Erika's Vileplume ex 003/217](https://www.tcgplayer.com/product/675815)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.85 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662238_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vileplume 003/094](https://www.tcgplayer.com/product/662238)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675815_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Erika's Vileplume ex 003/217](https://www.tcgplayer.com/product/675815)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516159_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vileplume 045/165](https://www.tcgplayer.com/product/516159)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516159_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vileplume 045/165](https://www.tcgplayer.com/product/516159)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90381_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vileplume - 2011 (Ross Cawthon) 24/90](https://www.tcgplayer.com/product/480517)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283865_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vileplume 003/196](https://www.tcgplayer.com/product/283865)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201610_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vileplume GX (Secret) 250/236](https://www.tcgplayer.com/product/201610)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $65.01 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283865_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vileplume 003/196](https://www.tcgplayer.com/product/283865)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201610_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vileplume GX (Secret) 250/236](https://www.tcgplayer.com/product/201610)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $64.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **28**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201139_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Vileplume GX 4/236](https://www.tcgplayer.com/product/201139)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201139_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Vileplume GX 4/236](https://www.tcgplayer.com/product/201139)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/188910_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Vileplume - 3/149 (BW Boundaries Crossed) 003/149](https://www.tcgplayer.com/product/188910)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/138276_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Vileplume 6/147](https://www.tcgplayer.com/product/138276)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **28**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/100615_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Vileplume 3/98](https://www.tcgplayer.com/product/100615)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/100615_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Vileplume 3/98](https://www.tcgplayer.com/product/100615)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90383_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vileplume (Delta Species) 17/110](https://www.tcgplayer.com/product/90383)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $39.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90380_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Vileplume 45/146](https://www.tcgplayer.com/product/90380)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $3.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **28**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90378_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Vileplume 043/147](https://www.tcgplayer.com/product/90378)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $27.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90378_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Vileplume 043/147](https://www.tcgplayer.com/product/90378)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $28.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90376_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Vileplume (31) 031/165](https://www.tcgplayer.com/product/90376)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $78.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84668_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dark Vileplume (30)](https://www.tcgplayer.com/product/84668)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $15.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,6 +1230,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/46474_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Vileplume 17/18](https://www.tcgplayer.com/product/46474)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $110.02 |
 
 
@@ -638,7 +1262,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/45126_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Vileplume (15)](https://www.tcgplayer.com/product/45126)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $157.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

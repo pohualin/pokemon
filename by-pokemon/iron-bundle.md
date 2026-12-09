@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523666_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Bundle 056/182](https://www.tcgplayer.com/product/523666)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550106_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Bundle (Holiday Calendar) 062/167](https://www.tcgplayer.com/product/565434)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/526586_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Bundle - 058 (Prerelease) [Staff]](https://www.tcgplayer.com/product/548553)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $26.58 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/526586_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Bundle - 058 (Prerelease)](https://www.tcgplayer.com/product/526586)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/526586_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Bundle - 058 (Prerelease)](https://www.tcgplayer.com/product/526586)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **5**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Bundle - 066](https://www.tcgplayer.com/product/526656)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Bundle - 066](https://www.tcgplayer.com/product/526656)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

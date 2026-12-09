@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togedemaru ex 149/217](https://www.tcgplayer.com/product/675961)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togedemaru - 104/094](https://www.tcgplayer.com/product/662233)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.80 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togedemaru ex 149/217](https://www.tcgplayer.com/product/675961)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togedemaru - 104/094](https://www.tcgplayer.com/product/662233)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togedemaru 050/159](https://www.tcgplayer.com/product/623477)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togedemaru 050/159](https://www.tcgplayer.com/product/623477)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509938_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Togedemaru 151/197](https://www.tcgplayer.com/product/509938)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253336_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Togedemaru 187/264](https://www.tcgplayer.com/product/253336)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201247_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Togedemaru - 73/236](https://www.tcgplayer.com/product/201247)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/139098_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Togedemaru - SM44](https://www.tcgplayer.com/product/139098)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/127514_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Togedemaru - SM09](https://www.tcgplayer.com/product/127514)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $1.17 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/126924_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Togedemaru 53/149](https://www.tcgplayer.com/product/126924)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

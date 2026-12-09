@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Energy Symbol Pattern) 023/217](https://www.tcgplayer.com/product/677011)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Energy Symbol Pattern) 023/217](https://www.tcgplayer.com/product/677011)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma 023/217](https://www.tcgplayer.com/product/675835)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630810_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Slugma 035/182](https://www.tcgplayer.com/product/630810)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma 023/217](https://www.tcgplayer.com/product/675835)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slugma 028/167](https://www.tcgplayer.com/product/550072)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630810_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Slugma 035/182](https://www.tcgplayer.com/product/630810)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slugma 028/167](https://www.tcgplayer.com/product/550072)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89342_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slugma - 2005 (Michael Gonzalez) 74/107](https://www.tcgplayer.com/product/477585)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $9.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283892_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slugma 021/196](https://www.tcgplayer.com/product/283892)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226398_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slugma 027/185](https://www.tcgplayer.com/product/226398)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226398_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slugma 027/185](https://www.tcgplayer.com/product/226398)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178846_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Slugma 43/214](https://www.tcgplayer.com/product/178846)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/95906_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Slugma 22/160](https://www.tcgplayer.com/product/95906)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89347_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Slugma 20/146](https://www.tcgplayer.com/product/89347)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89345_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Slugma 83/106](https://www.tcgplayer.com/product/89345)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89343_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Slugma - 075/107](https://www.tcgplayer.com/product/89343)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89340_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Slugma 72/97](https://www.tcgplayer.com/product/89340)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89338_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Slugma (98) 098/144](https://www.tcgplayer.com/product/89338)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $19.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89336_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Slugma 53/64](https://www.tcgplayer.com/product/89336)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

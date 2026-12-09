@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **34** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704792_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spiritomb - 035/084 (Non-Holo)](https://www.tcgplayer.com/product/707028)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $16.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704792_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spiritomb - 035/084 (Non-Holo)](https://www.tcgplayer.com/product/707028)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $16.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675945_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Spiritomb - 133/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677098)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675945_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Spiritomb - 133/217 (Poke Ball)](https://www.tcgplayer.com/product/676958)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675945_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Spiritomb - 133/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677098)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675945_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Spiritomb - 133/217 (Poke Ball)](https://www.tcgplayer.com/product/676958)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cynthia's Spiritomb - 244/217](https://www.tcgplayer.com/product/676056)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.29 |
 
 
 
@@ -254,8 +477,8 @@ Unique designs: **26**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spiritomb - 087/132 (Pokeween 2025)](https://www.tcgplayer.com/product/661700)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.25 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cynthia's Spiritomb - 244/217](https://www.tcgplayer.com/product/676056)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.54 |
 
 
 
@@ -270,7 +493,6 @@ Unique designs: **26**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spiritomb - 087/132](https://www.tcgplayer.com/product/654426)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -286,9 +508,9 @@ Unique designs: **26**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654487_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spiritomb - 148/132](https://www.tcgplayer.com/product/654487)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.43 |
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spiritomb - 087/132 (Pokeween 2025)](https://www.tcgplayer.com/product/661700)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.38 |
 
 
 
@@ -302,7 +524,6 @@ Unique designs: **26**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/632937_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cynthia's Spiritomb 129/182](https://www.tcgplayer.com/product/632937)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -318,7 +539,122 @@ Unique designs: **26**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488017_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spiritomb - 129/198 (Cosmos Holo)](https://www.tcgplayer.com/product/619034)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spiritomb - 087/132](https://www.tcgplayer.com/product/654426)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654487_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spiritomb - 148/132](https://www.tcgplayer.com/product/654487)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/632937_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cynthia's Spiritomb 129/182](https://www.tcgplayer.com/product/632937)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488017_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spiritomb - 129/198 (Cosmos Holo)](https://www.tcgplayer.com/product/619034)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497504_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spiritomb - 089/193 (Cosmos Holo)](https://www.tcgplayer.com/product/538740)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 
 
 
@@ -366,7 +701,56 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497504_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spiritomb 089/193](https://www.tcgplayer.com/product/497504)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497504_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spiritomb - 089/193 (Cosmos Holo)](https://www.tcgplayer.com/product/538740)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497504_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spiritomb 089/193](https://www.tcgplayer.com/product/497504)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89466_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spiritomb - 2010 (Michael Pramawat) 32/99](https://www.tcgplayer.com/product/480112)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241777_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Spiritomb - 103/198](https://www.tcgplayer.com/product/476054)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.87 |
 
 
@@ -446,7 +878,6 @@ Unique designs: **26**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241777_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Spiritomb 103/198](https://www.tcgplayer.com/product/241777)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -462,7 +893,56 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/284269_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Spiritomb TG09/TG30](https://www.tcgplayer.com/product/284269)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.38 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241777_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Spiritomb 103/198](https://www.tcgplayer.com/product/241777)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/284269_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Spiritomb TG09/TG30](https://www.tcgplayer.com/product/284269)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **26**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263806_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spiritomb 089/172](https://www.tcgplayer.com/product/263806)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263806_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spiritomb 089/172](https://www.tcgplayer.com/product/263806)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/189212_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Spiritomb 112/214](https://www.tcgplayer.com/product/189212)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $3.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/164282_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Spiritomb - 32/99 (League Promo) 032/099](https://www.tcgplayer.com/product/164282)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $9.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/146709_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Spiritomb 47/73](https://www.tcgplayer.com/product/146709)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,6 +1230,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/94513_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Spiritomb 55/119](https://www.tcgplayer.com/product/94513)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
 
 
@@ -638,7 +1262,39 @@ Unique designs: **26**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89469_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Spiritomb C 84](https://www.tcgplayer.com/product/89469)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89469_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Spiritomb C 84](https://www.tcgplayer.com/product/89469)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1326,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89467_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Spiritomb 10/102](https://www.tcgplayer.com/product/89467)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $5.91 |
 
 
@@ -686,7 +1358,39 @@ Unique designs: **26**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89465_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Spiritomb 16/146](https://www.tcgplayer.com/product/89465)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $13.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89465_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Spiritomb 16/146](https://www.tcgplayer.com/product/89465)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $13.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

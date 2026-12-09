@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **33** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beedrill ex - 098/086](https://www.tcgplayer.com/product/693454)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.57 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beedrill ex - 003/086](https://www.tcgplayer.com/product/693453)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beedrill ex - 098/086](https://www.tcgplayer.com/product/693454)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.31 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502564_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beedrill 015/165](https://www.tcgplayer.com/product/502564)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beedrill ex - 003/086](https://www.tcgplayer.com/product/693453)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502564_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beedrill 015/165](https://www.tcgplayer.com/product/502564)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83771_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beedrill 15/111](https://www.tcgplayer.com/product/83771)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83770_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beedrill 13/106](https://www.tcgplayer.com/product/83770)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $1.39 |
 
 
@@ -270,7 +526,6 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272413_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Beedrill V (Alternate Full Art) 161/189](https://www.tcgplayer.com/product/272413)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $68.01 |
 
 
 
@@ -286,7 +541,8 @@ Unique designs: **30**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272412_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beedrill V (Full Art) 160/189](https://www.tcgplayer.com/product/272412)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.25 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272413_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Beedrill V (Alternate Full Art) 161/189](https://www.tcgplayer.com/product/272413)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $68.02 |
 
 
 
@@ -302,7 +558,71 @@ Unique designs: **30**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272201_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Beedrill V 001/189](https://www.tcgplayer.com/product/272201)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272412_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beedrill V (Full Art) 160/189](https://www.tcgplayer.com/product/272412)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272201_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Beedrill V 001/189](https://www.tcgplayer.com/product/272201)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **30**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226362_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Beedrill 003/185](https://www.tcgplayer.com/product/226362)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226362_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Beedrill 003/185](https://www.tcgplayer.com/product/226362)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183776_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Beedrill 5/181](https://www.tcgplayer.com/product/183776)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **30**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149024_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Beedrill 3/111](https://www.tcgplayer.com/product/149024)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149024_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Beedrill 3/111](https://www.tcgplayer.com/product/149024)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125565_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Beedrill EX - XY157](https://www.tcgplayer.com/product/125565)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $5.42 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **30**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/124020_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Beedrill 7/108](https://www.tcgplayer.com/product/124020)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/124020_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Beedrill 7/108](https://www.tcgplayer.com/product/124020)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **30**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42357_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Beedrill 017/102](https://www.tcgplayer.com/product/42357)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $5.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42357_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Beedrill 017/102](https://www.tcgplayer.com/product/42357)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $5.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,6 +974,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86505_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Koga's Beedrill 009/132](https://www.tcgplayer.com/product/86505)<br>**Set:** Gym Challenge<br>**Rarity:** Holo Rare ★<br>**Market:** $154.65 |
 
 
@@ -510,7 +1006,39 @@ Unique designs: **30**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83776_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Beedrill G 53/99](https://www.tcgplayer.com/product/83776)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83776_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Beedrill G 53/99](https://www.tcgplayer.com/product/83776)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **30**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83774_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Beedrill 5/146](https://www.tcgplayer.com/product/83774)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83774_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Beedrill 5/146](https://www.tcgplayer.com/product/83774)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **30**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83772_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Beedrill 12/95](https://www.tcgplayer.com/product/83772)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $2.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83772_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Beedrill 12/95](https://www.tcgplayer.com/product/83772)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $2.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/83768_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Beedrill 020/110](https://www.tcgplayer.com/product/83768)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $6.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83765_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Beedrill (5) 005/144](https://www.tcgplayer.com/product/83765)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $36.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/42466_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Beedrill 021/130](https://www.tcgplayer.com/product/42466)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $2.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

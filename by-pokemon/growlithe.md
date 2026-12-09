@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **43** across **37** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726559_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Growlithe - 106/103](https://www.tcgplayer.com/product/726559)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726559_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Growlithe - 106/103](https://www.tcgplayer.com/product/726559)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632850_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Growlithe 027/182](https://www.tcgplayer.com/product/632850)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550225_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hisuian Growlithe - 181/167](https://www.tcgplayer.com/product/550225)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550225_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hisuian Growlithe - 181/167](https://www.tcgplayer.com/product/550225)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516247_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Growlithe 058/165](https://www.tcgplayer.com/product/516247)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516247_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Growlithe 058/165](https://www.tcgplayer.com/product/516247)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **40**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Growlithe - 031/198](https://www.tcgplayer.com/product/487870)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Growlithe - 031/198](https://www.tcgplayer.com/product/487870)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451650_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Growlithe 019/195](https://www.tcgplayer.com/product/451650)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **40**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272271_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hisuian Growlithe - 070/189 (Cosmos Holo)](https://www.tcgplayer.com/product/284947)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272271_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hisuian Growlithe - 070/189 (Cosmos Holo)](https://www.tcgplayer.com/product/284947)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **40**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/283967_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hisuian Growlithe 083/196](https://www.tcgplayer.com/product/283967)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **40**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/281503_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Growlithe - 4/15 004/015](https://www.tcgplayer.com/product/281503)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $1.54 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/283967_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hisuian Growlithe 083/196](https://www.tcgplayer.com/product/283967)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -382,7 +718,6 @@ Unique designs: **40**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253129_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Growlithe 032/264](https://www.tcgplayer.com/product/253129)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -398,7 +733,88 @@ Unique designs: **40**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/213103_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Growlithe 027/192](https://www.tcgplayer.com/product/213103)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/281503_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Growlithe - 4/15 004/015](https://www.tcgplayer.com/product/281503)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253129_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Growlithe 032/264](https://www.tcgplayer.com/product/253129)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/213103_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Growlithe 027/192](https://www.tcgplayer.com/product/213103)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/180450_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Growlithe - 1/12 001/012](https://www.tcgplayer.com/product/180450)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $22.34 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **40**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/126892_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Growlithe 21/149](https://www.tcgplayer.com/product/126892)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/126892_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Growlithe 21/149](https://www.tcgplayer.com/product/126892)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **40**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/111513_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Growlithe 10/122](https://www.tcgplayer.com/product/111513)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/111513_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Growlithe 10/122](https://www.tcgplayer.com/product/111513)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **40**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/42369_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Growlithe 028/102](https://www.tcgplayer.com/product/42369)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/42369_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Growlithe 028/102](https://www.tcgplayer.com/product/42369)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85962_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Growlithe (11)](https://www.tcgplayer.com/product/85962)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,6 @@ Unique designs: **40**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85960_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Growlithe 65/123](https://www.tcgplayer.com/product/85960)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $5.83 |
 
 
 
@@ -590,7 +1149,56 @@ Unique designs: **40**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85959_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Growlithe 108](https://www.tcgplayer.com/product/85959)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $3.84 |
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85960_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Growlithe 65/123](https://www.tcgplayer.com/product/85960)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $5.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85959_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Growlithe 108](https://www.tcgplayer.com/product/85959)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $3.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **40**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/85957_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Growlithe 89/132](https://www.tcgplayer.com/product/85957)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/85957_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Growlithe 89/132](https://www.tcgplayer.com/product/85957)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,6 @@ Unique designs: **40**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85955_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Growlithe 55/92](https://www.tcgplayer.com/product/85955)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $6.61 |
 
 
 
@@ -670,7 +1309,56 @@ Unique designs: **40**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85954_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Growlithe 64/112](https://www.tcgplayer.com/product/85954)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.85 |
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85955_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Growlithe 55/92](https://www.tcgplayer.com/product/85955)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $6.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85954_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Growlithe 64/112](https://www.tcgplayer.com/product/85954)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85952_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Growlithe 068/105](https://www.tcgplayer.com/product/85952)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $20.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85950_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Growlithe 062/144](https://www.tcgplayer.com/product/85950)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $34.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/85948_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Growlithe 045/110](https://www.tcgplayer.com/product/85948)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $8.80 |
 
 
@@ -782,7 +1550,39 @@ Unique designs: **40**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/83869_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Blaine's Growlithe 062/132](https://www.tcgplayer.com/product/83870)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $11.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/83869_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Blaine's Growlithe 062/132](https://www.tcgplayer.com/product/83870)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $11.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,6 +1614,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/83868_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Blaine's Growlithe (35) 035/132](https://www.tcgplayer.com/product/83868)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $21.27 |
 
 
@@ -830,7 +1646,39 @@ Unique designs: **40**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/42505_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Growlithe 042/130](https://www.tcgplayer.com/product/42505)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/42505_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Growlithe 042/130](https://www.tcgplayer.com/product/42505)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

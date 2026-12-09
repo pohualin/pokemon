@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deino 097/128](https://www.tcgplayer.com/product/716490)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deino 097/128](https://www.tcgplayer.com/product/716490)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642175_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Deino (Master Ball Pattern) 065/086](https://www.tcgplayer.com/product/642345)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.91 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642175_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Deino 065/086](https://www.tcgplayer.com/product/642175)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642257_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Deino - 146/086](https://www.tcgplayer.com/product/642257)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.48 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642175_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Deino 065/086](https://www.tcgplayer.com/product/642175)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642257_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Deino - 146/086](https://www.tcgplayer.com/product/642257)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497638_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Deino 138/193](https://www.tcgplayer.com/product/497638)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219420_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Deino 108/189](https://www.tcgplayer.com/product/219420)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/212984_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Deino - 97/113 (Pokemon League) [3rd Place] 097/113](https://www.tcgplayer.com/product/212986)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $24.16 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **17**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/212984_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Deino - 97/113 (Pokemon League) [2nd Place] 097/113](https://www.tcgplayer.com/product/212985)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $32.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/212984_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Deino - 97/113 (Pokemon League) [2nd Place] 097/113](https://www.tcgplayer.com/product/212985)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $33.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149083_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Deino 60/111](https://www.tcgplayer.com/product/149083)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/94640_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Deino 72/119](https://www.tcgplayer.com/product/94640)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84732_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Deino (76)](https://www.tcgplayer.com/product/84732)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84730_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Deino (94)](https://www.tcgplayer.com/product/84730)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84728_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Deino 77/101](https://www.tcgplayer.com/product/84728)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

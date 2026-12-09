@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542649_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nuzleaf 004/162](https://www.tcgplayer.com/product/542649)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283877_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nuzleaf 012/196](https://www.tcgplayer.com/product/283877)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283877_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nuzleaf 012/196](https://www.tcgplayer.com/product/283877)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226373_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nuzleaf 011/185](https://www.tcgplayer.com/product/226373)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/120999_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nuzleaf 10/114](https://www.tcgplayer.com/product/120999)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/111610_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nuzleaf 72/122](https://www.tcgplayer.com/product/111610)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.71 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/120999_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nuzleaf 10/114](https://www.tcgplayer.com/product/120999)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/111610_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nuzleaf 72/122](https://www.tcgplayer.com/product/111610)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87827_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nuzleaf 71/99](https://www.tcgplayer.com/product/87827)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87825_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Nuzleaf 57/130](https://www.tcgplayer.com/product/87825)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87823_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nuzleaf 39/100](https://www.tcgplayer.com/product/87823)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87821_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nuzleaf 43/107](https://www.tcgplayer.com/product/87821)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87819_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nuzleaf - 49/100](https://www.tcgplayer.com/product/87819)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.06 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87818_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Nuzleaf - 48/100](https://www.tcgplayer.com/product/87818)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

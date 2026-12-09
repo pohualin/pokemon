@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darmanitan (Energy Symbol Pattern) 033/217](https://www.tcgplayer.com/product/677019)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darmanitan (Poke Ball) 033/217](https://www.tcgplayer.com/product/676879)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darmanitan (Energy Symbol Pattern) 033/217](https://www.tcgplayer.com/product/677019)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darmanitan 033/217](https://www.tcgplayer.com/product/675845)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darmanitan (Poke Ball) 033/217](https://www.tcgplayer.com/product/676879)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darmanitan 033/217](https://www.tcgplayer.com/product/675845)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623454_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Darmanitan - 027/159 (Cosmos Holo)](https://www.tcgplayer.com/product/648696)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **23**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642463_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Darmanitan (Poke Ball Pattern) 014/086](https://www.tcgplayer.com/product/642708)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642463_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Darmanitan (Poke Ball Pattern) 014/086](https://www.tcgplayer.com/product/642708)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642463_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Darmanitan 014/086](https://www.tcgplayer.com/product/642463)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642548_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Darmanitan - 098/086](https://www.tcgplayer.com/product/642548)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642548_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Darmanitan - 098/086](https://www.tcgplayer.com/product/642548)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623233_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [N's Darmanitan - 181 (Prerelease)](https://www.tcgplayer.com/product/623233)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623233_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [N's Darmanitan - 181 (Prerelease)](https://www.tcgplayer.com/product/623233)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,6 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509735_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Darmanitan 035/197](https://www.tcgplayer.com/product/509735)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
 
@@ -382,7 +733,8 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253222_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Galarian Darmanitan 072/264](https://www.tcgplayer.com/product/253222)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509735_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Darmanitan 035/197](https://www.tcgplayer.com/product/509735)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
 
@@ -398,7 +750,71 @@ Unique designs: **23**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232374_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Darmanitan SV024/SV122](https://www.tcgplayer.com/product/232374)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253222_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Galarian Darmanitan 072/264](https://www.tcgplayer.com/product/253222)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232374_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Darmanitan SV024/SV122](https://www.tcgplayer.com/product/232374)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84713_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Darmanitan - 25/114 (Prerelease)](https://www.tcgplayer.com/product/228483)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $18.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226420_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Galarian Darmanitan VMAX (Secret) 187/185](https://www.tcgplayer.com/product/226420)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,6 @@ Unique designs: **23**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226418_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Galarian Darmanitan V (Full Art) 169/185](https://www.tcgplayer.com/product/226418)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
 
 
 
@@ -510,7 +989,56 @@ Unique designs: **23**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/226416_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Galarian Darmanitan V 036/185](https://www.tcgplayer.com/product/226416)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.66 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226418_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Galarian Darmanitan V (Full Art) 169/185](https://www.tcgplayer.com/product/226418)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/226416_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Galarian Darmanitan V 036/185](https://www.tcgplayer.com/product/226416)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/219345_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Galarian Darmanitan (44) 044/189](https://www.tcgplayer.com/product/219345)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213127_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Galarian Darmanitan 048/192](https://www.tcgplayer.com/product/213127)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **23**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/175277_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Darmanitan 9/70](https://www.tcgplayer.com/product/175277)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/175277_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Darmanitan 9/70](https://www.tcgplayer.com/product/175277)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84715_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Darmanitan 60/99](https://www.tcgplayer.com/product/84715)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $7.06 |
 
 
@@ -654,7 +1294,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84714_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Darmanitan 21/98](https://www.tcgplayer.com/product/84714)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

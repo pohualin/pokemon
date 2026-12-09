@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade - 008/182](https://www.tcgplayer.com/product/671318)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade 008/182](https://www.tcgplayer.com/product/630804)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade - 008/182](https://www.tcgplayer.com/product/671318)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -206,7 +366,71 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632984_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Roserade - 184/182](https://www.tcgplayer.com/product/632984)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630804_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roserade 008/182](https://www.tcgplayer.com/product/630804)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632984_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Roserade - 184/182](https://www.tcgplayer.com/product/632984)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **17**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284254_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roserade TG02/TG30](https://www.tcgplayer.com/product/284254)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284254_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roserade TG02/TG30](https://www.tcgplayer.com/product/284254)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208270_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roserade 004/202](https://www.tcgplayer.com/product/208270)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **17**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157622_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Roserade 5/156](https://www.tcgplayer.com/product/157622)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157622_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Roserade 5/156](https://www.tcgplayer.com/product/157622)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **17**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88834_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Roserade GL 12/111](https://www.tcgplayer.com/product/88834)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $8.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88834_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Roserade GL 12/111](https://www.tcgplayer.com/product/88834)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $9.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88832_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Roserade (15)](https://www.tcgplayer.com/product/88832)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $22.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88830_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Roserade 23/95](https://www.tcgplayer.com/product/88830)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88828_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Roserade 23/100](https://www.tcgplayer.com/product/88828)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $1.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88826_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Roserade 13/130](https://www.tcgplayer.com/product/88826)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $13.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

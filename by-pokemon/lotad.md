@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lotad 005/094](https://www.tcgplayer.com/product/662178)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lotad 005/094](https://www.tcgplayer.com/product/662178)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86831_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lotad (66) - 2005 (Michael Gonzalez)](https://www.tcgplayer.com/product/477547)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $22.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86834_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lotad (63) - 2005 (Michael Gonzalez)](https://www.tcgplayer.com/product/477546)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $17.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246829_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lotad 032/203](https://www.tcgplayer.com/product/246829)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246829_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lotad 032/203](https://www.tcgplayer.com/product/246829)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170853_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lotad 36/168](https://www.tcgplayer.com/product/170853)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98340_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lotad (#23) 23/30](https://www.tcgplayer.com/product/98340)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/95894_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lotad 10/160](https://www.tcgplayer.com/product/95894)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86838_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lotad (Shiny) SH4](https://www.tcgplayer.com/product/86838)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $141.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86836_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lotad 92/132](https://www.tcgplayer.com/product/86836)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86836_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lotad 92/132](https://www.tcgplayer.com/product/86836)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86833_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lotad - 035/107](https://www.tcgplayer.com/product/86833)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.56 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86832_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lotad - 67/100](https://www.tcgplayer.com/product/86832)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

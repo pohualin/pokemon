@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704820_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bronzor 063/084](https://www.tcgplayer.com/product/704820)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662138_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bronzor 071/094](https://www.tcgplayer.com/product/662138)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704820_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bronzor 063/084](https://www.tcgplayer.com/product/704820)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor (Master Ball Pattern) 066/131](https://www.tcgplayer.com/product/610684)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662138_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bronzor 071/094](https://www.tcgplayer.com/product/662138)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor (Master Ball Pattern) 066/131](https://www.tcgplayer.com/product/610684)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor 066/131](https://www.tcgplayer.com/product/610421)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bronzor - 170/162](https://www.tcgplayer.com/product/542891)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bronzor - 170/162](https://www.tcgplayer.com/product/542891)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509928_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bronzor 144/197](https://www.tcgplayer.com/product/509928)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284041_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bronzor 125/196](https://www.tcgplayer.com/product/284041)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284041_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bronzor 125/196](https://www.tcgplayer.com/product/284041)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234188_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bronzor 101/163](https://www.tcgplayer.com/product/234188)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183882_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bronzor 100/181](https://www.tcgplayer.com/product/183882)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/153085_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bronzor - 74/123 074/123](https://www.tcgplayer.com/product/153085)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $8.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/107214_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bronzor 95/162](https://www.tcgplayer.com/product/107214)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84007_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bronzor 75/99](https://www.tcgplayer.com/product/84007)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,6 @@ Unique designs: **24**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84005_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bronzor (54)](https://www.tcgplayer.com/product/84005)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
 
@@ -510,7 +989,56 @@ Unique designs: **24**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84004_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bronzor (34)](https://www.tcgplayer.com/product/84004)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84005_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bronzor (54)](https://www.tcgplayer.com/product/84005)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84004_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bronzor (34)](https://www.tcgplayer.com/product/84004)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84002_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Bronzor 52/100](https://www.tcgplayer.com/product/84002)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84001_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Bronzor 74/123](https://www.tcgplayer.com/product/84001)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

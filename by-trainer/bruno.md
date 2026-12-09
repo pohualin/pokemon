@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/234112_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bruno 121/163](https://www.tcgplayer.com/product/234112)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234095_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bruno (Secret) 172/163](https://www.tcgplayer.com/product/234095)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.74 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234067_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bruno (Full Art) 158/163](https://www.tcgplayer.com/product/234067)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.18 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234095_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bruno (Secret) 172/163](https://www.tcgplayer.com/product/234095)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234067_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bruno (Full Art) 158/163](https://www.tcgplayer.com/product/234067)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

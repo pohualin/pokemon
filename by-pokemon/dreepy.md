@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213175_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dreepy 089/192](https://www.tcgplayer.com/product/213175)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dreepy - 158/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677116)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213175_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dreepy 089/192](https://www.tcgplayer.com/product/213175)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dreepy - 158/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677116)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675970_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dreepy - 158/217](https://www.tcgplayer.com/product/675970)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676059_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dreepy - 247/217](https://www.tcgplayer.com/product/676059)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.30 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dreepy (Master Ball Pattern) 071/131](https://www.tcgplayer.com/product/610689)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.05 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676059_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dreepy - 247/217](https://www.tcgplayer.com/product/676059)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dreepy (Master Ball Pattern) 071/131](https://www.tcgplayer.com/product/610689)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dreepy 071/131](https://www.tcgplayer.com/product/610426)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451741_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dreepy 087/195](https://www.tcgplayer.com/product/451741)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232426_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dreepy SV060/SV122](https://www.tcgplayer.com/product/232426)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232426_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dreepy SV060/SV122](https://www.tcgplayer.com/product/232426)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

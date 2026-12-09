@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89682_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swampert ex 95/95](https://www.tcgplayer.com/product/89682)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $545.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89675_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swampert - 13/109](https://www.tcgplayer.com/product/89675)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $104.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/177124_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swampert - 27/100 (EX Crystal Guardians) 027/100](https://www.tcgplayer.com/product/177124)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $48.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swampert 35/168](https://www.tcgplayer.com/product/170852)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/108617_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [M Swampert EX XY87](https://www.tcgplayer.com/product/108617)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $70.18 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/100511_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swampert EX - XY55](https://www.tcgplayer.com/product/100511)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $10.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/100511_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swampert EX - XY55](https://www.tcgplayer.com/product/100511)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $10.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/95928_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Swampert (Alpha) 36/160](https://www.tcgplayer.com/product/95928)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $28.26 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/95927_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Swampert 35/160](https://www.tcgplayer.com/product/95927)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/95927_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Swampert 35/160](https://www.tcgplayer.com/product/95927)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89681_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Swampert 12](https://www.tcgplayer.com/product/89681)<br>**Set:** Supreme Victors<br>**Rarity:** Holo Rare ★<br>**Market:** $27.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89681_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Swampert 12](https://www.tcgplayer.com/product/89681)<br>**Set:** Supreme Victors<br>**Rarity:** Holo Rare ★<br>**Market:** $29.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89679_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Swampert 27/100](https://www.tcgplayer.com/product/89679)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $5.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89677_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Swampert 005/017](https://www.tcgplayer.com/product/89677)<br>**Set:** POP Series 1<br>**Rarity:** Rare ★<br>**Market:** $30.00 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89676_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Swampert - 23/109](https://www.tcgplayer.com/product/89676)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Rare ★<br>**Market:** $8.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

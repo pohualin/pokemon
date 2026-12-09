@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wooloo 015/015](https://www.tcgplayer.com/product/730432)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $0.77 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Wooloo - 135/159 (Cosmos Holo)](https://www.tcgplayer.com/product/628292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wooloo 015/015](https://www.tcgplayer.com/product/730432)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Wooloo - 135/159 (Cosmos Holo)](https://www.tcgplayer.com/product/628292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hop's Wooloo - 170/159](https://www.tcgplayer.com/product/623597)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.76 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567358_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wooloo 124/142](https://www.tcgplayer.com/product/567358)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hop's Wooloo - 170/159](https://www.tcgplayer.com/product/623597)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567358_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wooloo 124/142](https://www.tcgplayer.com/product/567358)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253323_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wooloo - 222/264 (Cosmos Holo)](https://www.tcgplayer.com/product/270463)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253323_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wooloo - 222/264 (Cosmos Holo)](https://www.tcgplayer.com/product/270463)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253322_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wooloo (221)](https://www.tcgplayer.com/product/253322)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
@@ -302,7 +590,6 @@ Unique designs: **11**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/206427_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wooloo - SWSH011 (General Mills)](https://www.tcgplayer.com/product/232769)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.61 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **11**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/206427_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wooloo - SWSH011](https://www.tcgplayer.com/product/206427)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.50 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/206427_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wooloo - SWSH011 (General Mills)](https://www.tcgplayer.com/product/232769)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/206427_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wooloo - SWSH011](https://www.tcgplayer.com/product/206427)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/208475_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wooloo (153)](https://www.tcgplayer.com/product/208475)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **11**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208473_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wooloo (152)](https://www.tcgplayer.com/product/208473)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208473_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wooloo (152)](https://www.tcgplayer.com/product/208473)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

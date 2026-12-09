@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **53** across **44** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **41**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **41**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675870_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Voltorb ex 058/217](https://www.tcgplayer.com/product/675870)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675870_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Voltorb ex 058/217](https://www.tcgplayer.com/product/675870)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **41**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497477_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Voltorb - Pikachu 55 066/193](https://www.tcgplayer.com/product/556941)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497477_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Voltorb - Pikachu 55 066/193](https://www.tcgplayer.com/product/556941)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497477_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Voltorb - Pikachu 30 066/193](https://www.tcgplayer.com/product/556939)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497477_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Voltorb 066/193](https://www.tcgplayer.com/product/497477)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **41**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623474_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iono's Voltorb 047/159](https://www.tcgplayer.com/product/623474)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623474_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iono's Voltorb 047/159](https://www.tcgplayer.com/product/623474)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516669_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Voltorb 100/165](https://www.tcgplayer.com/product/516669)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **41**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534525_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Voltorb 133/091](https://www.tcgplayer.com/product/534525)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534525_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Voltorb 133/091](https://www.tcgplayer.com/product/534525)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90418_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Voltorb - 2008 (Tristan Robinson) 117/132](https://www.tcgplayer.com/product/479835)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $5.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86158_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Holon's Voltorb - 2007 (Tom Roos) 71/113](https://www.tcgplayer.com/product/479695)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86158_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Holon's Voltorb 71/113](https://www.tcgplayer.com/product/86158)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.57 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **41**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/478017_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Voltorb GG01/GG70](https://www.tcgplayer.com/product/478017)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/478017_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Voltorb GG01/GG70](https://www.tcgplayer.com/product/478017)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272202_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hisuian Voltorb 002/189](https://www.tcgplayer.com/product/272202)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226435_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Voltorb 045/185](https://www.tcgplayer.com/product/226435)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/197767_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Voltorb SV13/SV94](https://www.tcgplayer.com/product/197767)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/183811_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Voltorb 38/181](https://www.tcgplayer.com/product/183811)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146683_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Voltorb 30/73](https://www.tcgplayer.com/product/146683)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42412_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Voltorb 067/102](https://www.tcgplayer.com/product/107064)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $29.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,6 @@ Unique designs: **41**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/98057_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Voltorb 21/108](https://www.tcgplayer.com/product/98057)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -686,7 +1341,56 @@ Unique designs: **41**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90425_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Voltorb 44/146](https://www.tcgplayer.com/product/90425)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/98057_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Voltorb 21/108](https://www.tcgplayer.com/product/98057)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90425_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Voltorb 44/146](https://www.tcgplayer.com/product/90425)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90423_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Voltorb 51/149](https://www.tcgplayer.com/product/90423)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/90421_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Voltorb (Shiny) SH3](https://www.tcgplayer.com/product/90421)<br>**Set:** Stormfront<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $42.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/90419_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Voltorb (80)](https://www.tcgplayer.com/product/90419)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/90416_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Voltorb 71/106](https://www.tcgplayer.com/product/90416)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/90414_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Voltorb 85/112](https://www.tcgplayer.com/product/90414)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/90412_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Voltorb (115)](https://www.tcgplayer.com/product/90412)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $5.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,6 @@ Unique designs: **41**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90410_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Voltorb 097/110](https://www.tcgplayer.com/product/90410)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.86 |
 
 
 
@@ -926,7 +1821,56 @@ Unique designs: **41**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90409_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Voltorb 69/82](https://www.tcgplayer.com/product/90409)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.79 |
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90410_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Voltorb 097/110](https://www.tcgplayer.com/product/90410)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90409_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Voltorb 69/82](https://www.tcgplayer.com/product/90409)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1902,39 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/86872_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Lt. Surge's Voltorb 086/132](https://www.tcgplayer.com/product/86872)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **41**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/42549_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Voltorb 098/130](https://www.tcgplayer.com/product/42549)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/42549_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Voltorb 098/130](https://www.tcgplayer.com/product/42549)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560387_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cufant 076/064](https://www.tcgplayer.com/product/560387)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare ★<br>**Market:** $15.11          |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497566_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cufant 149/193](https://www.tcgplayer.com/product/497566)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14                    |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232523_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cufant 049/072](https://www.tcgplayer.com/product/232523)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.09                           |
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cufant SV090/SV122](https://www.tcgplayer.com/product/232474)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare ✦<br>**Market:** $2.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cufant SV090/SV122](https://www.tcgplayer.com/product/232474)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare ✦<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208447_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cufant 136/202](https://www.tcgplayer.com/product/208447)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17         |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

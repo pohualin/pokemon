@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488010_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stonjourner 121/198](https://www.tcgplayer.com/product/488010)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488010_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stonjourner 121/198](https://www.tcgplayer.com/product/488010)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284006_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stonjourner 111/196](https://www.tcgplayer.com/product/284006)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234261_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stonjourner 084/163](https://www.tcgplayer.com/product/234261)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234261_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stonjourner 084/163](https://www.tcgplayer.com/product/234261)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213203_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stonjourner - 111/192](https://www.tcgplayer.com/product/220673)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.44 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213203_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stonjourner 111/192](https://www.tcgplayer.com/product/213203)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213203_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stonjourner 111/192](https://www.tcgplayer.com/product/213203)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208425_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Stonjourner VMAX 116/202](https://www.tcgplayer.com/product/208425)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.47 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/208424_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Stonjourner V (Full Art) 193/202](https://www.tcgplayer.com/product/208424)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/208424_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Stonjourner V (Full Art) 193/202](https://www.tcgplayer.com/product/208424)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/206054_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Stonjourner V 115/202](https://www.tcgplayer.com/product/206054)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/206054_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Stonjourner V 115/202](https://www.tcgplayer.com/product/206054)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

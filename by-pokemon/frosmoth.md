@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frosmoth (Energy Symbol Pattern) 053/217](https://www.tcgplayer.com/product/677035)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frosmoth (Friend Ball) 053/217](https://www.tcgplayer.com/product/676895)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frosmoth (Energy Symbol Pattern) 053/217](https://www.tcgplayer.com/product/677035)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frosmoth 053/217](https://www.tcgplayer.com/product/675865)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frosmoth (Friend Ball) 053/217](https://www.tcgplayer.com/product/676895)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frosmoth 053/217](https://www.tcgplayer.com/product/675865)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542790_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Frosmoth 046/162](https://www.tcgplayer.com/product/542790)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frosmoth - 064/202 (Non-Holo)](https://www.tcgplayer.com/product/239323)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frosmoth - 064/202 (League Challenge) [3rd Place]](https://www.tcgplayer.com/product/209335)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frosmoth - 064/202 (League Challenge) [1st Place]](https://www.tcgplayer.com/product/209333)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $16.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272475_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frosmoth TG04/TG30](https://www.tcgplayer.com/product/272475)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272475_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frosmoth TG04/TG30](https://www.tcgplayer.com/product/272475)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232448_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Frosmoth 030/072](https://www.tcgplayer.com/product/232448)<br>**Set:** Shining Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **10**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232388_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Frosmoth SV034/SV122](https://www.tcgplayer.com/product/232388)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232388_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Frosmoth SV034/SV122](https://www.tcgplayer.com/product/232388)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/208262_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Frosmoth - SWSH007 (Prerelease) [Staff]](https://www.tcgplayer.com/product/208263)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $79.95 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/208262_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Frosmoth - SWSH007 (Prerelease)](https://www.tcgplayer.com/product/208262)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypnotoxic Laser - 2015 (Patrick Martinez) 123/135](https://www.tcgplayer.com/product/481202)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypnotoxic Laser - 2013 (Yugo Sato) 123/135](https://www.tcgplayer.com/product/480701)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypnotoxic Laser (Team Plasma) 123/135](https://www.tcgplayer.com/product/86256)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypnotoxic Laser (Team Plasma) 123/135](https://www.tcgplayer.com/product/86256)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.56 |
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183856_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kabutops 78/181](https://www.tcgplayer.com/product/183856)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/106525_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kabutops (9) 09/62](https://www.tcgplayer.com/product/106525)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $116.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86402_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kabutops ex 97/100](https://www.tcgplayer.com/product/86402)<br>**Set:** EX Sandstorm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $160.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86400_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kabutops 4/99](https://www.tcgplayer.com/product/86400)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $20.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86398_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kabutops 10/108](https://www.tcgplayer.com/product/86398)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $27.71 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86397_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kabutops 7/92](https://www.tcgplayer.com/product/86397)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $57.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86397_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kabutops 7/92](https://www.tcgplayer.com/product/86397)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $56.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86395_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kabutops 027/110](https://www.tcgplayer.com/product/86395)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $10.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86392_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Kabutops (14) 014/144](https://www.tcgplayer.com/product/86392)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $38.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86389_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Kabutops (6) 06/75](https://www.tcgplayer.com/product/86389)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $172.44 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/44432_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Kabutops (24)](https://www.tcgplayer.com/product/44432)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $23.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

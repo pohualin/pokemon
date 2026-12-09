@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542844_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ekans 100/162](https://www.tcgplayer.com/product/542844)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/515955_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ekans 023/165](https://www.tcgplayer.com/product/515955)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542844_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ekans 100/162](https://www.tcgplayer.com/product/542844)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **18**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/223025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ekans 33/73](https://www.tcgplayer.com/product/223025)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -222,7 +381,8 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197670_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ekans (26)](https://www.tcgplayer.com/product/197670)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/515955_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ekans 023/165](https://www.tcgplayer.com/product/515955)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -238,7 +398,103 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197669_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ekans (25)](https://www.tcgplayer.com/product/197669)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/223025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ekans 33/73](https://www.tcgplayer.com/product/223025)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197670_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ekans (26)](https://www.tcgplayer.com/product/197670)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197669_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ekans (25)](https://www.tcgplayer.com/product/197669)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146703_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ekans 36/73](https://www.tcgplayer.com/product/146703)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86507_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Koga's Ekans 077/132](https://www.tcgplayer.com/product/86507)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.41 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85105_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ekans (Delta Species) 47/101](https://www.tcgplayer.com/product/85105)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85105_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ekans (Delta Species) 47/101](https://www.tcgplayer.com/product/85105)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85103_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ekans 66/106](https://www.tcgplayer.com/product/85103)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85102_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ekans 55/109](https://www.tcgplayer.com/product/85102)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85102_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ekans 55/109](https://www.tcgplayer.com/product/85102)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85100_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ekans 64/100](https://www.tcgplayer.com/product/85100)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/44448_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ekans 46/62](https://www.tcgplayer.com/product/44448)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/44448_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ekans 46/62](https://www.tcgplayer.com/product/44448)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

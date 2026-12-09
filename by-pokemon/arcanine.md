@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **54** across **42** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **44**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **44**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arcanine 019/103](https://www.tcgplayer.com/product/726517)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arcanine 019/103](https://www.tcgplayer.com/product/726517)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **44**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550144_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hisuian Arcanine - 100/167 (Cosmos Holo)](https://www.tcgplayer.com/product/616142)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.60 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **44**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550144_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hisuian Arcanine 100/167](https://www.tcgplayer.com/product/550144)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550144_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hisuian Arcanine - 100/167 (Cosmos Holo)](https://www.tcgplayer.com/product/616142)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.57 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **44**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632851_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arcanine 028/182](https://www.tcgplayer.com/product/632851)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -238,7 +413,88 @@ Unique designs: **44**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516248_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arcanine 059/165](https://www.tcgplayer.com/product/516248)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550144_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hisuian Arcanine 100/167](https://www.tcgplayer.com/product/550144)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632851_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arcanine 028/182](https://www.tcgplayer.com/product/632851)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516248_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arcanine 059/165](https://www.tcgplayer.com/product/516248)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **44**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283968_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Arcanine - 084/196 (Non-Holo)](https://www.tcgplayer.com/product/449535)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **44**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283968_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Arcanine 084/196](https://www.tcgplayer.com/product/283968)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283968_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Arcanine - 084/196 (Non-Holo)](https://www.tcgplayer.com/product/449535)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283968_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Arcanine 084/196](https://www.tcgplayer.com/product/283968)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **44**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451744_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Arcanine V 090/195](https://www.tcgplayer.com/product/451744)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
 
 
 
@@ -334,7 +637,8 @@ Unique designs: **44**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/491186_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Arcanine - 011](https://www.tcgplayer.com/product/491186)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.27 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451744_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Arcanine V 090/195](https://www.tcgplayer.com/product/451744)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
 
 
 
@@ -350,7 +654,6 @@ Unique designs: **44**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490082_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Arcanine ex - 224/198](https://www.tcgplayer.com/product/490082)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.77 |
 
 
 
@@ -366,7 +669,88 @@ Unique designs: **44**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/487872_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Arcanine ex - 032/198](https://www.tcgplayer.com/product/487872)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.18 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/491186_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Arcanine - 011](https://www.tcgplayer.com/product/491186)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490082_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Arcanine ex - 224/198](https://www.tcgplayer.com/product/490082)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/487872_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Arcanine ex - 032/198](https://www.tcgplayer.com/product/487872)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451827_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hisuian Arcanine V (Full Art) 179/195](https://www.tcgplayer.com/product/451827)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.15 |
 
 
@@ -414,7 +814,6 @@ Unique designs: **44**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451651_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Arcanine 020/195](https://www.tcgplayer.com/product/451651)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -430,7 +829,56 @@ Unique designs: **44**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/284268_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hisuian Arcanine TG08/TG30](https://www.tcgplayer.com/product/284268)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.40 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451651_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Arcanine 020/195](https://www.tcgplayer.com/product/451651)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/284268_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hisuian Arcanine TG08/TG30](https://www.tcgplayer.com/product/284268)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253130_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Arcanine 033/264](https://www.tcgplayer.com/product/253130)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83588_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Arcanine - 12/99 (Prerelease) [Staff]](https://www.tcgplayer.com/product/230422)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83588_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Arcanine (12)](https://www.tcgplayer.com/product/83588)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $3.39 |
 
 
@@ -542,7 +1070,6 @@ Unique designs: **44**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213104_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Arcanine 028/192](https://www.tcgplayer.com/product/213104)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 
 
 
@@ -558,7 +1085,56 @@ Unique designs: **44**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/189063_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Arcanine 22/214](https://www.tcgplayer.com/product/189063)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $6.24 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213104_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Arcanine 028/192](https://www.tcgplayer.com/product/213104)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/189063_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Arcanine 22/214](https://www.tcgplayer.com/product/189063)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $6.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **44**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95826_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Arcanine G - 15/147 (League Promo) 015/147](https://www.tcgplayer.com/product/153233)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95826_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Arcanine G - 15/147 (League Promo) 015/147](https://www.tcgplayer.com/product/153233)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **44**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/126893_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Arcanine 22/149](https://www.tcgplayer.com/product/126893)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $2.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/126893_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Arcanine 22/149](https://www.tcgplayer.com/product/126893)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $2.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/124031_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Arcanine 18/108](https://www.tcgplayer.com/product/124031)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42364_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Arcanine 023/102](https://www.tcgplayer.com/product/107018)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $108.67 |
 
 
@@ -702,7 +1390,39 @@ Unique designs: **44**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42364_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Arcanine 023/102](https://www.tcgplayer.com/product/42364)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $4.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42364_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Arcanine 023/102](https://www.tcgplayer.com/product/42364)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $4.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1454,22 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83860_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Blaine's Arcanine 001/132](https://www.tcgplayer.com/product/83860)<br>**Set:** Gym Challenge<br>**Rarity:** Holo Rare ★<br>**Market:** $426.02 |
 
 
@@ -750,7 +1486,39 @@ Unique designs: **44**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/83591_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Arcanine G 15](https://www.tcgplayer.com/product/83591)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $22.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/83591_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Arcanine G 15](https://www.tcgplayer.com/product/83591)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $22.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **44**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/83589_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Arcanine (13)](https://www.tcgplayer.com/product/83589)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/83589_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Arcanine (13)](https://www.tcgplayer.com/product/83589)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/83586_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Arcanine 1/123](https://www.tcgplayer.com/product/83586)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Holo Rare ★<br>**Market:** $90.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,6 +1678,22 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/83584_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Arcanine 22/132](https://www.tcgplayer.com/product/83584)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $7.05 |
 
 
@@ -862,7 +1710,6 @@ Unique designs: **44**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/83583_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Arcanine 1/12](https://www.tcgplayer.com/product/83583)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $6.96 |
 
 
 
@@ -878,7 +1725,56 @@ Unique designs: **44**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/83582_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Arcanine 18/112](https://www.tcgplayer.com/product/83582)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $2.13 |
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/83583_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Arcanine 1/12](https://www.tcgplayer.com/product/83583)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $7.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/83582_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Arcanine 18/112](https://www.tcgplayer.com/product/83582)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/83579_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Arcanine 15/100](https://www.tcgplayer.com/product/83579)<br>**Set:** EX Sandstorm<br>**Rarity:** Rare ★<br>**Market:** $15.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/83577_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Arcanine (3) 003/144](https://www.tcgplayer.com/product/83577)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $139.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/83574_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Arcanine (H2) H02/H32](https://www.tcgplayer.com/product/83574)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $304.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **44**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/42472_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Arcanine 033/130](https://www.tcgplayer.com/product/42472)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/42472_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Arcanine 033/130](https://www.tcgplayer.com/product/42472)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

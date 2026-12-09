@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **34** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560330_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusknoir - 020/064](https://www.tcgplayer.com/product/651138)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusknoir (Master Ball Pattern) 037/131](https://www.tcgplayer.com/product/610661)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $9.70 |
 
 
 
@@ -222,8 +413,8 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusknoir (Poke Ball Pattern) 037/131](https://www.tcgplayer.com/product/610560)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusknoir (Master Ball Pattern) 037/131](https://www.tcgplayer.com/product/610661)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $9.59 |
 
 
 
@@ -238,7 +429,6 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusknoir 037/131](https://www.tcgplayer.com/product/610392)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -254,9 +444,9 @@ Unique designs: **22**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560381_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dusknoir - 070/064](https://www.tcgplayer.com/product/560381)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.49 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusknoir (Poke Ball Pattern) 037/131](https://www.tcgplayer.com/product/610560)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
 
 
 
@@ -270,7 +460,6 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226478_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusknoir 071/185](https://www.tcgplayer.com/product/515664)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.17 |
 
 
 
@@ -286,7 +475,122 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226478_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusknoir 071/185](https://www.tcgplayer.com/product/226478)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusknoir 037/131](https://www.tcgplayer.com/product/610392)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560381_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dusknoir - 070/064](https://www.tcgplayer.com/product/560381)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226478_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusknoir 071/185](https://www.tcgplayer.com/product/515664)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226478_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusknoir 071/185](https://www.tcgplayer.com/product/226478)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263778_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dusknoir 062/172](https://www.tcgplayer.com/product/283787)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85040_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dusknoir - 2014 (Trent Orndorff) 63/149](https://www.tcgplayer.com/product/480849)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $2.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85040_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dusknoir 63/149](https://www.tcgplayer.com/product/85040)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $4.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85036_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dusknoir - 2008 (Jason Klaczynski) 2/130](https://www.tcgplayer.com/product/479779)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $3.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85036_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dusknoir 2/130](https://www.tcgplayer.com/product/85036)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $14.82 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **22**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/264214_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dusknoir TG06/TG30](https://www.tcgplayer.com/product/264214)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/264214_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dusknoir TG06/TG30](https://www.tcgplayer.com/product/264214)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **22**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201928_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dusknoir 85/236](https://www.tcgplayer.com/product/201928)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201928_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dusknoir 85/236](https://www.tcgplayer.com/product/201928)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/169797_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dusknoir - 53/147 (SM Burning Shadows) 053/147](https://www.tcgplayer.com/product/169797)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,6 +1102,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/164073_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dusknoir FB - 26/147 (League Promo) 026/147](https://www.tcgplayer.com/product/164073)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.18 |
 
 
@@ -574,7 +1134,39 @@ Unique designs: **22**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/138535_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Dusknoir 53/147](https://www.tcgplayer.com/product/138535)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/138535_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Dusknoir 53/147](https://www.tcgplayer.com/product/138535)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85043_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dusknoir LV.X 96/100](https://www.tcgplayer.com/product/85043)<br>**Set:** Stormfront<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $74.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85041_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dusknoir (104 Secret Rare) 104/101](https://www.tcgplayer.com/product/85041)<br>**Set:** Plasma Blast<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1326,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85038_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Dusknoir (17)](https://www.tcgplayer.com/product/85038)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $1.65 |
 
 
@@ -686,7 +1358,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85037_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dusknoir (1)](https://www.tcgplayer.com/product/85037)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $13.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2015 (Patrick Martinez) 118/135](https://www.tcgplayer.com/product/481168)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,6 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2014 (Haruto Kobayashi) 118/135](https://www.tcgplayer.com/product/480826)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
 
 
 
@@ -126,7 +237,32 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2014 (Andrew Estrada) 118/135](https://www.tcgplayer.com/product/480825)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.03 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2014 (Haruto Kobayashi) 118/135](https://www.tcgplayer.com/product/480826)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2014 (Andrew Estrada) 118/135](https://www.tcgplayer.com/product/480825)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +278,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2013 (Yugo Sato) 118/135](https://www.tcgplayer.com/product/480670)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.06 |
+
+
+
+
+
+
+
+
 
 
 
@@ -158,7 +310,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2013 (Ian Whiton) 118/135](https://www.tcgplayer.com/product/480668)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +342,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress (Team Plasma) 118/135](https://www.tcgplayer.com/product/84389)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.17 |
 
 
@@ -182,7 +358,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84390_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Colress (Team Plasma) (135 Full Art) 135/135](https://www.tcgplayer.com/product/84390)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $90.91 |
+
+
+
+
+
+
+
+
 
 
 

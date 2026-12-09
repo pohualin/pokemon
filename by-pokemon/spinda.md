@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451791_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spinda 141/195](https://www.tcgplayer.com/product/451791)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/126974_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spinda 102/149](https://www.tcgplayer.com/product/126974)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451791_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spinda 141/195](https://www.tcgplayer.com/product/451791)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/126974_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spinda 102/149](https://www.tcgplayer.com/product/126974)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89464_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spinda 115/149](https://www.tcgplayer.com/product/89464)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89462_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spinda 017/017](https://www.tcgplayer.com/product/89462)<br>**Set:** POP Series 7<br>**Rarity:** Common ●<br>**Market:** $4.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89460_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Spinda 26/92](https://www.tcgplayer.com/product/89460)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $2.72 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89459_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spinda 48/101](https://www.tcgplayer.com/product/89459)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $4.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

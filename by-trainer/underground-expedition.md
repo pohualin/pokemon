@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90155_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Expedition - 2004 (Tsuguyoshi Yamato) 140/144](https://www.tcgplayer.com/product/477457)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.71 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178009_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Underground Expedition - 97/111 (League Promo) 097/111](https://www.tcgplayer.com/product/178009)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.76 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178009_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Underground Expedition - 97/111 (League Promo) 097/111](https://www.tcgplayer.com/product/178009)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/171011_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Underground Expedition 150/168](https://www.tcgplayer.com/product/171011)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/171011_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Underground Expedition 150/168](https://www.tcgplayer.com/product/171011)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
 
 
 
@@ -143,6 +287,14 @@ Unique designs: **5**
 
 
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90156_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Underground Expedition 97/111](https://www.tcgplayer.com/product/90156)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
 
 
 

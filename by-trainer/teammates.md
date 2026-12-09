@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,6 +198,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/96039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Teammates - 2015 (Alejandro Ng-Guzman) 141/160](https://www.tcgplayer.com/product/481264)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.00 |
 
 
@@ -110,7 +214,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/96039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Teammates 141/160](https://www.tcgplayer.com/product/96039)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $2.05 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/96039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Teammates 141/160](https://www.tcgplayer.com/product/96039)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
 
 
 
@@ -119,6 +239,14 @@ Unique designs: **2**
 
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/96058_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Teammates (160 Full Art) 160/160](https://www.tcgplayer.com/product/96058)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.73 |
+
+
+
+
+
+
+
+
 
 
 

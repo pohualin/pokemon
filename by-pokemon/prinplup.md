@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662216_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Prinplup 028/094](https://www.tcgplayer.com/product/662216)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662216_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Prinplup 028/094](https://www.tcgplayer.com/product/662216)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup - 2007 (Akira Miyazaki) 58/130](https://www.tcgplayer.com/product/479716)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.30 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup 58/130](https://www.tcgplayer.com/product/88368)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup 58/130](https://www.tcgplayer.com/product/88368)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88370_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Prinplup 44/100](https://www.tcgplayer.com/product/88370)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Prinplup - 58/130 [Diamond & Pearl] 058/130](https://www.tcgplayer.com/product/213008)<br>**Set:** Burger King Promos<br>**Rarity:** Promo<br>**Market:** $18.03 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **12**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201231_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Prinplup 55/236](https://www.tcgplayer.com/product/201231)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Prinplup - 58/130 [Diamond & Pearl] 058/130](https://www.tcgplayer.com/product/213008)<br>**Set:** Burger King Promos<br>**Rarity:** Promo<br>**Market:** $17.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201231_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Prinplup 55/236](https://www.tcgplayer.com/product/201231)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157650_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prinplup 33/156](https://www.tcgplayer.com/product/157650)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157650_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prinplup 33/156](https://www.tcgplayer.com/product/157650)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88373_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Prinplup 34/113](https://www.tcgplayer.com/product/88373)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88371_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Prinplup 59/127](https://www.tcgplayer.com/product/88371)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $1.61 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88369_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Prinplup 6/12](https://www.tcgplayer.com/product/88369)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

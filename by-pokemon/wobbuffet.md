@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Wobbuffet 082/182](https://www.tcgplayer.com/product/632892)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet (Pokemon Center Exclusive) 203](https://www.tcgplayer.com/product/635468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $72.68 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Wobbuffet 082/182](https://www.tcgplayer.com/product/632892)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -206,7 +366,71 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet 203](https://www.tcgplayer.com/product/635467)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet (Pokemon Center Exclusive) 203](https://www.tcgplayer.com/product/635468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $72.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet 203](https://www.tcgplayer.com/product/635467)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/113753_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wobbuffet RC11/RC32](https://www.tcgplayer.com/product/113753)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wobbuffet 36/119](https://www.tcgplayer.com/product/94169)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wobbuffet 36/119](https://www.tcgplayer.com/product/94169)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90613_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wobbuffet - 2004 (Reed Weichler) 26/100](https://www.tcgplayer.com/product/477464)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $18.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246840_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wobbuffet 066/203](https://www.tcgplayer.com/product/246840)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246840_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wobbuffet 066/203](https://www.tcgplayer.com/product/246840)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,6 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208394_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wobbuffet V 086/202](https://www.tcgplayer.com/product/208394)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.33 |
 
 
 
@@ -382,7 +733,56 @@ Unique designs: **24**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178904_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wobbuffet 93/214](https://www.tcgplayer.com/product/178904)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208394_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wobbuffet V 086/202](https://www.tcgplayer.com/product/208394)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178904_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wobbuffet 93/214](https://www.tcgplayer.com/product/178904)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121963_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wobbuffet BREAK XY155](https://www.tcgplayer.com/product/121963)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $22.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90623_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Wobbuffet 58/149](https://www.tcgplayer.com/product/90623)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90622_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wobbuffet - HGSS04](https://www.tcgplayer.com/product/90622)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $17.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90622_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wobbuffet - HGSS04](https://www.tcgplayer.com/product/90622)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $17.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90620_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Wobbuffet 41/130](https://www.tcgplayer.com/product/90620)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $2.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90618_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Wobbuffet 016/017](https://www.tcgplayer.com/product/90618)<br>**Set:** POP Series 4<br>**Rarity:** Common ●<br>**Market:** $4.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90616_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Wobbuffet 28/92](https://www.tcgplayer.com/product/90616)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90614_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Wobbuffet (35)](https://www.tcgplayer.com/product/90614)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $20.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88799_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Rocket's Wobbuffet 47/109](https://www.tcgplayer.com/product/88799)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $8.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

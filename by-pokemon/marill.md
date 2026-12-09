@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marill 067/128](https://www.tcgplayer.com/product/716466)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marill 067/128](https://www.tcgplayer.com/product/716466)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675895_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marill - 083/217 (Friend Ball)](https://www.tcgplayer.com/product/676917)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675895_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marill - 083/217](https://www.tcgplayer.com/product/675895)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675895_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marill - 083/217 (Friend Ball)](https://www.tcgplayer.com/product/676917)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676044_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marill - 232/217](https://www.tcgplayer.com/product/676044)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675895_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marill - 083/217](https://www.tcgplayer.com/product/675895)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676044_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marill - 232/217](https://www.tcgplayer.com/product/676044)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567259_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Marill 033/142](https://www.tcgplayer.com/product/567259)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **27**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542808_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marill 064/162](https://www.tcgplayer.com/product/542808)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542808_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marill 064/162](https://www.tcgplayer.com/product/542808)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **27**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497455_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Marill - 044/193](https://www.tcgplayer.com/product/497455)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497455_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Marill - 044/193](https://www.tcgplayer.com/product/497455)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178954_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Marill 135/214](https://www.tcgplayer.com/product/178954)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/121205_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Marill 76/114](https://www.tcgplayer.com/product/121205)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **27**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/110430_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marill - 10/12 010/012](https://www.tcgplayer.com/product/110430)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $13.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/110430_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marill - 10/12 010/012](https://www.tcgplayer.com/product/110430)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $14.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87222_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Marill 36/149](https://www.tcgplayer.com/product/87222)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87220_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Marill (#15) 15/30](https://www.tcgplayer.com/product/87220)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87218_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Marill 88/130](https://www.tcgplayer.com/product/87218)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $3.72 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **27**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87217_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Marill 76/113](https://www.tcgplayer.com/product/87217)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87217_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Marill 76/113](https://www.tcgplayer.com/product/87217)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87215_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Marill 120/165](https://www.tcgplayer.com/product/87215)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $8.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87213_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Marill 066/111](https://www.tcgplayer.com/product/87213)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $7.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **27**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87211_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Marill 29/53](https://www.tcgplayer.com/product/87211)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $6.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87211_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Marill 29/53](https://www.tcgplayer.com/product/87211)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $6.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -607,6 +1215,22 @@ Unique designs: **27**
 
 
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/46468_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Marill 11/18](https://www.tcgplayer.com/product/46468)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $276.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

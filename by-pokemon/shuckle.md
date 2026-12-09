@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654475_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shuckle - 136/132](https://www.tcgplayer.com/product/654475)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.17 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654350_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuckle - 011/132](https://www.tcgplayer.com/product/654350)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654475_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shuckle - 136/132](https://www.tcgplayer.com/product/654475)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.76 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509657_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shuckle 005/197](https://www.tcgplayer.com/product/509657)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654350_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuckle - 011/132](https://www.tcgplayer.com/product/654350)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509657_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shuckle 005/197](https://www.tcgplayer.com/product/509657)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213075_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shuckle 005/192](https://www.tcgplayer.com/product/213075)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178815_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shuckle GX (Full Art) 195/214](https://www.tcgplayer.com/product/178815)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.76 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178814_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shuckle GX 17/214](https://www.tcgplayer.com/product/178814)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.80 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178815_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shuckle GX (Full Art) 195/214](https://www.tcgplayer.com/product/178815)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178814_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shuckle GX 17/214](https://www.tcgplayer.com/product/178814)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/117764_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shuckle 1/124](https://www.tcgplayer.com/product/117764)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89193_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shuckle - HGSS15](https://www.tcgplayer.com/product/89193)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $42.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89193_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shuckle - HGSS15](https://www.tcgplayer.com/product/89193)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $43.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89191_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shuckle 109/132](https://www.tcgplayer.com/product/89191)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89189_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shuckle 096/144](https://www.tcgplayer.com/product/89189)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $31.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89187_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Shuckle 51/64](https://www.tcgplayer.com/product/89187)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $15.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

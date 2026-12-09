@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **44** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **34**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726529_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Groudon (What's Your Favorite Stamp) 053/103](https://www.tcgplayer.com/product/728534)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $45.15 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726529_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Groudon 053/103](https://www.tcgplayer.com/product/726529)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726529_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Groudon (What's Your Favorite Stamp) 053/103](https://www.tcgplayer.com/product/728534)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $47.03 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Groudon - 111/103](https://www.tcgplayer.com/product/726563)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.21 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **34**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716478_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Groudon 082/128](https://www.tcgplayer.com/product/716478)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726529_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Groudon 053/103](https://www.tcgplayer.com/product/726529)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675920_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Groudon (Energy Symbol Pattern) 108/217](https://www.tcgplayer.com/product/677079)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
 
 
@@ -238,7 +379,122 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675920_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Groudon (Dusk Ball) 108/217](https://www.tcgplayer.com/product/676939)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Groudon - 111/103](https://www.tcgplayer.com/product/726563)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716478_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Groudon 082/128](https://www.tcgplayer.com/product/716478)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675920_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Groudon (Energy Symbol Pattern) 108/217](https://www.tcgplayer.com/product/677079)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675920_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Groudon (Dusk Ball) 108/217](https://www.tcgplayer.com/product/676939)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **34**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610404_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Groudon (Master Ball Pattern) 049/131](https://www.tcgplayer.com/product/610672)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $10.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610404_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Groudon (Master Ball Pattern) 049/131](https://www.tcgplayer.com/product/610672)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $10.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610404_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Groudon 049/131](https://www.tcgplayer.com/product/610404)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 
 
@@ -318,7 +622,6 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523762_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Groudon - 093/182](https://www.tcgplayer.com/product/565464)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523762_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Groudon - 093/182](https://www.tcgplayer.com/product/523762)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523762_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Groudon - 093/182](https://www.tcgplayer.com/product/565464)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523762_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Groudon - 093/182](https://www.tcgplayer.com/product/523762)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/95983_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Groudon EX - 2015 (Alejandro Ng-Guzman) 85/160](https://www.tcgplayer.com/product/481194)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.76 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **34**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/95983_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Groudon EX 85/160](https://www.tcgplayer.com/product/95983)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/95983_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Groudon EX 85/160](https://www.tcgplayer.com/product/95983)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **34**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89827_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Magma's Groudon 9/95](https://www.tcgplayer.com/product/250328)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89827_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Magma's Groudon 9/95](https://www.tcgplayer.com/product/250328)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **34**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250314_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Groudon 017/025](https://www.tcgplayer.com/product/250314)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250314_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Groudon 017/025](https://www.tcgplayer.com/product/250314)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201145_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Groudon 113/236](https://www.tcgplayer.com/product/201145)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/170903_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Groudon 81/168](https://www.tcgplayer.com/product/170903)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $5.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125255_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Team Magma's Groudon - 9/95 (EX Team Magma vs Team Aqua) 009/095](https://www.tcgplayer.com/product/125255)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $10.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/108592_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Groudon EX XY42](https://www.tcgplayer.com/product/108592)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $21.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/97061_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Team Magma's Groudon EX 15/34](https://www.tcgplayer.com/product/97061)<br>**Set:** Double Crisis<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $460.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95982_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Groudon 84/160](https://www.tcgplayer.com/product/95982)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **34**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85932_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Groudon EX 54/108](https://www.tcgplayer.com/product/85932)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $83.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85932_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Groudon EX 54/108](https://www.tcgplayer.com/product/85932)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $85.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85930_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Groudon ex 93/100](https://www.tcgplayer.com/product/85930)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $174.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85928_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Groudon ex - 002 (Nintendo Power Magazine)](https://www.tcgplayer.com/product/85928)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $33.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85926_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Groudon (Shiny) SL4](https://www.tcgplayer.com/product/85926)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $630.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85924_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Groudon 29/146](https://www.tcgplayer.com/product/85924)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $22.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1646,22 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85922_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Groudon - 005/106](https://www.tcgplayer.com/product/85922)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $24.99 |
 
 
@@ -846,7 +1678,39 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85921_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Groudon 102/101](https://www.tcgplayer.com/product/85921)<br>**Set:** EX Hidden Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $113.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

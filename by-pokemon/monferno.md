@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263724_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Monferno 025/172](https://www.tcgplayer.com/product/263724)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157639_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Monferno 22/156](https://www.tcgplayer.com/product/157639)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Monferno 19/114](https://www.tcgplayer.com/product/121008)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157639_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Monferno 22/156](https://www.tcgplayer.com/product/157639)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Monferno 19/114](https://www.tcgplayer.com/product/121008)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87572_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Monferno 56/127](https://www.tcgplayer.com/product/87572)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87570_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Monferno 56/130](https://www.tcgplayer.com/product/87570)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

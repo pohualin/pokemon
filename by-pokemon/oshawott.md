@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oshawott - 051](https://www.tcgplayer.com/product/699875)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oshawott - 051](https://www.tcgplayer.com/product/699875)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott (Poke Ball Pattern) 021/086](https://www.tcgplayer.com/product/642377)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott 021/086](https://www.tcgplayer.com/product/642133)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oshawott - 105/086](https://www.tcgplayer.com/product/642217)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $66.38 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oshawott 021/086](https://www.tcgplayer.com/product/642133)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oshawott - 105/086](https://www.tcgplayer.com/product/642217)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $66.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/268707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oshawott - SWSH222](https://www.tcgplayer.com/product/268707)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/268707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oshawott - SWSH222](https://www.tcgplayer.com/product/268707)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232335_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oshawott - 21/25 021/025](https://www.tcgplayer.com/product/232335)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.52 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **16**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87892_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oshawott BW03](https://www.tcgplayer.com/product/231461)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.20 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232335_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oshawott - 21/25 021/025](https://www.tcgplayer.com/product/232335)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87892_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oshawott BW03](https://www.tcgplayer.com/product/231461)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **16**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226412_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oshawott 033/185](https://www.tcgplayer.com/product/226412)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226412_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oshawott 033/185](https://www.tcgplayer.com/product/226412)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/164215_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Oshawott - 27/114 (League Promo) 027/114](https://www.tcgplayer.com/product/164215)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $19.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87896_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Oshawott 37/113](https://www.tcgplayer.com/product/87896)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87894_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Oshawott - BW08](https://www.tcgplayer.com/product/87894)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $12.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87891_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Oshawott (28)](https://www.tcgplayer.com/product/87891)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $1.15 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **16**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87890_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Oshawott (27)](https://www.tcgplayer.com/product/87890)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87890_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Oshawott (27)](https://www.tcgplayer.com/product/87890)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

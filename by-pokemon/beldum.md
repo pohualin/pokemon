@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beldum 059/086](https://www.tcgplayer.com/product/693455)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635457_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Beldum - 207](https://www.tcgplayer.com/product/635457)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $28.53 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beldum 059/086](https://www.tcgplayer.com/product/693455)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632950_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Beldum 143/182](https://www.tcgplayer.com/product/632950)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635457_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Beldum - 207](https://www.tcgplayer.com/product/635457)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $28.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632950_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Beldum 143/182](https://www.tcgplayer.com/product/632950)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **27**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542857_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beldum 113/162](https://www.tcgplayer.com/product/542857)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542857_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beldum 113/162](https://www.tcgplayer.com/product/542857)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beldum 117/195](https://www.tcgplayer.com/product/451771)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197793_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Beldum SV30/SV94](https://www.tcgplayer.com/product/197793)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.37 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **27**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170918_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Beldum (93)](https://www.tcgplayer.com/product/170918)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170918_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Beldum (93)](https://www.tcgplayer.com/product/170918)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83784_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Beldum - 022 (League Promo) [Winner]](https://www.tcgplayer.com/product/154789)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $110.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **27**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130995_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Beldum 83/145](https://www.tcgplayer.com/product/130995)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130995_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Beldum 83/145](https://www.tcgplayer.com/product/130995)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83794_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Beldum (Delta Species) 59/113](https://www.tcgplayer.com/product/83794)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83792_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Beldum 43/90](https://www.tcgplayer.com/product/83792)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **27**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83791_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Beldum 44/95](https://www.tcgplayer.com/product/83791)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83791_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Beldum 44/95](https://www.tcgplayer.com/product/83791)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83789_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Beldum (84)](https://www.tcgplayer.com/product/83789)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83787_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Beldum 45/108](https://www.tcgplayer.com/product/83787)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83785_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Beldum 55/107](https://www.tcgplayer.com/product/83785)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/83782_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Beldum - 29/101](https://www.tcgplayer.com/product/83782)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.38 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83781_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Beldum - 28/101](https://www.tcgplayer.com/product/83781)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

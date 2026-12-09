@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blacephalon GX 52/214](https://www.tcgplayer.com/product/178857)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blacephalon GX 52/214](https://www.tcgplayer.com/product/178857)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201944_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blacephalon - SM221 (Prerelease)](https://www.tcgplayer.com/product/201944)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $13.52 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201279_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blacephalon 104/236](https://www.tcgplayer.com/product/201279)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $8.53 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189084_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blacephalon 32/214](https://www.tcgplayer.com/product/189084)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $5.77 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201279_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blacephalon 104/236](https://www.tcgplayer.com/product/201279)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $8.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189084_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blacephalon 32/214](https://www.tcgplayer.com/product/189084)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $5.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178858_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blacephalon GX (Full Art) 199/214](https://www.tcgplayer.com/product/178858)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $46.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

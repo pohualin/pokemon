@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Numel - 027/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677014)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Numel - 027/217 (Quick Ball)](https://www.tcgplayer.com/product/676874)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Numel - 027/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677014)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Numel - 027/217](https://www.tcgplayer.com/product/675839)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -206,7 +349,8 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676035_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Numel - 223/217](https://www.tcgplayer.com/product/676035)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.99 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Numel - 027/217 (Quick Ball)](https://www.tcgplayer.com/product/676874)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -222,7 +366,103 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654360_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Numel 021/132](https://www.tcgplayer.com/product/654360)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675839_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Numel - 027/217](https://www.tcgplayer.com/product/675839)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676035_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Numel - 223/217](https://www.tcgplayer.com/product/676035)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654360_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Numel 021/132](https://www.tcgplayer.com/product/654360)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509726_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Numel 031/197](https://www.tcgplayer.com/product/509726)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89837_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Numel 64/95](https://www.tcgplayer.com/product/89837)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.19 |
 
 
@@ -302,7 +590,6 @@ Unique designs: **26**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel (Peelable Ditto) 013/078](https://www.tcgplayer.com/product/277791)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $14.12 |
 
 
 
@@ -318,7 +605,8 @@ Unique designs: **26**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel 013/078](https://www.tcgplayer.com/product/276947)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel (Peelable Ditto) 013/078](https://www.tcgplayer.com/product/277791)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $14.22 |
 
 
 
@@ -334,7 +622,71 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/194939_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Numel 23/236](https://www.tcgplayer.com/product/194939)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel 013/078](https://www.tcgplayer.com/product/276947)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/194939_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Numel 23/236](https://www.tcgplayer.com/product/194939)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125126_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Numel (61)](https://www.tcgplayer.com/product/125126)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111515_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Numel 12/122](https://www.tcgplayer.com/product/111515)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87817_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Numel 21/149](https://www.tcgplayer.com/product/87817)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87815_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Numel 74](https://www.tcgplayer.com/product/87815)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **26**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87814_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Numel 110/146](https://www.tcgplayer.com/product/87814)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87814_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Numel 110/146](https://www.tcgplayer.com/product/87814)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87812_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Numel 72/110](https://www.tcgplayer.com/product/87812)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87810_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Numel - 057/106](https://www.tcgplayer.com/product/87810)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87808_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Numel 5/10](https://www.tcgplayer.com/product/87808)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **26**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87806_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Numel - 69/97](https://www.tcgplayer.com/product/87806)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87806_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Numel - 69/97](https://www.tcgplayer.com/product/87806)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -623,6 +1247,22 @@ Unique designs: **26**
 
 
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87805_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Numel 61/109](https://www.tcgplayer.com/product/87805)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

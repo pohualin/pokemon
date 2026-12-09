@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654437_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tinkaton 098/132](https://www.tcgplayer.com/product/654437)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654437_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tinkaton 098/132](https://www.tcgplayer.com/product/654437)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497520_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tinkaton - 105/193 (Best Buy Exclusive)](https://www.tcgplayer.com/product/505072)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $28.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497520_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tinkaton - 105/193 (GameStop Exclusive)](https://www.tcgplayer.com/product/502625)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $7.26 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497520_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tinkaton 105/193](https://www.tcgplayer.com/product/497520)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/585126_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tinkaton - 140 (Cosmo Holo)](https://www.tcgplayer.com/product/585126)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.57 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497520_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tinkaton 105/193](https://www.tcgplayer.com/product/497520)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/585126_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tinkaton - 140 (Cosmo Holo)](https://www.tcgplayer.com/product/585126)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523751_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tinkaton 085/182](https://www.tcgplayer.com/product/523751)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523751_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tinkaton 085/182](https://www.tcgplayer.com/product/523751)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/501888_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tinkaton - 020 (Prerelease)](https://www.tcgplayer.com/product/501888)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497681_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tinkaton ex - 262/193](https://www.tcgplayer.com/product/497681)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.11 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497649_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tinkaton ex - 240/193](https://www.tcgplayer.com/product/497649)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497649_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tinkaton ex - 240/193](https://www.tcgplayer.com/product/497649)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

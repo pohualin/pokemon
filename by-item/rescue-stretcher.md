@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **8** across **4** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131050_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rescue Stretcher - 2018 (Magnus Pedersen) 130/145](https://www.tcgplayer.com/product/482015)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
+
+
+
+
 
 
 
@@ -58,7 +114,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131050_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rescue Stretcher - 2017 (Diego Cassiraga) 130/145](https://www.tcgplayer.com/product/481904)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
+
+
+
+
 
 
 
@@ -66,7 +130,15 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131050_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rescue Stretcher 130/145](https://www.tcgplayer.com/product/131050)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131050_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rescue Stretcher 130/145](https://www.tcgplayer.com/product/131050)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
 
 
 
@@ -74,7 +146,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/138632_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rescue Stretcher (Secret) 165/147](https://www.tcgplayer.com/product/138632)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.28 |
+
+
+
+
 
 
 

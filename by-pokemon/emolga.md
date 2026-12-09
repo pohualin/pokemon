@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693481_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emolga - 030/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729908)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693481_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emolga - 030/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729908)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642481_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Emolga (Poke Ball Pattern) 029/086](https://www.tcgplayer.com/product/642726)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642481_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Emolga 029/086](https://www.tcgplayer.com/product/642481)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642565_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Emolga - 112/086](https://www.tcgplayer.com/product/642565)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.59 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642481_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Emolga 029/086](https://www.tcgplayer.com/product/642481)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642565_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Emolga - 112/086](https://www.tcgplayer.com/product/642565)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478156_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Emolga 047/159](https://www.tcgplayer.com/product/478156)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451710_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Emolga 054/195](https://www.tcgplayer.com/product/451710)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478156_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Emolga 047/159](https://www.tcgplayer.com/product/478156)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451710_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Emolga 054/195](https://www.tcgplayer.com/product/451710)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183821_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Emolga 46/181](https://www.tcgplayer.com/product/183821)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149058_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Emolga 35/111](https://www.tcgplayer.com/product/149058)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149058_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Emolga 35/111](https://www.tcgplayer.com/product/149058)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85195_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Emolga EX 46/146](https://www.tcgplayer.com/product/85195)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.62 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **18**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85194_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Emolga (Full Art) RC23/RC25](https://www.tcgplayer.com/product/85194)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $84.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85194_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Emolga (Full Art) RC23/RC25](https://www.tcgplayer.com/product/85194)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $85.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85192_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Emolga 49/113](https://www.tcgplayer.com/product/85192)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85190_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Emolga 49/99](https://www.tcgplayer.com/product/85190)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85188_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Emolga 32/98](https://www.tcgplayer.com/product/85188)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85188_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Emolga 32/98](https://www.tcgplayer.com/product/85188)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

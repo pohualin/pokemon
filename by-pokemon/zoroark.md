@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **66** across **32** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **50**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **50**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728040_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zoroark ex 067/103](https://www.tcgplayer.com/product/728040)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
 
 
 
@@ -190,8 +349,8 @@ Unique designs: **50**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Zoroark 123/128](https://www.tcgplayer.com/product/716512)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728040_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zoroark ex 067/103](https://www.tcgplayer.com/product/728040)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.43 |
 
 
 
@@ -206,7 +365,6 @@ Unique designs: **50**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/716489_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zoroark 096/128](https://www.tcgplayer.com/product/716489)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -222,9 +380,9 @@ Unique designs: **50**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676098_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zoroark ex - 286/217](https://www.tcgplayer.com/product/676098)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $93.10 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Zoroark 123/128](https://www.tcgplayer.com/product/716512)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -238,7 +396,6 @@ Unique designs: **50**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/675949_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [N's Zoroark ex - 137/217](https://www.tcgplayer.com/product/675949)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.76 |
 
 
 
@@ -254,7 +411,122 @@ Unique designs: **50**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/642174_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zoroark - 062/086 (White Flare Stamped)](https://www.tcgplayer.com/product/668959)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/716489_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zoroark 096/128](https://www.tcgplayer.com/product/716489)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676098_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zoroark ex - 286/217](https://www.tcgplayer.com/product/676098)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $92.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/675949_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [N's Zoroark ex - 137/217](https://www.tcgplayer.com/product/675949)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/642174_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zoroark - 062/086 (White Flare Stamped)](https://www.tcgplayer.com/product/668959)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/642174_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zoroark (Master Ball Pattern) 062/086](https://www.tcgplayer.com/product/642344)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $19.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **50**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [N's Zoroark ex - 098/159](https://www.tcgplayer.com/product/648699)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.92 |
 
 
 
@@ -334,8 +637,8 @@ Unique designs: **50**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [N's Zoroark ex - 098/159](https://www.tcgplayer.com/product/623525)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.24 |
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [N's Zoroark ex - 098/159](https://www.tcgplayer.com/product/648699)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.89 |
 
 
 
@@ -350,7 +653,6 @@ Unique designs: **50**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642256_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zoroark - 143/086](https://www.tcgplayer.com/product/642256)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $47.80 |
 
 
 
@@ -366,9 +668,9 @@ Unique designs: **50**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/623616_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [N's Zoroark ex - 189/159](https://www.tcgplayer.com/product/623616)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $12.61 |
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [N's Zoroark ex - 098/159](https://www.tcgplayer.com/product/623525)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.18 |
 
 
 
@@ -382,7 +684,6 @@ Unique designs: **50**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/623612_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [N's Zoroark ex - 185/159](https://www.tcgplayer.com/product/623612)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.29 |
 
 
 
@@ -398,10 +699,10 @@ Unique designs: **50**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/623602_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [N's Zoroark ex - 175/159](https://www.tcgplayer.com/product/623602)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.20 |
 
 
 
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642256_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zoroark - 143/086](https://www.tcgplayer.com/product/642256)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $47.63 |
 
 
 
@@ -414,7 +715,138 @@ Unique designs: **50**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/560342_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zoroark 032/064](https://www.tcgplayer.com/product/560342)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/623616_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [N's Zoroark ex - 189/159](https://www.tcgplayer.com/product/623616)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $12.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/623612_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [N's Zoroark ex - 185/159](https://www.tcgplayer.com/product/623612)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/623602_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [N's Zoroark ex - 175/159](https://www.tcgplayer.com/product/623602)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/560342_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zoroark 032/064](https://www.tcgplayer.com/product/560342)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/283957_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hisuian Zoroark - 076/196 (Lost Origin Stamped)](https://www.tcgplayer.com/product/491618)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,6 @@ Unique designs: **50**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/283957_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hisuian Zoroark 076/196](https://www.tcgplayer.com/product/283957)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 
 
 
@@ -494,7 +957,8 @@ Unique designs: **50**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/282256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hisuian Zoroark VSTAR - 147/196](https://www.tcgplayer.com/product/513786)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.81 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/283957_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hisuian Zoroark 076/196](https://www.tcgplayer.com/product/283957)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
 
 
 
@@ -510,7 +974,71 @@ Unique designs: **50**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/282256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hisuian Zoroark VSTAR 147/196](https://www.tcgplayer.com/product/282256)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/282256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hisuian Zoroark VSTAR - 147/196](https://www.tcgplayer.com/product/513786)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/282256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hisuian Zoroark VSTAR 147/196](https://www.tcgplayer.com/product/282256)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **50**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/284074_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hisuian Zoroark V 146/196](https://www.tcgplayer.com/product/284074)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/284074_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hisuian Zoroark V 146/196](https://www.tcgplayer.com/product/284074)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/146715_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zoroark GX 53/73](https://www.tcgplayer.com/product/146715)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.19 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **50**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/477050_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hisuian Zoroark VSTAR GG56/GG70](https://www.tcgplayer.com/product/477050)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/477050_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hisuian Zoroark VSTAR GG56/GG70](https://www.tcgplayer.com/product/477050)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/246901_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zoroark - 103/203](https://www.tcgplayer.com/product/247421)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,6 @@ Unique designs: **50**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/449527_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Hisuian Zoroark VSTAR - SWSH298](https://www.tcgplayer.com/product/449527)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.20 |
 
 
 
@@ -670,7 +1309,8 @@ Unique designs: **50**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/449526_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Hisuian Zoroark V - SWSH297](https://www.tcgplayer.com/product/449526)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.39 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/449527_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Hisuian Zoroark VSTAR - SWSH298](https://www.tcgplayer.com/product/449527)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.19 |
 
 
 
@@ -686,7 +1326,71 @@ Unique designs: **50**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/284168_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Hisuian Zoroark VSTAR (213) (Secret)](https://www.tcgplayer.com/product/284168)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/449526_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Hisuian Zoroark V - SWSH297](https://www.tcgplayer.com/product/449526)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/284168_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Hisuian Zoroark VSTAR (213) (Secret)](https://www.tcgplayer.com/product/284168)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/253385_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zoroark - 171/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268243)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/153069_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Zoroark - 71/114 071/114](https://www.tcgplayer.com/product/235686)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $3.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/177866_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Zoroark - 90/113 090/113](https://www.tcgplayer.com/product/213291)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,6 @@ Unique designs: **50**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/198529_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Zoroark GX - 77a/73 077a/073](https://www.tcgplayer.com/product/198529)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $21.17 |
 
 
 
@@ -830,7 +1629,56 @@ Unique designs: **50**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/191906_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zoroark - 71/108 (Cracked Ice Holo) 071/108](https://www.tcgplayer.com/product/191906)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $23.26 |
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/198529_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Zoroark GX - 77a/73 077a/073](https://www.tcgplayer.com/product/198529)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $21.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/191906_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zoroark - 71/108 (Cracked Ice Holo) 071/108](https://www.tcgplayer.com/product/191906)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $23.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/189310_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Greninja & Zoroark GX (201) (Alternate Full Art)](https://www.tcgplayer.com/product/189310)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $393.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1774,22 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/188405_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Greninja & Zoroark GX 107/214](https://www.tcgplayer.com/product/188405)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $55.08 |
 
 
@@ -910,7 +1806,39 @@ Unique designs: **50**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/123475_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Zoroark - 91/162 (Cosmos Holo) 091/162](https://www.tcgplayer.com/product/186828)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/123475_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Zoroark - 91/162 (Cosmos Holo) 091/162](https://www.tcgplayer.com/product/186828)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/183869_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Zoroark 91/181](https://www.tcgplayer.com/product/183869)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/153310_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Zoroark - 73/146 (Cosmos Holo) 073/146](https://www.tcgplayer.com/product/153310)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $11.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,6 @@ Unique designs: **50**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/146716_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Zoroark GX (Secret) 77/73](https://www.tcgplayer.com/product/146716)<br>**Set:** Shining Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.37 |
 
 
 
@@ -1022,7 +2013,8 @@ Unique designs: **50**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/107211_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Zoroark BREAK 92/162](https://www.tcgplayer.com/product/107211)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.47 |
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/146716_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Zoroark GX (Secret) 77/73](https://www.tcgplayer.com/product/146716)<br>**Set:** Shining Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.22 |
 
 
 
@@ -1038,7 +2030,71 @@ Unique designs: **50**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/107210_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Zoroark 91/162](https://www.tcgplayer.com/product/107210)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/107211_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Zoroark BREAK 92/162](https://www.tcgplayer.com/product/107211)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/107210_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Zoroark 91/162](https://www.tcgplayer.com/product/107210)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1070,7 +2126,39 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/98715_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Zoroark (#17 Non-Holo) 17/30](https://www.tcgplayer.com/product/98715)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1102,6 +2190,22 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/90755_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Zoroark 90/113](https://www.tcgplayer.com/product/90755)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $2.70 |
 
 
@@ -1118,7 +2222,39 @@ Unique designs: **50**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/90754_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Zoroark 71/108](https://www.tcgplayer.com/product/90754)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/90754_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Zoroark 71/108](https://www.tcgplayer.com/product/90754)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2286,22 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/90752_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Zoroark - BW19](https://www.tcgplayer.com/product/90752)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $90.25 |
 
 
@@ -1166,7 +2318,6 @@ Unique designs: **50**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90751_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Zoroark - BW09](https://www.tcgplayer.com/product/90751)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $7.41 |
 
 
 
@@ -1182,7 +2333,56 @@ Unique designs: **50**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/90750_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Zoroark 67/98](https://www.tcgplayer.com/product/90750)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $2.76 |
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90751_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Zoroark - BW09](https://www.tcgplayer.com/product/90751)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $7.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/90750_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Zoroark 67/98](https://www.tcgplayer.com/product/90750)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $2.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1199,6 +2399,22 @@ Unique designs: **50**
 
 
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/90749_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Zoroark 71/114](https://www.tcgplayer.com/product/90749)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

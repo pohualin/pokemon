@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deerling (Master Ball Pattern) 006/086](https://www.tcgplayer.com/product/642294)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.73 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deerling 006/086](https://www.tcgplayer.com/product/642121)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deerling (Master Ball Pattern) 006/086](https://www.tcgplayer.com/product/642294)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.74 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642206_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Deerling - 091/086](https://www.tcgplayer.com/product/642206)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.82 |
 
 
 
@@ -222,7 +381,8 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542886_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Deerling - 165/162](https://www.tcgplayer.com/product/542886)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $39.43 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deerling 006/086](https://www.tcgplayer.com/product/642121)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -238,7 +398,103 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542678_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Deerling - 016/162](https://www.tcgplayer.com/product/542678)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642206_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Deerling - 091/086](https://www.tcgplayer.com/product/642206)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542886_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Deerling - 165/162](https://www.tcgplayer.com/product/542886)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $38.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542678_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Deerling - 016/162](https://www.tcgplayer.com/product/542678)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201167_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Deerling 15/236](https://www.tcgplayer.com/product/201167)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/117771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Deerling 8/124](https://www.tcgplayer.com/product/117771)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/117771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Deerling 8/124](https://www.tcgplayer.com/product/117771)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84724_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Deerling 13/114](https://www.tcgplayer.com/product/84724)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

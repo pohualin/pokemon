@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/232883_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bagon - 6/20 (Regional Championships) 006/020](https://www.tcgplayer.com/product/232883)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $22.70 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623539_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bagon 112/159](https://www.tcgplayer.com/product/623539)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623539_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bagon 112/159](https://www.tcgplayer.com/product/623539)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83693_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bagon - 50/97 (InQuest Gamer)](https://www.tcgplayer.com/product/281960)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $89.15 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83693_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bagon - 50/97 (Scrye Magazine)](https://www.tcgplayer.com/product/281958)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $72.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83693_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bagon - 50/97 (Scrye Magazine)](https://www.tcgplayer.com/product/281958)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $88.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83693_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bagon - 50/97](https://www.tcgplayer.com/product/83693)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.24 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **23**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246907_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bagon 107/203](https://www.tcgplayer.com/product/246907)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83693_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bagon - 50/97](https://www.tcgplayer.com/product/83693)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246907_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bagon 107/203](https://www.tcgplayer.com/product/246907)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170931_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bagon (104)](https://www.tcgplayer.com/product/170931)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170931_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bagon (104)](https://www.tcgplayer.com/product/170931)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98091_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bagon (55)](https://www.tcgplayer.com/product/98091)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83705_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bagon (Delta Species) 43/101](https://www.tcgplayer.com/product/83705)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83703_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bagon - 057/113 (Delta Species)](https://www.tcgplayer.com/product/83703)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **23**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83701_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bagon 6/20](https://www.tcgplayer.com/product/83701)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $3.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83701_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bagon 6/20](https://www.tcgplayer.com/product/83701)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $3.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83699_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bagon 52/99](https://www.tcgplayer.com/product/83699)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **23**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83698_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bagon 53/100](https://www.tcgplayer.com/product/83698)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83698_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bagon 53/100](https://www.tcgplayer.com/product/83698)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83696_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bagon 43/108](https://www.tcgplayer.com/product/83696)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 
 
@@ -542,7 +1070,39 @@ Unique designs: **23**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83695_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bagon 52/107](https://www.tcgplayer.com/product/83695)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83695_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bagon 52/107](https://www.tcgplayer.com/product/83695)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83692_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Bagon - 49/97](https://www.tcgplayer.com/product/83692)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.52 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **23**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83691_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Bagon - 23/97](https://www.tcgplayer.com/product/83691)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $2.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83691_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Bagon - 23/97](https://www.tcgplayer.com/product/83691)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $2.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

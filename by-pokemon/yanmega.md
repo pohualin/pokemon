@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/671742)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.34 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/632831)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.46 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/671742)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.33 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **21**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633028_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanmega ex - 228/182](https://www.tcgplayer.com/product/633028)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/632831)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633028_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanmega ex - 228/182](https://www.tcgplayer.com/product/633028)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **21**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/627724_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanmega - 187 (Cosmos Holo)](https://www.tcgplayer.com/product/627724)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/627724_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanmega - 187 (Cosmos Holo)](https://www.tcgplayer.com/product/627724)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **21**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/120997_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanmega BREAK 8/114](https://www.tcgplayer.com/product/120997)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/120997_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanmega BREAK 8/114](https://www.tcgplayer.com/product/120997)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/120996_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Yanmega 7/114](https://www.tcgplayer.com/product/120996)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90694_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yanmega (Prime) 98/102](https://www.tcgplayer.com/product/90694)<br>**Set:** Triumphant<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272207_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Yanmega 007/189](https://www.tcgplayer.com/product/272207)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226368_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Yanmega 007/185](https://www.tcgplayer.com/product/226368)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/157620_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Yanmega 3/156](https://www.tcgplayer.com/product/157620)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/129374_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Yanmega (XY Steam Siege Prerelease) XY144](https://www.tcgplayer.com/product/129374)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $13.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90696_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Yanmega E4 37/111](https://www.tcgplayer.com/product/90696)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90693_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Yanmega 54/102](https://www.tcgplayer.com/product/90693)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90691_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Yanmega 005/017](https://www.tcgplayer.com/product/90691)<br>**Set:** POP Series 8<br>**Rarity:** Rare ★<br>**Market:** $4.64 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90690_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Yanmega 17/146](https://www.tcgplayer.com/product/90690)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $18.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

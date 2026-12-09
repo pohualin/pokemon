@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660384_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alcremie 044/094](https://www.tcgplayer.com/product/660384)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660384_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alcremie 044/094](https://www.tcgplayer.com/product/660384)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623502_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Alcremie ex 075/159](https://www.tcgplayer.com/product/623502)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623502_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Alcremie ex 075/159](https://www.tcgplayer.com/product/623502)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/213173_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Alcremie 087/192](https://www.tcgplayer.com/product/213173)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/213173_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Alcremie 087/192](https://www.tcgplayer.com/product/213173)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487443_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alcremie VMAX - 023/073](https://www.tcgplayer.com/product/487443)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $107.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/264216_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alcremie TG08/TG30](https://www.tcgplayer.com/product/264216)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.49 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **15**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263787_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alcremie 071/172](https://www.tcgplayer.com/product/263787)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/264216_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alcremie TG08/TG30](https://www.tcgplayer.com/product/264216)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.41 |
 
 
 
@@ -318,7 +590,6 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232541_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alcremie V (Full Art) 064/072](https://www.tcgplayer.com/product/232541)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.08 |
 
 
 
@@ -334,7 +605,88 @@ Unique designs: **15**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232525_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alcremie VMAX (Secret) 073/072](https://www.tcgplayer.com/product/232525)<br>**Set:** Shining Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.26 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263787_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alcremie 071/172](https://www.tcgplayer.com/product/263787)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232541_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alcremie V (Full Art) 064/072](https://www.tcgplayer.com/product/232541)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232525_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alcremie VMAX (Secret) 073/072](https://www.tcgplayer.com/product/232525)<br>**Set:** Shining Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/227029_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alcremie - SWSH058](https://www.tcgplayer.com/product/227029)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $12.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,6 @@ Unique designs: **15**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/223016_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Alcremie VMAX 23/73](https://www.tcgplayer.com/product/223016)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.54 |
 
 
 
@@ -414,7 +797,56 @@ Unique designs: **15**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/223015_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Alcremie V 22/73](https://www.tcgplayer.com/product/223015)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.04 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/223016_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Alcremie VMAX 23/73](https://www.tcgplayer.com/product/223016)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/223015_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Alcremie V 22/73](https://www.tcgplayer.com/product/223015)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

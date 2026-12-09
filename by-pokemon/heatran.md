@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **40** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heatran - 123/167 (Cosmos Holo)](https://www.tcgplayer.com/product/619126)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heatran 123/167](https://www.tcgplayer.com/product/550167)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550167_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heatran 123/167](https://www.tcgplayer.com/product/550167)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610423_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Heatran (Poke Ball Pattern) 068/131](https://www.tcgplayer.com/product/610585)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610423_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Heatran 068/131](https://www.tcgplayer.com/product/610423)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610423_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Heatran 068/131](https://www.tcgplayer.com/product/610423)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272227_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Radiant Heatran 027/189](https://www.tcgplayer.com/product/272227)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272227_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Radiant Heatran 027/189](https://www.tcgplayer.com/product/272227)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/194941_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Heatran GX - 2019 (Kaya Lichtleitner) 25/236](https://www.tcgplayer.com/product/482072)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272445_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Heatran VMAX (Secret) 191/189](https://www.tcgplayer.com/product/272445)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.31 |
 
 
@@ -350,7 +686,6 @@ Unique designs: **30**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272417_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Heatran V (Full Art) 165/189](https://www.tcgplayer.com/product/272417)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **30**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272226_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Heatran VMAX 026/189](https://www.tcgplayer.com/product/272226)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.90 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272417_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Heatran V (Full Art) 165/189](https://www.tcgplayer.com/product/272417)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.99 |
 
 
 
@@ -382,7 +718,71 @@ Unique designs: **30**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272225_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Heatran V 025/189](https://www.tcgplayer.com/product/272225)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272226_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Heatran VMAX 026/189](https://www.tcgplayer.com/product/272226)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272225_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Heatran V 025/189](https://www.tcgplayer.com/product/272225)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219238_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Heatran 025/189](https://www.tcgplayer.com/product/219238)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/158200_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Heatran - 88/156 (Prerelease Kit Exclusive) 088/156](https://www.tcgplayer.com/product/158200)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/194942_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Heatran GX (Full Art) 216/236](https://www.tcgplayer.com/product/194942)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125067_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Heatran - 30/146 (Regional Championships) 030/146](https://www.tcgplayer.com/product/186827)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $9.95 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **30**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125067_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Heatran - 30/146 (DP Legends Awakened) 030/146](https://www.tcgplayer.com/product/125067)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $4.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/125067_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Heatran - 30/146 (DP Legends Awakened) 030/146](https://www.tcgplayer.com/product/125067)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $4.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170923_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Heatran 98/168](https://www.tcgplayer.com/product/170923)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/158171_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Heatran - SM96 (Prerelease) [Staff]](https://www.tcgplayer.com/product/158172)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $52.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/157705_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Heatran 88/156](https://www.tcgplayer.com/product/157705)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86055_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Heatran LV.X - DP31](https://www.tcgplayer.com/product/86055)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $85.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86053_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Heatran EX (Team Plasma) (Full Art) 109/116](https://www.tcgplayer.com/product/86053)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $204.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86051_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Heatran 4](https://www.tcgplayer.com/product/86051)<br>**Set:** Rumble<br>**Rarity:** Promo<br>**Market:** $103.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86049_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Heatran 001/017](https://www.tcgplayer.com/product/86049)<br>**Set:** POP Series 8<br>**Rarity:** Rare ★<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86047_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Heatran (6)](https://www.tcgplayer.com/product/86047)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $11.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

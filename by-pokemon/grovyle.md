@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170817_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grovyle 9/168](https://www.tcgplayer.com/product/170817)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170817_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grovyle 9/168](https://www.tcgplayer.com/product/170817)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98337_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grovyle (#18) 18/30](https://www.tcgplayer.com/product/98337)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85946_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Grovyle (Delta Species) 19/100](https://www.tcgplayer.com/product/85946)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $6.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85944_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grovyle (39)](https://www.tcgplayer.com/product/85944)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85942_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grovyle 39/100](https://www.tcgplayer.com/product/85942)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85940_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Grovyle 007/017](https://www.tcgplayer.com/product/85940)<br>**Set:** POP Series 4<br>**Rarity:** Uncommon ◆<br>**Market:** $37.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85938_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Grovyle 28/106](https://www.tcgplayer.com/product/85938)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85936_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Grovyle - 32/109](https://www.tcgplayer.com/product/85936)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $4.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85934_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Grovyle - 004 (e-League) [Winner]](https://www.tcgplayer.com/product/85934)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $149.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

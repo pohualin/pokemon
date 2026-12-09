@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523852_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Turo's Scenario - 171/182](https://www.tcgplayer.com/product/577587)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523852_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Turo's Scenario - 171/182](https://www.tcgplayer.com/product/577587)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523852_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Turo's Scenario (Regional Championship) 171/182](https://www.tcgplayer.com/product/547730)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/690270_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Turo's Scenario - 2025 (Yuya Okita)](https://www.tcgplayer.com/product/690468)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $2.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/658742_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Turo's Scenario - 171/182 177/182](https://www.tcgplayer.com/product/658742)<br>**Set:** Professor Program Promos<br>**Rarity:** Uncommon ◆<br>**Market:** $175.00 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Turo's Scenario (Poke Ball Pattern) 121/131](https://www.tcgplayer.com/product/610629)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Turo's Scenario (Poke Ball Pattern) 121/131](https://www.tcgplayer.com/product/610629)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **6**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523938_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Turo's Scenario - 257/182](https://www.tcgplayer.com/product/523938)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $5.01 |
 
 
 
@@ -366,7 +701,56 @@ Unique designs: **6**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Professor Turo's Scenario - 240/182](https://www.tcgplayer.com/product/523921)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523938_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Turo's Scenario - 257/182](https://www.tcgplayer.com/product/523938)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Professor Turo's Scenario - 240/182](https://www.tcgplayer.com/product/523921)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

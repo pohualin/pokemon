@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon (Energy Symbol Pattern) 130/217](https://www.tcgplayer.com/product/677095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon (Energy Symbol Pattern) 130/217](https://www.tcgplayer.com/product/677095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon 130/217](https://www.tcgplayer.com/product/675942)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon 130/217](https://www.tcgplayer.com/product/675942)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509690_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zigzagoon 167/197](https://www.tcgplayer.com/product/509690)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208427_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Zigzagoon - 117/202](https://www.tcgplayer.com/product/476053)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208427_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Zigzagoon - 117/202](https://www.tcgplayer.com/product/476053)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $3.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/268244_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Zigzagoon - 035/073 (Eevee Stamped)](https://www.tcgplayer.com/product/268244)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232454_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Galarian Zigzagoon SV078/SV122](https://www.tcgplayer.com/product/232454)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/110423_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zigzagoon - 11/12 011/012](https://www.tcgplayer.com/product/110423)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $12.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90748_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zigzagoon 96/106](https://www.tcgplayer.com/product/90748)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **15**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90746_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zigzagoon 7/10](https://www.tcgplayer.com/product/90746)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90746_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zigzagoon 7/10](https://www.tcgplayer.com/product/90746)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90744_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zigzagoon 79/109](https://www.tcgplayer.com/product/90744)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

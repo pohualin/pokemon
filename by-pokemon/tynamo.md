@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tynamo - 030/086 (Cosmos Holo)](https://www.tcgplayer.com/product/704465)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tynamo - 030/086 (Cosmos Holo)](https://www.tcgplayer.com/product/704465)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tynamo (Master Ball Pattern) 030/086](https://www.tcgplayer.com/product/642654)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675871_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tynamo (Energy Symbol Pattern) 059/217](https://www.tcgplayer.com/product/677039)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675871_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tynamo (Energy Symbol Pattern) 059/217](https://www.tcgplayer.com/product/677039)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675871_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tynamo 059/217](https://www.tcgplayer.com/product/675871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642566_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tynamo - 113/086](https://www.tcgplayer.com/product/642566)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.36 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675871_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tynamo 059/217](https://www.tcgplayer.com/product/675871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **18**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509832_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tynamo 067/197](https://www.tcgplayer.com/product/509832)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642566_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tynamo - 113/086](https://www.tcgplayer.com/product/642566)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509832_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tynamo 067/197](https://www.tcgplayer.com/product/509832)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90096_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tynamo - 2012 (Chase Moloney) 45/108](https://www.tcgplayer.com/product/480642)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283933_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tynamo 059/196](https://www.tcgplayer.com/product/283933)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283933_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tynamo 059/196](https://www.tcgplayer.com/product/283933)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253251_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tynamo 095/264](https://www.tcgplayer.com/product/253251)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/194990_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tynamo (64)](https://www.tcgplayer.com/product/194990)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
@@ -430,7 +846,6 @@ Unique designs: **18**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/194989_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tynamo (63)](https://www.tcgplayer.com/product/194989)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -446,7 +861,56 @@ Unique designs: **18**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/138526_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Tynamo 44/147](https://www.tcgplayer.com/product/138526)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.48 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/194989_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tynamo (63)](https://www.tcgplayer.com/product/194989)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/138526_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Tynamo 44/147](https://www.tcgplayer.com/product/138526)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90097_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Tynamo 31/101](https://www.tcgplayer.com/product/90097)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90094_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Tynamo (39)](https://www.tcgplayer.com/product/90094)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90093_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Tynamo (38)](https://www.tcgplayer.com/product/90093)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

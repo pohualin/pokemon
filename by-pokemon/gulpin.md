@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gulpin - 154/142](https://www.tcgplayer.com/product/567439)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gulpin - 154/142](https://www.tcgplayer.com/product/567439)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170878_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gulpin 57/168](https://www.tcgplayer.com/product/170878)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.86 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/113754_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gulpin RC12/RC32](https://www.tcgplayer.com/product/113754)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $9.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/113754_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gulpin RC12/RC32](https://www.tcgplayer.com/product/113754)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $10.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85979_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gulpin (66)](https://www.tcgplayer.com/product/85979)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **11**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85978_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gulpin (40)](https://www.tcgplayer.com/product/85978)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $3.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85978_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gulpin (40)](https://www.tcgplayer.com/product/85978)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $2.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85976_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gulpin 33/100](https://www.tcgplayer.com/product/85976)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $1.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85974_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gulpin 62/101](https://www.tcgplayer.com/product/85974)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $3.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **43** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632861_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blaziken - 042/182](https://www.tcgplayer.com/product/632861)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632992_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blaziken - 192/182](https://www.tcgplayer.com/product/632992)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.66 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632861_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blaziken - 042/182](https://www.tcgplayer.com/product/632861)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -206,7 +366,71 @@ Unique designs: **35**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623451_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blaziken ex 024/159](https://www.tcgplayer.com/product/623451)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632992_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blaziken - 192/182](https://www.tcgplayer.com/product/632992)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623451_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blaziken ex 024/159](https://www.tcgplayer.com/product/623451)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83912_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blaziken ex 89/95](https://www.tcgplayer.com/product/83912)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1,299.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83903_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blaziken - 3/109](https://www.tcgplayer.com/product/83903)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $144.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **35**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241671_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blaziken VMAX 021/198](https://www.tcgplayer.com/product/241671)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241671_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blaziken VMAX 021/198](https://www.tcgplayer.com/product/241671)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241669_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Blaziken V 020/198](https://www.tcgplayer.com/product/241669)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.16 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **35**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/452031_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Blaziken VMAX TG15/TG30](https://www.tcgplayer.com/product/452031)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/452031_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Blaziken VMAX TG15/TG30](https://www.tcgplayer.com/product/452031)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241673_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Blaziken VMAX (Alternate Art Secret) 201/198](https://www.tcgplayer.com/product/241673)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $354.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **35**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241670_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blaziken V (Full Art) 161/198](https://www.tcgplayer.com/product/241670)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241670_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blaziken V (Full Art) 161/198](https://www.tcgplayer.com/product/241670)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/209542_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Blaziken - 14/111 (National Championships) 014/111](https://www.tcgplayer.com/product/209542)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $199.00 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **35**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/219237_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Blaziken 024/189](https://www.tcgplayer.com/product/219237)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Holo Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/219237_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Blaziken 024/189](https://www.tcgplayer.com/product/219237)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Holo Rare ★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/175274_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Blaziken 6/70](https://www.tcgplayer.com/product/175274)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $2.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/170842_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Blaziken GX (Full Art) 153/168](https://www.tcgplayer.com/product/170842)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/125112_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Blaziken (Holo) 3](https://www.tcgplayer.com/product/125113)<br>**Set:** EX Battle Stadium<br>**Rarity:** Holo Rare ★<br>**Market:** $30.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,6 +1166,22 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/108616_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [M Blaziken EX XY86](https://www.tcgplayer.com/product/108616)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $91.21 |
 
 
@@ -606,7 +1198,39 @@ Unique designs: **35**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/100510_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Blaziken EX - XY54](https://www.tcgplayer.com/product/100510)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $13.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/100510_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Blaziken EX - XY54](https://www.tcgplayer.com/product/100510)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $13.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/95920_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Blaziken 28/160](https://www.tcgplayer.com/product/95920)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $6.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/83915_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Blaziken FB Lv.X 142](https://www.tcgplayer.com/product/83915)<br>**Set:** Supreme Victors<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $181.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83913_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Blaziken ex 90/100](https://www.tcgplayer.com/product/83913)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $187.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/83910_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Blaziken 3/127](https://www.tcgplayer.com/product/83910)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $26.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/83906_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Blaziken 1/106](https://www.tcgplayer.com/product/83906)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $123.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/83907_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Blaziken 20/110](https://www.tcgplayer.com/product/83907)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $10.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/83904_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Blaziken - 15/109](https://www.tcgplayer.com/product/83904)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Rare ★<br>**Market:** $5.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

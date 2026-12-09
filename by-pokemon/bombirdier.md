@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623528_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bombirdier 101/159](https://www.tcgplayer.com/product/623528)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523915_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bombirdier ex - 234/182](https://www.tcgplayer.com/product/523915)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.51 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523837_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bombirdier ex 156/182](https://www.tcgplayer.com/product/523837)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523915_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bombirdier ex - 234/182](https://www.tcgplayer.com/product/523915)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523837_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bombirdier ex 156/182](https://www.tcgplayer.com/product/523837)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490077_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bombirdier - 219/198](https://www.tcgplayer.com/product/490077)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490077_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bombirdier - 219/198](https://www.tcgplayer.com/product/490077)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -271,6 +543,22 @@ Unique designs: **8**
 
 
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/488026_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bombirdier - 138/198](https://www.tcgplayer.com/product/488026)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

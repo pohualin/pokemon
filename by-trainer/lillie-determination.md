@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Determination - 119/132 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729924)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Determination - 119/132 (Cosmos Holo)](https://www.tcgplayer.com/product/703856)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $3.12 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Determination - 119/132 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729924)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Determination - 119/132 (Cosmos Holo)](https://www.tcgplayer.com/product/703856)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $3.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Determination - 119/132](https://www.tcgplayer.com/product/654458)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676004_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lillie's Determination 192/217](https://www.tcgplayer.com/product/676004)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Determination - 119/132](https://www.tcgplayer.com/product/654458)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -286,7 +526,6 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654523_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lillie's Determination - 184/132](https://www.tcgplayer.com/product/654523)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $46.05 |
 
 
 
@@ -302,7 +541,88 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654508_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lillie's Determination - 169/132](https://www.tcgplayer.com/product/654508)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.28 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676004_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lillie's Determination 192/217](https://www.tcgplayer.com/product/676004)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654523_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lillie's Determination - 184/132](https://www.tcgplayer.com/product/654523)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $46.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654508_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lillie's Determination - 169/132](https://www.tcgplayer.com/product/654508)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654355_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nincada 016/132](https://www.tcgplayer.com/product/654355)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nincada 013/185](https://www.tcgplayer.com/product/226376)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654355_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nincada 016/132](https://www.tcgplayer.com/product/654355)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nincada 013/185](https://www.tcgplayer.com/product/226376)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98045_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nincada 9/108](https://www.tcgplayer.com/product/98045)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98045_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nincada 9/108](https://www.tcgplayer.com/product/98045)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nincada 117](https://www.tcgplayer.com/product/87761)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nincada 117](https://www.tcgplayer.com/product/87761)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87759_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nincada 67/107](https://www.tcgplayer.com/product/87759)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87757_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nincada - 67/97](https://www.tcgplayer.com/product/87757)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.62 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87756_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nincada - 66/97](https://www.tcgplayer.com/product/87756)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropius 005/128](https://www.tcgplayer.com/product/716439)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropius 005/128](https://www.tcgplayer.com/product/716439)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropius 123/159](https://www.tcgplayer.com/product/623550)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497418_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tropius - 007/193](https://www.tcgplayer.com/product/497418)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **21**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487838_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tropius 007/198](https://www.tcgplayer.com/product/487838)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487838_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tropius 007/198](https://www.tcgplayer.com/product/487838)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246821_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tropius 006/203](https://www.tcgplayer.com/product/246821)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90060_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tropius - 52/111 (Prerelease) [Staff]](https://www.tcgplayer.com/product/228597)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $199.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90060_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tropius 52/111](https://www.tcgplayer.com/product/90060)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/227404_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tropius - 5/101 (National Championships) 005/101](https://www.tcgplayer.com/product/227404)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $30.66 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **21**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201162_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tropius 12/236](https://www.tcgplayer.com/product/201162)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201162_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tropius 12/236](https://www.tcgplayer.com/product/201162)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98048_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Tropius 12/108](https://www.tcgplayer.com/product/98048)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90063_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Tropius 5/101](https://www.tcgplayer.com/product/90063)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **21**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90062_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Tropius 22/90](https://www.tcgplayer.com/product/90062)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90062_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Tropius 22/90](https://www.tcgplayer.com/product/90062)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90059_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Tropius 64/123](https://www.tcgplayer.com/product/90059)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90057_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Tropius 27/101](https://www.tcgplayer.com/product/90057)<br>**Set:** EX Hidden Legends<br>**Rarity:** Rare ★<br>**Market:** $3.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **90** across **50** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **70**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **70**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lucario 083/128](https://www.tcgplayer.com/product/716479)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **70**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713263_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lucario - 095 (30th Celebration)](https://www.tcgplayer.com/product/713263)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.36 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lucario 083/128](https://www.tcgplayer.com/product/716479)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **70**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/685511_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Lucario ex - 033](https://www.tcgplayer.com/product/685511)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $8.51 |
 
 
 
@@ -222,7 +381,8 @@ Unique designs: **70**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675925_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Lucario ex 113/217](https://www.tcgplayer.com/product/675925)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713263_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lucario - 095 (30th Celebration)](https://www.tcgplayer.com/product/713263)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.38 |
 
 
 
@@ -238,7 +398,103 @@ Unique designs: **70**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/654416_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Lucario ex - 077/132](https://www.tcgplayer.com/product/671665)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/685511_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Lucario ex - 033](https://www.tcgplayer.com/product/685511)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $8.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675925_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Lucario ex 113/217](https://www.tcgplayer.com/product/675925)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/654416_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Lucario ex - 077/132](https://www.tcgplayer.com/product/671665)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **70**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/663177_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mega Lucario ex - 012](https://www.tcgplayer.com/product/663177)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.46 |
 
 
 
@@ -286,8 +541,8 @@ Unique designs: **70**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/654527_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Lucario ex - 188/132](https://www.tcgplayer.com/product/654527)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Mega Hyper Rare Gold ◇<br>**Market:** $165.08 |
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/663177_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mega Lucario ex - 012](https://www.tcgplayer.com/product/663177)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.50 |
 
 
 
@@ -302,7 +557,6 @@ Unique designs: **70**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/654518_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mega Lucario ex - 179/132](https://www.tcgplayer.com/product/654518)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $146.08 |
 
 
 
@@ -318,9 +572,9 @@ Unique designs: **70**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/654499_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mega Lucario ex - 160/132](https://www.tcgplayer.com/product/654499)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.41 |
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/654527_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Lucario ex - 188/132](https://www.tcgplayer.com/product/654527)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Mega Hyper Rare Gold ◇<br>**Market:** $164.91 |
 
 
 
@@ -334,7 +588,6 @@ Unique designs: **70**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/610406_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lucario ex (Prismatic Evolutions Stamp) 051/131](https://www.tcgplayer.com/product/652715)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.10 |
 
 
 
@@ -350,10 +603,10 @@ Unique designs: **70**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/610406_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lucario ex 051/131](https://www.tcgplayer.com/product/610406)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
 
 
 
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/654518_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mega Lucario ex - 179/132](https://www.tcgplayer.com/product/654518)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $145.76 |
 
 
 
@@ -366,7 +619,6 @@ Unique designs: **70**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/222330_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lucario V - 027/073 (Non-Holo) 27/73](https://www.tcgplayer.com/product/579995)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $8.24 |
 
 
 
@@ -382,11 +634,11 @@ Unique designs: **70**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/222330_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lucario V 27/73](https://www.tcgplayer.com/product/222330)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.72 |
 
 
 
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/654499_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mega Lucario ex - 160/132](https://www.tcgplayer.com/product/654499)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.93 |
 
 
 
@@ -398,7 +650,6 @@ Unique designs: **70**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/567308_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lucario ex 082/142](https://www.tcgplayer.com/product/567308)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.06 |
 
 
 
@@ -414,7 +665,188 @@ Unique designs: **70**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/534753_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lucario 174/091](https://www.tcgplayer.com/product/534753)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $18.85 |
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/610406_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lucario ex (Prismatic Evolutions Stamp) 051/131](https://www.tcgplayer.com/product/652715)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/610406_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lucario ex 051/131](https://www.tcgplayer.com/product/610406)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/222330_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lucario V - 027/073 (Non-Holo) 27/73](https://www.tcgplayer.com/product/579995)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $8.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/222330_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lucario V 27/73](https://www.tcgplayer.com/product/222330)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/567308_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lucario ex 082/142](https://www.tcgplayer.com/product/567308)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/534753_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lucario 174/091](https://www.tcgplayer.com/product/534753)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $18.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/488003_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lucario - 114/198](https://www.tcgplayer.com/product/488003)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/484396_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lucario ex - 017](https://www.tcgplayer.com/product/484396)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/263795_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lucario - 079/172](https://www.tcgplayer.com/product/264824)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.36 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **70**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/263795_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lucario 079/172](https://www.tcgplayer.com/product/263795)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/263795_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lucario 079/172](https://www.tcgplayer.com/product/263795)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/92231_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lucario EX 54/111](https://www.tcgplayer.com/product/92231)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86888_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lucario GL - 2009 (Tsubasa Nakamura) 8/111](https://www.tcgplayer.com/product/479910)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $44.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,6 @@ Unique designs: **70**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/475642_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lucario VSTAR - SWSH291](https://www.tcgplayer.com/product/475642)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.64 |
 
 
 
@@ -638,8 +1245,8 @@ Unique designs: **70**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/272279_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lucario V 078/189](https://www.tcgplayer.com/product/272279)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
 
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/475642_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lucario VSTAR - SWSH291](https://www.tcgplayer.com/product/475642)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.09 |
 
 
 
@@ -654,7 +1261,6 @@ Unique designs: **70**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/268306_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lucario V - SWSH213](https://www.tcgplayer.com/product/268306)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.71 |
 
 
 
@@ -670,9 +1276,9 @@ Unique designs: **70**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/268304_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Lucario VSTAR - SWSH214](https://www.tcgplayer.com/product/268304)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.83 |
 
 
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/272279_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lucario V 078/189](https://www.tcgplayer.com/product/272279)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.57 |
 
 
 
@@ -686,7 +1292,6 @@ Unique designs: **70**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/264278_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lucario - SWSH186](https://www.tcgplayer.com/product/264278)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.27 |
 
 
 
@@ -702,10 +1307,10 @@ Unique designs: **70**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/253360_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Lucario V 146/264](https://www.tcgplayer.com/product/253360)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.46 |
 
 
 
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/268306_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lucario V - SWSH213](https://www.tcgplayer.com/product/268306)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.72 |
 
 
 
@@ -718,7 +1323,138 @@ Unique designs: **70**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/126184_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lucario - 63/124 (Cosmos Holo) 063/124](https://www.tcgplayer.com/product/234578)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $7.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/268304_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Lucario VSTAR - SWSH214](https://www.tcgplayer.com/product/268304)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/264278_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lucario - SWSH186](https://www.tcgplayer.com/product/264278)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/253360_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Lucario V 146/264](https://www.tcgplayer.com/product/253360)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/126184_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lucario - 63/124 (Cosmos Holo) 063/124](https://www.tcgplayer.com/product/234578)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $7.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/126184_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lucario - 63/124 (Pokemon League) [3rd Place] 063/124](https://www.tcgplayer.com/product/126186)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $63.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/126184_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lucario - 63/124 (Pokemon League) [1st Place] 063/124](https://www.tcgplayer.com/product/126184)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $366.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/226574_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Lucario 120/185](https://www.tcgplayer.com/product/226574)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **70**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/197872_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Lucario & Melmetal GX - SM192](https://www.tcgplayer.com/product/197872)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $58.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/197872_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Lucario & Melmetal GX - SM192](https://www.tcgplayer.com/product/197872)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $58.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,6 @@ Unique designs: **70**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/197779_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Lucario SV22/SV94](https://www.tcgplayer.com/product/197779)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $21.71 |
 
 
 
@@ -894,7 +1757,8 @@ Unique designs: **70**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/195072_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Lucario 117/236](https://www.tcgplayer.com/product/195072)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $5.14 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/197779_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Lucario SV22/SV94](https://www.tcgplayer.com/product/197779)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $22.48 |
 
 
 
@@ -910,7 +1774,71 @@ Unique designs: **70**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/189225_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Lucario - 126/214 (SM Unbroken Bonds)](https://www.tcgplayer.com/product/189749)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/195072_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Lucario 117/236](https://www.tcgplayer.com/product/195072)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $5.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/189225_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Lucario - 126/214 (SM Unbroken Bonds)](https://www.tcgplayer.com/product/189749)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/189314_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Lucario & Melmetal GX (Secret) 224/214](https://www.tcgplayer.com/product/189314)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $83.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **70**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/188406_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Lucario & Melmetal GX 120/214](https://www.tcgplayer.com/product/188406)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/188406_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Lucario & Melmetal GX 120/214](https://www.tcgplayer.com/product/188406)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/86878_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Lucario - 53/127 (Prerelease)](https://www.tcgplayer.com/product/187215)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $109.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,7 +2062,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/181682_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Lucario - 67/156 (SM Ultra Prism) 067/156](https://www.tcgplayer.com/product/181682)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1070,7 +2126,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/165781_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Lucario GX (Secret) 135/131](https://www.tcgplayer.com/product/165781)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $141.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1102,7 +2190,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/162042_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Lucario GX - SM100](https://www.tcgplayer.com/product/162042)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $22.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1134,7 +2254,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/158165_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Lucario - SM95 (Prerelease)](https://www.tcgplayer.com/product/158165)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $41.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1166,7 +2318,39 @@ Unique designs: **70**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/153452_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Lucario - SM54](https://www.tcgplayer.com/product/153452)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/153452_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Lucario - SM54](https://www.tcgplayer.com/product/153452)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1198,6 +2382,22 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/134921_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Lucario - XY140](https://www.tcgplayer.com/product/134921)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $15.56 |
 
 
@@ -1214,7 +2414,39 @@ Unique designs: **70**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/131695_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [M Lucario EX - 55a/111 055a/111](https://www.tcgplayer.com/product/131695)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $58.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/131695_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [M Lucario EX - 55a/111 055a/111](https://www.tcgplayer.com/product/131695)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $58.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,6 +2478,22 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/91655_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Lucario - 14/95 (Call of Legends) 014/095](https://www.tcgplayer.com/product/91655)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $14.09 |
 
 
@@ -1262,7 +2510,39 @@ Unique designs: **70**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/117838_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Lucario (63)](https://www.tcgplayer.com/product/117838)<br>**Set:** XY - Fates Collide<br>**Rarity:** Holo Rare ★<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/117838_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Lucario (63)](https://www.tcgplayer.com/product/117838)<br>**Set:** XY - Fates Collide<br>**Rarity:** Holo Rare ★<br>**Market:** $2.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1294,7 +2574,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/92292_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [M Lucario EX (Secret) 113/111](https://www.tcgplayer.com/product/92292)<br>**Set:** XY - Furious Fists<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $147.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1326,7 +2638,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/92232_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [M Lucario EX 55/111](https://www.tcgplayer.com/product/92232)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1358,7 +2702,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86889_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Lucario LV.X 122/123](https://www.tcgplayer.com/product/86889)<br>**Set:** Mysterious Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $236.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1390,7 +2766,39 @@ Unique designs: **70**
 
 
 
-| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86886_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Lucario 80/113](https://www.tcgplayer.com/product/86886)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $30.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86886_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Lucario 80/113](https://www.tcgplayer.com/product/86886)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $30.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1422,7 +2830,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/86884_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Lucario (78)](https://www.tcgplayer.com/product/86884)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $15.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1454,7 +2894,6 @@ Unique designs: **70**
 
 
 
-| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/86882_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Lucario 64/99](https://www.tcgplayer.com/product/86882)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $14.82 |
 
 
 
@@ -1470,7 +2909,56 @@ Unique designs: **70**
 
 
 
-| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/86881_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Lucario 14/95](https://www.tcgplayer.com/product/86881)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $53.15 |
+
+| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/86882_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Lucario 64/99](https://www.tcgplayer.com/product/86882)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $14.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/86881_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Lucario 14/95](https://www.tcgplayer.com/product/86881)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $61.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2990,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/86879_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Lucario 12](https://www.tcgplayer.com/product/86879)<br>**Set:** Rumble<br>**Rarity:** Promo<br>**Market:** $2997.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3054,39 @@ Unique designs: **70**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/86874_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Lucario 002/017](https://www.tcgplayer.com/product/86874)<br>**Set:** POP Series 6<br>**Rarity:** Rare ★<br>**Market:** $30.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3118,39 @@ Unique designs: **70**
 
 
 
-| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86875_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Lucario 3/11](https://www.tcgplayer.com/product/86875)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $12.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86875_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Lucario 3/11](https://www.tcgplayer.com/product/86875)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $12.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1583,6 +3167,22 @@ Unique designs: **70**
 
 
 | ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/86873_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Lucario 6/130](https://www.tcgplayer.com/product/86873)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $63.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

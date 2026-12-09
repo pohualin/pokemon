@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Weavile - 045/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677029)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Weavile - 045/217 (Dusk Ball)](https://www.tcgplayer.com/product/676889)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Weavile - 045/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677029)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Weavile - 045/217 (Dusk Ball)](https://www.tcgplayer.com/product/676889)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676040_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Weavile - 228/217](https://www.tcgplayer.com/product/676040)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.29 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/664063_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Weavile (Cosmos Holo) 021](https://www.tcgplayer.com/product/664063)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676040_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Weavile - 228/217](https://www.tcgplayer.com/product/676040)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/664063_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Weavile (Cosmos Holo) 021](https://www.tcgplayer.com/product/664063)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/535118_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Weavile 183/091](https://www.tcgplayer.com/product/535118)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/285262_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Weavile - SWSH246 (Cosmos Holo)](https://www.tcgplayer.com/product/285262)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/285262_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Weavile - SWSH246 (Cosmos Holo)](https://www.tcgplayer.com/product/285262)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241684_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Weavile 031/198](https://www.tcgplayer.com/product/241684)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **23**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201220_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Weavile 44/236](https://www.tcgplayer.com/product/201220)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201220_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Weavile 44/236](https://www.tcgplayer.com/product/201220)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/157691_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Weavile 74/156](https://www.tcgplayer.com/product/157691)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/138576_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Weavile 86/147](https://www.tcgplayer.com/product/138576)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/91185_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Weavile 52/106](https://www.tcgplayer.com/product/91185)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **23**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90536_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Weavile G 17/127](https://www.tcgplayer.com/product/90536)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $22.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90536_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Weavile G 17/127](https://www.tcgplayer.com/product/90536)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $21.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90534_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Weavile 70/99](https://www.tcgplayer.com/product/90534)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90532_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Weavile 40/132](https://www.tcgplayer.com/product/90532)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $1.34 |
 
 
@@ -542,7 +1070,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90531_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Weavile 40/130](https://www.tcgplayer.com/product/90531)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

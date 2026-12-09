@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Geodude 044/159](https://www.tcgplayer.com/product/623471)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Geodude 044/159](https://www.tcgplayer.com/product/623471)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/153284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Geodude - 43/83 (Toys R Us Promo) 043/083](https://www.tcgplayer.com/product/153284)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $99.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253339_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Geodude 135/264](https://www.tcgplayer.com/product/253339)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189186_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Geodude 87/214](https://www.tcgplayer.com/product/189186)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **26**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Geodude (35)](https://www.tcgplayer.com/product/183808)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Geodude (35)](https://www.tcgplayer.com/product/183808)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **26**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149055_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Geodude 32/111](https://www.tcgplayer.com/product/149055)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149055_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Geodude 32/111](https://www.tcgplayer.com/product/149055)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/113701_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Geodude 43/83](https://www.tcgplayer.com/product/113701)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85693_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Geodude 65/99](https://www.tcgplayer.com/product/85693)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85691_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Geodude 1/11](https://www.tcgplayer.com/product/85691)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85689_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Geodude 53/92](https://www.tcgplayer.com/product/85689)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85687_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Geodude - 55/97](https://www.tcgplayer.com/product/85687)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.43 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **26**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85686_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Geodude 110/165](https://www.tcgplayer.com/product/85686)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $6.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85686_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Geodude 110/165](https://www.tcgplayer.com/product/85686)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $6.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85683_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Geodude 44/64](https://www.tcgplayer.com/product/85683)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83964_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Brock's Geodude (66) 066/132](https://www.tcgplayer.com/product/83964)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **26**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/44449_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Geodude 47/62](https://www.tcgplayer.com/product/44449)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/44449_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Geodude 47/62](https://www.tcgplayer.com/product/44449)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

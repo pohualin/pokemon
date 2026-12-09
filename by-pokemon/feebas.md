@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Feebas 052/182](https://www.tcgplayer.com/product/632865)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589944_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Feebas - 198/191](https://www.tcgplayer.com/product/589944)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.04 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632865_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Feebas 052/182](https://www.tcgplayer.com/product/632865)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589944_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Feebas - 198/191](https://www.tcgplayer.com/product/589944)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550093_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Feebas 049/167](https://www.tcgplayer.com/product/550093)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85401_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Feebas - 2005 (Jeremy Maron) 61/101](https://www.tcgplayer.com/product/477521)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $41.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451674_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Feebas 039/195](https://www.tcgplayer.com/product/451674)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **18**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219275_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Feebas 038/189](https://www.tcgplayer.com/product/219275)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219275_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Feebas 038/189](https://www.tcgplayer.com/product/219275)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/149047_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Feebas 26/111](https://www.tcgplayer.com/product/149047)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85407_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Feebas (Delta Species) 49/101](https://www.tcgplayer.com/product/85407)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85405_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Feebas 104](https://www.tcgplayer.com/product/85405)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85403_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Feebas - 050/106](https://www.tcgplayer.com/product/85403)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $1.11 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85402_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Feebas - 049/106](https://www.tcgplayer.com/product/85402)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

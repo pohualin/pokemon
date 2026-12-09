@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Paras 004/159](https://www.tcgplayer.com/product/623431)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Paras 004/159](https://www.tcgplayer.com/product/623431)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516163_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Paras 046/165](https://www.tcgplayer.com/product/516163)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **20**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478061_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Paras GG32/GG70](https://www.tcgplayer.com/product/478061)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.61 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516163_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Paras 046/165](https://www.tcgplayer.com/product/516163)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **20**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283866_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Paras 004/196](https://www.tcgplayer.com/product/283866)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478061_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Paras GG32/GG70](https://www.tcgplayer.com/product/478061)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283866_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Paras 004/196](https://www.tcgplayer.com/product/283866)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **20**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197646_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Paras 4/68](https://www.tcgplayer.com/product/197646)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **20**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183777_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Paras 6/181](https://www.tcgplayer.com/product/183777)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197646_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Paras 4/68](https://www.tcgplayer.com/product/197646)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183777_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Paras 6/181](https://www.tcgplayer.com/product/183777)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/113664_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Paras 6/83](https://www.tcgplayer.com/product/113664)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87953_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Paras 76/123](https://www.tcgplayer.com/product/87953)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87951_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Paras 92/123](https://www.tcgplayer.com/product/87951)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87949_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Paras 099/147](https://www.tcgplayer.com/product/87949)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85304_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Erika's Paras 071/132](https://www.tcgplayer.com/product/85304)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42536_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Paras 085/130](https://www.tcgplayer.com/product/42536)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42536_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Paras 085/130](https://www.tcgplayer.com/product/42536)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

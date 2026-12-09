@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662199_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mismagius ex - 036/094](https://www.tcgplayer.com/product/704443)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.13 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662199_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mismagius ex - 036/094](https://www.tcgplayer.com/product/662199)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662199_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mismagius ex - 036/094](https://www.tcgplayer.com/product/704443)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.19 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675898_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mismagius - 086/217](https://www.tcgplayer.com/product/704442)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662199_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mismagius ex - 036/094](https://www.tcgplayer.com/product/662199)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675898_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mismagius - 086/217](https://www.tcgplayer.com/product/704442)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675898_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mismagius (Dusk Ball) 086/217](https://www.tcgplayer.com/product/676919)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -238,7 +445,8 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675898_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mismagius 086/217](https://www.tcgplayer.com/product/675898)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675898_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mismagius (Dusk Ball) 086/217](https://www.tcgplayer.com/product/676919)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -254,7 +462,6 @@ Unique designs: **22**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662200_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mismagius ex - 112/094](https://www.tcgplayer.com/product/662200)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.44 |
 
 
 
@@ -270,7 +477,88 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497502_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mismagius 088/193](https://www.tcgplayer.com/product/515668)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675898_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mismagius 086/217](https://www.tcgplayer.com/product/675898)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662200_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mismagius ex - 112/094](https://www.tcgplayer.com/product/662200)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497502_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mismagius 088/193](https://www.tcgplayer.com/product/515668)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497615_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mismagius - 212/193](https://www.tcgplayer.com/product/497615)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $33.24 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **22**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451718_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mismagius 064/195](https://www.tcgplayer.com/product/451718)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451718_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mismagius 064/195](https://www.tcgplayer.com/product/451718)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272260_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mismagius 059/189](https://www.tcgplayer.com/product/272260)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **22**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/204985_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mismagius - SM222](https://www.tcgplayer.com/product/204985)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/204985_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mismagius - SM222](https://www.tcgplayer.com/product/204985)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/149063_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mismagius 40/111](https://www.tcgplayer.com/product/149063)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/107185_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mismagius 66/162](https://www.tcgplayer.com/product/107185)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87521_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Mismagius GL 10/111](https://www.tcgplayer.com/product/87521)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $12.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87519_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Mismagius 28/95](https://www.tcgplayer.com/product/87519)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87517_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Mismagius 5/95](https://www.tcgplayer.com/product/87517)<br>**Set:** Unleashed<br>**Rarity:** Holo Rare ★<br>**Market:** $10.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87515_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Mismagius 7/100](https://www.tcgplayer.com/product/87515)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $11.20 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87514_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Mismagius 10/130](https://www.tcgplayer.com/product/87514)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $25.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

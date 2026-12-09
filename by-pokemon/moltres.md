@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **63** across **35** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **48**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **48**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662201_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moltres - 014/094 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729915)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **48**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662201_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moltres - 014/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704445)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.65 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662201_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moltres - 014/094 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729915)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662201_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moltres - 014/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704445)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662201_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moltres - 014/094](https://www.tcgplayer.com/product/664004)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **48**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716445_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Moltres - 011/128](https://www.tcgplayer.com/product/716445)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **48**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Moltres - 130/128](https://www.tcgplayer.com/product/716219)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.33 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716445_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Moltres - 011/128](https://www.tcgplayer.com/product/716445)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **48**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/713264_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Moltres - 096 (30th Celebration)](https://www.tcgplayer.com/product/713264)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Moltres - 130/128](https://www.tcgplayer.com/product/716219)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/713264_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Moltres - 096 (30th Celebration)](https://www.tcgplayer.com/product/713264)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **48**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633029_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Team Rocket's Moltres ex - 229/182](https://www.tcgplayer.com/product/633029)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $60.02 |
 
 
 
@@ -318,7 +605,8 @@ Unique designs: **48**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633008_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Rocket's Moltres ex - 208/182 (Destined Rivals Stamp)](https://www.tcgplayer.com/product/663426)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $5.47 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633029_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Team Rocket's Moltres ex - 229/182](https://www.tcgplayer.com/product/633029)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.93 |
 
 
 
@@ -334,7 +622,6 @@ Unique designs: **48**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633008_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Rocket's Moltres ex - 208/182](https://www.tcgplayer.com/product/633008)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.71 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **48**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/630808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Rocket's Moltres ex - 31/182 (Destined Rivals Stamp) 031/182](https://www.tcgplayer.com/product/663425)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.35 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633008_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Rocket's Moltres ex - 208/182 (Destined Rivals Stamp)](https://www.tcgplayer.com/product/663426)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $5.55 |
 
 
 
@@ -366,7 +654,103 @@ Unique designs: **48**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/630808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Rocket's Moltres ex 031/182](https://www.tcgplayer.com/product/630808)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633008_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Rocket's Moltres ex - 208/182](https://www.tcgplayer.com/product/633008)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/630808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Rocket's Moltres ex - 31/182 (Destined Rivals Stamp) 031/182](https://www.tcgplayer.com/product/663425)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/630808_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Rocket's Moltres ex 031/182](https://www.tcgplayer.com/product/630808)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,6 @@ Unique designs: **48**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516709_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Moltres 146/165](https://www.tcgplayer.com/product/516709)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
 
@@ -414,7 +797,56 @@ Unique designs: **48**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263711_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Moltres (Cosmos Holo) 021/172](https://www.tcgplayer.com/product/489358)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.15 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516709_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Moltres 146/165](https://www.tcgplayer.com/product/516709)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263711_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Moltres (Cosmos Holo) 021/172](https://www.tcgplayer.com/product/489358)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263711_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Moltres - 021/172](https://www.tcgplayer.com/product/264821)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.31 |
 
 
@@ -462,7 +910,6 @@ Unique designs: **48**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263711_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Moltres 021/172](https://www.tcgplayer.com/product/263711)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
 
 
 
@@ -478,7 +925,56 @@ Unique designs: **48**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488275_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Moltres - SWSH284](https://www.tcgplayer.com/product/488275)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $13.12 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263711_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Moltres 021/172](https://www.tcgplayer.com/product/263711)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488275_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Moltres - SWSH284](https://www.tcgplayer.com/product/488275)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $13.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **48**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241766_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Galarian Moltres V 097/198](https://www.tcgplayer.com/product/241766)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241766_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Galarian Moltres V 097/198](https://www.tcgplayer.com/product/241766)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **48**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246889_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Galarian Moltres 093/203](https://www.tcgplayer.com/product/246889)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246889_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Galarian Moltres 093/203](https://www.tcgplayer.com/product/246889)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/276393_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Moltres - 19/181 (Team Up Stamped) 019/181](https://www.tcgplayer.com/product/276393)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $57.49 |
 
 
@@ -590,7 +1166,6 @@ Unique designs: **48**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/272492_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Galarian Moltres V TG20/TG30](https://www.tcgplayer.com/product/272492)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.63 |
 
 
 
@@ -606,7 +1181,8 @@ Unique designs: **48**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/264277_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Moltres - SWSH185](https://www.tcgplayer.com/product/264277)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $16.43 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/272492_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Galarian Moltres V TG20/TG30](https://www.tcgplayer.com/product/272492)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.76 |
 
 
 
@@ -622,7 +1198,71 @@ Unique designs: **48**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/263903_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Galarian Moltres V (Secret) 183/172](https://www.tcgplayer.com/product/263903)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/264277_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Moltres - SWSH185](https://www.tcgplayer.com/product/264277)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $16.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/263903_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Galarian Moltres V (Secret) 183/172](https://www.tcgplayer.com/product/263903)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **48**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241768_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Galarian Moltres V (Alternate Full Art) 177/198](https://www.tcgplayer.com/product/241768)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $211.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241768_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Galarian Moltres V (Alternate Full Art) 177/198](https://www.tcgplayer.com/product/241768)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $210.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/190937_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Moltres - 38/214 (#46 Charizard Stamped) 038/214](https://www.tcgplayer.com/product/219084)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,6 +1422,22 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/197728_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Moltres & Zapdos & Articuno GX (Secret) 69/68](https://www.tcgplayer.com/product/197728)<br>**Set:** Hidden Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.24 |
 
 
@@ -734,7 +1454,6 @@ Unique designs: **48**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/197726_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Moltres & Zapdos & Articuno GX (Full Art) 66/68](https://www.tcgplayer.com/product/197726)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.03 |
 
 
 
@@ -750,7 +1469,8 @@ Unique designs: **48**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/197688_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Moltres & Zapdos & Articuno GX 44/68](https://www.tcgplayer.com/product/197688)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.06 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/197726_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Moltres & Zapdos & Articuno GX (Full Art) 66/68](https://www.tcgplayer.com/product/197726)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.89 |
 
 
 
@@ -766,7 +1486,71 @@ Unique designs: **48**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/189659_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Moltres & Zapdos & Articuno GX SM210](https://www.tcgplayer.com/product/189659)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $139.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/197688_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Moltres & Zapdos & Articuno GX 44/68](https://www.tcgplayer.com/product/197688)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/189659_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Moltres & Zapdos & Articuno GX SM210](https://www.tcgplayer.com/product/189659)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $139.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/180519_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Moltres - SM143](https://www.tcgplayer.com/product/180519)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $12.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **48**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/147238_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Moltres - 14/99 (Cosmos Holo) 014/099](https://www.tcgplayer.com/product/147238)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/147238_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Moltres - 14/99 (Cosmos Holo) 014/099](https://www.tcgplayer.com/product/147238)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $11.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1710,22 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/118863_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Moltres (Prerelease) XY127](https://www.tcgplayer.com/product/118863)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $77.66 |
 
 
@@ -878,7 +1742,39 @@ Unique designs: **48**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/117772_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Moltres 9/124](https://www.tcgplayer.com/product/117772)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $1.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/117772_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Moltres 9/124](https://www.tcgplayer.com/product/117772)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/88782_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Rocket's Moltres ex 100/109](https://www.tcgplayer.com/product/88782)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $999.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87568_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Moltres EX (Team Plasma) 14/135](https://www.tcgplayer.com/product/87568)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $25.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87566_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Moltres ex 115/112](https://www.tcgplayer.com/product/87566)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $72.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87564_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Moltres 14/99](https://www.tcgplayer.com/product/87564)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $7.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,7 +2062,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/87562_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Moltres (36)](https://www.tcgplayer.com/product/87562)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $10.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1070,7 +2126,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/87560_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Moltres 030/110](https://www.tcgplayer.com/product/87560)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $13.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1102,7 +2190,39 @@ Unique designs: **48**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/87557_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Moltres 21/53](https://www.tcgplayer.com/product/87557)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $17.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/87557_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Moltres 21/53](https://www.tcgplayer.com/product/87557)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $17.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1134,6 +2254,22 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/83875_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Blaine's Moltres 001/132](https://www.tcgplayer.com/product/83875)<br>**Set:** Gym Heroes<br>**Rarity:** Holo Rare ★<br>**Market:** $243.32 |
 
 
@@ -1150,7 +2286,39 @@ Unique designs: **48**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/44421_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Moltres (12)](https://www.tcgplayer.com/product/44421)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $178.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

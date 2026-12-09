@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/509670_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidgeot ex - 164/197](https://www.tcgplayer.com/product/538737)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.34 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/509670_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidgeot ex 164/197](https://www.tcgplayer.com/product/509670)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.47 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535559_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidgeot ex 221/091](https://www.tcgplayer.com/product/535559)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.98 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/509670_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidgeot ex 164/197](https://www.tcgplayer.com/product/509670)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.46 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509983_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pidgeot ex - 225/197](https://www.tcgplayer.com/product/509983)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.05 |
 
 
 
@@ -238,7 +413,8 @@ Unique designs: **26**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pidgeot ex - 217/197](https://www.tcgplayer.com/product/509966)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535559_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidgeot ex 221/091](https://www.tcgplayer.com/product/535559)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.97 |
 
 
 
@@ -254,7 +430,103 @@ Unique designs: **26**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502567_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pidgeot 018/165](https://www.tcgplayer.com/product/502567)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509983_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pidgeot ex - 225/197](https://www.tcgplayer.com/product/509983)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pidgeot ex - 217/197](https://www.tcgplayer.com/product/509966)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502567_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pidgeot 018/165](https://www.tcgplayer.com/product/502567)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88031_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pidgeot - 2006 (Hiroki Yano) 10/112](https://www.tcgplayer.com/product/477881)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88031_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pidgeot - 2005 (Takashi Yoneda) 10/112](https://www.tcgplayer.com/product/477560)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $10.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284139_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pidgeot V (Full Art) 188/196](https://www.tcgplayer.com/product/284139)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.68 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284060_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pidgeot V 137/196](https://www.tcgplayer.com/product/284060)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284060_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pidgeot V 137/196](https://www.tcgplayer.com/product/284060)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,6 @@ Unique designs: **26**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124118_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [M Pidgeot EX (Full Art) 105/108](https://www.tcgplayer.com/product/124118)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.78 |
 
 
 
@@ -414,7 +797,8 @@ Unique designs: **26**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/124117_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pidgeot EX (Full Art) 104/108](https://www.tcgplayer.com/product/124117)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.31 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124118_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [M Pidgeot EX (Full Art) 105/108](https://www.tcgplayer.com/product/124118)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.91 |
 
 
 
@@ -430,7 +814,6 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124078_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [M Pidgeot EX 65/108](https://www.tcgplayer.com/product/124078)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.48 |
 
 
 
@@ -446,7 +829,88 @@ Unique designs: **26**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/124077_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pidgeot EX 64/108](https://www.tcgplayer.com/product/124077)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.66 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/124117_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pidgeot EX (Full Art) 104/108](https://www.tcgplayer.com/product/124117)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124078_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [M Pidgeot EX 65/108](https://www.tcgplayer.com/product/124078)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/124077_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pidgeot EX 64/108](https://www.tcgplayer.com/product/124077)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/91214_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pidgeot 77/106](https://www.tcgplayer.com/product/91214)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $1.03 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **26**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88036_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pidgeot (Delta Species) 14/110](https://www.tcgplayer.com/product/88036)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $51.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88036_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pidgeot (Delta Species) 14/110](https://www.tcgplayer.com/product/88036)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $52.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88034_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pidgeot 29/102](https://www.tcgplayer.com/product/88034)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $10.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,6 +1102,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88032_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pidgeot 002/017](https://www.tcgplayer.com/product/88032)<br>**Set:** POP Series 2<br>**Rarity:** Rare ★<br>**Market:** $17.34 |
 
 
@@ -574,7 +1134,39 @@ Unique designs: **26**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/88029_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pidgeot (59) 059/165](https://www.tcgplayer.com/product/88029)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $30.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/88029_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pidgeot (59) 059/165](https://www.tcgplayer.com/product/88029)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $30.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88027_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Pidgeot (23) 023/165](https://www.tcgplayer.com/product/88027)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $125.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/45134_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Pidgeot (8) 08/64](https://www.tcgplayer.com/product/45134)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $142.89 |
 
 
@@ -654,7 +1294,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42458_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Pidgeot 014/130](https://www.tcgplayer.com/product/42458)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $43.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

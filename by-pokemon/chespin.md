@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709972_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chespin -  058](https://www.tcgplayer.com/product/709972)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.10 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chespin - 087/086](https://www.tcgplayer.com/product/693462)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.45 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709972_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chespin -  058](https://www.tcgplayer.com/product/709972)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chespin - 087/086](https://www.tcgplayer.com/product/693462)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232321_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chespin - 6/25 006/025](https://www.tcgplayer.com/product/232321)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84270_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chespin - XY01](https://www.tcgplayer.com/product/84270)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $9.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/108618_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chespin (Collector Chest) XY88](https://www.tcgplayer.com/product/108618)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $11.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107127_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chespin (8)](https://www.tcgplayer.com/product/107127)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84271_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chespin 3/39](https://www.tcgplayer.com/product/84271)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84269_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Chespin 12/146](https://www.tcgplayer.com/product/84269)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

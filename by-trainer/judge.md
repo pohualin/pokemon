@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253110_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Judge - 2023 (Vance Kelley) 235/264](https://www.tcgplayer.com/product/541819)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684323_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Judge - 076/088 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/695405)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $332.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684323_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Judge 076/088](https://www.tcgplayer.com/product/684323)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684323_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Judge 076/088](https://www.tcgplayer.com/product/684323)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632969_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Judge - 167/182](https://www.tcgplayer.com/product/632969)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 176/198](https://www.tcgplayer.com/product/658743)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $0.22 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632969_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Judge - 167/182](https://www.tcgplayer.com/product/632969)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 176/198](https://www.tcgplayer.com/product/658743)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge - 176/198 (Cosmos Holo)](https://www.tcgplayer.com/product/538761)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
 
 
@@ -366,7 +718,6 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge 176/198](https://www.tcgplayer.com/product/488081)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -382,7 +733,8 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633022_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Judge - 222/182](https://www.tcgplayer.com/product/633022)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.79 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Judge 176/198](https://www.tcgplayer.com/product/488081)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -398,7 +750,71 @@ Unique designs: **12**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534748_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Judge 228/091](https://www.tcgplayer.com/product/534748)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633022_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Judge - 222/182](https://www.tcgplayer.com/product/633022)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534748_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Judge 228/091](https://www.tcgplayer.com/product/534748)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Judge (2019) 108/131](https://www.tcgplayer.com/product/213516)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $26.37 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Judge 108/131](https://www.tcgplayer.com/product/165771)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165771_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Judge 108/131](https://www.tcgplayer.com/product/165771)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107263_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Judge 143/162](https://www.tcgplayer.com/product/107263)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107263_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Judge 143/162](https://www.tcgplayer.com/product/107263)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86359_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Judge - 2010 (Yuka Furusawa) 78/95](https://www.tcgplayer.com/product/480057)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,6 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86359_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Judge 78/95](https://www.tcgplayer.com/product/86359)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $9.68 |
 
 
 
@@ -558,7 +1085,56 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/452042_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Judge TG25/TG30](https://www.tcgplayer.com/product/452042)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.71 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86359_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Judge 78/95](https://www.tcgplayer.com/product/86359)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $9.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/452042_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Judge TG25/TG30](https://www.tcgplayer.com/product/452042)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/123183_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Judge - 78/95 (League Promo) 078/095](https://www.tcgplayer.com/product/123183)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $104.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

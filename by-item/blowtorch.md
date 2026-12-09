@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662132_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blowtorch - 086/094](https://www.tcgplayer.com/product/704397)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662132_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blowtorch - 086/094](https://www.tcgplayer.com/product/662132)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662132_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blowtorch - 086/094](https://www.tcgplayer.com/product/704397)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blowtorch - 117/094](https://www.tcgplayer.com/product/662133)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662132_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blowtorch - 086/094](https://www.tcgplayer.com/product/662132)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blowtorch - 117/094](https://www.tcgplayer.com/product/662133)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

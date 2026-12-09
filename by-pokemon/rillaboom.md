@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550060_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rillaboom 016/167](https://www.tcgplayer.com/product/550060)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550060_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rillaboom 016/167](https://www.tcgplayer.com/product/550060)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/475621_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rillaboom - SWSH277](https://www.tcgplayer.com/product/475621)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/475621_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rillaboom - SWSH277](https://www.tcgplayer.com/product/475621)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253108_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rillaboom VMAX 023/264](https://www.tcgplayer.com/product/253108)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253108_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rillaboom VMAX 023/264](https://www.tcgplayer.com/product/253108)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232495_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rillaboom VMAX SV106/SV122](https://www.tcgplayer.com/product/232495)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.77 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232494_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Rillaboom V SV105/SV122](https://www.tcgplayer.com/product/232494)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.34 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232495_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rillaboom VMAX SV106/SV122](https://www.tcgplayer.com/product/232495)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.82 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232389_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rillaboom 013/072](https://www.tcgplayer.com/product/232389)<br>**Set:** Shining Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232494_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Rillaboom V SV105/SV122](https://www.tcgplayer.com/product/232494)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232389_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rillaboom 013/072](https://www.tcgplayer.com/product/232389)<br>**Set:** Shining Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208293_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Rillaboom - 014/202 (Cosmos Holo)](https://www.tcgplayer.com/product/229421)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208293_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Rillaboom - 014/202 (Pokemon League)](https://www.tcgplayer.com/product/208844)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219321_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Rillaboom (Secret) 197/189](https://www.tcgplayer.com/product/219321)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **19**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/213089_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Rillaboom VMAX 018/192](https://www.tcgplayer.com/product/213089)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/213089_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Rillaboom VMAX 018/192](https://www.tcgplayer.com/product/213089)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/213087_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Rillaboom V 017/192](https://www.tcgplayer.com/product/213087)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/206434_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rillaboom - 015/202 (Cracked Ice Holo)](https://www.tcgplayer.com/product/206434)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/206434_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rillaboom - 015/202 (Cracked Ice Holo)](https://www.tcgplayer.com/product/206434)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/208260_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Rillaboom - SWSH006 (Prerelease) [Staff]](https://www.tcgplayer.com/product/208260)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $171.13 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/206421_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rillaboom V - SWSH014](https://www.tcgplayer.com/product/206421)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/206421_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rillaboom V - SWSH014](https://www.tcgplayer.com/product/206421)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

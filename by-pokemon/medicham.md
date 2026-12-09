@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Medicham - 104/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677076)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Medicham - 104/217 (Quick Ball)](https://www.tcgplayer.com/product/676936)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Medicham - 104/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677076)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Medicham - 104/217](https://www.tcgplayer.com/product/675916)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Medicham - 241/217](https://www.tcgplayer.com/product/676053)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.80 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Medicham - 104/217 (Quick Ball)](https://www.tcgplayer.com/product/676936)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632908_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Medicham 100/182](https://www.tcgplayer.com/product/632908)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -238,7 +379,122 @@ Unique designs: **26**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567455_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Medicham ex - 161/142](https://www.tcgplayer.com/product/567455)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675916_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Medicham - 104/217](https://www.tcgplayer.com/product/675916)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Medicham - 241/217](https://www.tcgplayer.com/product/676053)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632908_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Medicham 100/182](https://www.tcgplayer.com/product/632908)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567455_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Medicham ex - 161/142](https://www.tcgplayer.com/product/567455)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **26**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567305_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Medicham 079/142](https://www.tcgplayer.com/product/567305)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567305_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Medicham 079/142](https://www.tcgplayer.com/product/567305)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246705_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Medicham V - 083/203](https://www.tcgplayer.com/product/490485)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Promo<br>**Market:** $19.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246705_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Medicham V 083/203](https://www.tcgplayer.com/product/246705)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246705_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Medicham V 083/203](https://www.tcgplayer.com/product/246705)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87277_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Medicham ex - 2005 (Curran Hill) 95/106](https://www.tcgplayer.com/product/477551)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451727_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Medicham 073/195](https://www.tcgplayer.com/product/451727)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246707_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Medicham V (Alternate Full Art) 186/203](https://www.tcgplayer.com/product/246707)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/213186_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Medicham 098/192](https://www.tcgplayer.com/product/213186)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170899_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Medicham 77/168](https://www.tcgplayer.com/product/170899)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/95979_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Medicham (Omega) 81/160](https://www.tcgplayer.com/product/95979)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87276_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Medicham 34](https://www.tcgplayer.com/product/87276)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87274_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Medicham 34/108](https://www.tcgplayer.com/product/87274)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,6 +1230,22 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87272_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Medicham - 42/101](https://www.tcgplayer.com/product/87272)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
 
 
@@ -638,7 +1262,39 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87271_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Medicham - 10/101](https://www.tcgplayer.com/product/87271)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $11.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

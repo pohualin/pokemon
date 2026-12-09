@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675957_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Registeel ex 145/217](https://www.tcgplayer.com/product/675957)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675957_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Registeel ex 145/217](https://www.tcgplayer.com/product/675957)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272708_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Registeel - 108/189](https://www.tcgplayer.com/product/515448)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149092_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Registeel - 68/111 (Cosmos Holo)](https://www.tcgplayer.com/product/253401)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $17.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170921_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Registeel 96/168](https://www.tcgplayer.com/product/170921)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/151704_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Registeel - SM75 (Prerelease) [Staff]](https://www.tcgplayer.com/product/151705)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $74.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/101473_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Registeel 51/98](https://www.tcgplayer.com/product/101473)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88681_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Registeel EX 81/124](https://www.tcgplayer.com/product/88681)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88679_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Registeel ex 99/101](https://www.tcgplayer.com/product/88679)<br>**Set:** EX Hidden Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $300.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88677_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Registeel 39/146](https://www.tcgplayer.com/product/88677)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $5.54 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88676_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Registeel 29/110](https://www.tcgplayer.com/product/88676)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

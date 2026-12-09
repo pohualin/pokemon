@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,7 +134,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90357_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Victory Piece](https://www.tcgplayer.com/product/90357)<br>**Set:** Plasma Storm<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $3.69 |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88974_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scoop Up Cyclone](https://www.tcgplayer.com/product/88974)<br>**Set:** Plasma Blast<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $11.63 |
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88974_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scoop Up Cyclone](https://www.tcgplayer.com/product/88974)<br>**Set:** Plasma Blast<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $11.76 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87256_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Master Ball](https://www.tcgplayer.com/product/87256)<br>**Set:** Plasma Blast<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $14.52 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85800_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gold Potion](https://www.tcgplayer.com/product/85800)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $7.11 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +294,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85595_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [G Booster (Team Plasma)](https://www.tcgplayer.com/product/85595)<br>**Set:** Plasma Blast<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $5.59 |
+
+
+
+
+
+
+
+
 
 
 
@@ -166,7 +326,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84522_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Crystal Wall](https://www.tcgplayer.com/product/84522)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
 
 
 
@@ -182,7 +358,23 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Computer Search](https://www.tcgplayer.com/product/84416)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $15.71 |
+
+
+
+
+
+
+
+
 
 
 

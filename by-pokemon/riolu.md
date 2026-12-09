@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **46** across **32** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu - 076/132 (Cosmos Holo) 076/132](https://www.tcgplayer.com/product/704456)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.99 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu (Energy Symbol Pattern) 112/217](https://www.tcgplayer.com/product/677082)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu - 076/132 (Cosmos Holo) 076/132](https://www.tcgplayer.com/product/704456)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu (Energy Symbol Pattern) 112/217](https://www.tcgplayer.com/product/677082)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu 112/217](https://www.tcgplayer.com/product/675924)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu (Cosmos Holo) 076/132](https://www.tcgplayer.com/product/668457)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654415_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Riolu (Cosmos Holo) 076/132](https://www.tcgplayer.com/product/668457)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/656260_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Riolu - 010 (Pokemon Center Exclusive) 010](https://www.tcgplayer.com/product/656262)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $40.10 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/656260_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Riolu 010](https://www.tcgplayer.com/product/656260)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.86 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/656260_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Riolu - 010 (Pokemon Center Exclusive) 010](https://www.tcgplayer.com/product/656262)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $40.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/656260_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Riolu 010](https://www.tcgplayer.com/product/656260)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88755_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Riolu 016/017](https://www.tcgplayer.com/product/88755)<br>**Set:** POP Series 8<br>**Rarity:** Common ●<br>**Market:** $5.72 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610405_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Riolu (Master Ball Pattern) 050/131](https://www.tcgplayer.com/product/610673)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $11.64 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88755_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Riolu 016/017](https://www.tcgplayer.com/product/88755)<br>**Set:** POP Series 8<br>**Rarity:** Common ●<br>**Market:** $5.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610405_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Riolu (Master Ball Pattern) 050/131](https://www.tcgplayer.com/product/610673)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $11.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610405_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Riolu 050/131](https://www.tcgplayer.com/product/610405)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610405_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Riolu 050/131](https://www.tcgplayer.com/product/610405)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534749_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Riolu 173/091](https://www.tcgplayer.com/product/534749)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.12 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490074_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Riolu 215/198](https://www.tcgplayer.com/product/490074)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490074_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Riolu 215/198](https://www.tcgplayer.com/product/490074)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/488001_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Riolu 112/198](https://www.tcgplayer.com/product/488001)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -446,7 +878,6 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/478199_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Riolu 071/159](https://www.tcgplayer.com/product/478199)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -462,7 +893,8 @@ Unique designs: **32**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/478045_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Riolu GG26/GG70](https://www.tcgplayer.com/product/478045)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.24 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/478199_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Riolu 071/159](https://www.tcgplayer.com/product/478199)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -478,7 +910,71 @@ Unique designs: **32**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/263794_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Riolu 078/172](https://www.tcgplayer.com/product/263794)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/478045_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Riolu GG26/GG70](https://www.tcgplayer.com/product/478045)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/263794_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Riolu 078/172](https://www.tcgplayer.com/product/263794)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88756_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Riolu - 91/127 (SDCC 2009) 091/127](https://www.tcgplayer.com/product/238865)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226526_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Riolu 090/185](https://www.tcgplayer.com/product/226526)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **32**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197778_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Riolu SV21/SV94](https://www.tcgplayer.com/product/197778)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197778_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Riolu SV21/SV94](https://www.tcgplayer.com/product/197778)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,6 +1166,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/195069_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Riolu (115) 115/236](https://www.tcgplayer.com/product/195069)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 
 
@@ -606,7 +1198,6 @@ Unique designs: **32**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/189201_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Riolu 102/214](https://www.tcgplayer.com/product/189201)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
 
@@ -622,7 +1213,56 @@ Unique designs: **32**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/157683_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Riolu 66/156](https://www.tcgplayer.com/product/157683)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/189201_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Riolu 102/214](https://www.tcgplayer.com/product/189201)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/157683_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Riolu 66/156](https://www.tcgplayer.com/product/157683)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,6 +1294,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88751_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Riolu 6/12](https://www.tcgplayer.com/product/88753)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.82 |
 
 
@@ -670,7 +1326,39 @@ Unique designs: **32**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88751_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Riolu 61/130](https://www.tcgplayer.com/product/88751)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88751_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Riolu 61/130](https://www.tcgplayer.com/product/88751)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **32**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/117806_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Riolu (46) 46/124](https://www.tcgplayer.com/product/117806)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/117806_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Riolu (46) 46/124](https://www.tcgplayer.com/product/117806)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/96883_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Riolu BW33](https://www.tcgplayer.com/product/96883)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $33.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88763_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Riolu 79/113](https://www.tcgplayer.com/product/88763)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/88761_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Riolu (75) 75/135](https://www.tcgplayer.com/product/88761)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/88758_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Riolu 50/95](https://www.tcgplayer.com/product/88758)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1710,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88754_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Riolu 117/146](https://www.tcgplayer.com/product/88754)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.75 |
 
 
@@ -878,7 +1742,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/88752_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Riolu 008/017](https://www.tcgplayer.com/product/88752)<br>**Set:** POP Series 6<br>**Rarity:** Uncommon ◆<br>**Market:** $29.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

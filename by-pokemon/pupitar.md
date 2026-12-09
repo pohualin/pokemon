@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632904_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Pupitar 095/182](https://www.tcgplayer.com/product/632904)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623508_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pupitar 081/159](https://www.tcgplayer.com/product/623508)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632904_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Pupitar 095/182](https://www.tcgplayer.com/product/632904)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610403_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pupitar (Master Ball Pattern) 048/131](https://www.tcgplayer.com/product/610671)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $5.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623508_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pupitar 081/159](https://www.tcgplayer.com/product/623508)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610403_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pupitar (Master Ball Pattern) 048/131](https://www.tcgplayer.com/product/610671)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $5.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610403_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pupitar 048/131](https://www.tcgplayer.com/product/610403)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **27**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497526_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pupitar - 111/193 (Cosmo Foil)](https://www.tcgplayer.com/product/610123)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497526_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pupitar - 111/193 (Cosmo Foil)](https://www.tcgplayer.com/product/610123)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509793_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pupitar - 106/197 (Cosmos Holo)](https://www.tcgplayer.com/product/602867)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **27**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/554189_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pupitar - 120](https://www.tcgplayer.com/product/554189)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/554189_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pupitar - 120](https://www.tcgplayer.com/product/554189)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84644_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dark Pupitar - 041/109](https://www.tcgplayer.com/product/84644)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $11.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,6 @@ Unique designs: **27**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219476_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pupitar 087/189](https://www.tcgplayer.com/product/219476)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
 
@@ -382,7 +733,8 @@ Unique designs: **27**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183858_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pupitar 80/181](https://www.tcgplayer.com/product/183858)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219476_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pupitar 087/189](https://www.tcgplayer.com/product/219476)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -398,7 +750,6 @@ Unique designs: **27**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/178929_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pupitar 116/214](https://www.tcgplayer.com/product/178929)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $2.34 |
 
 
 
@@ -414,7 +765,88 @@ Unique designs: **27**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/170897_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pupitar 75/168](https://www.tcgplayer.com/product/170897)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183858_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pupitar 80/181](https://www.tcgplayer.com/product/183858)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/178929_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pupitar 116/214](https://www.tcgplayer.com/product/178929)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $2.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/170897_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pupitar 75/168](https://www.tcgplayer.com/product/170897)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88456_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pupitar (Delta Species) 59/101](https://www.tcgplayer.com/product/88456)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88454_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pupitar (39)](https://www.tcgplayer.com/product/88454)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88452_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pupitar 47/100](https://www.tcgplayer.com/product/88452)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88450_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pupitar 58/101](https://www.tcgplayer.com/product/88450)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **27**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88448_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Pupitar 009/017](https://www.tcgplayer.com/product/88448)<br>**Set:** POP Series 1<br>**Rarity:** Uncommon ◆<br>**Market:** $13.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88448_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Pupitar 009/017](https://www.tcgplayer.com/product/88448)<br>**Set:** POP Series 1<br>**Rarity:** Uncommon ◆<br>**Market:** $13.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88446_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Pupitar 056/147](https://www.tcgplayer.com/product/88446)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $12.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84643_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Pupitar - 040/109](https://www.tcgplayer.com/product/84643)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $2.57 |
 
 
@@ -654,7 +1294,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84642_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Dark Pupitar 038/105](https://www.tcgplayer.com/product/84642)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $15.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451395_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regidrago VSTAR - 2024 (Evan Pavelski) 136/195](https://www.tcgplayer.com/product/637586)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451395_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regidrago VSTAR - 2024 (Evan Pavelski) 136/195](https://www.tcgplayer.com/product/637586)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451395_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regidrago VSTAR 136/195](https://www.tcgplayer.com/product/451395)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451395_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regidrago VSTAR 136/195](https://www.tcgplayer.com/product/451395)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451788_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regidrago V - 135/195](https://www.tcgplayer.com/product/513813)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.72 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451788_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regidrago V 135/195](https://www.tcgplayer.com/product/451788)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451788_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regidrago V 135/195](https://www.tcgplayer.com/product/451788)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272349_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regidrago 118/189](https://www.tcgplayer.com/product/272349)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
@@ -302,7 +590,6 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regidrago - 124/203 (Cosmos Holo)](https://www.tcgplayer.com/product/478681)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regidrago - 124/203](https://www.tcgplayer.com/product/476075)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.02 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regidrago - 124/203 (Cosmos Holo)](https://www.tcgplayer.com/product/478681)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regidrago - 124/203](https://www.tcgplayer.com/product/476075)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/453485_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regidrago V - SWSH281](https://www.tcgplayer.com/product/453485)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/453485_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regidrago V - SWSH281](https://www.tcgplayer.com/product/453485)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **8**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451832_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Regidrago V (Alternate Full Art) 184/195](https://www.tcgplayer.com/product/451832)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.03 |
 
 
 
@@ -398,7 +765,56 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451831_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Regidrago V (Full Art) 183/195](https://www.tcgplayer.com/product/451831)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.26 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451832_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Regidrago V (Alternate Full Art) 184/195](https://www.tcgplayer.com/product/451832)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451831_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Regidrago V (Full Art) 183/195](https://www.tcgplayer.com/product/451831)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

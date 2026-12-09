@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Pyroar ex - 099/086](https://www.tcgplayer.com/product/693520)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.30 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Pyroar ex - 015/086](https://www.tcgplayer.com/product/693519)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Pyroar ex - 099/086](https://www.tcgplayer.com/product/693520)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pyroar 024/132](https://www.tcgplayer.com/product/654363)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **17**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar (Master Ball Pattern) 016/131](https://www.tcgplayer.com/product/610648)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693519_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Pyroar ex - 015/086](https://www.tcgplayer.com/product/693519)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654363_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pyroar 024/132](https://www.tcgplayer.com/product/654363)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar (Master Ball Pattern) 016/131](https://www.tcgplayer.com/product/610648)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610371_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pyroar 016/131](https://www.tcgplayer.com/product/610371)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497443_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pyroar - 032/193](https://www.tcgplayer.com/product/497443)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **17**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246841_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pyroar 023/203](https://www.tcgplayer.com/product/246841)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246841_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pyroar 023/203](https://www.tcgplayer.com/product/246841)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178856_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pyroar 51/214](https://www.tcgplayer.com/product/178856)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.46 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **17**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/165666_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pyroar 19/131](https://www.tcgplayer.com/product/165666)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/165666_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pyroar 19/131](https://www.tcgplayer.com/product/165666)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94750_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pyroar - 12/119 (XY Phantom Forces) 012/119](https://www.tcgplayer.com/product/94750)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.70 |
 
 
@@ -398,7 +782,6 @@ Unique designs: **17**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/121012_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pyroar BREAK 24/114](https://www.tcgplayer.com/product/121012)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.85 |
 
 
 
@@ -414,7 +797,8 @@ Unique designs: **17**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/121011_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pyroar 23/114](https://www.tcgplayer.com/product/121011)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/121012_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pyroar BREAK 24/114](https://www.tcgplayer.com/product/121012)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.99 |
 
 
 
@@ -430,7 +814,71 @@ Unique designs: **17**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/96389_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pyroar - XY26](https://www.tcgplayer.com/product/96389)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/121011_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pyroar 23/114](https://www.tcgplayer.com/product/121011)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/96389_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pyroar - XY26](https://www.tcgplayer.com/product/96389)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/91153_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pyroar 20/106](https://www.tcgplayer.com/product/91153)<br>**Set:** XY - Flashfire<br>**Rarity:** Holo Rare ★<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

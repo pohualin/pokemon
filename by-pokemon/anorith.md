@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201143_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Anorith 111/236](https://www.tcgplayer.com/product/201143)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83562_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Anorith (Delta Species) 57/110](https://www.tcgplayer.com/product/83562)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.78 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83561_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Anorith 46/146](https://www.tcgplayer.com/product/83561)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83561_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Anorith 46/146](https://www.tcgplayer.com/product/83561)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83559_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Anorith 29/92](https://www.tcgplayer.com/product/83559)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83557_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Anorith - 27/100](https://www.tcgplayer.com/product/83557)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ambipom - 107/094](https://www.tcgplayer.com/product/662128)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.72 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ambipom - 079/094](https://www.tcgplayer.com/product/662127)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.08 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ambipom - 107/094](https://www.tcgplayer.com/product/662128)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.76 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550182_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ambipom 138/167](https://www.tcgplayer.com/product/550182)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ambipom - 079/094](https://www.tcgplayer.com/product/662127)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550182_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ambipom 138/167](https://www.tcgplayer.com/product/550182)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/284071_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ambipom 145/196](https://www.tcgplayer.com/product/284071)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201292_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ambipom 170/236](https://www.tcgplayer.com/product/201292)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201292_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ambipom 170/236](https://www.tcgplayer.com/product/201292)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83530_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ambipom G 56/111](https://www.tcgplayer.com/product/83530)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83530_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ambipom G 56/111](https://www.tcgplayer.com/product/83530)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83528_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ambipom 13/102](https://www.tcgplayer.com/product/83528)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83526_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ambipom 3/123](https://www.tcgplayer.com/product/83526)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $7.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

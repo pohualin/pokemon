@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704791_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Banette 034/084](https://www.tcgplayer.com/product/704791)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675903_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Banette - 091/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677063)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704791_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Banette 034/084](https://www.tcgplayer.com/product/704791)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675903_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Banette - 091/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677063)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675903_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Banette - 091/217](https://www.tcgplayer.com/product/675903)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676046_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Banette - 234/217](https://www.tcgplayer.com/product/676046)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.97 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675903_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Banette - 091/217](https://www.tcgplayer.com/product/675903)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676046_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Banette - 234/217](https://www.tcgplayer.com/product/676046)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283951_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Banette 073/196](https://www.tcgplayer.com/product/515666)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283951_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Banette - 073/196 (Cosmos Holo)](https://www.tcgplayer.com/product/515339)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283951_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Banette 073/196](https://www.tcgplayer.com/product/515666)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283951_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Banette 073/196](https://www.tcgplayer.com/product/283951)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283951_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Banette - 073/196 (Cosmos Holo)](https://www.tcgplayer.com/product/515339)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283951_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Banette 073/196](https://www.tcgplayer.com/product/283951)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487954_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Banette ex - 088/198](https://www.tcgplayer.com/product/487954)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **24**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490087_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Banette ex - 229/198](https://www.tcgplayer.com/product/490087)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487954_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Banette ex - 088/198](https://www.tcgplayer.com/product/487954)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/490087_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Banette ex - 229/198](https://www.tcgplayer.com/product/490087)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,6 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170887_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Banette GX 66/168](https://www.tcgplayer.com/product/170887)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.49 |
 
 
 
@@ -382,7 +733,56 @@ Unique designs: **24**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83725_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Banette ex - 2007 (Jeremy Scharff-Kim) 85/92](https://www.tcgplayer.com/product/479515)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $9.82 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170887_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Banette GX 66/168](https://www.tcgplayer.com/product/170887)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83725_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Banette ex - 2007 (Jeremy Scharff-Kim) 85/92](https://www.tcgplayer.com/product/479515)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $9.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83720_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Banette - 2007 (Jeremy Scharff-Kim) 1/100](https://www.tcgplayer.com/product/479514)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $21.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **24**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/284267_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Banette TG07/TG30](https://www.tcgplayer.com/product/284267)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/284267_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Banette TG07/TG30](https://www.tcgplayer.com/product/284267)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/226472_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Banette 068/185](https://www.tcgplayer.com/product/226472)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/170915_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Banette GX (Secret) 174/168](https://www.tcgplayer.com/product/170915)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $52.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170886_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Banette 65/168](https://www.tcgplayer.com/product/170886)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/98067_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Banette (31)](https://www.tcgplayer.com/product/98067)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1198,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83723_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Banette 19/127](https://www.tcgplayer.com/product/83723)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $15.06 |
 
 
@@ -622,7 +1230,6 @@ Unique designs: **24**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83722_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Banette 23/132](https://www.tcgplayer.com/product/83722)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $2.54 |
 
 
 
@@ -638,7 +1245,8 @@ Unique designs: **24**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83721_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Banette 4/108](https://www.tcgplayer.com/product/83721)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $15.00 |
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83722_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Banette 23/132](https://www.tcgplayer.com/product/83722)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $2.52 |
 
 
 
@@ -654,7 +1262,71 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83719_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Banette 1/101](https://www.tcgplayer.com/product/83719)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $47.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83721_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Banette 4/108](https://www.tcgplayer.com/product/83721)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $15.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83719_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Banette 1/101](https://www.tcgplayer.com/product/83719)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $48.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

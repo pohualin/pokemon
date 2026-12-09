@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fieldworker 73/92](https://www.tcgplayer.com/product/85431)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $5.98 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fieldworker 73/92](https://www.tcgplayer.com/product/85431)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $6.07 |
+
+
+
+
+
+
+
+
 
 
 

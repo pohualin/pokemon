@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pachirisu 051/132](https://www.tcgplayer.com/product/654390)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594410_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pachirisu - 158](https://www.tcgplayer.com/product/594410)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.76 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pachirisu 051/132](https://www.tcgplayer.com/product/654390)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534538_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pachirisu 138/091](https://www.tcgplayer.com/product/534538)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $9.09 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490068_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pachirisu - 208/198](https://www.tcgplayer.com/product/490068)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.72 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594410_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pachirisu - 158](https://www.tcgplayer.com/product/594410)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534538_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pachirisu 138/091](https://www.tcgplayer.com/product/534538)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $9.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490068_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pachirisu - 208/198](https://www.tcgplayer.com/product/490068)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263758_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pachirisu 052/172](https://www.tcgplayer.com/product/263758)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87904_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pachirisu - 2011 (Gustavo Wada) 18/95](https://www.tcgplayer.com/product/480429)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234203_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pachirisu 049/163](https://www.tcgplayer.com/product/234203)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -318,7 +622,6 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178889_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pachirisu 80/214](https://www.tcgplayer.com/product/178889)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.54 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **19**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/157666_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pachirisu 49/156](https://www.tcgplayer.com/product/157666)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178889_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pachirisu 80/214](https://www.tcgplayer.com/product/178889)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/157666_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pachirisu 49/156](https://www.tcgplayer.com/product/157666)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87905_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pachirisu 37/116](https://www.tcgplayer.com/product/87905)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87902_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pachirisu 010/017](https://www.tcgplayer.com/product/87902)<br>**Set:** POP Series 9<br>**Rarity:** Uncommon ◆<br>**Market:** $7.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87900_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pachirisu 43/100](https://www.tcgplayer.com/product/87900)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $8.10 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87899_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pachirisu 5/106](https://www.tcgplayer.com/product/87899)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $25.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87899_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pachirisu 5/106](https://www.tcgplayer.com/product/87899)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $26.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87897_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Pachirisu 35/130](https://www.tcgplayer.com/product/87897)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

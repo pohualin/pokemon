@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716473_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Comfey 077/128](https://www.tcgplayer.com/product/716473)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716473_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Comfey 077/128](https://www.tcgplayer.com/product/716473)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567289_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Comfey 063/142](https://www.tcgplayer.com/product/567289)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283960_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Comfey - 079/196](https://www.tcgplayer.com/product/515344)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283960_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Comfey 079/196](https://www.tcgplayer.com/product/283960)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478031_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Comfey GG14/GG70](https://www.tcgplayer.com/product/478031)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.11 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283960_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Comfey 079/196](https://www.tcgplayer.com/product/283960)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478031_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Comfey GG14/GG70](https://www.tcgplayer.com/product/478031)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/131009_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Comfey 93/145](https://www.tcgplayer.com/product/131009)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/131009_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Comfey 93/145](https://www.tcgplayer.com/product/131009)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

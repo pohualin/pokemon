@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684369_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dartrix 011/088](https://www.tcgplayer.com/product/684369)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684369_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dartrix 011/088](https://www.tcgplayer.com/product/684369)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509705_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dartrix 014/197](https://www.tcgplayer.com/product/509705)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dartrix - 2017 (Kabu Fukase) 10/149](https://www.tcgplayer.com/product/481845)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.85 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dartrix 10/149](https://www.tcgplayer.com/product/126881)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dartrix 10/149](https://www.tcgplayer.com/product/126881)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232367_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dartrix 007/072](https://www.tcgplayer.com/product/232367)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232367_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dartrix 007/072](https://www.tcgplayer.com/product/232367)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219092_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dartrix 012/189](https://www.tcgplayer.com/product/219092)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197740_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dartrix SV3/SV94](https://www.tcgplayer.com/product/197740)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.31 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/133823_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dartrix - 10/149 (Cosmos Holo) 010/149](https://www.tcgplayer.com/product/133823)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

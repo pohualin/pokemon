@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213176_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drakloak 090/192](https://www.tcgplayer.com/product/213176)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675971_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drakloak - 159/217 (Quick Ball)](https://www.tcgplayer.com/product/676977)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675971_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drakloak - 159/217](https://www.tcgplayer.com/product/675971)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676060_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drakloak - 248/217](https://www.tcgplayer.com/product/676060)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.40 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675971_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Drakloak - 159/217](https://www.tcgplayer.com/product/675971)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676060_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drakloak - 248/217](https://www.tcgplayer.com/product/676060)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550173_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drakloak - 129/167 (Cosmos Holo)](https://www.tcgplayer.com/product/619079)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.17 |
 
 
 
@@ -286,7 +541,8 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550173_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drakloak 129/167](https://www.tcgplayer.com/product/550173)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550173_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drakloak - 129/167 (Cosmos Holo)](https://www.tcgplayer.com/product/619079)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.14 |
 
 
 
@@ -302,7 +558,71 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610427_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drakloak (Master Ball Pattern) 072/131](https://www.tcgplayer.com/product/610690)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550173_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drakloak 129/167](https://www.tcgplayer.com/product/550173)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610427_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drakloak (Master Ball Pattern) 072/131](https://www.tcgplayer.com/product/610690)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610427_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drakloak 072/131](https://www.tcgplayer.com/product/610427)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610427_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drakloak 072/131](https://www.tcgplayer.com/product/610427)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253325_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Drakloak 129/264](https://www.tcgplayer.com/product/253325)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232428_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drakloak SV061/SV122](https://www.tcgplayer.com/product/232428)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232428_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drakloak SV061/SV122](https://www.tcgplayer.com/product/232428)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

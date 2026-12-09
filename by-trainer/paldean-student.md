@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/534758_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Paldean Student - 231/091](https://www.tcgplayer.com/product/534758)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.67 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534757_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Paldean Student - 230/091](https://www.tcgplayer.com/product/534757)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/534758_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Paldean Student - 231/091](https://www.tcgplayer.com/product/534758)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534757_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Paldean Student - 230/091](https://www.tcgplayer.com/product/534757)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534447_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Paldean Student - 085/091](https://www.tcgplayer.com/product/534447)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534447_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Paldean Student - 085/091](https://www.tcgplayer.com/product/534447)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

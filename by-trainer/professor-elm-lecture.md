@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/205307_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Lecture - 188a/214 (League Challenge) [3rd Place]](https://www.tcgplayer.com/product/205309)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $12.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/205307_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Lecture - 188a/214 (League Challenge) [3rd Place]](https://www.tcgplayer.com/product/205309)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $12.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/205307_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Elm's Lecture - 188a/214 (League Challenge) [1st Place]](https://www.tcgplayer.com/product/205307)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $35.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/179023_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Elm's Lecture - 188/214 (Regional Championships)](https://www.tcgplayer.com/product/181262)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $65.99 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/179023_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Elm's Lecture 188/214](https://www.tcgplayer.com/product/179023)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/179024_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Elm's Lecture (Full Art) 213/214](https://www.tcgplayer.com/product/179024)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $191.82 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/179023_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Elm's Lecture 188/214](https://www.tcgplayer.com/product/179023)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/179024_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Elm's Lecture (Full Art) 213/214](https://www.tcgplayer.com/product/179024)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $190.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2010 (Yuta Komatsuda) 125/132](https://www.tcgplayer.com/product/480108)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2009 (David Cohen) 125/132](https://www.tcgplayer.com/product/479951)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2009 (Stephen Silvestro) 125/132](https://www.tcgplayer.com/product/479949)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +294,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2008 (Jason Klaczynski) 125/132](https://www.tcgplayer.com/product/479817)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
 
 
 
@@ -166,7 +326,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2008 (Dylan Lefavour) 125/132](https://www.tcgplayer.com/product/479815)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.80 |
+
+
+
+
+
+
+
+
 
 
 
@@ -182,7 +358,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 125/132 (League Promo)](https://www.tcgplayer.com/product/178011)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.06 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 125/132 (League Promo)](https://www.tcgplayer.com/product/178011)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.14 |
+
+
+
+
+
+
+
+
 
 
 
@@ -198,7 +390,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88816_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roseanne's Research 011/017](https://www.tcgplayer.com/product/88816)<br>**Set:** POP Series 8<br>**Rarity:** Uncommon ◆<br>**Market:** $10.67 |
+
+
+
+
+
+
+
+
 
 
 

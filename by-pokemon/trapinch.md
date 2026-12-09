@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **21**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590081_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trapinch 104/191](https://www.tcgplayer.com/product/590081)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590081_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trapinch 104/191](https://www.tcgplayer.com/product/590081)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90023_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trapinch 115/132](https://www.tcgplayer.com/product/90023)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90026_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trapinch (Delta Species) 84/110](https://www.tcgplayer.com/product/90026)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **21**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232490_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Trapinch 040/072](https://www.tcgplayer.com/product/232490)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232490_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Trapinch 040/072](https://www.tcgplayer.com/product/232490)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201137_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Trapinch - 108/236](https://www.tcgplayer.com/product/201137)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **21**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/175425_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Trapinch 32/70](https://www.tcgplayer.com/product/175425)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/175425_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Trapinch 32/70](https://www.tcgplayer.com/product/175425)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/92230_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Trapinch 53/111](https://www.tcgplayer.com/product/92230)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90027_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Trapinch - 068/101 (Delta Species)](https://www.tcgplayer.com/product/90027)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90024_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Trapinch 84/111](https://www.tcgplayer.com/product/90024)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90021_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Trapinch 67/92](https://www.tcgplayer.com/product/90021)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,6 +974,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90019_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Trapinch - 78/97](https://www.tcgplayer.com/product/90019)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $2.49 |
 
 
@@ -510,7 +1006,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90018_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Trapinch 82/100](https://www.tcgplayer.com/product/90018)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

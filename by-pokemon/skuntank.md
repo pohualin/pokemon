@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skuntank 054/086](https://www.tcgplayer.com/product/693544)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skuntank 054/086](https://www.tcgplayer.com/product/693544)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skuntank G 94/127](https://www.tcgplayer.com/product/89284)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451829_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skuntank V (Alternate Full Art) 181/195](https://www.tcgplayer.com/product/451829)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.97 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skuntank G 94/127](https://www.tcgplayer.com/product/89284)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.47 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451828_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skuntank V (Full Art) 180/195](https://www.tcgplayer.com/product/451828)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.42 |
 
 
 
@@ -238,7 +413,88 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451762_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skuntank V 108/195](https://www.tcgplayer.com/product/451762)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.66 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451829_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skuntank V (Alternate Full Art) 181/195](https://www.tcgplayer.com/product/451829)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451828_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skuntank V (Full Art) 180/195](https://www.tcgplayer.com/product/451828)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451762_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skuntank V 108/195](https://www.tcgplayer.com/product/451762)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157693_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skuntank 76/156](https://www.tcgplayer.com/product/157693)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89283_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skuntank 77/124](https://www.tcgplayer.com/product/89283)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89281_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Skuntank 13](https://www.tcgplayer.com/product/89281)<br>**Set:** Rumble<br>**Rarity:** Promo<br>**Market:** $89.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89279_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Skuntank 15/130](https://www.tcgplayer.com/product/89279)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $6.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **74** across **45** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **56**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **56**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gengar ex - 154/128](https://www.tcgplayer.com/product/717610)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $50.98 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **56**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gengar ex - 090/128](https://www.tcgplayer.com/product/716485)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.79 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gengar ex - 154/128](https://www.tcgplayer.com/product/717610)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $48.51 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **56**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85679_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gengar (Prime) 94/102](https://www.tcgplayer.com/product/716198)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $42.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gengar ex - 090/128](https://www.tcgplayer.com/product/716485)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85679_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gengar (Prime) 94/102](https://www.tcgplayer.com/product/716198)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $40.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **56**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar - 050/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709697)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $7.39 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **56**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar - 050/088](https://www.tcgplayer.com/product/704418)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $3.44 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar - 050/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709697)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $6.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar - 050/088](https://www.tcgplayer.com/product/704418)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $3.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **56**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar (Cosmos Holo) (Gamestop Exclusive) 050/088](https://www.tcgplayer.com/product/685555)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $66.03 |
 
 
 
@@ -286,7 +541,8 @@ Unique designs: **56**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar 050/088](https://www.tcgplayer.com/product/684431)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar (Cosmos Holo) (Gamestop Exclusive) 050/088](https://www.tcgplayer.com/product/685555)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $64.63 |
 
 
 
@@ -302,7 +558,6 @@ Unique designs: **56**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/660380_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Gengar ex - 056/094](https://www.tcgplayer.com/product/704434)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $35.63 |
 
 
 
@@ -318,7 +573,8 @@ Unique designs: **56**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/660380_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Gengar ex 056/094](https://www.tcgplayer.com/product/660380)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.07 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684431_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gengar 050/088](https://www.tcgplayer.com/product/684431)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.52 |
 
 
 
@@ -334,7 +590,103 @@ Unique designs: **56**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/696608_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Gengar ex - 073](https://www.tcgplayer.com/product/696608)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/660380_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Gengar ex - 056/094](https://www.tcgplayer.com/product/704434)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $35.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/660380_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Gengar ex 056/094](https://www.tcgplayer.com/product/660380)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/696608_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Gengar ex - 073](https://www.tcgplayer.com/product/696608)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,6 @@ Unique designs: **56**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208393_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gengar 085/202](https://www.tcgplayer.com/product/208393)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $9.95 |
 
 
 
@@ -382,8 +733,8 @@ Unique designs: **56**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/676096_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Gengar ex - 284/217](https://www.tcgplayer.com/product/676096)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $561.49 |
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208393_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gengar 085/202](https://www.tcgplayer.com/product/208393)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $9.90 |
 
 
 
@@ -398,7 +749,6 @@ Unique designs: **56**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/676081_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mega Gengar ex - 269/217](https://www.tcgplayer.com/product/676081)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $28.97 |
 
 
 
@@ -414,9 +764,9 @@ Unique designs: **56**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/675937_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mega Gengar ex - 125/217](https://www.tcgplayer.com/product/675937)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.48 |
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/676096_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Gengar ex - 284/217](https://www.tcgplayer.com/product/676096)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $568.48 |
 
 
 
@@ -430,7 +780,6 @@ Unique designs: **56**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/516663_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gengar 094/165 (Cosmos Holo)](https://www.tcgplayer.com/product/662072)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $21.03 |
 
 
 
@@ -446,7 +795,122 @@ Unique designs: **56**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/516663_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gengar 094/165](https://www.tcgplayer.com/product/516663)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $2.88 |
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/676081_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mega Gengar ex - 269/217](https://www.tcgplayer.com/product/676081)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $28.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/675937_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mega Gengar ex - 125/217](https://www.tcgplayer.com/product/675937)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/516663_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gengar 094/165 (Cosmos Holo)](https://www.tcgplayer.com/product/662072)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $20.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/516663_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gengar 094/165](https://www.tcgplayer.com/product/516663)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $2.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/285257_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gengar - SWSH241 (Prerelease)](https://www.tcgplayer.com/product/285257)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $28.09 |
 
 
@@ -494,7 +974,6 @@ Unique designs: **56**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/534419_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gengar (Cosmos Holo) 057/091](https://www.tcgplayer.com/product/570271)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $2.99 |
 
 
 
@@ -510,7 +989,8 @@ Unique designs: **56**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/534419_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gengar 057/091](https://www.tcgplayer.com/product/534419)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/534419_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gengar (Cosmos Holo) 057/091](https://www.tcgplayer.com/product/570271)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $3.00 |
 
 
 
@@ -526,7 +1006,6 @@ Unique designs: **56**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/542914_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gengar ex - 193/162](https://www.tcgplayer.com/product/542914)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.92 |
 
 
 
@@ -542,7 +1021,8 @@ Unique designs: **56**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/542848_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gengar ex - 104/162](https://www.tcgplayer.com/product/542848)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $7.39 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/534419_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gengar 057/091](https://www.tcgplayer.com/product/534419)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 
 
 
@@ -558,7 +1038,103 @@ Unique designs: **56**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/283941_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gengar (2022 Copyright Date) 066/196](https://www.tcgplayer.com/product/515661)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/542914_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gengar ex - 193/162](https://www.tcgplayer.com/product/542914)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/542848_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gengar ex - 104/162](https://www.tcgplayer.com/product/542848)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $7.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/283941_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gengar (2022 Copyright Date) 066/196](https://www.tcgplayer.com/product/515661)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,6 @@ Unique designs: **56**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/283941_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gengar - 066/196](https://www.tcgplayer.com/product/286220)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.52 |
 
 
 
@@ -606,7 +1181,56 @@ Unique designs: **56**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/283941_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gengar 066/196](https://www.tcgplayer.com/product/283941)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $4.64 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/283941_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gengar - 066/196](https://www.tcgplayer.com/product/286220)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/283941_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gengar 066/196](https://www.tcgplayer.com/product/283941)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $4.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **56**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253371_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gengar VMAX 157/264](https://www.tcgplayer.com/product/253371)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $41.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253371_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gengar VMAX 157/264](https://www.tcgplayer.com/product/253371)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $42.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **56**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/253370_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gengar V 156/264](https://www.tcgplayer.com/product/253370)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/253370_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gengar V 156/264](https://www.tcgplayer.com/product/253370)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1390,22 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85676_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gengar 18/100](https://www.tcgplayer.com/product/85676)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $71.10 |
 
 
@@ -718,7 +1422,6 @@ Unique designs: **56**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/284266_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Gengar TG06/TG30](https://www.tcgplayer.com/product/284266)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $42.77 |
 
 
 
@@ -734,7 +1437,8 @@ Unique designs: **56**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/241716_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Gengar (2021 Copyright Date) 057/198](https://www.tcgplayer.com/product/283766)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $1.51 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/284266_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Gengar TG06/TG30](https://www.tcgplayer.com/product/284266)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.17 |
 
 
 
@@ -750,7 +1454,6 @@ Unique designs: **56**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/241716_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Gengar 057/198](https://www.tcgplayer.com/product/241716)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $3.86 |
 
 
 
@@ -766,7 +1469,8 @@ Unique designs: **56**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/253266_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Gengar VMAX (Alternate Art Secret) 271/264](https://www.tcgplayer.com/product/253266)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $982.34 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/241716_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Gengar (2021 Copyright Date) 057/198](https://www.tcgplayer.com/product/283766)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $1.50 |
 
 
 
@@ -782,7 +1486,103 @@ Unique designs: **56**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/123474_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Gengar - 60/162 (Cosmos Holo) 060/162](https://www.tcgplayer.com/product/248647)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $73.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/241716_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Gengar 057/198](https://www.tcgplayer.com/product/241716)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/253266_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Gengar VMAX (Alternate Art Secret) 271/264](https://www.tcgplayer.com/product/253266)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $984.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/123474_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Gengar - 60/162 (Cosmos Holo) 060/162](https://www.tcgplayer.com/product/248647)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $73.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/232873_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Gengar - 5/92 (Gym Challenge) 005/092](https://www.tcgplayer.com/product/232873)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $312.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **56**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/189170_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Gengar 70/214](https://www.tcgplayer.com/product/189170)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $22.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/189170_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Gengar 70/214](https://www.tcgplayer.com/product/189170)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $22.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/183830_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Gengar & Mimikyu GX (Alternate Full Art) 165/181](https://www.tcgplayer.com/product/183830)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2,658.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,6 @@ Unique designs: **56**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/183828_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gengar & Mimikyu GX 53/181](https://www.tcgplayer.com/product/183828)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $380.46 |
 
 
 
@@ -926,7 +1821,8 @@ Unique designs: **56**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/164116_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Gengar - 38/111 (Prerelease Kit Exclusive) 038/111](https://www.tcgplayer.com/product/164116)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $23.47 |
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/183828_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gengar & Mimikyu GX 53/181](https://www.tcgplayer.com/product/183828)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $380.90 |
 
 
 
@@ -942,7 +1838,71 @@ Unique designs: **56**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/149061_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Gengar 38/111](https://www.tcgplayer.com/product/149061)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $29.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/164116_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Gengar - 38/111 (Prerelease Kit Exclusive) 038/111](https://www.tcgplayer.com/product/164116)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $23.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/149061_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Gengar 38/111](https://www.tcgplayer.com/product/149061)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $29.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/113693_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Gengar 35/83](https://www.tcgplayer.com/product/113693)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $49.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,7 +1998,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/106521_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Gengar (5) 05/62](https://www.tcgplayer.com/product/106521)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $725.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1038,7 +2062,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/94683_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Gengar EX (114 Full Art) 114/119](https://www.tcgplayer.com/product/94683)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $841.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1070,7 +2126,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/94167_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Gengar EX 34/119](https://www.tcgplayer.com/product/94167)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $81.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1102,7 +2190,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/88874_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Sabrina's Gengar 014/132](https://www.tcgplayer.com/product/88874)<br>**Set:** Gym Heroes<br>**Rarity:** Holo Rare ★<br>**Market:** $1249.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1134,7 +2254,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/85681_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Gengar GL 40/111](https://www.tcgplayer.com/product/85681)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $38.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1166,7 +2318,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/85678_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Gengar (17)](https://www.tcgplayer.com/product/85678)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $99.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1198,7 +2382,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/85675_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Gengar 27/130](https://www.tcgplayer.com/product/85675)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $88.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1230,7 +2446,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/85673_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Gengar (48) 048/165](https://www.tcgplayer.com/product/85673)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $206.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1262,7 +2510,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85670_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Gengar 011/110](https://www.tcgplayer.com/product/85670)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $289.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1294,7 +2574,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/85668_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Gengar (H9) H09/H32](https://www.tcgplayer.com/product/85668)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $331.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1326,7 +2638,39 @@ Unique designs: **56**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/44428_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Gengar (20)](https://www.tcgplayer.com/product/44428)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $121.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

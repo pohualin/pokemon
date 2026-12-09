@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488085_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Miriam - 179/198](https://www.tcgplayer.com/product/488085)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490096_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Miriam - 238/198](https://www.tcgplayer.com/product/490096)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.70 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487061_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Miriam - 251/198](https://www.tcgplayer.com/product/487061)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.83 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490096_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Miriam - 238/198](https://www.tcgplayer.com/product/490096)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487061_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Miriam - 251/198](https://www.tcgplayer.com/product/487061)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

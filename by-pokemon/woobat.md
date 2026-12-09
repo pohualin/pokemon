@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Woobat (Master Ball Pattern) 036/086](https://www.tcgplayer.com/product/642319)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.25 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Woobat 036/086](https://www.tcgplayer.com/product/642148)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Woobat (Master Ball Pattern) 036/086](https://www.tcgplayer.com/product/642319)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.23 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Woobat - 119/086](https://www.tcgplayer.com/product/642231)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.98 |
 
 
 
@@ -222,7 +381,8 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534178_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Woobat 032/091](https://www.tcgplayer.com/product/534178)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Woobat 036/086](https://www.tcgplayer.com/product/642148)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -238,7 +398,103 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246843_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Woobat 068/203](https://www.tcgplayer.com/product/246843)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Woobat - 119/086](https://www.tcgplayer.com/product/642231)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534178_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Woobat 032/091](https://www.tcgplayer.com/product/534178)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246843_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Woobat 068/203](https://www.tcgplayer.com/product/246843)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201261_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Woobat 87/236](https://www.tcgplayer.com/product/201261)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90629_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Woobat - 7/12 007/012](https://www.tcgplayer.com/product/90629)<br>**Set:** McDonald's Promos 2012<br>**Rarity:** Promo<br>**Market:** $12.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90627_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Woobat 70/149](https://www.tcgplayer.com/product/90627)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90625_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Woobat 36/98](https://www.tcgplayer.com/product/90625)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90624_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Woobat 50/114](https://www.tcgplayer.com/product/90624)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

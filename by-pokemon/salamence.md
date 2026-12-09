@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **40** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **33**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **33**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716502_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Salamence ex - 109/128](https://www.tcgplayer.com/product/716502)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.38 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salamence ex - 156/128](https://www.tcgplayer.com/product/716233)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.02 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716502_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Salamence ex - 109/128](https://www.tcgplayer.com/product/716502)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salamence ex - 156/128](https://www.tcgplayer.com/product/716233)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **33**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623541_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salamence ex - 114/159](https://www.tcgplayer.com/product/623541)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.65 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **33**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623614_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Salamence ex - 187/159](https://www.tcgplayer.com/product/623614)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.15 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623541_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salamence ex - 114/159](https://www.tcgplayer.com/product/623541)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
 
 
 
@@ -238,7 +430,6 @@ Unique designs: **33**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623604_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Salamence ex - 177/159](https://www.tcgplayer.com/product/623604)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.44 |
 
 
 
@@ -254,7 +445,88 @@ Unique designs: **33**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246909_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salamence 109/203](https://www.tcgplayer.com/product/246909)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.55 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623614_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Salamence ex - 187/159](https://www.tcgplayer.com/product/623614)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623604_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Salamence ex - 177/159](https://www.tcgplayer.com/product/623604)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246909_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salamence 109/203](https://www.tcgplayer.com/product/246909)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/227090_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Salamence - 8/20 (Regional Championships) 008/020](https://www.tcgplayer.com/product/227091)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $39.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/131316_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Salamence - 57/108 (Cosmos Holo) 057/108](https://www.tcgplayer.com/product/224858)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $19.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219347_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Salamence VMAX 144/189](https://www.tcgplayer.com/product/219347)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **33**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219320_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Salamence VMAX (Secret) 194/189](https://www.tcgplayer.com/product/219320)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.01 |
 
 
 
@@ -398,7 +765,8 @@ Unique designs: **33**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219307_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Salamence V (Full Art) 185/189](https://www.tcgplayer.com/product/219307)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.44 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219320_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Salamence VMAX (Secret) 194/189](https://www.tcgplayer.com/product/219320)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.86 |
 
 
 
@@ -414,7 +782,71 @@ Unique designs: **33**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/170933_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Salamence - 106/168 (Cosmos Holo)](https://www.tcgplayer.com/product/218440)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219307_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Salamence V (Full Art) 185/189](https://www.tcgplayer.com/product/219307)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/170933_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Salamence - 106/168 (Cosmos Holo)](https://www.tcgplayer.com/product/218440)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88896_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Salamence - 19/97 (e-League) [Winner]](https://www.tcgplayer.com/product/213024)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $222.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88896_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Salamence - 19/97](https://www.tcgplayer.com/product/88896)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $4.01 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **33**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/180530_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Salamence - SM140](https://www.tcgplayer.com/product/180530)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $15.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/180530_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Salamence - SM140](https://www.tcgplayer.com/product/180530)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $16.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/175503_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Salamence GX (Secret) 73/70](https://www.tcgplayer.com/product/175503)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $46.81 |
 
 
@@ -542,7 +1070,39 @@ Unique designs: **33**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/175472_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Salamence GX 44/70](https://www.tcgplayer.com/product/175472)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/175472_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Salamence GX 44/70](https://www.tcgplayer.com/product/175472)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **33**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/126565_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Salamence EX - XY170](https://www.tcgplayer.com/product/126565)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $17.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/126565_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Salamence EX - XY170](https://www.tcgplayer.com/product/126565)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $17.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **33**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/98093_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Salamence 57/108](https://www.tcgplayer.com/product/98093)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/98093_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Salamence 57/108](https://www.tcgplayer.com/product/98093)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88905_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Salamence ex (Delta Species) 98/101](https://www.tcgplayer.com/product/88905)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $599.99 |
 
 
@@ -654,7 +1294,39 @@ Unique designs: **33**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88904_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Salamence ex 96/108](https://www.tcgplayer.com/product/88904)<br>**Set:** EX Power Keepers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $294.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88904_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Salamence ex 96/108](https://www.tcgplayer.com/product/88904)<br>**Set:** EX Power Keepers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $294.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/88902_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Salamence (Delta Species) 14/113](https://www.tcgplayer.com/product/88902)<br>**Set:** EX Delta Species<br>**Rarity:** Holo Rare ★<br>**Market:** $67.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/88900_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Salamence 8/20](https://www.tcgplayer.com/product/88900)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $7.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88898_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Salamence 24/100](https://www.tcgplayer.com/product/88898)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $6.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **33**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/88895_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Salamence - 10/97](https://www.tcgplayer.com/product/88895)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $399.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/88895_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Salamence - 10/97](https://www.tcgplayer.com/product/88895)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $449.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

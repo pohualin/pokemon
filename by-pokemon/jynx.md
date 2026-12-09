@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jynx 057/132](https://www.tcgplayer.com/product/654396)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550090_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jynx 046/167](https://www.tcgplayer.com/product/550090)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **27**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/517023_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jynx ex - 191/165](https://www.tcgplayer.com/product/517023)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.05 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550090_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jynx 046/167](https://www.tcgplayer.com/product/550090)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **27**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516687_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jynx ex - 124/165](https://www.tcgplayer.com/product/516687)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.27 |
 
 
 
@@ -238,7 +413,88 @@ Unique designs: **27**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/452018_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jynx TG04/TG30](https://www.tcgplayer.com/product/452018)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.99 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/517023_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jynx ex - 191/165](https://www.tcgplayer.com/product/517023)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516687_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jynx ex - 124/165](https://www.tcgplayer.com/product/516687)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/452018_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jynx TG04/TG30](https://www.tcgplayer.com/product/452018)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **27**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283943_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Jynx 068/196](https://www.tcgplayer.com/product/283943)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **27**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253273_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Jynx 112/264](https://www.tcgplayer.com/product/253273)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283943_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Jynx 068/196](https://www.tcgplayer.com/product/283943)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253273_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Jynx 112/264](https://www.tcgplayer.com/product/253273)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/195004_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Jynx 76/236](https://www.tcgplayer.com/product/195004)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
 
 
@@ -334,7 +654,6 @@ Unique designs: **27**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183846_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Jynx 68/181](https://www.tcgplayer.com/product/183846)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
 
@@ -350,7 +669,56 @@ Unique designs: **27**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146706_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Jynx 38/73](https://www.tcgplayer.com/product/146706)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183846_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Jynx 68/181](https://www.tcgplayer.com/product/183846)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146706_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Jynx 38/73](https://www.tcgplayer.com/product/146706)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42373_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jynx 031/102](https://www.tcgplayer.com/product/107028)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $45.02 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **27**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42373_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jynx 031/102](https://www.tcgplayer.com/product/42373)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42373_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jynx 031/102](https://www.tcgplayer.com/product/42373)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88881_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Sabrina's Jynx 059/132](https://www.tcgplayer.com/product/88881)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $8.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86378_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Jynx (Delta Species) 17/101](https://www.tcgplayer.com/product/86378)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $3.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86376_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Jynx 30/132](https://www.tcgplayer.com/product/86376)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $2.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86374_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Jynx 083/165](https://www.tcgplayer.com/product/86374)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $12.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/86371_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Jynx 026/110](https://www.tcgplayer.com/product/86371)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $6.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **27**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42508_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Jynx 045/130](https://www.tcgplayer.com/product/42508)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42508_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Jynx 045/130](https://www.tcgplayer.com/product/42508)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

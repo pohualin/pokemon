@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676008_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Night Stretcher 196/217](https://www.tcgplayer.com/product/676008)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Night Stretcher - 061/064 (Cosmos Holo)](https://www.tcgplayer.com/product/703837)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.66 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676008_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Night Stretcher 196/217](https://www.tcgplayer.com/product/676008)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Night Stretcher - 061/064 (Cosmos Holo)](https://www.tcgplayer.com/product/703837)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Night Stretcher - 061/064](https://www.tcgplayer.com/product/619147)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Night Stretcher 061/064](https://www.tcgplayer.com/product/560372)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Night Stretcher 061/064](https://www.tcgplayer.com/product/560372)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/689035_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Night Stretcher - 2025 (Yuya Okita)](https://www.tcgplayer.com/product/690477)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,6 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654512_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Night Stretcher 173/132](https://www.tcgplayer.com/product/654512)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.10 |
 
 
 
@@ -350,7 +669,56 @@ Unique designs: **5**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/593859_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Night Stretcher - 251/191](https://www.tcgplayer.com/product/593859)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.62 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654512_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Night Stretcher 173/132](https://www.tcgplayer.com/product/654512)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/593859_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Night Stretcher - 251/191](https://www.tcgplayer.com/product/593859)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

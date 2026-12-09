@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/614374_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hatenna 005/015](https://www.tcgplayer.com/product/614374)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/614374_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hatenna 005/015](https://www.tcgplayer.com/product/614374)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241732_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hatenna 071/198](https://www.tcgplayer.com/product/241732)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/220269_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hatenna - SWSH040 (General Mills Promo)](https://www.tcgplayer.com/product/232768)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.90 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/220269_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hatenna - SWSH040](https://www.tcgplayer.com/product/220269)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.47 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/220269_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hatenna - SWSH040 (General Mills Promo)](https://www.tcgplayer.com/product/232768)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.93 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232417_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hatenna SV054/SV122](https://www.tcgplayer.com/product/232417)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/220269_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hatenna - SWSH040](https://www.tcgplayer.com/product/220269)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232417_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hatenna SV054/SV122](https://www.tcgplayer.com/product/232417)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213169_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hatenna 083/192](https://www.tcgplayer.com/product/213169)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

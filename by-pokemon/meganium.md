@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654349_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meganium - 010/132](https://www.tcgplayer.com/product/704439)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654349_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meganium 010/132](https://www.tcgplayer.com/product/654349)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/692120_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Meganium ex - 034](https://www.tcgplayer.com/product/692120)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.54 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654349_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meganium 010/132](https://www.tcgplayer.com/product/654349)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -238,7 +430,6 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676084_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Meganium ex - 272/217](https://www.tcgplayer.com/product/676084)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.30 |
 
 
 
@@ -254,7 +445,88 @@ Unique designs: **23**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675822_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Meganium ex - 010/217](https://www.tcgplayer.com/product/675822)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.76 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/692120_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Meganium ex - 034](https://www.tcgplayer.com/product/692120)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676084_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Meganium ex - 272/217](https://www.tcgplayer.com/product/676084)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675822_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Meganium ex - 010/217](https://www.tcgplayer.com/product/675822)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654594_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Meganium - 001](https://www.tcgplayer.com/product/654594)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $23.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654594_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Meganium - 001](https://www.tcgplayer.com/product/654594)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $23.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/141254_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Meganium - 3/122 (Pokemon League) 003/122](https://www.tcgplayer.com/product/153279)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.12 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/141254_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Meganium - 3/122 (Cosmos Holo) 003/122](https://www.tcgplayer.com/product/141254)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $6.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/141254_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Meganium - 3/122 (Cosmos Holo) 003/122](https://www.tcgplayer.com/product/141254)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $6.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/125041_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Meganium - 26/123 (Cosmos Holo) 026/123](https://www.tcgplayer.com/product/125041)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $20.92 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125051_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Meganium - 9/115 (EX Unseen Forces) 009/115](https://www.tcgplayer.com/product/125051)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125051_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Meganium - 9/115 (EX Unseen Forces) 009/115](https://www.tcgplayer.com/product/125051)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87298_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Meganium ex 106/115](https://www.tcgplayer.com/product/87298)<br>**Set:** EX Unseen Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $124.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87296_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Meganium 27/95](https://www.tcgplayer.com/product/87296)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $4.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87294_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Meganium (Prime) 109/123](https://www.tcgplayer.com/product/87294)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $98.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87292_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Meganium 13/123](https://www.tcgplayer.com/product/87292)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $26.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87290_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Meganium (54) 054/165](https://www.tcgplayer.com/product/87290)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $20.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87288_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Meganium (18) 018/165](https://www.tcgplayer.com/product/87288)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $189.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87286_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Meganium (10) 010/111](https://www.tcgplayer.com/product/87286)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $157.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

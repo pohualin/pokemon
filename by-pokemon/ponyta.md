@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **31** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/153282_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ponyta - 14/83 (Toys R Us Promo) 014/083](https://www.tcgplayer.com/product/153282)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $142.49 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632852_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ponyta 029/182](https://www.tcgplayer.com/product/632852)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632852_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ponyta 029/182](https://www.tcgplayer.com/product/632852)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542770_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ponyta 026/162](https://www.tcgplayer.com/product/542770)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516601_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ponyta 077/165](https://www.tcgplayer.com/product/516601)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451652_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ponyta 021/195](https://www.tcgplayer.com/product/451652)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516601_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ponyta 077/165](https://www.tcgplayer.com/product/516601)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **32**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272221_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ponyta 021/189](https://www.tcgplayer.com/product/272221)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451652_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ponyta 021/195](https://www.tcgplayer.com/product/451652)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272221_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ponyta 021/189](https://www.tcgplayer.com/product/272221)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/206430_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Galarian Ponyta - SWSH013](https://www.tcgplayer.com/product/206430)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $14.33 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232408_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Ponyta SV047/SV122](https://www.tcgplayer.com/product/232408)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.42 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/206430_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Galarian Ponyta - SWSH013](https://www.tcgplayer.com/product/206430)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $14.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232408_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Ponyta SV047/SV122](https://www.tcgplayer.com/product/232408)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201189_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ponyta 23/236](https://www.tcgplayer.com/product/201189)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124032_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ponyta 19/108](https://www.tcgplayer.com/product/124032)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124032_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ponyta 19/108](https://www.tcgplayer.com/product/124032)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/113672_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ponyta 14/83](https://www.tcgplayer.com/product/113672)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **32**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42405_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Ponyta 060/102](https://www.tcgplayer.com/product/107057)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $33.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42405_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Ponyta 060/102](https://www.tcgplayer.com/product/107057)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $33.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/91147_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ponyta 14/106](https://www.tcgplayer.com/product/91147)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88291_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Ponyta (Shiny) SH11](https://www.tcgplayer.com/product/88291)<br>**Set:** Arceus<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $301.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88289_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Ponyta (46)](https://www.tcgplayer.com/product/88289)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88287_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Ponyta 94/130](https://www.tcgplayer.com/product/88287)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/88285_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Ponyta 76/112](https://www.tcgplayer.com/product/88285)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88283_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Ponyta 102/147](https://www.tcgplayer.com/product/88283)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $10.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **32**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88281_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Ponyta 64/82](https://www.tcgplayer.com/product/88281)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88281_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Ponyta 64/82](https://www.tcgplayer.com/product/88281)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **32**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/83877_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Blaine's Ponyta 063/132](https://www.tcgplayer.com/product/83877)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $7.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/83877_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Blaine's Ponyta 063/132](https://www.tcgplayer.com/product/83877)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $10.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

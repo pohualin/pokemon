@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142 (Holiday Calendar)](https://www.tcgplayer.com/product/650958)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.17 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142](https://www.tcgplayer.com/product/567431)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.98 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142 (Holiday Calendar)](https://www.tcgplayer.com/product/650958)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567431_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crabominable - 149/142](https://www.tcgplayer.com/product/567431)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/576972_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crabominable - 134 (Prerelease)](https://www.tcgplayer.com/product/576972)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/576972_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crabominable - 134 (Prerelease)](https://www.tcgplayer.com/product/576972)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Crabominable 115/197](https://www.tcgplayer.com/product/509842)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253226_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Crabominable V 076/264](https://www.tcgplayer.com/product/253226)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.66 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Crabominable 115/197](https://www.tcgplayer.com/product/509842)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253143_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Crabominable V (Full Art) 248/264](https://www.tcgplayer.com/product/253143)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253226_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Crabominable V 076/264](https://www.tcgplayer.com/product/253226)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253143_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Crabominable V (Full Art) 248/264](https://www.tcgplayer.com/product/253143)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201157_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Crabominable 122/236](https://www.tcgplayer.com/product/201157)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/139094_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Crabominable - SM47 (Prerelease)](https://www.tcgplayer.com/product/139095)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/139094_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Crabominable - SM47 (Prerelease)](https://www.tcgplayer.com/product/139095)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/138560_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Crabominable 74/147](https://www.tcgplayer.com/product/138560)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126914_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Crabominable 43/149](https://www.tcgplayer.com/product/126914)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

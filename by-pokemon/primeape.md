@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632900_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Primeape 091/182](https://www.tcgplayer.com/product/632900)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632900_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Primeape 091/182](https://www.tcgplayer.com/product/632900)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **25**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534730_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Primeape - 170/091](https://www.tcgplayer.com/product/534730)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.11 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **25**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534194_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Primeape - 046/091](https://www.tcgplayer.com/product/534194)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534730_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Primeape - 170/091](https://www.tcgplayer.com/product/534730)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.26 |
 
 
 
@@ -238,7 +430,6 @@ Unique designs: **25**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516246_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Primeape 057/165](https://www.tcgplayer.com/product/516246)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -254,7 +445,88 @@ Unique designs: **25**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497522_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primeape - 107/193 (Cosmos Holo)](https://www.tcgplayer.com/product/504789)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534194_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Primeape - 046/091](https://www.tcgplayer.com/product/534194)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516246_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Primeape 057/165](https://www.tcgplayer.com/product/516246)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497522_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primeape - 107/193 (Cosmos Holo)](https://www.tcgplayer.com/product/504789)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487994_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Primeape 108/198](https://www.tcgplayer.com/product/487994)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **25**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234243_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Primeape 067/163](https://www.tcgplayer.com/product/234243)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234243_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Primeape 067/163](https://www.tcgplayer.com/product/234243)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **25**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149074_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Primeape 51/111](https://www.tcgplayer.com/product/149074)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149074_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Primeape 51/111](https://www.tcgplayer.com/product/149074)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **25**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88367_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Primeape (Delta Species) 50/110](https://www.tcgplayer.com/product/88367)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88367_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Primeape (Delta Species) 50/110](https://www.tcgplayer.com/product/88367)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $3.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88365_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Primeape 22/95](https://www.tcgplayer.com/product/88365)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $3.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **25**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88363_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Primeape 27/106](https://www.tcgplayer.com/product/88363)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88363_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Primeape 27/106](https://www.tcgplayer.com/product/88363)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88361_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Primeape 059/110](https://www.tcgplayer.com/product/88361)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $1.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84641_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Primeape 43/82](https://www.tcgplayer.com/product/84641)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $6.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/46475_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Primeape 18/18](https://www.tcgplayer.com/product/46475)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $44.67 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **25**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/45146_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Primeape 43/64](https://www.tcgplayer.com/product/45146)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/45146_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Primeape 43/64](https://www.tcgplayer.com/product/45146)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dedenne - 093/088](https://www.tcgplayer.com/product/684413)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dedenne - 093/088](https://www.tcgplayer.com/product/684413)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589914_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dedenne 087/191](https://www.tcgplayer.com/product/589914)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497508_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dedenne ex - 093/193](https://www.tcgplayer.com/product/497508)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497508_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dedenne ex - 093/193](https://www.tcgplayer.com/product/497508)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497647_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dedenne ex - 239/193](https://www.tcgplayer.com/product/497647)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.80 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487961_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dedenne - 094/198](https://www.tcgplayer.com/product/487961)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497647_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dedenne ex - 239/193](https://www.tcgplayer.com/product/497647)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487961_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dedenne - 094/198](https://www.tcgplayer.com/product/487961)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189156_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dedenne GX - 2019 (Haruki Miyamoto) 57/214](https://www.tcgplayer.com/product/482055)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **28**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189156_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dedenne GX - 2019 (Shintaro Ito) 57/214](https://www.tcgplayer.com/product/482053)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189156_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dedenne GX - 2019 (Shintaro Ito) 57/214](https://www.tcgplayer.com/product/482053)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189156_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dedenne GX 57/214](https://www.tcgplayer.com/product/189156)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **28**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/219462_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dedenne - 78/189 (Pokemon League) [Thank You] 078/189](https://www.tcgplayer.com/product/274097)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $26.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/219462_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dedenne - 78/189 (Pokemon League) [Thank You] 078/189](https://www.tcgplayer.com/product/274097)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $26.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451739_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dedenne 085/195](https://www.tcgplayer.com/product/451739)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **28**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/264215_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dedenne TG07/TG30](https://www.tcgplayer.com/product/264215)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/264215_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dedenne TG07/TG30](https://www.tcgplayer.com/product/264215)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/232453_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Dedenne - SWSH080](https://www.tcgplayer.com/product/232453)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,6 @@ Unique designs: **28**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/226485_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dedenne 077/185](https://www.tcgplayer.com/product/226485)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
 
@@ -542,7 +1053,8 @@ Unique designs: **28**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/216699_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dedenne GX - 195a/214](https://www.tcgplayer.com/product/216699)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $20.98 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/226485_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dedenne 077/185](https://www.tcgplayer.com/product/226485)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
 
@@ -558,7 +1070,6 @@ Unique designs: **28**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/195132_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dedenne 145/236](https://www.tcgplayer.com/product/195132)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $1.74 |
 
 
 
@@ -574,7 +1085,88 @@ Unique designs: **28**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/189158_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dedenne GX (Full Art) 195/214](https://www.tcgplayer.com/product/189158)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.11 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/216699_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dedenne GX - 195a/214](https://www.tcgplayer.com/product/216699)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $20.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/195132_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dedenne 145/236](https://www.tcgplayer.com/product/195132)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $1.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/189158_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dedenne GX (Full Art) 195/214](https://www.tcgplayer.com/product/189158)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/178961_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dedenne (142)](https://www.tcgplayer.com/product/178961)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $5.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/165746_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dedenne 88/131](https://www.tcgplayer.com/product/165746)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $7.13 |
 
 
@@ -654,7 +1294,39 @@ Unique designs: **28**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/113752_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dedenne RC10/RC32](https://www.tcgplayer.com/product/113752)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $23.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/113752_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dedenne RC10/RC32](https://www.tcgplayer.com/product/113752)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $23.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/94638_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Dedenne 70/119](https://www.tcgplayer.com/product/94638)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $1.37 |
 
 
@@ -702,7 +1390,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/92209_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dedenne 34/111](https://www.tcgplayer.com/product/92209)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

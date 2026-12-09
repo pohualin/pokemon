@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/644834)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.58 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209](https://www.tcgplayer.com/product/644833)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.12 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/644834)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209](https://www.tcgplayer.com/product/644833)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus (Master Ball Pattern) 033/086](https://www.tcgplayer.com/product/642657)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.23 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus 033/086](https://www.tcgplayer.com/product/642485)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534540_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Thundurus 139/091](https://www.tcgplayer.com/product/534540)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.24 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus 033/086](https://www.tcgplayer.com/product/642485)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509837_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Thundurus 070/197](https://www.tcgplayer.com/product/509837)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534540_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Thundurus 139/091](https://www.tcgplayer.com/product/534540)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509837_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Thundurus 070/197](https://www.tcgplayer.com/product/509837)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Thundurus EX - 2013 (Yugo Sato) 38/116](https://www.tcgplayer.com/product/480748)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241709_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Thundurus - 052/198 (Cosmos Holo)](https://www.tcgplayer.com/product/266913)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241709_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Thundurus 052/198](https://www.tcgplayer.com/product/241709)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/170032_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Thundurus GX - SM133](https://www.tcgplayer.com/product/170032)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98134_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Thundurus EX (98 Full Art) 98/108](https://www.tcgplayer.com/product/98134)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/92208_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Thundurus 33/111](https://www.tcgplayer.com/product/92208)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89908_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Thundurus EX (Team Plasma) - BW81](https://www.tcgplayer.com/product/89908)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $5.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89905_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Thundurus 50/113](https://www.tcgplayer.com/product/89905)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $2.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89903_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Thundurus 35/98](https://www.tcgplayer.com/product/89903)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $2.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

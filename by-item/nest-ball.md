@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 - 2024 (Jesse Parker)](https://www.tcgplayer.com/product/637573)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 - 2024 (Sakuya O.)](https://www.tcgplayer.com/product/637560)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 (North America Championships)](https://www.tcgplayer.com/product/557106)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $15.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 (Europe Championships)](https://www.tcgplayer.com/product/557104)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $49.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - Pikachu 44 181/198](https://www.tcgplayer.com/product/556938)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 2023 (Shao Tong Yen) 181/198](https://www.tcgplayer.com/product/542088)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198](https://www.tcgplayer.com/product/488087)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/689034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nest Ball - 2025 (Liao Fu Guan)](https://www.tcgplayer.com/product/690273)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534446_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nest Ball - 2023 (Vance Kelley) 084/091](https://www.tcgplayer.com/product/542038)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,6 +974,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534446_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nest Ball 084/091](https://www.tcgplayer.com/product/534446)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
@@ -510,7 +1006,39 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490297_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nest Ball - 255/198](https://www.tcgplayer.com/product/490297)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490297_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nest Ball - 255/198](https://www.tcgplayer.com/product/490297)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/126995_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nest Ball - 123/149 (League Cup) [Staff]](https://www.tcgplayer.com/product/131739)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $33.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/127197_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nest Ball (Secret) 158/149](https://www.tcgplayer.com/product/127197)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

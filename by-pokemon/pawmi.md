@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662210_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawmi 032/094](https://www.tcgplayer.com/product/662210)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662210_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawmi 032/094](https://www.tcgplayer.com/product/662210)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/512043_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pawmi - 040](https://www.tcgplayer.com/product/512043)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497485_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawmi (Cosmos Foil) 074/193](https://www.tcgplayer.com/product/543583)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.37 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497485_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawmi 074/193](https://www.tcgplayer.com/product/497485)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497485_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawmi (Cosmos Foil) 074/193](https://www.tcgplayer.com/product/543583)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.38 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534739_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawmi - 226/091](https://www.tcgplayer.com/product/534739)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497485_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawmi 074/193](https://www.tcgplayer.com/product/497485)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534739_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawmi - 226/091](https://www.tcgplayer.com/product/534739)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516518_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pawmi 007/015](https://www.tcgplayer.com/product/516518)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/487927_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pawmi - 073/198](https://www.tcgplayer.com/product/487927)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/487927_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pawmi - 073/198](https://www.tcgplayer.com/product/487927)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

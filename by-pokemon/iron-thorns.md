@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Thorns ex - 077/167 - 2024 (Fernando Cifuentes Gold Signature)](https://www.tcgplayer.com/product/642093)<br>**Set:** World Championship Decks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.86 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Thorns ex - 077/167 - 2024 (Fernando Cifuentes)](https://www.tcgplayer.com/product/637584)<br>**Set:** World Championship Decks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.31 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Thorns ex - 077/167 - 2024 (Fernando Cifuentes Gold Signature)](https://www.tcgplayer.com/product/642093)<br>**Set:** World Championship Decks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Thorns ex - 077/167 - 2024 (Fernando Cifuentes)](https://www.tcgplayer.com/product/637584)<br>**Set:** World Championship Decks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Thorns ex - 077/167](https://www.tcgplayer.com/product/550121)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.98 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610387_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Thorns ex 032/131](https://www.tcgplayer.com/product/610387)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.81 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550121_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Thorns ex - 077/167](https://www.tcgplayer.com/product/550121)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610387_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Thorns ex 032/131](https://www.tcgplayer.com/product/610387)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542806_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Thorns - 062/162](https://www.tcgplayer.com/product/543961)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550240_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Thorns ex - 196/167](https://www.tcgplayer.com/product/550240)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.41 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **5**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098 (Pokemon Center)](https://www.tcgplayer.com/product/543949)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $33.96 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550240_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Thorns ex - 196/167](https://www.tcgplayer.com/product/550240)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.08 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **5**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098](https://www.tcgplayer.com/product/543948)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098 (Pokemon Center)](https://www.tcgplayer.com/product/543949)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $34.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098](https://www.tcgplayer.com/product/543948)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

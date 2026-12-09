@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,7 +134,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589953_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastrodon - 107/191 (Cosmos Holo)](https://www.tcgplayer.com/product/636308)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.92 |
 
 
@@ -94,7 +182,23 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589953_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastrodon 107/191](https://www.tcgplayer.com/product/589953)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589953_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastrodon 107/191](https://www.tcgplayer.com/product/589953)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +214,23 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/149077_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gastrodon 54/111](https://www.tcgplayer.com/product/149077)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/149077_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gastrodon 54/111](https://www.tcgplayer.com/product/149077)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
 
 
 
@@ -119,6 +239,14 @@ Unique designs: **4**
 
 
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/121016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gastrodon 29/114](https://www.tcgplayer.com/product/121016)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
 
 
 

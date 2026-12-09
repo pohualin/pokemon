@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **51** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boss's Orders [Corbeau] - 183/217 (Cosmos Holo)](https://www.tcgplayer.com/product/704399)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.35 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boss's Orders [Corbeau] - 183/217](https://www.tcgplayer.com/product/704398)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boss's Orders [Corbeau] - 183/217 (Cosmos Holo)](https://www.tcgplayer.com/product/704399)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boss's Orders [Corbeau] - 183/217](https://www.tcgplayer.com/product/675995)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boss's Orders [Corbeau] - 183/217](https://www.tcgplayer.com/product/704398)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675995_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boss's Orders [Corbeau] - 183/217](https://www.tcgplayer.com/product/675995)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Boss's Orders [Ghetsis] - 114/132 (Cosmos Holo)](https://www.tcgplayer.com/product/675553)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $2.34 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Boss's Orders [Ghetsis] 114/132](https://www.tcgplayer.com/product/654453)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders [Ghetsis] - 172/193 (Cosmos Holo)](https://www.tcgplayer.com/product/703808)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.72 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Boss's Orders [Ghetsis] 114/132](https://www.tcgplayer.com/product/654453)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders [Ghetsis] - 172/193 (Cosmos Holo)](https://www.tcgplayer.com/product/703808)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders - 2024 (Jesse Parker) 172/193](https://www.tcgplayer.com/product/637556)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders - 2024 (Sakuya O.) 172/193](https://www.tcgplayer.com/product/637547)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders - 2023 (Gabriel Fernandez) 172/193](https://www.tcgplayer.com/product/541782)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders - 172/193](https://www.tcgplayer.com/product/501480)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 
 
@@ -446,7 +878,6 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders - 172/193](https://www.tcgplayer.com/product/497544)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 
 
 
@@ -462,7 +893,56 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] - 132/172 (Cosmos Holo)](https://www.tcgplayer.com/product/698134)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $5.63 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boss's Orders - 172/193](https://www.tcgplayer.com/product/497544)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] - 132/172 (Cosmos Holo)](https://www.tcgplayer.com/product/698134)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $5.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] - 132/172 (Cosmos Holo)](https://www.tcgplayer.com/product/491201)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] - 132/172 (Cosmos Holo)](https://www.tcgplayer.com/product/491201)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders (Cyrus) - 2022 (Ondrej Skubal) 132/172](https://www.tcgplayer.com/product/485058)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders (Cyrus) - 2022 (Ondrej Skubal) 132/172](https://www.tcgplayer.com/product/485058)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] - 2022 (Sebastian Lashmet) 132/172](https://www.tcgplayer.com/product/484989)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] - 132/172 (Regional Championships)](https://www.tcgplayer.com/product/279328)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $8.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263855_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boss's Orders [Cyrus] 132/172](https://www.tcgplayer.com/product/263855)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/541816_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Boss's Orders - 2025 (Yuya Okita)](https://www.tcgplayer.com/product/690465)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/541816_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Boss's Orders - 2023 (Tord Reklev)](https://www.tcgplayer.com/product/542057)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **15**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/676068_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Boss's Orders [Corbeau] - 256/217](https://www.tcgplayer.com/product/676068)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/676068_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Boss's Orders [Corbeau] - 256/217](https://www.tcgplayer.com/product/676068)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/527908_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Boss's Orders [Giovanni] (CLC) 019/034](https://www.tcgplayer.com/product/527955)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/527908_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Boss's Orders [Giovanni] (CLC) 019/034](https://www.tcgplayer.com/product/527955)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,6 +1550,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/499397)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $75.60 |
 
 
@@ -798,7 +1582,6 @@ Unique designs: **15**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192 (Regional Championships)](https://www.tcgplayer.com/product/270479)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $16.52 |
 
 
 
@@ -814,7 +1597,8 @@ Unique designs: **15**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192 (#44 Pikachu Stamped)](https://www.tcgplayer.com/product/268174)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.50 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192 (Regional Championships)](https://www.tcgplayer.com/product/270479)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $16.56 |
 
 
 
@@ -830,7 +1614,71 @@ Unique designs: **15**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192](https://www.tcgplayer.com/product/216746)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192 (#44 Pikachu Stamped)](https://www.tcgplayer.com/product/268174)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boss's Orders - 154/192](https://www.tcgplayer.com/product/216746)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,6 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497685_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Boss's Orders - 265/193](https://www.tcgplayer.com/product/497685)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.06 |
 
 
 
@@ -878,7 +1725,56 @@ Unique designs: **15**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497663_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Boss's Orders - 248/193](https://www.tcgplayer.com/product/497663)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.52 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497685_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Boss's Orders - 265/193](https://www.tcgplayer.com/product/497685)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497663_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Boss's Orders - 248/193](https://www.tcgplayer.com/product/497663)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232546_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Boss's Orders [Lysandre] - 058/072](https://www.tcgplayer.com/product/476095)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,6 +1870,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232546_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Boss's Orders [Lysandre] 058/072](https://www.tcgplayer.com/product/232546)<br>**Set:** Shining Fates<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
 
@@ -958,7 +1902,39 @@ Unique designs: **15**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/284297_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Boss's Orders TG24/TG30](https://www.tcgplayer.com/product/284297)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/284297_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Boss's Orders TG24/TG30](https://www.tcgplayer.com/product/284297)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **15**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/213256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Boss's Orders (Full Art) 189/192](https://www.tcgplayer.com/product/213256)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/213256_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Boss's Orders (Full Art) 189/192](https://www.tcgplayer.com/product/213256)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

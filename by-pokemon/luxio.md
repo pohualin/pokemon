@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684410_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxio 027/088](https://www.tcgplayer.com/product/684410)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684410_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxio 027/088](https://www.tcgplayer.com/product/684410)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxio 136/091](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **22**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478146_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luxio (42) 042/159](https://www.tcgplayer.com/product/478146)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **22**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478145_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxio (41) 041/159](https://www.tcgplayer.com/product/478145)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478146_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luxio (42) 042/159](https://www.tcgplayer.com/product/478146)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478145_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxio (41) 041/159](https://www.tcgplayer.com/product/478145)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio - 092/264 (#37 Pikachu Stamped)](https://www.tcgplayer.com/product/268208)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio 092/264](https://www.tcgplayer.com/product/253248)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86939_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Luxio - 52/130 (Prerelease) [Staff]](https://www.tcgplayer.com/product/242915)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $143.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **22**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86939_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Luxio 52/130](https://www.tcgplayer.com/product/86939)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86939_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Luxio 52/130](https://www.tcgplayer.com/product/86939)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/239498_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Luxio - 52/130 (State Championship Promo) 052/130](https://www.tcgplayer.com/product/239498)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $15.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232459_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Luxio 032/072](https://www.tcgplayer.com/product/232459)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **22**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213142_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luxio 061/192](https://www.tcgplayer.com/product/213142)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213142_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luxio 061/192](https://www.tcgplayer.com/product/213142)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/111552_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Luxio 45/122](https://www.tcgplayer.com/product/111552)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86945_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Luxio - BW34 (Cosmos Holo)](https://www.tcgplayer.com/product/86945)<br>**Set:** Black and White Promos<br>**Rarity:** Holo Rare ★<br>**Market:** $39.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86944_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Luxio (45)](https://www.tcgplayer.com/product/86944)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **22**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86942_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Luxio 43/99](https://www.tcgplayer.com/product/86942)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86942_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Luxio 43/99](https://www.tcgplayer.com/product/86942)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **22**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86940_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Luxio 62/146](https://www.tcgplayer.com/product/86940)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86940_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Luxio 62/146](https://www.tcgplayer.com/product/86940)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

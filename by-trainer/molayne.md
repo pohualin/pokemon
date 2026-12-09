@@ -2,7 +2,15 @@
 
 
 
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
 
 
 
@@ -10,19 +18,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
 **Card type:** Supporter
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
 
 
 
 | Card | Summary |
 
+
+
 | --- | --- |
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189288_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Molayne (Full Art) 212/214](https://www.tcgplayer.com/product/189288)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.27 |
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189288_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Molayne (Full Art) 212/214](https://www.tcgplayer.com/product/189288)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.21 |
+
+
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/189287_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Molayne 181/214](https://www.tcgplayer.com/product/189287)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
 

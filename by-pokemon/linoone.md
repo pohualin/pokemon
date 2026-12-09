@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone (Dusk Ball) 131/217](https://www.tcgplayer.com/product/676956)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone (Dusk Ball) 131/217](https://www.tcgplayer.com/product/676956)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662175_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Linoone 082/094](https://www.tcgplayer.com/product/662175)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509696_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Linoone 168/197](https://www.tcgplayer.com/product/509696)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509696_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Linoone 168/197](https://www.tcgplayer.com/product/509696)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **14**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253374_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Linoone 160/264](https://www.tcgplayer.com/product/253374)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253374_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Linoone 160/264](https://www.tcgplayer.com/product/253374)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **14**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/223036_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Galarian Linoone 36/73](https://www.tcgplayer.com/product/223036)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/223036_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Galarian Linoone 36/73](https://www.tcgplayer.com/product/223036)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/96010_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Linoone 112/160](https://www.tcgplayer.com/product/96010)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86806_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Linoone 34/106](https://www.tcgplayer.com/product/86806)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $20.87 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86805_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Linoone 3/10](https://www.tcgplayer.com/product/86805)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86805_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Linoone 3/10](https://www.tcgplayer.com/product/86805)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86803_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Linoone 38/109](https://www.tcgplayer.com/product/86803)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

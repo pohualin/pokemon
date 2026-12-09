@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Avalugg 024/086](https://www.tcgplayer.com/product/693448)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Avalugg 024/086](https://www.tcgplayer.com/product/693448)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246870_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Avalugg 045/203](https://www.tcgplayer.com/product/246870)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/227707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Avalugg - 31/106 (Pokemon League) [4th Place] 031/106](https://www.tcgplayer.com/product/227710)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.05 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/227707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Avalugg - 31/106 (Pokemon League) [1st Place] 031/106](https://www.tcgplayer.com/product/227709)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $39.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/227707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Avalugg - 31/106 (Pokemon League) [1st Place] 031/106](https://www.tcgplayer.com/product/227709)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $41.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165681_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Avalugg 30/131](https://www.tcgplayer.com/product/165681)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $0.74 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **7**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/121126_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Avalugg 37/114](https://www.tcgplayer.com/product/121126)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/121126_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Avalugg 37/114](https://www.tcgplayer.com/product/121126)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -303,6 +607,22 @@ Unique designs: **7**
 
 
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/91164_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Avalugg 31/106](https://www.tcgplayer.com/product/91164)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

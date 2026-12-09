@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono's Wattrel - 071/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677048)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono's Wattrel - 071/217 (Poke Ball)](https://www.tcgplayer.com/product/676908)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono's Wattrel - 071/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677048)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono's Wattrel - 071/217](https://www.tcgplayer.com/product/675883)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -222,7 +381,88 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676043_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iono's Wattrel - 231/217](https://www.tcgplayer.com/product/676043)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.62 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono's Wattrel - 071/217 (Poke Ball)](https://www.tcgplayer.com/product/676908)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675883_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono's Wattrel - 071/217](https://www.tcgplayer.com/product/675883)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676043_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iono's Wattrel - 231/217](https://www.tcgplayer.com/product/676043)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/590094_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wattrel 066/191](https://www.tcgplayer.com/product/590094)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/556942_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wattrel - Pikachu 17 077/193](https://www.tcgplayer.com/product/556942)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/550222_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wattrel - 178/167](https://www.tcgplayer.com/product/550222)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/550222_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wattrel - 178/167](https://www.tcgplayer.com/product/550222)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,6 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/534582_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wattrel 145/091](https://www.tcgplayer.com/product/534582)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.83 |
 
 
 
@@ -350,7 +669,8 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497492_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wattrel - 081/193](https://www.tcgplayer.com/product/497492)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/534582_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wattrel 145/091](https://www.tcgplayer.com/product/534582)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.87 |
 
 
 
@@ -366,7 +686,71 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/497491_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wattrel - 080/193](https://www.tcgplayer.com/product/497491)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497492_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wattrel - 081/193](https://www.tcgplayer.com/product/497492)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/497491_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wattrel - 080/193](https://www.tcgplayer.com/product/497491)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **13**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/487932_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Wattrel - 077/198](https://www.tcgplayer.com/product/487932)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/487932_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Wattrel - 077/198](https://www.tcgplayer.com/product/487932)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

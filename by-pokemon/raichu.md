@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **101** across **64** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **83**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **83**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raichu (Friend Ball) 056/217](https://www.tcgplayer.com/product/676898)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **83**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raichu 056/217](https://www.tcgplayer.com/product/675868)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raichu (Friend Ball) 056/217](https://www.tcgplayer.com/product/676898)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **83**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/515957_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raichu 026/165 (Cosmos Holo)](https://www.tcgplayer.com/product/662074)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $3.62 |
 
 
 
@@ -222,7 +381,88 @@ Unique designs: **83**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/515957_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raichu 026/165](https://www.tcgplayer.com/product/515957)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675868_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raichu 056/217](https://www.tcgplayer.com/product/675868)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/515957_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raichu 026/165 (Cosmos Holo)](https://www.tcgplayer.com/product/662074)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $3.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/515957_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raichu 026/165](https://www.tcgplayer.com/product/515957)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **83**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534165_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Raichu - 019/091](https://www.tcgplayer.com/product/534165)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **83**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542796_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Raichu 052/162](https://www.tcgplayer.com/product/542796)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534165_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Raichu - 019/091](https://www.tcgplayer.com/product/534165)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542796_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Raichu 052/162](https://www.tcgplayer.com/product/542796)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **83**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527944_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Raichu 009/034](https://www.tcgplayer.com/product/527944)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $6.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527944_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Raichu 009/034](https://www.tcgplayer.com/product/527944)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $6.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **83**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263747_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Raichu V 045/172](https://www.tcgplayer.com/product/263747)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263747_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Raichu V 045/172](https://www.tcgplayer.com/product/263747)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497475_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Raichu - 064/193](https://www.tcgplayer.com/product/497475)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,6 @@ Unique designs: **83**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194977_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Raichu & Alolan Raichu GX 54/236](https://www.tcgplayer.com/product/194977)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.07 |
 
 
 
@@ -414,7 +797,8 @@ Unique designs: **83**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451704_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Raichu 050/195](https://www.tcgplayer.com/product/451704)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194977_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Raichu & Alolan Raichu GX 54/236](https://www.tcgplayer.com/product/194977)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.36 |
 
 
 
@@ -430,7 +814,6 @@ Unique designs: **83**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/283927_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Raichu 053/196](https://www.tcgplayer.com/product/283927)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -446,7 +829,88 @@ Unique designs: **83**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/263877_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Raichu V (Full Art) 158/172](https://www.tcgplayer.com/product/263877)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.18 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451704_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Raichu 050/195](https://www.tcgplayer.com/product/451704)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/283927_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Raichu 053/196](https://www.tcgplayer.com/product/283927)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/263877_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Raichu V (Full Art) 158/172](https://www.tcgplayer.com/product/263877)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/147222_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Raichu - 41/147 (League Challenge) [4th Place] 041/147](https://www.tcgplayer.com/product/147227)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $25.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/147222_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Raichu - 41/147 (League Challenge) [2nd Place] 041/147](https://www.tcgplayer.com/product/147225)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $35.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/246886_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Raichu 050/203](https://www.tcgplayer.com/product/246886)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88516_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Raichu - 27/99 (Prerelease)](https://www.tcgplayer.com/product/221178)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $99.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1198,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/220118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Raichu - 40/99 (Cosmos Holo) 040/099](https://www.tcgplayer.com/product/220118)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $121.75 |
 
 
@@ -622,7 +1230,6 @@ Unique designs: **83**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/219163_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Raichu GX - 20/68 (#60 Pikachu Stamped) 020/068](https://www.tcgplayer.com/product/219163)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.55 |
 
 
 
@@ -638,7 +1245,8 @@ Unique designs: **83**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/156111_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Alolan Raichu - SM65 (#56 Pikachu Stamped)](https://www.tcgplayer.com/product/219107)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $1.12 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/219163_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Raichu GX - 20/68 (#60 Pikachu Stamped) 020/068](https://www.tcgplayer.com/product/219163)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.54 |
 
 
 
@@ -654,7 +1262,6 @@ Unique designs: **83**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/156111_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Alolan Raichu - SM65 (#25 Pikachu Stamped)](https://www.tcgplayer.com/product/219106)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.91 |
 
 
 
@@ -670,7 +1277,88 @@ Unique designs: **83**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/156111_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Alolan Raichu - SM65](https://www.tcgplayer.com/product/156111)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $8.71 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/156111_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Alolan Raichu - SM65 (#56 Pikachu Stamped)](https://www.tcgplayer.com/product/219107)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/156111_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Alolan Raichu - SM65 (#25 Pikachu Stamped)](https://www.tcgplayer.com/product/219106)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/156111_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Alolan Raichu - SM65](https://www.tcgplayer.com/product/156111)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $8.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/123625_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Raichu - 43/146 (Cosmos Holo) 043/146](https://www.tcgplayer.com/product/212045)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $8.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1454,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/208363_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Raichu 066/202](https://www.tcgplayer.com/product/208363)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
 
 
@@ -750,7 +1486,6 @@ Unique designs: **83**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/201983_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Raichu 67/236](https://www.tcgplayer.com/product/201983)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.99 |
 
 
 
@@ -766,7 +1501,56 @@ Unique designs: **83**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/197876_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Raichu GX - SM213](https://www.tcgplayer.com/product/197876)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $1.97 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/201983_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Raichu 67/236](https://www.tcgplayer.com/product/201983)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/197876_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Raichu GX - SM213](https://www.tcgplayer.com/product/197876)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $1.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/194983_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Alolan Raichu 57/236](https://www.tcgplayer.com/product/194983)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $7.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **83**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/194979_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Raichu & Alolan Raichu GX (Alternate Full Art) 221/236](https://www.tcgplayer.com/product/194979)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $413.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/194979_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Raichu & Alolan Raichu GX (Alternate Full Art) 221/236](https://www.tcgplayer.com/product/194979)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $414.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/189154_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Raichu 55/214](https://www.tcgplayer.com/product/189154)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1774,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/155587_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Raichu GX - SM90](https://www.tcgplayer.com/product/155587)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $11.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1838,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/152872_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Alolan Raichu (#17 Non-Holo) 17/30](https://www.tcgplayer.com/product/152872)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1902,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/151701_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Alolan Raichu - SM72 (Prerelease)](https://www.tcgplayer.com/product/151701)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $51.53 |
 
 
@@ -974,7 +1934,39 @@ Unique designs: **83**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/149054_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Alolan Raichu 31/111](https://www.tcgplayer.com/product/149054)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $3.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/149054_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Alolan Raichu 31/111](https://www.tcgplayer.com/product/149054)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,6 +1998,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/146687_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Raichu GX 29/73](https://www.tcgplayer.com/product/146687)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.59 |
 
 
@@ -1022,7 +2030,6 @@ Unique designs: **83**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/138523_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Raichu 41/147](https://www.tcgplayer.com/product/138523)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $1.26 |
 
 
 
@@ -1038,7 +2045,56 @@ Unique designs: **83**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/131309_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Raichu - 36/108 (XY Evolutions) 036/108](https://www.tcgplayer.com/product/131309)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.02 |
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/138523_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Raichu 41/147](https://www.tcgplayer.com/product/138523)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/131309_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Raichu - 36/108 (XY Evolutions) 036/108](https://www.tcgplayer.com/product/131309)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1070,6 +2126,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/84646_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Dark Raichu 007/110](https://www.tcgplayer.com/product/84646)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $113.32 |
 
 
@@ -1086,7 +2158,39 @@ Unique designs: **83**
 
 
 
-| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/124049_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Raichu 36/108](https://www.tcgplayer.com/product/124049)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $9.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/124049_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Raichu 36/108](https://www.tcgplayer.com/product/124049)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $9.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2222,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/113751_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Raichu RC9/RC32](https://www.tcgplayer.com/product/113751)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $14.87 |
 
 
@@ -1134,7 +2254,39 @@ Unique designs: **83**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/113685_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Raichu 27/83](https://www.tcgplayer.com/product/113685)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $2.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/113685_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Raichu 27/83](https://www.tcgplayer.com/product/113685)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $3.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1166,7 +2318,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/107168_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Raichu 49/162](https://www.tcgplayer.com/product/107168)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1198,7 +2382,39 @@ Unique designs: **83**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/42354_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Raichu 014/102](https://www.tcgplayer.com/product/42354)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $70.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/42354_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Raichu 014/102](https://www.tcgplayer.com/product/42354)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $71.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1230,7 +2446,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/92203_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Raichu 28/111](https://www.tcgplayer.com/product/92203)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1262,7 +2510,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88528_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Raichu LV.X 99/100](https://www.tcgplayer.com/product/88528)<br>**Set:** Stormfront<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $104.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1294,7 +2574,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88526_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Raichu ex 97/106](https://www.tcgplayer.com/product/88526)<br>**Set:** EX Emerald<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $300.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1326,7 +2638,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88524_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Raichu (Delta Species) 15/110](https://www.tcgplayer.com/product/88524)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $162.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1358,7 +2702,39 @@ Unique designs: **83**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/88522_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Raichu 40/99](https://www.tcgplayer.com/product/88522)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $3.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/88522_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Raichu 40/99](https://www.tcgplayer.com/product/88522)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $3.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1390,7 +2766,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/88520_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Raichu (#19 Non-Holo) 19/30](https://www.tcgplayer.com/product/88520)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $7.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1422,7 +2830,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88518_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Raichu 33/90](https://www.tcgplayer.com/product/88518)<br>**Set:** Undaunted<br>**Rarity:** Uncommon ◆<br>**Market:** $7.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1454,7 +2894,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/88515_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Raichu 77](https://www.tcgplayer.com/product/88515)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $4.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1486,6 +2958,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88513_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Raichu 8/100](https://www.tcgplayer.com/product/88513)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $28.99 |
 
 
@@ -1502,7 +2990,39 @@ Unique designs: **83**
 
 
 
-| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/88512_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Raichu - DP21](https://www.tcgplayer.com/product/88512)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $37.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/88512_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Raichu - DP21](https://www.tcgplayer.com/product/88512)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $38.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3054,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88510_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Raichu 15/123](https://www.tcgplayer.com/product/88510)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $33.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3118,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/88508_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Raichu 51/110](https://www.tcgplayer.com/product/88508)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $4.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3182,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/88506_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Raichu 13/95](https://www.tcgplayer.com/product/88506)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $17.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3246,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/88503_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Raichu (27) 027/144](https://www.tcgplayer.com/product/88503)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $118.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,6 +3310,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BY\|300](https://tcgplayer-cdn.tcgplayer.com/product/88501_in_1000x1000.jpg) | **Design:** BY<br>**Card #:** [Raichu (25) 025/165](https://www.tcgplayer.com/product/88501)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $312.99 |
 
 
@@ -1678,7 +3342,39 @@ Unique designs: **83**
 
 
 
-| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88500_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Raichu 21/64](https://www.tcgplayer.com/product/88500)<br>**Set:** Neo Revelation<br>**Rarity:** Rare ★<br>**Market:** $45.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88500_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Raichu 21/64](https://www.tcgplayer.com/product/88500)<br>**Set:** Neo Revelation<br>**Rarity:** Rare ★<br>**Market:** $45.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1710,7 +3406,39 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86861_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Lt. Surge's Raichu 011/132](https://www.tcgplayer.com/product/86861)<br>**Set:** Gym Challenge<br>**Rarity:** Holo Rare ★<br>**Market:** $251.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1742,6 +3470,22 @@ Unique designs: **83**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/44423_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Raichu (14)](https://www.tcgplayer.com/product/44423)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $226.01 |
 
 
@@ -1758,7 +3502,39 @@ Unique designs: **83**
 
 
 
-| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42460_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Raichu 016/130](https://www.tcgplayer.com/product/42460)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $68.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42460_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Raichu 016/130](https://www.tcgplayer.com/product/42460)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $69.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

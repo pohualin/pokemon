@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623595_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furret - 168/159](https://www.tcgplayer.com/product/623595)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.03 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623546_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furret - 119/159](https://www.tcgplayer.com/product/623546)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623595_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furret - 168/159](https://www.tcgplayer.com/product/623595)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.31 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219333_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Furret 136/189](https://www.tcgplayer.com/product/219333)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623546_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furret - 119/159](https://www.tcgplayer.com/product/623546)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219333_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Furret 136/189](https://www.tcgplayer.com/product/219333)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85594_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Furret 21/123](https://www.tcgplayer.com/product/85594)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $9.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **10**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85592_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Furret 33/92](https://www.tcgplayer.com/product/85592)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $7.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85592_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Furret 33/92](https://www.tcgplayer.com/product/85592)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $7.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85590_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Furret 048/147](https://www.tcgplayer.com/product/85590)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $72.69 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85589_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Furret 035/111](https://www.tcgplayer.com/product/85589)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $7.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

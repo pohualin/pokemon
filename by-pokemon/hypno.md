@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726526_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypno 044/103](https://www.tcgplayer.com/product/726526)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632890_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Hypno 080/182](https://www.tcgplayer.com/product/632890)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726526_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypno 044/103](https://www.tcgplayer.com/product/726526)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632890_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Hypno 080/182](https://www.tcgplayer.com/product/632890)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **25**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/528000_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hypno 012/034](https://www.tcgplayer.com/product/528000)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.73 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **25**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516666_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hypno 097/165](https://www.tcgplayer.com/product/516666)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/528000_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hypno 012/034](https://www.tcgplayer.com/product/528000)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516666_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hypno 097/165](https://www.tcgplayer.com/product/516666)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **25**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451715_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hypno 061/195](https://www.tcgplayer.com/product/451715)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **25**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246833_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hypno 062/203](https://www.tcgplayer.com/product/246833)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451715_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hypno 061/195](https://www.tcgplayer.com/product/451715)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **25**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189172_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hypno 72/214](https://www.tcgplayer.com/product/189172)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246833_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hypno 062/203](https://www.tcgplayer.com/product/246833)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189172_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hypno 72/214](https://www.tcgplayer.com/product/189172)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **25**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111593_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hypno 51/122](https://www.tcgplayer.com/product/111593)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $6.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111593_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hypno 51/122](https://www.tcgplayer.com/product/111593)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $6.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/92211_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hypno 36/111](https://www.tcgplayer.com/product/92211)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86255_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hypno 23/123](https://www.tcgplayer.com/product/86255)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86253_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Hypno 23/113](https://www.tcgplayer.com/product/86253)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $4.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86251_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Hypno 025/110](https://www.tcgplayer.com/product/86251)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $6.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86248_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Hypno (H12)](https://www.tcgplayer.com/product/86248)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $252.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **25**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84614_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dark Hypno (26)](https://www.tcgplayer.com/product/84614)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $14.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84614_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dark Hypno (26)](https://www.tcgplayer.com/product/84614)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $14.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/44431_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Hypno (23)](https://www.tcgplayer.com/product/44431)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $17.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

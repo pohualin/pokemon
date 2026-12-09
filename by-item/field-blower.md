@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131045_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Field Blower - 2018 (Magnus Pedersen) 125/145](https://www.tcgplayer.com/product/481958)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131045_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Field Blower - 2018 (Naohito Inoue) 125/145](https://www.tcgplayer.com/product/481956)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131045_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Field Blower - 2017 (Diego Cassiraga) 125/145](https://www.tcgplayer.com/product/481859)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,6 +294,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131045_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Field Blower - 2017 (Naoto SuzukI) 125/145](https://www.tcgplayer.com/product/481857)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.88 |
 
 
@@ -158,7 +310,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131045_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Field Blower 125/145](https://www.tcgplayer.com/product/131045)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/131045_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Field Blower 125/145](https://www.tcgplayer.com/product/131045)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +342,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131059_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Field Blower (Secret) 163/145](https://www.tcgplayer.com/product/131059)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.25 |
+
+
+
+
+
+
+
+
 
 
 

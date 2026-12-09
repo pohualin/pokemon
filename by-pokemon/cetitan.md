@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/633010_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cetitan ex - 210/182](https://www.tcgplayer.com/product/633010)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.95 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cetitan ex - 065/182](https://www.tcgplayer.com/product/632878)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.49 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/633010_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cetitan ex - 210/182](https://www.tcgplayer.com/product/633010)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.93 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cetitan - 201/191](https://www.tcgplayer.com/product/589894)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cetitan ex - 065/182](https://www.tcgplayer.com/product/632878)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cetitan - 201/191](https://www.tcgplayer.com/product/589894)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526640_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cetitan - 063 (Cosmos Holo)](https://www.tcgplayer.com/product/561591)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526640_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cetitan - 063 (Cosmos Holo)](https://www.tcgplayer.com/product/561591)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516516_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cetitan 005/015](https://www.tcgplayer.com/product/516516)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516516_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cetitan 005/015](https://www.tcgplayer.com/product/516516)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487912_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cetitan 060/198](https://www.tcgplayer.com/product/487912)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

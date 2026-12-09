@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642474_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tirtouga (Master Ball Pattern) 022/086](https://www.tcgplayer.com/product/642647)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $11.40 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642474_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tirtouga 022/086](https://www.tcgplayer.com/product/642474)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **6**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642559_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tirtouga - 106/086](https://www.tcgplayer.com/product/642559)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $22.79 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642474_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tirtouga 022/086](https://www.tcgplayer.com/product/642474)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567263_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tirtouga 037/142](https://www.tcgplayer.com/product/567263)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642559_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tirtouga - 106/086](https://www.tcgplayer.com/product/642559)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $23.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567263_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tirtouga 037/142](https://www.tcgplayer.com/product/567263)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89922_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tirtouga 27/101](https://www.tcgplayer.com/product/89922)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $1.85 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **6**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tirtouga 25/101](https://www.tcgplayer.com/product/89921)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tirtouga 25/101](https://www.tcgplayer.com/product/89921)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

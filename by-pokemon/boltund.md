@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542803_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Boltund 059/162](https://www.tcgplayer.com/product/542803)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208374_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boltund - 076/202 (#16 Pikachu Stamped)](https://www.tcgplayer.com/product/268173)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208374_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Boltund (076) 076/202](https://www.tcgplayer.com/product/208374)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253260_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boltund VMAX 104/264](https://www.tcgplayer.com/product/253260)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253260_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boltund VMAX 104/264](https://www.tcgplayer.com/product/253260)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **15**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253259_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Boltund V 103/264](https://www.tcgplayer.com/product/253259)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
 
 
 
@@ -318,7 +605,8 @@ Unique designs: **15**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/270468_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Boltund V - SWSH219](https://www.tcgplayer.com/product/270468)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.73 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253259_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Boltund V 103/264](https://www.tcgplayer.com/product/253259)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.78 |
 
 
 
@@ -334,7 +622,71 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/264202_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Boltund V TG13/TG30](https://www.tcgplayer.com/product/264202)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/270468_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Boltund V - SWSH219](https://www.tcgplayer.com/product/270468)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/264202_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Boltund V TG13/TG30](https://www.tcgplayer.com/product/264202)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253144_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Boltund V (Full Art) 249/264](https://www.tcgplayer.com/product/253144)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253144_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Boltund V (Full Art) 249/264](https://www.tcgplayer.com/product/253144)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **15**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232499_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Boltund V - SWSH085](https://www.tcgplayer.com/product/232499)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232499_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Boltund V - SWSH085](https://www.tcgplayer.com/product/232499)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213151_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Boltund V (Full Art) 181/192](https://www.tcgplayer.com/product/213151)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.10 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **15**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/213150_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Boltund V 067/192](https://www.tcgplayer.com/product/213150)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/213150_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Boltund V 067/192](https://www.tcgplayer.com/product/213150)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -463,6 +927,22 @@ Unique designs: **15**
 
 
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/208373_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Boltund (075) 075/202](https://www.tcgplayer.com/product/208373)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

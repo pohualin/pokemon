@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litten - 044](https://www.tcgplayer.com/product/684468)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.98 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542888_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litten - 167/162](https://www.tcgplayer.com/product/542888)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.10 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litten - 044](https://www.tcgplayer.com/product/684468)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.79 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542776_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litten - 032/162](https://www.tcgplayer.com/product/542776)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -206,7 +349,8 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451661_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litten 030/195](https://www.tcgplayer.com/product/451661)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542888_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litten - 167/162](https://www.tcgplayer.com/product/542888)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.59 |
 
 
 
@@ -222,7 +366,103 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232341_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Litten - 15/25 015/025](https://www.tcgplayer.com/product/232341)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542776_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litten - 032/162](https://www.tcgplayer.com/product/542776)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451661_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litten 030/195](https://www.tcgplayer.com/product/451661)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232341_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Litten - 15/25 015/025](https://www.tcgplayer.com/product/232341)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126030_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Litten - SM02 (General Mills Promo)](https://www.tcgplayer.com/product/140164)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189073_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Litten (27)](https://www.tcgplayer.com/product/189073)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **16**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189071_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Litten (26)](https://www.tcgplayer.com/product/189071)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189071_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Litten (26)](https://www.tcgplayer.com/product/189071)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/175348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Litten 12/70](https://www.tcgplayer.com/product/175348)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/146668_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Litten 15/73](https://www.tcgplayer.com/product/146668)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126035_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Litten - 24/149 (Water Web Holo) 024/149](https://www.tcgplayer.com/product/126035)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/127513_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Litten - SM08](https://www.tcgplayer.com/product/127513)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.36 |
 
 
@@ -446,7 +878,39 @@ Unique designs: **16**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/126895_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Litten 24/149](https://www.tcgplayer.com/product/126895)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/126895_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Litten 24/149](https://www.tcgplayer.com/product/126895)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728034_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carvanha 061/103](https://www.tcgplayer.com/product/728034)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662140_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carvanha 060/094](https://www.tcgplayer.com/product/662140)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728034_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carvanha 061/103](https://www.tcgplayer.com/product/728034)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662140_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carvanha 060/094](https://www.tcgplayer.com/product/662140)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542786_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Carvanha 042/162](https://www.tcgplayer.com/product/542786)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253376_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Carvanha - 162/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268240)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246839_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Carvanha 035/203](https://www.tcgplayer.com/product/246839)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201176_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Carvanha 132/236](https://www.tcgplayer.com/product/201176)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/130927_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Carvanha 27/145](https://www.tcgplayer.com/product/130927)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/97066_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Aqua's Carvanha 20/34](https://www.tcgplayer.com/product/97066)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $0.75 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89778_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Aqua's Carvanha - 48/95](https://www.tcgplayer.com/product/89778)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89778_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Aqua's Carvanha - 48/95](https://www.tcgplayer.com/product/89778)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89776_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Team Aqua's Carvanha - 25/95](https://www.tcgplayer.com/product/89776)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **24**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84117_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Carvanha 32/135](https://www.tcgplayer.com/product/84117)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84117_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Carvanha 32/135](https://www.tcgplayer.com/product/84117)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84115_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Carvanha 58/111](https://www.tcgplayer.com/product/84115)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84113_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Carvanha 47/108](https://www.tcgplayer.com/product/84113)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84111_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Carvanha 51/109](https://www.tcgplayer.com/product/84111)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84111_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Carvanha 51/109](https://www.tcgplayer.com/product/84111)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

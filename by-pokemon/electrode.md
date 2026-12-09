@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **56** across **45** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **47**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **47**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623475_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono's Electrode 048/159](https://www.tcgplayer.com/product/623475)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623475_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono's Electrode 048/159](https://www.tcgplayer.com/product/623475)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497478_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrode - Pikachu 6 067/193](https://www.tcgplayer.com/product/556887)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497478_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrode 067/193](https://www.tcgplayer.com/product/497478)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **47**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534527_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrode 134/091](https://www.tcgplayer.com/product/534527)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.04 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **47**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527946_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electrode 011/034](https://www.tcgplayer.com/product/527946)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.25 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534527_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrode 134/091](https://www.tcgplayer.com/product/534527)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527946_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electrode 011/034](https://www.tcgplayer.com/product/527946)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85156_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrode 26/132](https://www.tcgplayer.com/product/85156)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86155_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Holon's Electrode - 2006 (Jimmy Ballard) 21/113](https://www.tcgplayer.com/product/477769)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86155_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Holon's Electrode 21/113](https://www.tcgplayer.com/product/86155)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253244_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Electrode 088/264](https://www.tcgplayer.com/product/253244)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 
 
@@ -398,7 +782,6 @@ Unique designs: **47**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451115_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hisuian Electrode V - SWSH294](https://www.tcgplayer.com/product/451115)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.01 |
 
 
 
@@ -414,7 +797,56 @@ Unique designs: **47**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/284110_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Electrode V (Full Art) 172/196](https://www.tcgplayer.com/product/284110)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.42 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451115_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hisuian Electrode V - SWSH294](https://www.tcgplayer.com/product/451115)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/284110_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Electrode V (Full Art) 172/196](https://www.tcgplayer.com/product/284110)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241873_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Electrode (Secret) 222/198](https://www.tcgplayer.com/product/241873)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.02 |
 
 
@@ -462,7 +910,6 @@ Unique designs: **47**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226437_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Electrode 046/185](https://www.tcgplayer.com/product/226437)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 
 
 
@@ -478,8 +925,8 @@ Unique designs: **47**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213138_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Electrode 057/192](https://www.tcgplayer.com/product/213138)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226437_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Electrode 046/185](https://www.tcgplayer.com/product/226437)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
 
 
 
@@ -494,7 +941,6 @@ Unique designs: **47**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/197800_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Electrode GX SV57/SV94](https://www.tcgplayer.com/product/197800)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.69 |
 
 
 
@@ -510,9 +956,9 @@ Unique designs: **47**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197666_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Electrode 22/68](https://www.tcgplayer.com/product/197666)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213138_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Electrode 057/192](https://www.tcgplayer.com/product/213138)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -526,7 +972,6 @@ Unique designs: **47**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/183812_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Electrode 39/181](https://www.tcgplayer.com/product/183812)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $40.92 |
 
 
 
@@ -542,7 +987,122 @@ Unique designs: **47**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170867_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Electrode GX (Secret) 172/168](https://www.tcgplayer.com/product/170867)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $30.66 |
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/197800_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Electrode GX SV57/SV94](https://www.tcgplayer.com/product/197800)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197666_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Electrode 22/68](https://www.tcgplayer.com/product/197666)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/183812_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Electrode 39/181](https://www.tcgplayer.com/product/183812)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $40.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170867_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Electrode GX (Secret) 172/168](https://www.tcgplayer.com/product/170867)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $30.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **47**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/170865_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electrode GX 48/168](https://www.tcgplayer.com/product/170865)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/170865_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electrode GX 48/168](https://www.tcgplayer.com/product/170865)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1198,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/131331_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Electrode - 33/116 (BW Plasma Freeze) 033/116](https://www.tcgplayer.com/product/131331)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 
 
@@ -622,7 +1230,39 @@ Unique designs: **47**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/124053_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Electrode 40/108](https://www.tcgplayer.com/product/124053)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/124053_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Electrode 40/108](https://www.tcgplayer.com/product/124053)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,6 @@ Unique designs: **47**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/42362_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Electrode 021/102](https://www.tcgplayer.com/product/42362)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $10.66 |
 
 
 
@@ -670,7 +1309,56 @@ Unique designs: **47**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/106980_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Electrode (18)](https://www.tcgplayer.com/product/106980)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $50.68 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/42362_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Electrode 021/102](https://www.tcgplayer.com/product/42362)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $10.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/106980_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Electrode (18)](https://www.tcgplayer.com/product/106980)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $49.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1390,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86853_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lt. Surge's Electrode 052/132](https://www.tcgplayer.com/product/86853)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $5.45 |
 
 
@@ -718,7 +1422,39 @@ Unique designs: **47**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85166_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Electrode G 39/111](https://www.tcgplayer.com/product/85166)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85166_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Electrode G 39/111](https://www.tcgplayer.com/product/85166)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85164_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Electrode (Team Plasma) - BW76](https://www.tcgplayer.com/product/85164)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $21.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **47**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85162_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electrode 33/116](https://www.tcgplayer.com/product/85162)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $3.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85162_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electrode 33/116](https://www.tcgplayer.com/product/85162)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $3.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85160_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electrode (Prime) 93/102](https://www.tcgplayer.com/product/85160)<br>**Set:** Triumphant<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85158_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Electrode (37)](https://www.tcgplayer.com/product/85158)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/85155_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Electrode 32/92](https://www.tcgplayer.com/product/85155)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,6 +1806,22 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/85153_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Electrode 5/101](https://www.tcgplayer.com/product/85153)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $35.23 |
 
 
@@ -926,7 +1838,39 @@ Unique designs: **47**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/85152_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Electrode 036/144](https://www.tcgplayer.com/product/85152)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $19.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/85152_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Electrode 036/144](https://www.tcgplayer.com/product/85152)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $19.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1902,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/85148_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Electrode 008/147](https://www.tcgplayer.com/product/85148)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $16.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/84591_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Dark Electrode 4/109](https://www.tcgplayer.com/product/84591)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $52.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2030,6 @@ Unique designs: **47**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/45128_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Electrode (2) 02/64](https://www.tcgplayer.com/product/45128)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $74.71 |
 
 
 
@@ -1038,7 +2045,56 @@ Unique designs: **47**
 
 
 
-| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/42470_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Electrode 025/130](https://www.tcgplayer.com/product/42470)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $8.68 |
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/45128_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Electrode (2) 02/64](https://www.tcgplayer.com/product/45128)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $74.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/42470_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Electrode 025/130](https://www.tcgplayer.com/product/42470)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $5.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

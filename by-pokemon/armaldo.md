@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,7 +134,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/282797_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Armaldo - 1/100 (Prerelease) 001/100](https://www.tcgplayer.com/product/282797)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $99.00 |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/121187_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Armaldo 57/114](https://www.tcgplayer.com/product/121187)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/121187_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Armaldo 57/114](https://www.tcgplayer.com/product/121187)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83623_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Armaldo ex (Non-Holo) 016/017](https://www.tcgplayer.com/product/83623)<br>**Set:** POP Series 1<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.94 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83622_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Armaldo (Delta Species) 1/110](https://www.tcgplayer.com/product/83622)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $42.09 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,6 +294,14 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83620_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Armaldo 3/108](https://www.tcgplayer.com/product/83620)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $15.66 |
 
 
@@ -158,7 +310,23 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83619_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armaldo 1/100](https://www.tcgplayer.com/product/83619)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $28.34 |
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83619_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armaldo 1/100](https://www.tcgplayer.com/product/83619)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $29.06 |
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout (Poke Ball) 004/217](https://www.tcgplayer.com/product/676854)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout 004/217](https://www.tcgplayer.com/product/675816)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516560_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bellsprout 069/165](https://www.tcgplayer.com/product/516560)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout 004/217](https://www.tcgplayer.com/product/675816)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516560_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bellsprout 069/165](https://www.tcgplayer.com/product/516560)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189053_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bellsprout 13/214](https://www.tcgplayer.com/product/189053)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170806_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bellsprout 1/168](https://www.tcgplayer.com/product/170806)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170806_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bellsprout 1/168](https://www.tcgplayer.com/product/170806)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/92170_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bellsprout 1/111](https://www.tcgplayer.com/product/92170)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85284_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Erika's Bellsprout (75) 075/132](https://www.tcgplayer.com/product/85284)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $2.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83810_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bellsprout 57/102](https://www.tcgplayer.com/product/83810)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83808_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bellsprout 49/92](https://www.tcgplayer.com/product/83808)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83806_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Bellsprout (68) 068/147](https://www.tcgplayer.com/product/83806)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $12.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,6 @@ Unique designs: **18**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/45152_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bellsprout 49/64](https://www.tcgplayer.com/product/45152)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.68 |
 
 
 
@@ -462,7 +893,56 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42485_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bellsprout 066/130](https://www.tcgplayer.com/product/42485)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/45152_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bellsprout 49/64](https://www.tcgplayer.com/product/45152)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42485_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bellsprout 066/130](https://www.tcgplayer.com/product/42485)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

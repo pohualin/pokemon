@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tyrantrum - 045/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709698)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.96 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tyrantrum - 045/088 (Non-Holo)](https://www.tcgplayer.com/product/688902)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tyrantrum - 045/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709698)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tyrantrum - 045/088 (Non-Holo)](https://www.tcgplayer.com/product/688902)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **6**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/685496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tyrantrum - 066 [Staff]](https://www.tcgplayer.com/product/685500)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $57.49 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **6**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/685496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tyrantrum - 066](https://www.tcgplayer.com/product/685496)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $15.37 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/685496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tyrantrum - 066 [Staff]](https://www.tcgplayer.com/product/685500)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $57.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/685496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tyrantrum - 066](https://www.tcgplayer.com/product/685496)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $15.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165721_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tyrantrum 69/131](https://www.tcgplayer.com/product/165721)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $7.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/92239_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tyrantrum 62/111](https://www.tcgplayer.com/product/92239)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $7.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,6 +198,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welder - 2019 (Shintaro Ito) 189/214](https://www.tcgplayer.com/product/482124)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.93 |
 
 
@@ -110,7 +214,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welder - 2019 (Kaya Lichtleitner) 189/214](https://www.tcgplayer.com/product/482123)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welder - 2019 (Kaya Lichtleitner) 189/214](https://www.tcgplayer.com/product/482123)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
 
 
 
@@ -126,7 +246,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welder 189/214](https://www.tcgplayer.com/product/189298)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welder 189/214](https://www.tcgplayer.com/product/189298)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +278,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/205392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Welder - 189a/214 (Regional Championships)](https://www.tcgplayer.com/product/205392)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $28.48 |
 
 
@@ -150,7 +294,23 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189299_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Welder (Full Art) 214/214](https://www.tcgplayer.com/product/189299)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.58 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189299_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Welder (Full Art) 214/214](https://www.tcgplayer.com/product/189299)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.43 |
+
+
+
+
+
+
+
+
 
 
 

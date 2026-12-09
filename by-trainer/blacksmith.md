@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/148339_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blacksmith - 88a/106 088a/106](https://www.tcgplayer.com/product/148339)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $21.64 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/148339_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blacksmith - 88a/106 088a/106](https://www.tcgplayer.com/product/148339)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $21.19 |
+
+
+
+
+
+
+
+
 
 
 
@@ -111,6 +223,14 @@ Unique designs: **3**
 
 
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/91225_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blacksmith 88/106](https://www.tcgplayer.com/product/91225)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
 
 
 

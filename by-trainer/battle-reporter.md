@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **3** across **2** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-06 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
 
 
 
@@ -42,11 +82,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/133418_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Battle Reporter - 88/111 (Pokemon League) 088/111](https://www.tcgplayer.com/product/133418)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.06 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/133418_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Battle Reporter - 88/111 (Pokemon League) 088/111](https://www.tcgplayer.com/product/133418)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.05 |
+
+
+
+
 
 
 
@@ -54,7 +106,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/92268_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Battle Reporter 88/111](https://www.tcgplayer.com/product/92268)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
 
 
 

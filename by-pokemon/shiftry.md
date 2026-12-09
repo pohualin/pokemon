@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654354_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shiftry 015/132](https://www.tcgplayer.com/product/654354)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542884_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shiftry - 163/162](https://www.tcgplayer.com/product/542884)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.20 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654354_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shiftry 015/132](https://www.tcgplayer.com/product/654354)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542884_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shiftry - 163/162](https://www.tcgplayer.com/product/542884)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shiftry 013/196](https://www.tcgplayer.com/product/283879)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246894_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shiftry 097/203](https://www.tcgplayer.com/product/246894)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246894_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shiftry 097/203](https://www.tcgplayer.com/product/246894)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/186915_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shiftry - 11/114 (Cosmos Holo) 011/114](https://www.tcgplayer.com/product/186915)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/170823_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Shiftry GX (Full Art) 152/168](https://www.tcgplayer.com/product/170823)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.10 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170822_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shiftry GX 14/168](https://www.tcgplayer.com/product/170822)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170822_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shiftry GX 14/168](https://www.tcgplayer.com/product/170822)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111611_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shiftry 73/122](https://www.tcgplayer.com/product/111611)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111611_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shiftry 73/122](https://www.tcgplayer.com/product/111611)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/91140_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shiftry 7/106](https://www.tcgplayer.com/product/91140)<br>**Set:** XY - Flashfire<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/91140_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shiftry 7/106](https://www.tcgplayer.com/product/91140)<br>**Set:** XY - Flashfire<br>**Rarity:** Holo Rare ★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89160_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shiftry ex 97/100](https://www.tcgplayer.com/product/89160)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $66.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89158_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Shiftry 13/111](https://www.tcgplayer.com/product/89158)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $4.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89156_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Shiftry 12/92](https://www.tcgplayer.com/product/89156)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $14.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89154_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Shiftry 14/101](https://www.tcgplayer.com/product/89154)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $23.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89154_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Shiftry 14/101](https://www.tcgplayer.com/product/89154)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $23.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89152_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Shiftry - 12/100](https://www.tcgplayer.com/product/89152)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $36.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

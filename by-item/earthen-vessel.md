@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Earthen Vessel - 2024 (Sakuya O.) 163/182](https://www.tcgplayer.com/product/647063)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Earthen Vessel - 2024 (Evan Pavelski) 163/182](https://www.tcgplayer.com/product/637541)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Earthen Vessel 163/182](https://www.tcgplayer.com/product/523844)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Earthen Vessel 163/182](https://www.tcgplayer.com/product/523844)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/689029_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Earthen Vessel - 2025 (Liao Fu Guan)](https://www.tcgplayer.com/product/690276)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,6 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Earthen Vessel (Poke Ball Pattern) 106/131](https://www.tcgplayer.com/product/610617)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 
 
 
@@ -350,7 +669,56 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Earthen Vessel 106/131](https://www.tcgplayer.com/product/610461)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Earthen Vessel (Poke Ball Pattern) 106/131](https://www.tcgplayer.com/product/610617)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Earthen Vessel 106/131](https://www.tcgplayer.com/product/610461)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -367,6 +735,22 @@ Unique designs: **4**
 
 
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560407_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Earthen Vessel 096/064](https://www.tcgplayer.com/product/560407)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $14.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

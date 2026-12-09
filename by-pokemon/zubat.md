@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **34** across **30** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **29**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zubat 049/086](https://www.tcgplayer.com/product/693565)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **29**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632928_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Zubat 120/182](https://www.tcgplayer.com/product/632928)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zubat 049/086](https://www.tcgplayer.com/product/693565)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **29**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560337_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zubat 027/064](https://www.tcgplayer.com/product/560337)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -222,7 +381,88 @@ Unique designs: **29**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523783_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zubat 110/182](https://www.tcgplayer.com/product/523783)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632928_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Zubat 120/182](https://www.tcgplayer.com/product/632928)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560337_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zubat 027/064](https://www.tcgplayer.com/product/560337)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523783_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zubat 110/182](https://www.tcgplayer.com/product/523783)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451757_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zubat 103/195](https://www.tcgplayer.com/product/515679)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90778_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zubat - 2015 (Rowan Stavenow) 53/135](https://www.tcgplayer.com/product/481280)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90778_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zubat (53)](https://www.tcgplayer.com/product/90778)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234199_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zubat 089/163](https://www.tcgplayer.com/product/234199)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234199_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zubat 089/163](https://www.tcgplayer.com/product/234199)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/152864_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Zubat 11/30](https://www.tcgplayer.com/product/152864)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **29**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126925_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zubat 54/149](https://www.tcgplayer.com/product/126925)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126925_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zubat 54/149](https://www.tcgplayer.com/product/126925)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/94164_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zubat 31/119](https://www.tcgplayer.com/product/94164)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **29**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90776_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zubat 70/95](https://www.tcgplayer.com/product/90776)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90776_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zubat 70/95](https://www.tcgplayer.com/product/90776)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **29**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90774_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zubat 108/123](https://www.tcgplayer.com/product/90774)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90774_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zubat 108/123](https://www.tcgplayer.com/product/90774)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **29**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90772_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zubat 83/107](https://www.tcgplayer.com/product/90772)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90772_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zubat 83/107](https://www.tcgplayer.com/product/90772)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90770_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Zubat 83/101](https://www.tcgplayer.com/product/90770)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90768_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Zubat (117)](https://www.tcgplayer.com/product/90768)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $28.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/90766_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Zubat 59/64](https://www.tcgplayer.com/product/90766)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83989_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Brock's Zubat (74) 074/132](https://www.tcgplayer.com/product/83989)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/44459_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Zubat 57/62](https://www.tcgplayer.com/product/44459)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675873_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Eelektross ex - 061/217](https://www.tcgplayer.com/product/675873)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676090_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Eelektross ex - 278/217](https://www.tcgplayer.com/product/676090)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.04 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676078_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Eelektross ex - 266/217](https://www.tcgplayer.com/product/676078)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $2.85 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676090_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Eelektross ex - 278/217](https://www.tcgplayer.com/product/676090)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.75 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **18**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642484_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eelektross (Poke Ball Pattern) 032/086](https://www.tcgplayer.com/product/642729)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676078_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Eelektross ex - 266/217](https://www.tcgplayer.com/product/676078)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642484_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eelektross (Poke Ball Pattern) 032/086](https://www.tcgplayer.com/product/642729)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **18**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642484_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eelektross 032/086](https://www.tcgplayer.com/product/642484)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642484_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eelektross 032/086](https://www.tcgplayer.com/product/642484)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509835_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Eelektross 069/197](https://www.tcgplayer.com/product/509835)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509835_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Eelektross 069/197](https://www.tcgplayer.com/product/509835)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253253_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Eelektross 097/264](https://www.tcgplayer.com/product/253253)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226457_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Eelektross 059/185](https://www.tcgplayer.com/product/226457)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226457_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Eelektross 059/185](https://www.tcgplayer.com/product/226457)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/216714_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Eelektross - 66/236 066/236](https://www.tcgplayer.com/product/216714)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/216714_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Eelektross - 66/236 066/236](https://www.tcgplayer.com/product/216714)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/173111_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Eelektross - 65/160 (Cosmos Holo) 065/160](https://www.tcgplayer.com/product/173111)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/95963_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Eelektross 65/160](https://www.tcgplayer.com/product/95963)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85071_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Eelektross 47/108](https://www.tcgplayer.com/product/85071)<br>**Set:** Dark Explorers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.92 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85070_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Eelektross 41/101](https://www.tcgplayer.com/product/85070)<br>**Set:** Noble Victories<br>**Rarity:** Holo Rare ★<br>**Market:** $3.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

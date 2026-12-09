@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567394_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glass Trumpet (Gym Stamp Asia Exclusive) 135/142](https://www.tcgplayer.com/product/688885)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567394_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glass Trumpet - 135/142](https://www.tcgplayer.com/product/619121)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
@@ -254,7 +494,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567394_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glass Trumpet 135/142](https://www.tcgplayer.com/product/567394)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676072_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Glass Trumpet - 260/217](https://www.tcgplayer.com/product/676072)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.63 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567394_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glass Trumpet 135/142](https://www.tcgplayer.com/product/567394)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676072_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Glass Trumpet - 260/217](https://www.tcgplayer.com/product/676072)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610465_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glass Trumpet (Poke Ball Pattern) 110/131](https://www.tcgplayer.com/product/610621)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610465_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glass Trumpet 110/131](https://www.tcgplayer.com/product/610465)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610465_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glass Trumpet (Poke Ball Pattern) 110/131](https://www.tcgplayer.com/product/610621)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610465_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glass Trumpet 110/131](https://www.tcgplayer.com/product/610465)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

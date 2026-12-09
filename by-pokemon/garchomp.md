@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **53** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **43**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **43**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675923_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Garchomp ex 111/217](https://www.tcgplayer.com/product/675923)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675923_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Garchomp ex 111/217](https://www.tcgplayer.com/product/675923)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **43**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632912_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Garchomp ex - 104/182](https://www.tcgplayer.com/product/632912)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.89 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **43**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/637613_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cynthia's Garchomp ex 204](https://www.tcgplayer.com/product/637613)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.20 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632912_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Garchomp ex - 104/182](https://www.tcgplayer.com/product/632912)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.90 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **43**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633041_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cynthia's Garchomp ex - 241/182](https://www.tcgplayer.com/product/633041)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $20.80 |
 
 
 
@@ -238,7 +413,8 @@ Unique designs: **43**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633032_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cynthia's Garchomp ex - 232/182](https://www.tcgplayer.com/product/633032)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $147.41 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/637613_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cynthia's Garchomp ex 204](https://www.tcgplayer.com/product/637613)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.10 |
 
 
 
@@ -254,7 +430,103 @@ Unique designs: **43**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633015_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cynthia's Garchomp ex - 215/182](https://www.tcgplayer.com/product/633015)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633041_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cynthia's Garchomp ex - 241/182](https://www.tcgplayer.com/product/633041)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $20.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633032_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cynthia's Garchomp ex - 232/182](https://www.tcgplayer.com/product/633032)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $147.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633015_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cynthia's Garchomp ex - 215/182](https://www.tcgplayer.com/product/633015)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **43**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523647_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Garchomp ex - 038/182](https://www.tcgplayer.com/product/523647)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.90 |
 
 
 
@@ -302,7 +573,56 @@ Unique designs: **43**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523941_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Garchomp ex - 260/182](https://www.tcgplayer.com/product/523941)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $14.71 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523647_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Garchomp ex - 038/182](https://www.tcgplayer.com/product/523647)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523941_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Garchomp ex - 260/182](https://www.tcgplayer.com/product/523941)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $14.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **43**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/523900_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Garchomp ex - 219/182](https://www.tcgplayer.com/product/523900)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/523900_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Garchomp ex - 219/182](https://www.tcgplayer.com/product/523900)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **43**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/263829_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Garchomp 109/172](https://www.tcgplayer.com/product/263829)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/263829_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Garchomp 109/172](https://www.tcgplayer.com/product/263829)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **43**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/250335_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Garchomp C LV.X 145/147](https://www.tcgplayer.com/product/250335)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/250335_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Garchomp C LV.X 145/147](https://www.tcgplayer.com/product/250335)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,6 +846,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/272495_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Garchomp V TG23/TG30](https://www.tcgplayer.com/product/272495)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.29 |
 
 
@@ -446,7 +878,6 @@ Unique designs: **43**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/272428_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Garchomp V (Full Art) 178/189](https://www.tcgplayer.com/product/272428)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.93 |
 
 
 
@@ -462,7 +893,56 @@ Unique designs: **43**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/272346_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Garchomp V 117/189](https://www.tcgplayer.com/product/272346)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.13 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/272428_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Garchomp V (Full Art) 178/189](https://www.tcgplayer.com/product/272428)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/272346_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Garchomp V 117/189](https://www.tcgplayer.com/product/272346)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/262156_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Garchomp C - 60/147 (League Promo) 060/147](https://www.tcgplayer.com/product/262156)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $153.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/195068_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Garchomp - 114/236 (Cosmos Holo)](https://www.tcgplayer.com/product/196723)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,6 @@ Unique designs: **43**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/197873_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Garchomp & Giratina GX - SM193](https://www.tcgplayer.com/product/197873)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $107.12 |
 
 
 
@@ -574,7 +1117,56 @@ Unique designs: **43**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/197809_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Garchomp SV40/SV94](https://www.tcgplayer.com/product/197809)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.20 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/197873_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Garchomp & Giratina GX - SM193](https://www.tcgplayer.com/product/197873)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $107.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/197809_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Garchomp SV40/SV94](https://www.tcgplayer.com/product/197809)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1198,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/195139_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Garchomp & Giratina GX (Full Art) 228/236](https://www.tcgplayer.com/product/195139)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $62.65 |
 
 
@@ -622,7 +1230,39 @@ Unique designs: **43**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/195138_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Garchomp & Giratina GX 146/236](https://www.tcgplayer.com/product/195138)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/195138_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Garchomp & Giratina GX 146/236](https://www.tcgplayer.com/product/195138)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **43**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/165714_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Garchomp 62/131](https://www.tcgplayer.com/product/165714)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/165714_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Garchomp 62/131](https://www.tcgplayer.com/product/165714)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $4.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/91391_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Garchomp - 91/124 (Cracked Ice Holo) 091/124](https://www.tcgplayer.com/product/91391)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $21.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/117601_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Garchomp - 5/147 (Championship Promo) 005/147](https://www.tcgplayer.com/product/164206)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $199.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,6 +1486,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/157716_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Garchomp 99/156](https://www.tcgplayer.com/product/157716)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.65 |
 
 
@@ -766,7 +1518,6 @@ Unique designs: **43**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/126563_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [M Garchomp EX - XY168](https://www.tcgplayer.com/product/126563)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $102.18 |
 
 
 
@@ -782,7 +1533,56 @@ Unique designs: **43**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/126562_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Garchomp EX - XY167](https://www.tcgplayer.com/product/126562)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $41.83 |
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/126563_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [M Garchomp EX - XY168](https://www.tcgplayer.com/product/126563)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $100.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/126562_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Garchomp EX - XY167](https://www.tcgplayer.com/product/126562)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $43.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/96369_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Garchomp EX XY09](https://www.tcgplayer.com/product/96369)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $22.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85630_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Garchomp C LV.X - DP46](https://www.tcgplayer.com/product/85630)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $134.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **43**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85628_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Garchomp C 60](https://www.tcgplayer.com/product/85628)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $10.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85628_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Garchomp C 60](https://www.tcgplayer.com/product/85628)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $10.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/85626_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Garchomp (120 Secret Rare) 120/116](https://www.tcgplayer.com/product/85626)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $900.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **43**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/85624_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Garchomp (90)](https://www.tcgplayer.com/product/85624)<br>**Set:** Dragons Exalted<br>**Rarity:** Holo Rare ★<br>**Market:** $14.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/85624_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Garchomp (90)](https://www.tcgplayer.com/product/85624)<br>**Set:** Dragons Exalted<br>**Rarity:** Holo Rare ★<br>**Market:** $15.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,6 +1934,22 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/85622_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Garchomp 001/017](https://www.tcgplayer.com/product/85622)<br>**Set:** POP Series 9<br>**Rarity:** Rare ★<br>**Market:** $44.97 |
 
 
@@ -990,7 +1966,39 @@ Unique designs: **43**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85621_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Garchomp 9/123](https://www.tcgplayer.com/product/85621)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $45.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

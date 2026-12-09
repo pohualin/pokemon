@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2019 (Shintaro Ito) 119/156](https://www.tcgplayer.com/product/482050)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2018 (Magnus Pedersen) 119/156](https://www.tcgplayer.com/product/481947)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,6 +262,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219184)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.47 |
 
 
@@ -142,7 +278,23 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (#59 Pikachu Stamped)](https://www.tcgplayer.com/product/219122)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (#59 Pikachu Stamped)](https://www.tcgplayer.com/product/219122)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
 
 
 
@@ -158,6 +310,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (#24 Pikachu Stamped)](https://www.tcgplayer.com/product/219120)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.41 |
 
 
@@ -166,7 +326,23 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (#59 Charizard Stamped)](https://www.tcgplayer.com/product/219063)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (#59 Charizard Stamped)](https://www.tcgplayer.com/product/219063)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
 
 
 
@@ -182,7 +358,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (#21 Charizard Stamped)](https://www.tcgplayer.com/product/219060)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
 
 
 
@@ -198,7 +390,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (Regional Championships)](https://www.tcgplayer.com/product/164388)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $48.12 |
+
+
+
+
+
+
+
+
 
 
 
@@ -214,7 +422,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/198218_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia - 119a/156 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/198219)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $275.00 |
+
+
+
+
+
+
+
+
 
 
 
@@ -230,7 +454,6 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/197836_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cynthia SV82/SV94](https://www.tcgplayer.com/product/197836)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $170.91 |
 
 
 
@@ -238,7 +461,32 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157764_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cynthia (Full Art) 148/156](https://www.tcgplayer.com/product/157764)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $225.89 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/197836_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cynthia SV82/SV94](https://www.tcgplayer.com/product/197836)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $169.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157764_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cynthia (Full Art) 148/156](https://www.tcgplayer.com/product/157764)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $225.23 |
+
+
+
+
+
+
+
+
 
 
 

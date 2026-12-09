@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **45** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **39**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **39**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704846_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manectric - 089/084](https://www.tcgplayer.com/product/704846)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704846_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Manectric - 089/084](https://www.tcgplayer.com/product/704846)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **39**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654389_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Manectric ex - 050/132](https://www.tcgplayer.com/product/671666)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654389_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Manectric ex - 050/132](https://www.tcgplayer.com/product/671666)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **39**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654497_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Manectric ex - 158/132](https://www.tcgplayer.com/product/654497)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.57 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **39**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/632886_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Manectric 076/182](https://www.tcgplayer.com/product/632886)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654497_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Manectric ex - 158/132](https://www.tcgplayer.com/product/654497)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/632886_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Manectric 076/182](https://www.tcgplayer.com/product/632886)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **39**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94156_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Manectric EX 23/119](https://www.tcgplayer.com/product/94156)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94156_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Manectric EX 23/119](https://www.tcgplayer.com/product/94156)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87167_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Manectric ex 101/107](https://www.tcgplayer.com/product/87167)<br>**Set:** EX Deoxys<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $135.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89790_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Aqua's Manectric - 4/95](https://www.tcgplayer.com/product/89790)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $42.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **39**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226448_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Manectric 052/185](https://www.tcgplayer.com/product/226448)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226448_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Manectric 052/185](https://www.tcgplayer.com/product/226448)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/172932_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Manectric - SM130 (Prerelease)](https://www.tcgplayer.com/product/172933)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $8.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/170871_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Manectric 52/168](https://www.tcgplayer.com/product/170871)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87155_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Manectric 38/107](https://www.tcgplayer.com/product/87155)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.36 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **39**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/131696_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Manectric EX - 24a/119 024a/119](https://www.tcgplayer.com/product/131696)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $12.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/131696_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Manectric EX - 24a/119 024a/119](https://www.tcgplayer.com/product/131696)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $12.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/118818_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Manectric (22)](https://www.tcgplayer.com/product/118818)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/98061_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Manectric 25/108](https://www.tcgplayer.com/product/98061)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95959_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Manectric 61/160](https://www.tcgplayer.com/product/95959)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/94682_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Manectric EX (113 Full Art) 113/119](https://www.tcgplayer.com/product/94682)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89791_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Team Aqua's Manectric - 29/95](https://www.tcgplayer.com/product/89791)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87166_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Manectric (44)](https://www.tcgplayer.com/product/87166)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/87164_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Manectric (44)](https://www.tcgplayer.com/product/87164)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **39**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87162_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Manectric 11/127](https://www.tcgplayer.com/product/87162)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $8.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87162_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Manectric 11/127](https://www.tcgplayer.com/product/87162)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $7.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87160_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Manectric 28/123](https://www.tcgplayer.com/product/87160)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87158_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Manectric 46/110](https://www.tcgplayer.com/product/87158)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87156_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Manectric - 007/106](https://www.tcgplayer.com/product/87156)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $10.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87153_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Manectric - 9/109](https://www.tcgplayer.com/product/87153)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $20.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,11 +98,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272392_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Loto 140/189](https://www.tcgplayer.com/product/272392)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/131042_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Loto 122/145](https://www.tcgplayer.com/product/131042)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272392_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Loto 140/189](https://www.tcgplayer.com/product/272392)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/131042_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Loto 122/145](https://www.tcgplayer.com/product/131042)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
 
 
 

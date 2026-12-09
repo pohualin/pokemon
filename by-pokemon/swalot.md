@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567318_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swalot 092/142](https://www.tcgplayer.com/product/567318)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567318_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swalot 092/142](https://www.tcgplayer.com/product/567318)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89670_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swalot 50/101](https://www.tcgplayer.com/product/89670)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $10.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/125057_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swalot - 9/99 (DPPt Arceus) 009/099](https://www.tcgplayer.com/product/125057)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89674_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swalot 9/99](https://www.tcgplayer.com/product/89674)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $6.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89672_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swalot 11/100](https://www.tcgplayer.com/product/89672)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Holo Rare ★<br>**Market:** $10.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89672_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swalot 11/100](https://www.tcgplayer.com/product/89672)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Holo Rare ★<br>**Market:** $11.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -303,6 +607,22 @@ Unique designs: **9**
 
 
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89671_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swalot 40/106](https://www.tcgplayer.com/product/89671)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

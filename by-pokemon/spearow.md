@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spearow - 151/132](https://www.tcgplayer.com/product/654490)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.96 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654441_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spearow - 102/132](https://www.tcgplayer.com/product/654441)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spearow - 151/132](https://www.tcgplayer.com/product/654490)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.85 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spearow 021/165](https://www.tcgplayer.com/product/502587)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654441_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spearow - 102/132](https://www.tcgplayer.com/product/654441)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spearow 021/165](https://www.tcgplayer.com/product/502587)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89440_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spearow 61/100](https://www.tcgplayer.com/product/89440)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189245_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Spearow 145/214](https://www.tcgplayer.com/product/189245)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126969_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spearow 97/149](https://www.tcgplayer.com/product/126969)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/94646_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spearow 78/119](https://www.tcgplayer.com/product/94646)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89441_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Spearow 74/100](https://www.tcgplayer.com/product/89441)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **20**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89438_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spearow 130/165](https://www.tcgplayer.com/product/89438)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89438_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spearow 130/165](https://www.tcgplayer.com/product/89438)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89436_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Spearow 81/100](https://www.tcgplayer.com/product/89436)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $0.90 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **20**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86869_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lt. Surge's Spearow (83) 083/132](https://www.tcgplayer.com/product/86869)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86869_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lt. Surge's Spearow (83) 083/132](https://www.tcgplayer.com/product/86869)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45165_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Spearow 62/64](https://www.tcgplayer.com/product/45165)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $1.88 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42543_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Spearow 092/130](https://www.tcgplayer.com/product/42543)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42543_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Spearow 092/130](https://www.tcgplayer.com/product/42543)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

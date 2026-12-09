@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Popplio - 045](https://www.tcgplayer.com/product/684469)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Popplio - 045](https://www.tcgplayer.com/product/684469)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126029_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Popplio SM03](https://www.tcgplayer.com/product/231464)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.23 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126029_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Popplio - SM03 (General Mills Promo)](https://www.tcgplayer.com/product/140166)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126029_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Popplio - SM03 (General Mills Promo)](https://www.tcgplayer.com/product/140166)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/178874_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Popplio (65)](https://www.tcgplayer.com/product/178874)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178873_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Popplio (64)](https://www.tcgplayer.com/product/178873)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178873_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Popplio (64)](https://www.tcgplayer.com/product/178873)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126037_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Popplio - 39/149 (Cosmos Holo) 039/149](https://www.tcgplayer.com/product/133827)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/130685_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Popplio - SM24](https://www.tcgplayer.com/product/130685)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.63 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/126910_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Popplio 39/149](https://www.tcgplayer.com/product/126910)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/126910_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Popplio 39/149](https://www.tcgplayer.com/product/126910)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

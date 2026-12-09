@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volcanion 025/132](https://www.tcgplayer.com/product/654364)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623609_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Volcanion ex - 182/159](https://www.tcgplayer.com/product/623609)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.45 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623598_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Volcanion ex - 171/159](https://www.tcgplayer.com/product/623598)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.88 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623609_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Volcanion ex - 182/159](https://www.tcgplayer.com/product/623609)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.47 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623458_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volcanion ex - 031/159](https://www.tcgplayer.com/product/623458)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.65 |
 
 
 
@@ -238,7 +413,88 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523625_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Volcanion 022/182](https://www.tcgplayer.com/product/523625)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623598_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Volcanion ex - 171/159](https://www.tcgplayer.com/product/623598)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623458_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volcanion ex - 031/159](https://www.tcgplayer.com/product/623458)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523625_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Volcanion 022/182](https://www.tcgplayer.com/product/523625)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241678_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Volcanion V (Full Art) 162/198](https://www.tcgplayer.com/product/241678)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.00 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **24**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241677_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Volcanion V 025/198](https://www.tcgplayer.com/product/241677)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.77 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241678_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Volcanion V (Full Art) 162/198](https://www.tcgplayer.com/product/241678)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241677_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Volcanion V 025/198](https://www.tcgplayer.com/product/241677)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/215491_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Volcanion - 25/214 025/214](https://www.tcgplayer.com/product/215491)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/189010_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Volcanion - SM179 (Prerelease)](https://www.tcgplayer.com/product/189010)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/165682_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Volcanion Prism Star 31/131](https://www.tcgplayer.com/product/165682)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Prism Rare ★<br>**Market:** $11.79 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **24**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/146681_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shining Volcanion 27/73](https://www.tcgplayer.com/product/146681)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/146681_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shining Volcanion 27/73](https://www.tcgplayer.com/product/146681)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/129376_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Volcanion (XY Steam Siege Prerelease) XY145](https://www.tcgplayer.com/product/129376)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $25.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/123462_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Volcanion - 25/114 (Pokemon League) 025/114](https://www.tcgplayer.com/product/126017)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **24**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/125251_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Volcanion - XY164](https://www.tcgplayer.com/product/125251)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/125251_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Volcanion - XY164](https://www.tcgplayer.com/product/125251)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,6 +1038,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/121239_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Volcanion EX (Secret) 115/114](https://www.tcgplayer.com/product/121239)<br>**Set:** XY - Steam Siege<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.22 |
 
 
@@ -542,7 +1070,39 @@ Unique designs: **24**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/121231_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Volcanion EX (Full Art) 107/114](https://www.tcgplayer.com/product/121231)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/121231_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Volcanion EX (Full Art) 107/114](https://www.tcgplayer.com/product/121231)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/120151_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Volcanion EX 26/114](https://www.tcgplayer.com/product/120151)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/120151_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Volcanion EX 26/114](https://www.tcgplayer.com/product/120151)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

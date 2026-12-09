@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728033_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ariados 059/103](https://www.tcgplayer.com/product/728033)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684398_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ariados 002/088](https://www.tcgplayer.com/product/684398)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728033_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ariados 059/103](https://www.tcgplayer.com/product/728033)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684398_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ariados 002/088](https://www.tcgplayer.com/product/684398)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/101455_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ariados - 2016 (Jesper Eriksen) 6/98](https://www.tcgplayer.com/product/481724)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451624_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ariados 004/195](https://www.tcgplayer.com/product/451624)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451624_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ariados 004/195](https://www.tcgplayer.com/product/451624)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219405_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ariados 103/189](https://www.tcgplayer.com/product/283818)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276945_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ariados 007/078](https://www.tcgplayer.com/product/276945)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/264204_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ariados TG09/TG30](https://www.tcgplayer.com/product/264204)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/264204_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ariados TG09/TG30](https://www.tcgplayer.com/product/264204)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/170812_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ariados 6/168](https://www.tcgplayer.com/product/170812)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84566_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dark Ariados 017/105](https://www.tcgplayer.com/product/84566)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $16.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83617_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ariados 20/123](https://www.tcgplayer.com/product/83617)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83615_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Ariados 027/111](https://www.tcgplayer.com/product/83615)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $4.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83613_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Ariados 003/147](https://www.tcgplayer.com/product/83613)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $12.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

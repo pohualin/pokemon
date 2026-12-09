@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **601** across **77** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **601**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **601**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478103_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pikachu (Secret)](https://www.tcgplayer.com/product/478103)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.01 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **601**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478101_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arceus VSTAR (Secret)](https://www.tcgplayer.com/product/478101)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $141.84 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478103_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pikachu (Secret)](https://www.tcgplayer.com/product/478103)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $35.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478101_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arceus VSTAR (Secret)](https://www.tcgplayer.com/product/478101)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $142.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478099_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Origin Forme Dialga VSTAR (Secret)](https://www.tcgplayer.com/product/478099)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $108.78 |
 
 
@@ -222,7 +430,6 @@ Unique designs: **601**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478097_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Origin Forme Palkia VSTAR (Secret)](https://www.tcgplayer.com/product/478097)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $91.22 |
 
 
 
@@ -238,7 +445,8 @@ Unique designs: **601**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/452049_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Duraludon VMAX (Secret)](https://www.tcgplayer.com/product/452049)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.27 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478097_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Origin Forme Palkia VSTAR (Secret)](https://www.tcgplayer.com/product/478097)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $92.02 |
 
 
 
@@ -254,7 +462,71 @@ Unique designs: **601**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452048_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rayquaza VMAX (Secret)](https://www.tcgplayer.com/product/452048)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/452049_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Duraludon VMAX (Secret)](https://www.tcgplayer.com/product/452049)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452048_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rayquaza VMAX (Secret)](https://www.tcgplayer.com/product/452048)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **601**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/452012_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Leafy Camo Poncho (Secret)](https://www.tcgplayer.com/product/452012)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/452012_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Leafy Camo Poncho (Secret)](https://www.tcgplayer.com/product/452012)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **601**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/452010_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Energy Switch (Secret)](https://www.tcgplayer.com/product/452010)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/452010_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Energy Switch (Secret)](https://www.tcgplayer.com/product/452010)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **601**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/452008_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Serperior VSTAR (Secret) (210)](https://www.tcgplayer.com/product/452008)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.30 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **601**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/452007_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Worker (Secret)](https://www.tcgplayer.com/product/452007)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.53 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/452008_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Serperior VSTAR (Secret) (210)](https://www.tcgplayer.com/product/452008)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.34 |
 
 
 
@@ -382,7 +718,6 @@ Unique designs: **601**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/452005_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Wallace (Secret)](https://www.tcgplayer.com/product/452005)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.28 |
 
 
 
@@ -398,7 +733,88 @@ Unique designs: **601**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/452004_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Serena (Secret)](https://www.tcgplayer.com/product/452004)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.84 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/452007_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Worker (Secret)](https://www.tcgplayer.com/product/452007)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/452005_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Wallace (Secret)](https://www.tcgplayer.com/product/452005)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/452004_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Serena (Secret)](https://www.tcgplayer.com/product/452004)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,6 @@ Unique designs: **601**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/452000_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Furisode Girl (Secret)](https://www.tcgplayer.com/product/452000)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.13 |
 
 
 
@@ -446,7 +861,8 @@ Unique designs: **601**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/451999_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Candice (Secret)](https://www.tcgplayer.com/product/451999)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.36 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/452000_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Furisode Girl (Secret)](https://www.tcgplayer.com/product/452000)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.14 |
 
 
 
@@ -462,7 +878,6 @@ Unique designs: **601**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/451997_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Brandon (Secret)](https://www.tcgplayer.com/product/451997)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.72 |
 
 
 
@@ -478,7 +893,88 @@ Unique designs: **601**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/451995_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lugia VSTAR (Secret) (202)](https://www.tcgplayer.com/product/451995)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.22 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/451999_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Candice (Secret)](https://www.tcgplayer.com/product/451999)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/451997_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Brandon (Secret)](https://www.tcgplayer.com/product/451997)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/451995_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lugia VSTAR (Secret) (202)](https://www.tcgplayer.com/product/451995)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/451991_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Mawile VSTAR (Secret)](https://www.tcgplayer.com/product/451991)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/451988_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Regieleki VMAX (Secret)](https://www.tcgplayer.com/product/451988)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.15 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **601**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/451987_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Alolan Vulpix VSTAR (Secret)](https://www.tcgplayer.com/product/451987)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/451987_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Alolan Vulpix VSTAR (Secret)](https://www.tcgplayer.com/product/451987)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **601**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/284303_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Mew VMAX (Secret)](https://www.tcgplayer.com/product/284303)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $34.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/284303_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Mew VMAX (Secret)](https://www.tcgplayer.com/product/284303)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $34.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/284171_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Patch (Secret)](https://www.tcgplayer.com/product/284171)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,6 +1294,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/284169_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Box of Disaster (Secret)](https://www.tcgplayer.com/product/284169)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.70 |
 
 
@@ -670,7 +1326,6 @@ Unique designs: **601**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/284168_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Hisuian Zoroark VSTAR (213) (Secret)](https://www.tcgplayer.com/product/284168)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.89 |
 
 
 
@@ -686,7 +1341,56 @@ Unique designs: **601**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/284167_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Giratina VSTAR (212) (Secret)](https://www.tcgplayer.com/product/284167)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.56 |
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/284168_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Hisuian Zoroark VSTAR (213) (Secret)](https://www.tcgplayer.com/product/284168)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/284167_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Giratina VSTAR (212) (Secret)](https://www.tcgplayer.com/product/284167)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/284165_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Thorton (Secret)](https://www.tcgplayer.com/product/284165)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/284163_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Lady (Secret)](https://www.tcgplayer.com/product/284163)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,6 +1550,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/284161_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Fantina (Secret)](https://www.tcgplayer.com/product/284161)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.13 |
 
 
@@ -798,7 +1582,39 @@ Unique designs: **601**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/284160_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Colress's Experiment (Secret)](https://www.tcgplayer.com/product/284160)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/284160_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Colress's Experiment (Secret)](https://www.tcgplayer.com/product/284160)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1646,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/284158_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Hisuian Zoroark VSTAR (Secret)](https://www.tcgplayer.com/product/284158)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.85 |
 
 
@@ -846,7 +1678,6 @@ Unique designs: **601**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/284157_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Hisuian Goodra VSTAR (Secret)](https://www.tcgplayer.com/product/284157)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.95 |
 
 
 
@@ -862,7 +1693,8 @@ Unique designs: **601**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/284156_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Giratina VSTAR (201) (Secret)](https://www.tcgplayer.com/product/284156)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.66 |
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/284157_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Hisuian Goodra VSTAR (Secret)](https://www.tcgplayer.com/product/284157)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.10 |
 
 
 
@@ -878,7 +1710,6 @@ Unique designs: **601**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/284155_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Drapion VSTAR (Secret)](https://www.tcgplayer.com/product/284155)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.70 |
 
 
 
@@ -894,7 +1725,8 @@ Unique designs: **601**
 
 
 
-| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/284154_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Aerodactyl VSTAR (Secret)](https://www.tcgplayer.com/product/284154)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.89 |
+
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/284156_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Giratina VSTAR (201) (Secret)](https://www.tcgplayer.com/product/284156)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.55 |
 
 
 
@@ -910,7 +1742,103 @@ Unique designs: **601**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/284153_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Magnezone VSTAR (Secret)](https://www.tcgplayer.com/product/284153)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/284155_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Drapion VSTAR (Secret)](https://www.tcgplayer.com/product/284155)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/284154_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Aerodactyl VSTAR (Secret)](https://www.tcgplayer.com/product/284154)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/284153_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Magnezone VSTAR (Secret)](https://www.tcgplayer.com/product/284153)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,6 @@ Unique designs: **601**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/277026_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Lure Module (Secret)](https://www.tcgplayer.com/product/277026)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.54 |
 
 
 
@@ -958,7 +1885,56 @@ Unique designs: **601**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/277025_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Egg Incubator (Secret)](https://www.tcgplayer.com/product/277025)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.89 |
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/277026_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Lure Module (Secret)](https://www.tcgplayer.com/product/277026)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/277025_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Egg Incubator (Secret)](https://www.tcgplayer.com/product/277025)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/277020_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Spark (Secret)](https://www.tcgplayer.com/product/277020)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,6 +2030,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/277017_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Candela (Secret)](https://www.tcgplayer.com/product/277017)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.21 |
 
 
@@ -1038,7 +2062,6 @@ Unique designs: **601**
 
 
 
-| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/277015_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Blanche (Secret)](https://www.tcgplayer.com/product/277015)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.43 |
 
 
 
@@ -1054,8 +2077,8 @@ Unique designs: **601**
 
 
 
-| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/277014_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Dragonite VSTAR (Secret)](https://www.tcgplayer.com/product/277014)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $41.00 |
 
+| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/277015_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Blanche (Secret)](https://www.tcgplayer.com/product/277015)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.38 |
 
 
 
@@ -1070,7 +2093,6 @@ Unique designs: **601**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/277013_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Melmetal VMAX (Secret)](https://www.tcgplayer.com/product/277013)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.06 |
 
 
 
@@ -1086,9 +2108,9 @@ Unique designs: **601**
 
 
 
-| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/277011_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Mewtwo VSTAR (79) (Secret)](https://www.tcgplayer.com/product/277011)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $44.34 |
 
 
+| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/277014_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Dragonite VSTAR (Secret)](https://www.tcgplayer.com/product/277014)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $41.21 |
 
 
 
@@ -1102,7 +2124,6 @@ Unique designs: **601**
 
 
 
-| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/272502_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Shadow Rider Calyrex VMAX (Secret)](https://www.tcgplayer.com/product/272502)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.58 |
 
 
 
@@ -1118,7 +2139,122 @@ Unique designs: **601**
 
 
 
-| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/272501_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Ice Rider Calyrex VMAX (Secret)](https://www.tcgplayer.com/product/272501)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.94 |
+
+
+
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/277013_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Melmetal VMAX (Secret)](https://www.tcgplayer.com/product/277013)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/277011_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Mewtwo VSTAR (79) (Secret)](https://www.tcgplayer.com/product/277011)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $44.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/272502_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Shadow Rider Calyrex VMAX (Secret)](https://www.tcgplayer.com/product/272502)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/272501_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Ice Rider Calyrex VMAX (Secret)](https://www.tcgplayer.com/product/272501)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2286,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/272470_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Trekking Shoes (Secret)](https://www.tcgplayer.com/product/272470)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.58 |
 
 
@@ -1166,7 +2318,6 @@ Unique designs: **601**
 
 
 
-| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/272469_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Temple of Sinnoh (Secret)](https://www.tcgplayer.com/product/272469)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.69 |
 
 
 
@@ -1182,7 +2333,56 @@ Unique designs: **601**
 
 
 
-| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/272468_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Path to the Peak (Secret)](https://www.tcgplayer.com/product/272468)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.89 |
+
+| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/272469_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Temple of Sinnoh (Secret)](https://www.tcgplayer.com/product/272469)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/272468_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Path to the Peak (Secret)](https://www.tcgplayer.com/product/272468)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2414,6 @@ Unique designs: **601**
 
 
 
-| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/272466_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Choice Belt (Secret)](https://www.tcgplayer.com/product/272466)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.77 |
 
 
 
@@ -1230,7 +2429,56 @@ Unique designs: **601**
 
 
 
-| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/272465_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Origin Forme Dialga VSTAR - 210/189 (Secret)](https://www.tcgplayer.com/product/272465)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.38 |
+
+| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/272466_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Choice Belt (Secret)](https://www.tcgplayer.com/product/272466)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/272465_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Origin Forme Dialga VSTAR - 210/189 (Secret)](https://www.tcgplayer.com/product/272465)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1262,7 +2510,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/272463_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) (208)](https://www.tcgplayer.com/product/272463)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1294,6 +2574,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/272461_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [Roxanne (Secret)](https://www.tcgplayer.com/product/272461)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.69 |
 
 
@@ -1310,7 +2606,39 @@ Unique designs: **601**
 
 
 
-| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/272460_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Kamado (Secret)](https://www.tcgplayer.com/product/272460)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/272460_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Kamado (Secret)](https://www.tcgplayer.com/product/272460)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2670,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/272458_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Grant (Secret)](https://www.tcgplayer.com/product/272458)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2734,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BY\|300](https://tcgplayer-cdn.tcgplayer.com/product/272455_in_1000x1000.jpg) | **Design:** BY<br>**Card #:** [Cyllene (Secret)](https://www.tcgplayer.com/product/272455)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,6 +2798,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/272453_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Adaman (Secret)](https://www.tcgplayer.com/product/272453)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.90 |
 
 
@@ -1422,7 +2830,39 @@ Unique designs: **601**
 
 
 
-| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/272452_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Origin Forme Dialga VSTAR - 198/189 (Secret)](https://www.tcgplayer.com/product/272452)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/272452_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Origin Forme Dialga VSTAR - 198/189 (Secret)](https://www.tcgplayer.com/product/272452)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1454,7 +2894,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/272450_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Kleavor VSTAR (Secret)](https://www.tcgplayer.com/product/272450)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1486,7 +2958,39 @@ Unique designs: **601**
 
 
 
-| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/272448_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Machamp VMAX (Secret)](https://www.tcgplayer.com/product/272448)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/272448_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Machamp VMAX (Secret)](https://www.tcgplayer.com/product/272448)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1518,7 +3022,39 @@ Unique designs: **601**
 
 
 
-| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/272446_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) (192)](https://www.tcgplayer.com/product/272446)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/272446_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) (192)](https://www.tcgplayer.com/product/272446)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1550,6 +3086,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272444_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Hisuian Lilligant VSTAR (Secret)](https://www.tcgplayer.com/product/272444)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.81 |
 
 
@@ -1566,7 +3118,6 @@ Unique designs: **601**
 
 
 
-| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/263907_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Ultra Ball (Secret)](https://www.tcgplayer.com/product/263907)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.74 |
 
 
 
@@ -1582,7 +3133,8 @@ Unique designs: **601**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/263906_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Magma Basin (Secret)](https://www.tcgplayer.com/product/263906)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.66 |
+
+| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/263907_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Ultra Ball (Secret)](https://www.tcgplayer.com/product/263907)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.04 |
 
 
 
@@ -1598,7 +3150,6 @@ Unique designs: **601**
 
 
 
-| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/263904_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Arceus VSTAR (Secret) (184)](https://www.tcgplayer.com/product/263904)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.77 |
 
 
 
@@ -1614,7 +3165,8 @@ Unique designs: **601**
 
 
 
-| ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/263903_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Galarian Moltres V (Secret)](https://www.tcgplayer.com/product/263903)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.06 |
+
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/263906_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Magma Basin (Secret)](https://www.tcgplayer.com/product/263906)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.62 |
 
 
 
@@ -1630,7 +3182,103 @@ Unique designs: **601**
 
 
 
-| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/263902_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Galarian Zapdos V (Secret)](https://www.tcgplayer.com/product/263902)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/263904_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Arceus VSTAR (Secret) (184)](https://www.tcgplayer.com/product/263904)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/263903_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Galarian Moltres V (Secret)](https://www.tcgplayer.com/product/263903)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/263902_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Galarian Zapdos V (Secret)](https://www.tcgplayer.com/product/263902)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3310,6 @@ Unique designs: **601**
 
 
 
-| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/263900_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Roseanne's Backup (Secret)](https://www.tcgplayer.com/product/263900)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.38 |
 
 
 
@@ -1678,7 +3325,8 @@ Unique designs: **601**
 
 
 
-| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/263899_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Kindler (Secret)](https://www.tcgplayer.com/product/263899)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.32 |
+
+| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/263900_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Roseanne's Backup (Secret)](https://www.tcgplayer.com/product/263900)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.37 |
 
 
 
@@ -1694,7 +3342,71 @@ Unique designs: **601**
 
 
 
-| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/263898_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Cynthia's Ambition (Secret)](https://www.tcgplayer.com/product/263898)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/263899_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Kindler (Secret)](https://www.tcgplayer.com/product/263899)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/263898_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Cynthia's Ambition (Secret)](https://www.tcgplayer.com/product/263898)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3438,39 @@ Unique designs: **601**
 
 
 
-| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/263896_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [Arceus VSTAR (Secret) (176)](https://www.tcgplayer.com/product/263896)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/263896_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [Arceus VSTAR (Secret) (176)](https://www.tcgplayer.com/product/263896)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3502,6 @@ Unique designs: **601**
 
 
 
-| ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/263893_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Charizard VSTAR (Secret)](https://www.tcgplayer.com/product/263893)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $62.49 |
 
 
 
@@ -1774,7 +3517,56 @@ Unique designs: **601**
 
 
 
-| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/263892_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Shaymin VSTAR (Secret)](https://www.tcgplayer.com/product/263892)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.51 |
+
+| ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/263893_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Charizard VSTAR (Secret)](https://www.tcgplayer.com/product/263893)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $63.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/263892_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Shaymin VSTAR (Secret)](https://www.tcgplayer.com/product/263892)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1806,7 +3598,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/253287_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Grass Energy (Secret)](https://www.tcgplayer.com/product/253287)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1838,6 +3662,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DB\|300](https://tcgplayer-cdn.tcgplayer.com/product/253285_in_1000x1000.jpg) | **Design:** DB<br>**Card #:** [Power Tablet (Secret)](https://www.tcgplayer.com/product/253285)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.48 |
 
 
@@ -1854,7 +3694,39 @@ Unique designs: **601**
 
 
 
-| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/253284_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Flaaffy (Secret)](https://www.tcgplayer.com/product/253284)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/253284_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Flaaffy (Secret)](https://www.tcgplayer.com/product/253284)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,7 +3758,6 @@ Unique designs: **601**
 
 
 
-| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/253280_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Shauna (Secret)](https://www.tcgplayer.com/product/253280)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.78 |
 
 
 
@@ -1902,7 +3773,56 @@ Unique designs: **601**
 
 
 
-| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/253279_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Schoolgirl (Secret)](https://www.tcgplayer.com/product/253279)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.44 |
+
+| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/253280_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Shauna (Secret)](https://www.tcgplayer.com/product/253280)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/253279_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Schoolgirl (Secret)](https://www.tcgplayer.com/product/253279)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1934,7 +3854,6 @@ Unique designs: **601**
 
 
 
-| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/253276_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Elesa's Sparkle (Secret)](https://www.tcgplayer.com/product/253276)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.17 |
 
 
 
@@ -1950,7 +3869,56 @@ Unique designs: **601**
 
 
 
-| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/253272_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Dancer (Secret)](https://www.tcgplayer.com/product/253272)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.63 |
+
+| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/253276_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Elesa's Sparkle (Secret)](https://www.tcgplayer.com/product/253276)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/253272_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Dancer (Secret)](https://www.tcgplayer.com/product/253272)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,6 +3950,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/253270_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Greedent VMAX (Secret)](https://www.tcgplayer.com/product/253270)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.63 |
 
 
@@ -1998,7 +3982,39 @@ Unique designs: **601**
 
 
 
-| ![Design DL\|300](https://tcgplayer-cdn.tcgplayer.com/product/253266_in_1000x1000.jpg) | **Design:** DL<br>**Card #:** [Gengar VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/253266)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $982.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DL\|300](https://tcgplayer-cdn.tcgplayer.com/product/253266_in_1000x1000.jpg) | **Design:** DL<br>**Card #:** [Gengar VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/253266)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $984.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2030,6 +4046,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/253177_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Mew VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/253177)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $211.24 |
 
 
@@ -2046,7 +4078,39 @@ Unique designs: **601**
 
 
 
-| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/253176_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Mew VMAX (Secret)](https://www.tcgplayer.com/product/253176)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $86.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/253176_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Mew VMAX (Secret)](https://www.tcgplayer.com/product/253176)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $86.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2078,6 +4142,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/253171_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Inteleon VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/253171)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $24.60 |
 
 
@@ -2094,7 +4174,6 @@ Unique designs: **601**
 
 
 
-| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/253167_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Chandelure VMAX (Secret)](https://www.tcgplayer.com/product/253167)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.30 |
 
 
 
@@ -2110,7 +4189,56 @@ Unique designs: **601**
 
 
 
-| ![Design DS\|300](https://tcgplayer-cdn.tcgplayer.com/product/250295_in_1000x1000.jpg) | **Design:** DS<br>**Card #:** [Mew (Secret)](https://www.tcgplayer.com/product/250295)<br>**Set:** Celebrations<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.10 |
+
+| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/253167_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Chandelure VMAX (Secret)](https://www.tcgplayer.com/product/253167)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DS\|300](https://tcgplayer-cdn.tcgplayer.com/product/250295_in_1000x1000.jpg) | **Design:** DS<br>**Card #:** [Mew (Secret)](https://www.tcgplayer.com/product/250295)<br>**Set:** Celebrations<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2142,7 +4270,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DU\|300](https://tcgplayer-cdn.tcgplayer.com/product/246812_in_1000x1000.jpg) | **Design:** DU<br>**Card #:** [Metal Energy (Secret)](https://www.tcgplayer.com/product/246812)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4334,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/246810_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Lightning Energy (Secret)](https://www.tcgplayer.com/product/246810)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2206,6 +4398,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DY\|300](https://tcgplayer-cdn.tcgplayer.com/product/246808_in_1000x1000.jpg) | **Design:** DY<br>**Card #:** [Toy Catcher (Secret)](https://www.tcgplayer.com/product/246808)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.22 |
 
 
@@ -2222,7 +4430,6 @@ Unique designs: **601**
 
 
 
-| ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246807_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Stormy Mountains (Secret)](https://www.tcgplayer.com/product/246807)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.14 |
 
 
 
@@ -2238,7 +4445,56 @@ Unique designs: **601**
 
 
 
-| ![Design EA\|300](https://tcgplayer-cdn.tcgplayer.com/product/246806_in_1000x1000.jpg) | **Design:** EA<br>**Card #:** [Full Face Guard (Secret)](https://www.tcgplayer.com/product/246806)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.91 |
+
+| ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246807_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Stormy Mountains (Secret)](https://www.tcgplayer.com/product/246807)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EA\|300](https://tcgplayer-cdn.tcgplayer.com/product/246806_in_1000x1000.jpg) | **Design:** EA<br>**Card #:** [Full Face Guard (Secret)](https://www.tcgplayer.com/product/246806)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2270,6 +4526,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EC\|300](https://tcgplayer-cdn.tcgplayer.com/product/246804_in_1000x1000.jpg) | **Design:** EC<br>**Card #:** [Boost Shake (Secret)](https://www.tcgplayer.com/product/246804)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.50 |
 
 
@@ -2286,7 +4558,39 @@ Unique designs: **601**
 
 
 
-| ![Design ED\|300](https://tcgplayer-cdn.tcgplayer.com/product/246803_in_1000x1000.jpg) | **Design:** ED<br>**Card #:** [Cresselia (Secret)](https://www.tcgplayer.com/product/246803)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ED\|300](https://tcgplayer-cdn.tcgplayer.com/product/246803_in_1000x1000.jpg) | **Design:** ED<br>**Card #:** [Cresselia (Secret)](https://www.tcgplayer.com/product/246803)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2318,7 +4622,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/246801_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Froslass (Secret)](https://www.tcgplayer.com/product/246801)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2350,6 +4686,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/246798_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Raihan (Secret)](https://www.tcgplayer.com/product/246798)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.57 |
 
 
@@ -2366,7 +4718,6 @@ Unique designs: **601**
 
 
 
-| ![Design EI\|300](https://tcgplayer-cdn.tcgplayer.com/product/246796_in_1000x1000.jpg) | **Design:** EI<br>**Card #:** [Gordie (Secret)](https://www.tcgplayer.com/product/246796)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.47 |
 
 
 
@@ -2382,7 +4733,56 @@ Unique designs: **601**
 
 
 
-| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246794_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Copycat (Secret)](https://www.tcgplayer.com/product/246794)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.58 |
+
+| ![Design EI\|300](https://tcgplayer-cdn.tcgplayer.com/product/246796_in_1000x1000.jpg) | **Design:** EI<br>**Card #:** [Gordie (Secret)](https://www.tcgplayer.com/product/246796)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246794_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Copycat (Secret)](https://www.tcgplayer.com/product/246794)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2414,6 +4814,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EL\|300](https://tcgplayer-cdn.tcgplayer.com/product/246756_in_1000x1000.jpg) | **Design:** EL<br>**Card #:** [Glaceon VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/246756)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $273.26 |
 
 
@@ -2430,7 +4846,39 @@ Unique designs: **601**
 
 
 
-| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246755_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Glaceon VMAX (Secret)](https://www.tcgplayer.com/product/246755)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $35.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246755_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Glaceon VMAX (Secret)](https://www.tcgplayer.com/product/246755)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $35.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2462,7 +4910,6 @@ Unique designs: **601**
 
 
 
-| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/246752_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Duraludon VMAX (Secret)](https://www.tcgplayer.com/product/246752)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.97 |
 
 
 
@@ -2478,7 +4925,8 @@ Unique designs: **601**
 
 
 
-| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/246740_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Garbodor VMAX (Secret)](https://www.tcgplayer.com/product/246740)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.42 |
+
+| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/246752_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Duraludon VMAX (Secret)](https://www.tcgplayer.com/product/246752)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.00 |
 
 
 
@@ -2494,7 +4942,6 @@ Unique designs: **601**
 
 
 
-| ![Design EQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246733_in_1000x1000.jpg) | **Design:** EQ<br>**Card #:** [Rayquaza VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/246733)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1,073.28 |
 
 
 
@@ -2510,7 +4957,88 @@ Unique designs: **601**
 
 
 
-| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/246731_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Rayquaza VMAX (Secret)](https://www.tcgplayer.com/product/246731)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $93.85 |
+
+| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/246740_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Garbodor VMAX (Secret)](https://www.tcgplayer.com/product/246740)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246733_in_1000x1000.jpg) | **Design:** EQ<br>**Card #:** [Rayquaza VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/246733)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1,067.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/246731_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Rayquaza VMAX (Secret)](https://www.tcgplayer.com/product/246731)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $94.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2542,6 +5070,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/246723_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Umbreon VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/246723)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2,120.07 |
 
 
@@ -2558,7 +5102,39 @@ Unique designs: **601**
 
 
 
-| ![Design EU\|300](https://tcgplayer-cdn.tcgplayer.com/product/246722_in_1000x1000.jpg) | **Design:** EU<br>**Card #:** [Umbreon VMAX (Secret)](https://www.tcgplayer.com/product/246722)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $77.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EU\|300](https://tcgplayer-cdn.tcgplayer.com/product/246722_in_1000x1000.jpg) | **Design:** EU<br>**Card #:** [Umbreon VMAX (Secret)](https://www.tcgplayer.com/product/246722)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $76.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2590,7 +5166,39 @@ Unique designs: **601**
 
 
 
-| ![Design EW\|300](https://tcgplayer-cdn.tcgplayer.com/product/246709_in_1000x1000.jpg) | **Design:** EW<br>**Card #:** [Trevenant VMAX (Secret)](https://www.tcgplayer.com/product/246709)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EW\|300](https://tcgplayer-cdn.tcgplayer.com/product/246709_in_1000x1000.jpg) | **Design:** EW<br>**Card #:** [Trevenant VMAX (Secret)](https://www.tcgplayer.com/product/246709)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2622,6 +5230,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EY\|300](https://tcgplayer-cdn.tcgplayer.com/product/246702_in_1000x1000.jpg) | **Design:** EY<br>**Card #:** [Sylveon VMAX (Secret)](https://www.tcgplayer.com/product/246702)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $54.07 |
 
 
@@ -2638,7 +5262,39 @@ Unique designs: **601**
 
 
 
-| ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246696_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Leafeon VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/246696)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $349.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246696_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Leafeon VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/246696)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $347.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2670,7 +5326,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/241880_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Fighting Energy (Secret)](https://www.tcgplayer.com/product/241880)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2702,6 +5390,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FD\|300](https://tcgplayer-cdn.tcgplayer.com/product/241878_in_1000x1000.jpg) | **Design:** FD<br>**Card #:** [Water Energy (Secret)](https://www.tcgplayer.com/product/241878)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.24 |
 
 
@@ -2718,7 +5422,6 @@ Unique designs: **601**
 
 
 
-| ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/241877_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Urn of Vitality (Secret)](https://www.tcgplayer.com/product/241877)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.14 |
 
 
 
@@ -2734,7 +5437,8 @@ Unique designs: **601**
 
 
 
-| ![Design FF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241876_in_1000x1000.jpg) | **Design:** FF<br>**Card #:** [Fan of Waves (Secret)](https://www.tcgplayer.com/product/241876)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.10 |
+
+| ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/241877_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Urn of Vitality (Secret)](https://www.tcgplayer.com/product/241877)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.17 |
 
 
 
@@ -2750,7 +5454,71 @@ Unique designs: **601**
 
 
 
-| ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/241875_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Snorlax (Secret)](https://www.tcgplayer.com/product/241875)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $139.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241876_in_1000x1000.jpg) | **Design:** FF<br>**Card #:** [Fan of Waves (Secret)](https://www.tcgplayer.com/product/241876)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/241875_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Snorlax (Secret)](https://www.tcgplayer.com/product/241875)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $139.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2782,7 +5550,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/241873_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Electrode (Secret)](https://www.tcgplayer.com/product/241873)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2814,6 +5614,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FK\|300](https://tcgplayer-cdn.tcgplayer.com/product/241863_in_1000x1000.jpg) | **Design:** FK<br>**Card #:** [Siebold (Secret)](https://www.tcgplayer.com/product/241863)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.62 |
 
 
@@ -2830,7 +5646,6 @@ Unique designs: **601**
 
 
 
-| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/241860_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Rugged Helmet (Secret)](https://www.tcgplayer.com/product/241860)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.33 |
 
 
 
@@ -2846,7 +5661,56 @@ Unique designs: **601**
 
 
 
-| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/241857_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Peony (Secret)](https://www.tcgplayer.com/product/241857)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.95 |
+
+| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/241860_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Rugged Helmet (Secret)](https://www.tcgplayer.com/product/241860)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/241857_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Peony (Secret)](https://www.tcgplayer.com/product/241857)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2878,7 +5742,39 @@ Unique designs: **601**
 
 
 
-| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/241849_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Melony (Secret)](https://www.tcgplayer.com/product/241849)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/241849_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Melony (Secret)](https://www.tcgplayer.com/product/241849)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2910,6 +5806,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241843_in_1000x1000.jpg) | **Design:** FQ<br>**Card #:** [Karen's Conviction (Secret)](https://www.tcgplayer.com/product/241843)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.84 |
 
 
@@ -2926,7 +5838,39 @@ Unique designs: **601**
 
 
 
-| ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/241836_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Fog Crystal (Secret)](https://www.tcgplayer.com/product/241836)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/241836_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Fog Crystal (Secret)](https://www.tcgplayer.com/product/241836)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2958,7 +5902,6 @@ Unique designs: **601**
 
 
 
-| ![Design FT\|300](https://tcgplayer-cdn.tcgplayer.com/product/241829_in_1000x1000.jpg) | **Design:** FT<br>**Card #:** [Echoing Horn (Secret)](https://www.tcgplayer.com/product/241829)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.90 |
 
 
 
@@ -2974,7 +5917,56 @@ Unique designs: **601**
 
 
 
-| ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/241826_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Doctor (Secret)](https://www.tcgplayer.com/product/241826)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.12 |
+
+| ![Design FT\|300](https://tcgplayer-cdn.tcgplayer.com/product/241829_in_1000x1000.jpg) | **Design:** FT<br>**Card #:** [Echoing Horn (Secret)](https://www.tcgplayer.com/product/241829)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/241826_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Doctor (Secret)](https://www.tcgplayer.com/product/241826)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3006,7 +5998,39 @@ Unique designs: **601**
 
 
 
-| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/241819_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Brawly (Secret)](https://www.tcgplayer.com/product/241819)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/241819_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Brawly (Secret)](https://www.tcgplayer.com/product/241819)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3038,7 +6062,39 @@ Unique designs: **601**
 
 
 
-| ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/241813_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Agatha (Secret)](https://www.tcgplayer.com/product/241813)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/241813_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Agatha (Secret)](https://www.tcgplayer.com/product/241813)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3070,7 +6126,6 @@ Unique designs: **601**
 
 
 
-| ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/241790_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Metagross VMAX (Secret)](https://www.tcgplayer.com/product/241790)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.58 |
 
 
 
@@ -3086,7 +6141,56 @@ Unique designs: **601**
 
 
 
-| ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/241774_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Galarian Slowking VMAX (Secret)](https://www.tcgplayer.com/product/241774)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.35 |
+
+| ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/241790_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Metagross VMAX (Secret)](https://www.tcgplayer.com/product/241790)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/241774_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Galarian Slowking VMAX (Secret)](https://www.tcgplayer.com/product/241774)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3118,6 +6222,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GD\|300](https://tcgplayer-cdn.tcgplayer.com/product/241740_in_1000x1000.jpg) | **Design:** GD<br>**Card #:** [Shadow Rider Calyrex VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/241740)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $50.79 |
 
 
@@ -3134,7 +6254,6 @@ Unique designs: **601**
 
 
 
-| ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/241739_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Shadow Rider Calyrex VMAX (Secret)](https://www.tcgplayer.com/product/241739)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.18 |
 
 
 
@@ -3150,7 +6269,56 @@ Unique designs: **601**
 
 
 
-| ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241703_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Ice Rider Calyrex VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/241703)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $38.37 |
+
+| ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/241739_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Shadow Rider Calyrex VMAX (Secret)](https://www.tcgplayer.com/product/241739)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241703_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Ice Rider Calyrex VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/241703)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $37.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3182,7 +6350,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/241673_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Blaziken VMAX (Alternate Art Secret)](https://www.tcgplayer.com/product/241673)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $354.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3214,7 +6414,39 @@ Unique designs: **601**
 
 
 
-| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241657_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Celebi VMAX (Secret)](https://www.tcgplayer.com/product/241657)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241657_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Celebi VMAX (Secret)](https://www.tcgplayer.com/product/241657)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3246,6 +6478,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/234107_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Rapid Strike Energy (Secret)](https://www.tcgplayer.com/product/234107)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.98 |
 
 
@@ -3262,7 +6510,6 @@ Unique designs: **601**
 
 
 
-| ![Design GM\|300](https://tcgplayer-cdn.tcgplayer.com/product/234106_in_1000x1000.jpg) | **Design:** GM<br>**Card #:** [Level Ball (Secret)](https://www.tcgplayer.com/product/234106)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.09 |
 
 
 
@@ -3278,7 +6525,8 @@ Unique designs: **601**
 
 
 
-| ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/234105_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Exp. Share (Secret)](https://www.tcgplayer.com/product/234105)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.20 |
+
+| ![Design GM\|300](https://tcgplayer-cdn.tcgplayer.com/product/234106_in_1000x1000.jpg) | **Design:** GM<br>**Card #:** [Level Ball (Secret)](https://www.tcgplayer.com/product/234106)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.91 |
 
 
 
@@ -3294,7 +6542,71 @@ Unique designs: **601**
 
 
 
-| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/234104_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Houndoom (Secret)](https://www.tcgplayer.com/product/234104)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/234105_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Exp. Share (Secret)](https://www.tcgplayer.com/product/234105)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/234104_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Houndoom (Secret)](https://www.tcgplayer.com/product/234104)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3326,7 +6638,6 @@ Unique designs: **601**
 
 
 
-| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/234101_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Single Strike Style Mustard (Secret)](https://www.tcgplayer.com/product/234101)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.79 |
 
 
 
@@ -3342,7 +6653,8 @@ Unique designs: **601**
 
 
 
-| ![Design GR\|300](https://tcgplayer-cdn.tcgplayer.com/product/234100_in_1000x1000.jpg) | **Design:** GR<br>**Card #:** [Rapid Strike Style Mustard (Secret)](https://www.tcgplayer.com/product/234100)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.43 |
+
+| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/234101_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Single Strike Style Mustard (Secret)](https://www.tcgplayer.com/product/234101)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.67 |
 
 
 
@@ -3358,7 +6670,71 @@ Unique designs: **601**
 
 
 
-| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/234099_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Phoebe (Secret)](https://www.tcgplayer.com/product/234099)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GR\|300](https://tcgplayer-cdn.tcgplayer.com/product/234100_in_1000x1000.jpg) | **Design:** GR<br>**Card #:** [Rapid Strike Style Mustard (Secret)](https://www.tcgplayer.com/product/234100)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/234099_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Phoebe (Secret)](https://www.tcgplayer.com/product/234099)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3390,6 +6766,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/234096_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Cheryl (Secret)](https://www.tcgplayer.com/product/234096)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.71 |
 
 
@@ -3406,7 +6798,6 @@ Unique designs: **601**
 
 
 
-| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/234095_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Bruno (Secret)](https://www.tcgplayer.com/product/234095)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.74 |
 
 
 
@@ -3422,7 +6813,56 @@ Unique designs: **601**
 
 
 
-| ![Design GW\|300](https://tcgplayer-cdn.tcgplayer.com/product/234094_in_1000x1000.jpg) | **Design:** GW<br>**Card #:** [Corviknight VMAX (Secret)](https://www.tcgplayer.com/product/234094)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.86 |
+
+| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/234095_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Bruno (Secret)](https://www.tcgplayer.com/product/234095)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GW\|300](https://tcgplayer-cdn.tcgplayer.com/product/234094_in_1000x1000.jpg) | **Design:** GW<br>**Card #:** [Corviknight VMAX (Secret)](https://www.tcgplayer.com/product/234094)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3454,7 +6894,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GY\|300](https://tcgplayer-cdn.tcgplayer.com/product/234091_in_1000x1000.jpg) | **Design:** GY<br>**Card #:** [Rapid Strike Urshifu VMAX (Secret)](https://www.tcgplayer.com/product/234091)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3486,7 +6958,39 @@ Unique designs: **601**
 
 
 
-| ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/234086_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Single Strike Urshifu VMAX (Secret)](https://www.tcgplayer.com/product/234086)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/234086_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Single Strike Urshifu VMAX (Secret)](https://www.tcgplayer.com/product/234086)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3518,7 +7022,39 @@ Unique designs: **601**
 
 
 
-| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/234080_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Victini VMAX (Secret)](https://www.tcgplayer.com/product/234080)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/234080_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Victini VMAX (Secret)](https://www.tcgplayer.com/product/234080)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3550,7 +7086,39 @@ Unique designs: **601**
 
 
 
-| ![Design HE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232525_in_1000x1000.jpg) | **Design:** HE<br>**Card #:** [Alcremie VMAX (Secret)](https://www.tcgplayer.com/product/232525)<br>**Set:** Shining Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232525_in_1000x1000.jpg) | **Design:** HE<br>**Card #:** [Alcremie VMAX (Secret)](https://www.tcgplayer.com/product/232525)<br>**Set:** Shining Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3582,7 +7150,6 @@ Unique designs: **601**
 
 
 
-| ![Design HG\|300](https://tcgplayer-cdn.tcgplayer.com/product/226604_in_1000x1000.jpg) | **Design:** HG<br>**Card #:** [Galarian Obstagoon (Secret)](https://www.tcgplayer.com/product/226604)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.54 |
 
 
 
@@ -3598,7 +7165,56 @@ Unique designs: **601**
 
 
 
-| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/226599_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Togekiss VMAX (Secret)](https://www.tcgplayer.com/product/226599)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.70 |
+
+| ![Design HG\|300](https://tcgplayer-cdn.tcgplayer.com/product/226604_in_1000x1000.jpg) | **Design:** HG<br>**Card #:** [Galarian Obstagoon (Secret)](https://www.tcgplayer.com/product/226604)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/226599_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Togekiss VMAX (Secret)](https://www.tcgplayer.com/product/226599)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3630,6 +7246,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/226550_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Coalossal VMAX (Secret)](https://www.tcgplayer.com/product/226550)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.62 |
 
 
@@ -3646,7 +7278,39 @@ Unique designs: **601**
 
 
 
-| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/226546_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Cape of Toughness (Secret)](https://www.tcgplayer.com/product/226546)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/226546_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Cape of Toughness (Secret)](https://www.tcgplayer.com/product/226546)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3678,7 +7342,39 @@ Unique designs: **601**
 
 
 
-| ![Design HM\|300](https://tcgplayer-cdn.tcgplayer.com/product/226528_in_1000x1000.jpg) | **Design:** HM<br>**Card #:** [Opal (Secret)](https://www.tcgplayer.com/product/226528)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HM\|300](https://tcgplayer-cdn.tcgplayer.com/product/226528_in_1000x1000.jpg) | **Design:** HM<br>**Card #:** [Opal (Secret)](https://www.tcgplayer.com/product/226528)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3710,7 +7406,39 @@ Unique designs: **601**
 
 
 
-| ![Design HO\|300](https://tcgplayer-cdn.tcgplayer.com/product/226513_in_1000x1000.jpg) | **Design:** HO<br>**Card #:** [Memory Capsule (Secret)](https://www.tcgplayer.com/product/226513)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HO\|300](https://tcgplayer-cdn.tcgplayer.com/product/226513_in_1000x1000.jpg) | **Design:** HO<br>**Card #:** [Memory Capsule (Secret)](https://www.tcgplayer.com/product/226513)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3742,7 +7470,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/226506_in_1000x1000.jpg) | **Design:** HQ<br>**Card #:** [Hero's Medal (Secret)](https://www.tcgplayer.com/product/226506)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3774,6 +7534,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HS\|300](https://tcgplayer-cdn.tcgplayer.com/product/226496_in_1000x1000.jpg) | **Design:** HS<br>**Card #:** [Bea (Secret)](https://www.tcgplayer.com/product/226496)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.87 |
 
 
@@ -3790,7 +7566,6 @@ Unique designs: **601**
 
 
 
-| ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/226495_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Allister (Secret)](https://www.tcgplayer.com/product/226495)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.13 |
 
 
 
@@ -3806,7 +7581,56 @@ Unique designs: **601**
 
 
 
-| ![Design HU\|300](https://tcgplayer-cdn.tcgplayer.com/product/226434_in_1000x1000.jpg) | **Design:** HU<br>**Card #:** [Pikachu VMAX (Secret)](https://www.tcgplayer.com/product/226434)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $145.23 |
+
+| ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/226495_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Allister (Secret)](https://www.tcgplayer.com/product/226495)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HU\|300](https://tcgplayer-cdn.tcgplayer.com/product/226434_in_1000x1000.jpg) | **Design:** HU<br>**Card #:** [Pikachu VMAX (Secret)](https://www.tcgplayer.com/product/226434)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $144.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3838,7 +7662,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HW\|300](https://tcgplayer-cdn.tcgplayer.com/product/226387_in_1000x1000.jpg) | **Design:** HW<br>**Card #:** [Orbeetle VMAX (Secret)](https://www.tcgplayer.com/product/226387)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3870,7 +7726,6 @@ Unique designs: **601**
 
 
 
-| ![Design HY\|300](https://tcgplayer-cdn.tcgplayer.com/product/223078_in_1000x1000.jpg) | **Design:** HY<br>**Card #:** [Charizard V (Secret)](https://www.tcgplayer.com/product/223078)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $216.68 |
 
 
 
@@ -3886,7 +7741,56 @@ Unique designs: **601**
 
 
 
-| ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/223077_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Piers (Secret)](https://www.tcgplayer.com/product/223077)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.43 |
+
+| ![Design HY\|300](https://tcgplayer-cdn.tcgplayer.com/product/223078_in_1000x1000.jpg) | **Design:** HY<br>**Card #:** [Charizard V (Secret)](https://www.tcgplayer.com/product/223078)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $216.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/223077_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Piers (Secret)](https://www.tcgplayer.com/product/223077)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3918,7 +7822,6 @@ Unique designs: **601**
 
 
 
-| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/223075_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Gardevoir VMAX (Secret)](https://www.tcgplayer.com/product/223075)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.34 |
 
 
 
@@ -3934,7 +7837,8 @@ Unique designs: **601**
 
 
 
-| ![Design IC\|300](https://tcgplayer-cdn.tcgplayer.com/product/223074_in_1000x1000.jpg) | **Design:** IC<br>**Card #:** [Drednaw VMAX (Secret)](https://www.tcgplayer.com/product/223074)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.01 |
+
+| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/223075_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Gardevoir VMAX (Secret)](https://www.tcgplayer.com/product/223075)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.92 |
 
 
 
@@ -3950,7 +7854,71 @@ Unique designs: **601**
 
 
 
-| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/223073_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Charizard VMAX (Secret)](https://www.tcgplayer.com/product/223073)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $160.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IC\|300](https://tcgplayer-cdn.tcgplayer.com/product/223074_in_1000x1000.jpg) | **Design:** IC<br>**Card #:** [Drednaw VMAX (Secret)](https://www.tcgplayer.com/product/223074)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/223073_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Charizard VMAX (Secret)](https://www.tcgplayer.com/product/223073)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $159.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3982,7 +7950,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design IF\|300](https://tcgplayer-cdn.tcgplayer.com/product/219323_in_1000x1000.jpg) | **Design:** IF<br>**Card #:** [Coalossal (Secret)](https://www.tcgplayer.com/product/219323)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4014,7 +8014,6 @@ Unique designs: **601**
 
 
 
-| ![Design IH\|300](https://tcgplayer-cdn.tcgplayer.com/product/219320_in_1000x1000.jpg) | **Design:** IH<br>**Card #:** [Salamence VMAX (Secret)](https://www.tcgplayer.com/product/219320)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.01 |
 
 
 
@@ -4030,7 +8029,56 @@ Unique designs: **601**
 
 
 
-| ![Design II\|300](https://tcgplayer-cdn.tcgplayer.com/product/219319_in_1000x1000.jpg) | **Design:** II<br>**Card #:** [Scizor VMAX (Secret)](https://www.tcgplayer.com/product/219319)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.14 |
+
+| ![Design IH\|300](https://tcgplayer-cdn.tcgplayer.com/product/219320_in_1000x1000.jpg) | **Design:** IH<br>**Card #:** [Salamence VMAX (Secret)](https://www.tcgplayer.com/product/219320)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design II\|300](https://tcgplayer-cdn.tcgplayer.com/product/219319_in_1000x1000.jpg) | **Design:** II<br>**Card #:** [Scizor VMAX (Secret)](https://www.tcgplayer.com/product/219319)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4062,6 +8110,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design IK\|300](https://tcgplayer-cdn.tcgplayer.com/product/219317_in_1000x1000.jpg) | **Design:** IK<br>**Card #:** [Turbo Patch (Secret)](https://www.tcgplayer.com/product/219317)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1.88 |
 
 
@@ -4078,7 +8142,39 @@ Unique designs: **601**
 
 
 
-| ![Design IL\|300](https://tcgplayer-cdn.tcgplayer.com/product/219316_in_1000x1000.jpg) | **Design:** IL<br>**Card #:** [Big Parasol (Secret)](https://www.tcgplayer.com/product/219316)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IL\|300](https://tcgplayer-cdn.tcgplayer.com/product/219316_in_1000x1000.jpg) | **Design:** IL<br>**Card #:** [Big Parasol (Secret)](https://www.tcgplayer.com/product/219316)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4110,7 +8206,6 @@ Unique designs: **601**
 
 
 
-| ![Design IN\|300](https://tcgplayer-cdn.tcgplayer.com/product/219314_in_1000x1000.jpg) | **Design:** IN<br>**Card #:** [Pokemon Breeder's Nurturing (Secret)](https://www.tcgplayer.com/product/219314)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.89 |
 
 
 
@@ -4126,7 +8221,8 @@ Unique designs: **601**
 
 
 
-| ![Design IO\|300](https://tcgplayer-cdn.tcgplayer.com/product/219313_in_1000x1000.jpg) | **Design:** IO<br>**Card #:** [Centiskorch VMAX (Secret)](https://www.tcgplayer.com/product/219313)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.08 |
+
+| ![Design IN\|300](https://tcgplayer-cdn.tcgplayer.com/product/219314_in_1000x1000.jpg) | **Design:** IN<br>**Card #:** [Pokemon Breeder's Nurturing (Secret)](https://www.tcgplayer.com/product/219314)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.91 |
 
 
 
@@ -4142,7 +8238,71 @@ Unique designs: **601**
 
 
 
-| ![Design IP\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** IP<br>**Card #:** [Butterfree VMAX (Secret)](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IO\|300](https://tcgplayer-cdn.tcgplayer.com/product/219313_in_1000x1000.jpg) | **Design:** IO<br>**Card #:** [Centiskorch VMAX (Secret)](https://www.tcgplayer.com/product/219313)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IP\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** IP<br>**Card #:** [Butterfree VMAX (Secret)](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4174,7 +8334,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design IR\|300](https://tcgplayer-cdn.tcgplayer.com/product/213288_in_1000x1000.jpg) | **Design:** IR<br>**Card #:** [Galarian Perrserker (Secret)](https://www.tcgplayer.com/product/213288)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4206,6 +8398,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design IT\|300](https://tcgplayer-cdn.tcgplayer.com/product/213286_in_1000x1000.jpg) | **Design:** IT<br>**Card #:** [Twin Energy (Secret)](https://www.tcgplayer.com/product/213286)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.73 |
 
 
@@ -4222,7 +8430,39 @@ Unique designs: **601**
 
 
 
-| ![Design IU\|300](https://tcgplayer-cdn.tcgplayer.com/product/213279_in_1000x1000.jpg) | **Design:** IU<br>**Card #:** [Tool Scrapper (Secret)](https://www.tcgplayer.com/product/213279)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IU\|300](https://tcgplayer-cdn.tcgplayer.com/product/213279_in_1000x1000.jpg) | **Design:** IU<br>**Card #:** [Tool Scrapper (Secret)](https://www.tcgplayer.com/product/213279)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4254,7 +8494,39 @@ Unique designs: **601**
 
 
 
-| ![Design IW\|300](https://tcgplayer-cdn.tcgplayer.com/product/213273_in_1000x1000.jpg) | **Design:** IW<br>**Card #:** [Scoop Up Net (Secret)](https://www.tcgplayer.com/product/213273)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IW\|300](https://tcgplayer-cdn.tcgplayer.com/product/213273_in_1000x1000.jpg) | **Design:** IW<br>**Card #:** [Scoop Up Net (Secret)](https://www.tcgplayer.com/product/213273)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4286,7 +8558,39 @@ Unique designs: **601**
 
 
 
-| ![Design IY\|300](https://tcgplayer-cdn.tcgplayer.com/product/213266_in_1000x1000.jpg) | **Design:** IY<br>**Card #:** [Milo (Secret)](https://www.tcgplayer.com/product/213266)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IY\|300](https://tcgplayer-cdn.tcgplayer.com/product/213266_in_1000x1000.jpg) | **Design:** IY<br>**Card #:** [Milo (Secret)](https://www.tcgplayer.com/product/213266)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4318,7 +8622,6 @@ Unique designs: **601**
 
 
 
-| ![Design JA\|300](https://tcgplayer-cdn.tcgplayer.com/product/213235_in_1000x1000.jpg) | **Design:** JA<br>**Card #:** [Copperajah VMAX (Secret)](https://www.tcgplayer.com/product/213235)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.31 |
 
 
 
@@ -4334,7 +8637,8 @@ Unique designs: **601**
 
 
 
-| ![Design JB\|300](https://tcgplayer-cdn.tcgplayer.com/product/213218_in_1000x1000.jpg) | **Design:** JB<br>**Card #:** [Malamar VMAX (Secret)](https://www.tcgplayer.com/product/213218)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.51 |
+
+| ![Design JA\|300](https://tcgplayer-cdn.tcgplayer.com/product/213235_in_1000x1000.jpg) | **Design:** JA<br>**Card #:** [Copperajah VMAX (Secret)](https://www.tcgplayer.com/product/213235)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.33 |
 
 
 
@@ -4350,7 +8654,71 @@ Unique designs: **601**
 
 
 
-| ![Design JC\|300](https://tcgplayer-cdn.tcgplayer.com/product/213181_in_1000x1000.jpg) | **Design:** JC<br>**Card #:** [Dragapult VMAX (Secret)](https://www.tcgplayer.com/product/213181)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JB\|300](https://tcgplayer-cdn.tcgplayer.com/product/213218_in_1000x1000.jpg) | **Design:** JB<br>**Card #:** [Malamar VMAX (Secret)](https://www.tcgplayer.com/product/213218)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JC\|300](https://tcgplayer-cdn.tcgplayer.com/product/213181_in_1000x1000.jpg) | **Design:** JC<br>**Card #:** [Dragapult VMAX (Secret)](https://www.tcgplayer.com/product/213181)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4382,7 +8750,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design JE\|300](https://tcgplayer-cdn.tcgplayer.com/product/213131_in_1000x1000.jpg) | **Design:** JE<br>**Card #:** [Inteleon VMAX (Secret)](https://www.tcgplayer.com/product/213131)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4414,7 +8814,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design JG\|300](https://tcgplayer-cdn.tcgplayer.com/product/213090_in_1000x1000.jpg) | **Design:** JG<br>**Card #:** [Rillaboom VMAX (Secret)](https://www.tcgplayer.com/product/213090)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4446,6 +8878,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design JI\|300](https://tcgplayer-cdn.tcgplayer.com/product/208512_in_1000x1000.jpg) | **Design:** JI<br>**Card #:** [Quick Ball (Secret)](https://www.tcgplayer.com/product/208512)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.20 |
 
 
@@ -4462,7 +8910,39 @@ Unique designs: **601**
 
 
 
-| ![Design JJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/208510_in_1000x1000.jpg) | **Design:** JJ<br>**Card #:** [Professor's Research [Professor Magnolia] (Secret)](https://www.tcgplayer.com/product/208510)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/208510_in_1000x1000.jpg) | **Design:** JJ<br>**Card #:** [Professor's Research [Professor Magnolia] (Secret)](https://www.tcgplayer.com/product/208510)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4494,7 +8974,39 @@ Unique designs: **601**
 
 
 
-| ![Design JL\|300](https://tcgplayer-cdn.tcgplayer.com/product/208499_in_1000x1000.jpg) | **Design:** JL<br>**Card #:** [Metal Saucer (Secret)](https://www.tcgplayer.com/product/208499)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JL\|300](https://tcgplayer-cdn.tcgplayer.com/product/208499_in_1000x1000.jpg) | **Design:** JL<br>**Card #:** [Metal Saucer (Secret)](https://www.tcgplayer.com/product/208499)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4526,7 +9038,6 @@ Unique designs: **601**
 
 
 
-| ![Design JN\|300](https://tcgplayer-cdn.tcgplayer.com/product/208483_in_1000x1000.jpg) | **Design:** JN<br>**Card #:** [Bede (Secret)](https://www.tcgplayer.com/product/208483)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.43 |
 
 
 
@@ -4542,7 +9053,8 @@ Unique designs: **601**
 
 
 
-| ![Design JO\|300](https://tcgplayer-cdn.tcgplayer.com/product/208480_in_1000x1000.jpg) | **Design:** JO<br>**Card #:** [Air Balloon (Secret)](https://www.tcgplayer.com/product/208480)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.77 |
+
+| ![Design JN\|300](https://tcgplayer-cdn.tcgplayer.com/product/208483_in_1000x1000.jpg) | **Design:** JN<br>**Card #:** [Bede (Secret)](https://www.tcgplayer.com/product/208483)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.37 |
 
 
 
@@ -4558,7 +9070,6 @@ Unique designs: **601**
 
 
 
-| ![Design JP\|300](https://tcgplayer-cdn.tcgplayer.com/product/208459_in_1000x1000.jpg) | **Design:** JP<br>**Card #:** [Snorlax VMAX (Secret)](https://www.tcgplayer.com/product/208459)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $104.89 |
 
 
 
@@ -4574,7 +9085,8 @@ Unique designs: **601**
 
 
 
-| ![Design JQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/208452_in_1000x1000.jpg) | **Design:** JQ<br>**Card #:** [Zamazenta V (Secret)](https://www.tcgplayer.com/product/208452)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.20 |
+
+| ![Design JO\|300](https://tcgplayer-cdn.tcgplayer.com/product/208480_in_1000x1000.jpg) | **Design:** JO<br>**Card #:** [Air Balloon (Secret)](https://www.tcgplayer.com/product/208480)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.73 |
 
 
 
@@ -4590,7 +9102,103 @@ Unique designs: **601**
 
 
 
-| ![Design JR\|300](https://tcgplayer-cdn.tcgplayer.com/product/208450_in_1000x1000.jpg) | **Design:** JR<br>**Card #:** [Zacian V (Secret)](https://www.tcgplayer.com/product/208450)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JP\|300](https://tcgplayer-cdn.tcgplayer.com/product/208459_in_1000x1000.jpg) | **Design:** JP<br>**Card #:** [Snorlax VMAX (Secret)](https://www.tcgplayer.com/product/208459)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $103.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/208452_in_1000x1000.jpg) | **Design:** JQ<br>**Card #:** [Zamazenta V (Secret)](https://www.tcgplayer.com/product/208452)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JR\|300](https://tcgplayer-cdn.tcgplayer.com/product/208450_in_1000x1000.jpg) | **Design:** JR<br>**Card #:** [Zacian V (Secret)](https://www.tcgplayer.com/product/208450)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4622,6 +9230,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design JT\|300](https://tcgplayer-cdn.tcgplayer.com/product/208381_in_1000x1000.jpg) | **Design:** JT<br>**Card #:** [Morpeko VMAX (Secret)](https://www.tcgplayer.com/product/208381)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $24.77 |
 
 
@@ -4638,7 +9262,39 @@ Unique designs: **601**
 
 
 
-| ![Design JU\|300](https://tcgplayer-cdn.tcgplayer.com/product/208365_in_1000x1000.jpg) | **Design:** JU<br>**Card #:** [Lapras VMAX (Secret)](https://www.tcgplayer.com/product/208365)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $23.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JU\|300](https://tcgplayer-cdn.tcgplayer.com/product/208365_in_1000x1000.jpg) | **Design:** JU<br>**Card #:** [Lapras VMAX (Secret)](https://www.tcgplayer.com/product/208365)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4670,7 +9326,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design JW\|300](https://tcgplayer-cdn.tcgplayer.com/product/201635_in_1000x1000.jpg) | **Design:** JW<br>**Card #:** [Tag Call (Secret)](https://www.tcgplayer.com/product/201635)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4702,6 +9390,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design JY\|300](https://tcgplayer-cdn.tcgplayer.com/product/201632_in_1000x1000.jpg) | **Design:** JY<br>**Card #:** [Lillie's Poke Doll (Secret)](https://www.tcgplayer.com/product/201632)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $40.94 |
 
 
@@ -4718,7 +9422,6 @@ Unique designs: **601**
 
 
 
-| ![Design JZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201631_in_1000x1000.jpg) | **Design:** JZ<br>**Card #:** [Lana's Fishing Rod (Secret)](https://www.tcgplayer.com/product/201631)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.54 |
 
 
 
@@ -4734,7 +9437,56 @@ Unique designs: **601**
 
 
 
-| ![Design KA\|300](https://tcgplayer-cdn.tcgplayer.com/product/201629_in_1000x1000.jpg) | **Design:** KA<br>**Card #:** [Island Challenge Amulet (Secret)](https://www.tcgplayer.com/product/201629)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.25 |
+
+| ![Design JZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201631_in_1000x1000.jpg) | **Design:** JZ<br>**Card #:** [Lana's Fishing Rod (Secret)](https://www.tcgplayer.com/product/201631)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KA\|300](https://tcgplayer-cdn.tcgplayer.com/product/201629_in_1000x1000.jpg) | **Design:** KA<br>**Card #:** [Island Challenge Amulet (Secret)](https://www.tcgplayer.com/product/201629)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4766,7 +9518,39 @@ Unique designs: **601**
 
 
 
-| ![Design KC\|300](https://tcgplayer-cdn.tcgplayer.com/product/201626_in_1000x1000.jpg) | **Design:** KC<br>**Card #:** [Giant Hearth (Secret)](https://www.tcgplayer.com/product/201626)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KC\|300](https://tcgplayer-cdn.tcgplayer.com/product/201626_in_1000x1000.jpg) | **Design:** KC<br>**Card #:** [Giant Hearth (Secret)](https://www.tcgplayer.com/product/201626)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4798,7 +9582,39 @@ Unique designs: **601**
 
 
 
-| ![Design KE\|300](https://tcgplayer-cdn.tcgplayer.com/product/201359_in_1000x1000.jpg) | **Design:** KE<br>**Card #:** [Stoutland (Secret)](https://www.tcgplayer.com/product/201359)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KE\|300](https://tcgplayer-cdn.tcgplayer.com/product/201359_in_1000x1000.jpg) | **Design:** KE<br>**Card #:** [Stoutland (Secret)](https://www.tcgplayer.com/product/201359)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4830,7 +9646,6 @@ Unique designs: **601**
 
 
 
-| ![Design KG\|300](https://tcgplayer-cdn.tcgplayer.com/product/201357_in_1000x1000.jpg) | **Design:** KG<br>**Card #:** [Excadrill (Secret)](https://www.tcgplayer.com/product/201357)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.89 |
 
 
 
@@ -4846,7 +9661,8 @@ Unique designs: **601**
 
 
 
-| ![Design KH\|300](https://tcgplayer-cdn.tcgplayer.com/product/201356_in_1000x1000.jpg) | **Design:** KH<br>**Card #:** [Mimikyu (Secret)](https://www.tcgplayer.com/product/201356)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $72.20 |
+
+| ![Design KG\|300](https://tcgplayer-cdn.tcgplayer.com/product/201357_in_1000x1000.jpg) | **Design:** KG<br>**Card #:** [Excadrill (Secret)](https://www.tcgplayer.com/product/201357)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.96 |
 
 
 
@@ -4862,7 +9678,6 @@ Unique designs: **601**
 
 
 
-| ![Design KI\|300](https://tcgplayer-cdn.tcgplayer.com/product/201355_in_1000x1000.jpg) | **Design:** KI<br>**Card #:** [Gallade (Secret)](https://www.tcgplayer.com/product/201355)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.35 |
 
 
 
@@ -4878,7 +9693,8 @@ Unique designs: **601**
 
 
 
-| ![Design KJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201354_in_1000x1000.jpg) | **Design:** KJ<br>**Card #:** [Koffing (Secret)](https://www.tcgplayer.com/product/201354)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.28 |
+
+| ![Design KH\|300](https://tcgplayer-cdn.tcgplayer.com/product/201356_in_1000x1000.jpg) | **Design:** KH<br>**Card #:** [Mimikyu (Secret)](https://www.tcgplayer.com/product/201356)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $72.54 |
 
 
 
@@ -4894,7 +9710,103 @@ Unique designs: **601**
 
 
 
-| ![Design KK\|300](https://tcgplayer-cdn.tcgplayer.com/product/201353_in_1000x1000.jpg) | **Design:** KK<br>**Card #:** [Magnemite (Secret)](https://www.tcgplayer.com/product/201353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $21.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KI\|300](https://tcgplayer-cdn.tcgplayer.com/product/201355_in_1000x1000.jpg) | **Design:** KI<br>**Card #:** [Gallade (Secret)](https://www.tcgplayer.com/product/201355)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201354_in_1000x1000.jpg) | **Design:** KJ<br>**Card #:** [Koffing (Secret)](https://www.tcgplayer.com/product/201354)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KK\|300](https://tcgplayer-cdn.tcgplayer.com/product/201353_in_1000x1000.jpg) | **Design:** KK<br>**Card #:** [Magnemite (Secret)](https://www.tcgplayer.com/product/201353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $21.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4926,7 +9838,39 @@ Unique designs: **601**
 
 
 
-| ![Design KM\|300](https://tcgplayer-cdn.tcgplayer.com/product/201351_in_1000x1000.jpg) | **Design:** KM<br>**Card #:** [Wishiwashi (Secret)](https://www.tcgplayer.com/product/201351)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KM\|300](https://tcgplayer-cdn.tcgplayer.com/product/201351_in_1000x1000.jpg) | **Design:** KM<br>**Card #:** [Wishiwashi (Secret)](https://www.tcgplayer.com/product/201351)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4958,6 +9902,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KO\|300](https://tcgplayer-cdn.tcgplayer.com/product/201349_in_1000x1000.jpg) | **Design:** KO<br>**Card #:** [Weavile (Secret)](https://www.tcgplayer.com/product/201349)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.31 |
 
 
@@ -4974,7 +9934,39 @@ Unique designs: **601**
 
 
 
-| ![Design KP\|300](https://tcgplayer-cdn.tcgplayer.com/product/201348_in_1000x1000.jpg) | **Design:** KP<br>**Card #:** [Torkoal (Secret)](https://www.tcgplayer.com/product/201348)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KP\|300](https://tcgplayer-cdn.tcgplayer.com/product/201348_in_1000x1000.jpg) | **Design:** KP<br>**Card #:** [Torkoal (Secret)](https://www.tcgplayer.com/product/201348)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5006,7 +9998,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KR\|300](https://tcgplayer-cdn.tcgplayer.com/product/195344_in_1000x1000.jpg) | **Design:** KR<br>**Card #:** [Rowlet & Alolan Exeggutor GX (Secret)](https://www.tcgplayer.com/product/195344)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $50.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5038,7 +10062,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KT\|300](https://tcgplayer-cdn.tcgplayer.com/product/195332_in_1000x1000.jpg) | **Design:** KT<br>**Card #:** [Recycle Energy (Secret)](https://www.tcgplayer.com/product/195332)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5070,7 +10126,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KV\|300](https://tcgplayer-cdn.tcgplayer.com/product/195321_in_1000x1000.jpg) | **Design:** KV<br>**Card #:** [U-Turn Board (Secret)](https://www.tcgplayer.com/product/195321)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5102,7 +10190,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KX\|300](https://tcgplayer-cdn.tcgplayer.com/product/195317_in_1000x1000.jpg) | **Design:** KX<br>**Card #:** [Reset Stamp (Secret)](https://www.tcgplayer.com/product/195317)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $20.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5134,7 +10254,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/195315_in_1000x1000.jpg) | **Design:** KZ<br>**Card #:** [Giant Bomb (Secret)](https://www.tcgplayer.com/product/195315)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5166,7 +10318,39 @@ Unique designs: **601**
 
 
 
-| ![Design LB\|300](https://tcgplayer-cdn.tcgplayer.com/product/195160_in_1000x1000.jpg) | **Design:** LB<br>**Card #:** [Naganadel GX (Secret)](https://www.tcgplayer.com/product/195160)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LB\|300](https://tcgplayer-cdn.tcgplayer.com/product/195160_in_1000x1000.jpg) | **Design:** LB<br>**Card #:** [Naganadel GX (Secret)](https://www.tcgplayer.com/product/195160)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5198,7 +10382,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LD\|300](https://tcgplayer-cdn.tcgplayer.com/product/195140_in_1000x1000.jpg) | **Design:** LD<br>**Card #:** [Garchomp & Giratina GX (Secret)](https://www.tcgplayer.com/product/195140)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $131.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5230,6 +10446,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LF\|300](https://tcgplayer-cdn.tcgplayer.com/product/195090_in_1000x1000.jpg) | **Design:** LF<br>**Card #:** [Mega Sableye & Tyranitar GX (Secret)](https://www.tcgplayer.com/product/195090)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $88.90 |
 
 
@@ -5246,7 +10478,39 @@ Unique designs: **601**
 
 
 
-| ![Design LG\|300](https://tcgplayer-cdn.tcgplayer.com/product/195054_in_1000x1000.jpg) | **Design:** LG<br>**Card #:** [Aerodactyl GX (Secret)](https://www.tcgplayer.com/product/195054)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LG\|300](https://tcgplayer-cdn.tcgplayer.com/product/195054_in_1000x1000.jpg) | **Design:** LG<br>**Card #:** [Aerodactyl GX (Secret)](https://www.tcgplayer.com/product/195054)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5278,7 +10542,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LI\|300](https://tcgplayer-cdn.tcgplayer.com/product/194999_in_1000x1000.jpg) | **Design:** LI<br>**Card #:** [Mewtwo & Mew GX (Secret)](https://www.tcgplayer.com/product/194999)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $429.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5310,7 +10606,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LK\|300](https://tcgplayer-cdn.tcgplayer.com/product/194970_in_1000x1000.jpg) | **Design:** LK<br>**Card #:** [Keldeo GX (Secret)](https://www.tcgplayer.com/product/194970)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5342,7 +10670,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LM\|300](https://tcgplayer-cdn.tcgplayer.com/product/194943_in_1000x1000.jpg) | **Design:** LM<br>**Card #:** [Heatran GX (Secret)](https://www.tcgplayer.com/product/194943)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5374,7 +10734,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LO\|300](https://tcgplayer-cdn.tcgplayer.com/product/189324_in_1000x1000.jpg) | **Design:** LO<br>**Card #:** [Beast Bringer (Secret)](https://www.tcgplayer.com/product/189324)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5406,7 +10798,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189322_in_1000x1000.jpg) | **Design:** LQ<br>**Card #:** [Marshadow & Machamp GX (Secret)](https://www.tcgplayer.com/product/189322)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $79.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5438,7 +10862,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LS\|300](https://tcgplayer-cdn.tcgplayer.com/product/189319_in_1000x1000.jpg) | **Design:** LS<br>**Card #:** [Reshiram & Charizard GX (Secret)](https://www.tcgplayer.com/product/189319)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $259.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5470,7 +10926,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LU\|300](https://tcgplayer-cdn.tcgplayer.com/product/189314_in_1000x1000.jpg) | **Design:** LU<br>**Card #:** [Lucario & Melmetal GX (Secret)](https://www.tcgplayer.com/product/189314)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $83.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5502,6 +10990,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LW\|300](https://tcgplayer-cdn.tcgplayer.com/product/189300_in_1000x1000.jpg) | **Design:** LW<br>**Card #:** [Triple Acceleration Energy (Secret)](https://www.tcgplayer.com/product/189300)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.63 |
 
 
@@ -5518,7 +11022,39 @@ Unique designs: **601**
 
 
 
-| ![Design LX\|300](https://tcgplayer-cdn.tcgplayer.com/product/189290_in_1000x1000.jpg) | **Design:** LX<br>**Card #:** [Pokegear 3.0 (Secret)](https://www.tcgplayer.com/product/189290)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LX\|300](https://tcgplayer-cdn.tcgplayer.com/product/189290_in_1000x1000.jpg) | **Design:** LX<br>**Card #:** [Pokegear 3.0 (Secret)](https://www.tcgplayer.com/product/189290)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5550,7 +11086,39 @@ Unique designs: **601**
 
 
 
-| ![Design LZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189275_in_1000x1000.jpg) | **Design:** LZ<br>**Card #:** [Fire Crystal (Secret)](https://www.tcgplayer.com/product/189275)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189275_in_1000x1000.jpg) | **Design:** LZ<br>**Card #:** [Fire Crystal (Secret)](https://www.tcgplayer.com/product/189275)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5582,7 +11150,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MB\|300](https://tcgplayer-cdn.tcgplayer.com/product/189251_in_1000x1000.jpg) | **Design:** MB<br>**Card #:** [Persian GX (Secret)](https://www.tcgplayer.com/product/189251)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $21.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5614,7 +11214,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MD\|300](https://tcgplayer-cdn.tcgplayer.com/product/189209_in_1000x1000.jpg) | **Design:** MD<br>**Card #:** [Honchkrow GX (Secret)](https://www.tcgplayer.com/product/189209)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5646,7 +11278,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MF\|300](https://tcgplayer-cdn.tcgplayer.com/product/189100_in_1000x1000.jpg) | **Design:** MF<br>**Card #:** [Blastoise GX (Secret)](https://www.tcgplayer.com/product/189100)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $143.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5678,7 +11342,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MH\|300](https://tcgplayer-cdn.tcgplayer.com/product/183965_in_1000x1000.jpg) | **Design:** MH<br>**Card #:** [Magikarp & Wailord GX (Secret)](https://www.tcgplayer.com/product/183965)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $154.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5710,7 +11406,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/183947_in_1000x1000.jpg) | **Design:** MJ<br>**Card #:** [Metal Goggles (Secret)](https://www.tcgplayer.com/product/183947)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5742,6 +11470,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ML\|300](https://tcgplayer-cdn.tcgplayer.com/product/183932_in_1000x1000.jpg) | **Design:** ML<br>**Card #:** [Electrocharger (Secret)](https://www.tcgplayer.com/product/183932)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.35 |
 
 
@@ -5758,7 +11502,39 @@ Unique designs: **601**
 
 
 
-| ![Design MM\|300](https://tcgplayer-cdn.tcgplayer.com/product/183929_in_1000x1000.jpg) | **Design:** MM<br>**Card #:** [Dangerous Drill (Secret)](https://www.tcgplayer.com/product/183929)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design MM\|300](https://tcgplayer-cdn.tcgplayer.com/product/183929_in_1000x1000.jpg) | **Design:** MM<br>**Card #:** [Dangerous Drill (Secret)](https://www.tcgplayer.com/product/183929)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5790,7 +11566,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MO\|300](https://tcgplayer-cdn.tcgplayer.com/product/183900_in_1000x1000.jpg) | **Design:** MO<br>**Card #:** [Latias & Latios GX (Secret)](https://www.tcgplayer.com/product/183900)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $248.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5822,7 +11630,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/183879_in_1000x1000.jpg) | **Design:** MQ<br>**Card #:** [Incineroar GX (Secret)](https://www.tcgplayer.com/product/183879)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5854,7 +11694,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MS\|300](https://tcgplayer-cdn.tcgplayer.com/product/183831_in_1000x1000.jpg) | **Design:** MS<br>**Card #:** [Gengar & Mimikyu GX (Secret)](https://www.tcgplayer.com/product/183831)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $561.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5886,7 +11758,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MU\|300](https://tcgplayer-cdn.tcgplayer.com/product/183806_in_1000x1000.jpg) | **Design:** MU<br>**Card #:** [Pikachu & Zekrom GX (Secret)](https://www.tcgplayer.com/product/183806)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $243.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5918,7 +11822,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MW\|300](https://tcgplayer-cdn.tcgplayer.com/product/179068_in_1000x1000.jpg) | **Design:** MW<br>**Card #:** [Wait and See Hammer (Secret)](https://www.tcgplayer.com/product/179068)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5950,7 +11886,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MY\|300](https://tcgplayer-cdn.tcgplayer.com/product/179022_in_1000x1000.jpg) | **Design:** MY<br>**Card #:** [Net Ball (Secret)](https://www.tcgplayer.com/product/179022)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $24.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5982,7 +11950,39 @@ Unique designs: **601**
 
 
 
-| ![Design NA\|300](https://tcgplayer-cdn.tcgplayer.com/product/179000_in_1000x1000.jpg) | **Design:** NA<br>**Card #:** [Electropower (Secret)](https://www.tcgplayer.com/product/179000)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NA\|300](https://tcgplayer-cdn.tcgplayer.com/product/179000_in_1000x1000.jpg) | **Design:** NA<br>**Card #:** [Electropower (Secret)](https://www.tcgplayer.com/product/179000)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6014,7 +12014,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NC\|300](https://tcgplayer-cdn.tcgplayer.com/product/178996_in_1000x1000.jpg) | **Design:** NC<br>**Card #:** [Counter Gain (Secret)](https://www.tcgplayer.com/product/178996)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6046,7 +12078,39 @@ Unique designs: **601**
 
 
 
-| ![Design NE\|300](https://tcgplayer-cdn.tcgplayer.com/product/178992_in_1000x1000.jpg) | **Design:** NE<br>**Card #:** [Adventure Bag (Secret)](https://www.tcgplayer.com/product/178992)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NE\|300](https://tcgplayer-cdn.tcgplayer.com/product/178992_in_1000x1000.jpg) | **Design:** NE<br>**Card #:** [Adventure Bag (Secret)](https://www.tcgplayer.com/product/178992)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6078,7 +12142,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NG\|300](https://tcgplayer-cdn.tcgplayer.com/product/178970_in_1000x1000.jpg) | **Design:** NG<br>**Card #:** [Mimikyu GX (Secret)](https://www.tcgplayer.com/product/178970)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $324.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6110,7 +12206,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NI\|300](https://tcgplayer-cdn.tcgplayer.com/product/178947_in_1000x1000.jpg) | **Design:** NI<br>**Card #:** [Genesect GX (Secret)](https://www.tcgplayer.com/product/178947)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6142,7 +12270,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NK\|300](https://tcgplayer-cdn.tcgplayer.com/product/178911_in_1000x1000.jpg) | **Design:** NK<br>**Card #:** [Sigilyph GX (Secret)](https://www.tcgplayer.com/product/178911)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6174,7 +12334,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NM\|300](https://tcgplayer-cdn.tcgplayer.com/product/178869_in_1000x1000.jpg) | **Design:** NM<br>**Card #:** [Suicune GX (Secret)](https://www.tcgplayer.com/product/178869)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $109.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6206,7 +12398,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NO\|300](https://tcgplayer-cdn.tcgplayer.com/product/178849_in_1000x1000.jpg) | **Design:** NO<br>**Card #:** [Magcargo GX (Secret)](https://www.tcgplayer.com/product/178849)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6238,7 +12462,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/178823_in_1000x1000.jpg) | **Design:** NQ<br>**Card #:** [Sceptile GX (Secret)](https://www.tcgplayer.com/product/178823)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $45.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6270,7 +12526,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NS\|300](https://tcgplayer-cdn.tcgplayer.com/product/175508_in_1000x1000.jpg) | **Design:** NS<br>**Card #:** [Ultra Necrozma GX (Secret)](https://www.tcgplayer.com/product/175508)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $125.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6302,7 +12590,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NU\|300](https://tcgplayer-cdn.tcgplayer.com/product/175506_in_1000x1000.jpg) | **Design:** NU<br>**Card #:** [Fiery Flint (Secret)](https://www.tcgplayer.com/product/175506)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6334,7 +12654,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NW\|300](https://tcgplayer-cdn.tcgplayer.com/product/175504_in_1000x1000.jpg) | **Design:** NW<br>**Card #:** [White Kyurem GX (Secret)](https://www.tcgplayer.com/product/175504)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6366,7 +12718,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NY\|300](https://tcgplayer-cdn.tcgplayer.com/product/175502_in_1000x1000.jpg) | **Design:** NY<br>**Card #:** [Altaria GX (Secret)](https://www.tcgplayer.com/product/175502)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $40.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6398,7 +12782,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OA\|300](https://tcgplayer-cdn.tcgplayer.com/product/171026_in_1000x1000.jpg) | **Design:** OA<br>**Card #:** [Rainbow Energy (Secret)](https://www.tcgplayer.com/product/171026)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $41.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6430,6 +12846,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OC\|300](https://tcgplayer-cdn.tcgplayer.com/product/171024_in_1000x1000.jpg) | **Design:** OC<br>**Card #:** [PokeNav (Secret)](https://www.tcgplayer.com/product/171024)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.35 |
 
 
@@ -6446,7 +12878,6 @@ Unique designs: **601**
 
 
 
-| ![Design OD\|300](https://tcgplayer-cdn.tcgplayer.com/product/171023_in_1000x1000.jpg) | **Design:** OD<br>**Card #:** [Life Herb (Secret)](https://www.tcgplayer.com/product/171023)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.42 |
 
 
 
@@ -6462,7 +12893,56 @@ Unique designs: **601**
 
 
 
-| ![Design OE\|300](https://tcgplayer-cdn.tcgplayer.com/product/171022_in_1000x1000.jpg) | **Design:** OE<br>**Card #:** [Hustle Belt (Secret)](https://www.tcgplayer.com/product/171022)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.01 |
+
+| ![Design OD\|300](https://tcgplayer-cdn.tcgplayer.com/product/171023_in_1000x1000.jpg) | **Design:** OD<br>**Card #:** [Life Herb (Secret)](https://www.tcgplayer.com/product/171023)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OE\|300](https://tcgplayer-cdn.tcgplayer.com/product/171022_in_1000x1000.jpg) | **Design:** OE<br>**Card #:** [Hustle Belt (Secret)](https://www.tcgplayer.com/product/171022)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6494,7 +12974,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OG\|300](https://tcgplayer-cdn.tcgplayer.com/product/165792_in_1000x1000.jpg) | **Design:** OG<br>**Card #:** [Energy Recycler (Secret)](https://www.tcgplayer.com/product/165792)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $35.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6526,6 +13038,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OI\|300](https://tcgplayer-cdn.tcgplayer.com/product/165788_in_1000x1000.jpg) | **Design:** OI<br>**Card #:** [Mysterious Treasure (Secret)](https://www.tcgplayer.com/product/165788)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $20.35 |
 
 
@@ -6542,7 +13070,39 @@ Unique designs: **601**
 
 
 
-| ![Design OJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/165787_in_1000x1000.jpg) | **Design:** OJ<br>**Card #:** [Metal Frying Pan (Secret)](https://www.tcgplayer.com/product/165787)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/165787_in_1000x1000.jpg) | **Design:** OJ<br>**Card #:** [Metal Frying Pan (Secret)](https://www.tcgplayer.com/product/165787)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6574,7 +13134,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OL\|300](https://tcgplayer-cdn.tcgplayer.com/product/165781_in_1000x1000.jpg) | **Design:** OL<br>**Card #:** [Lucario GX (Secret)](https://www.tcgplayer.com/product/165781)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $141.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6606,7 +13198,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ON\|300](https://tcgplayer-cdn.tcgplayer.com/product/165757_in_1000x1000.jpg) | **Design:** ON<br>**Card #:** [Ultra Necrozma GX (Secret)](https://www.tcgplayer.com/product/165757)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $42.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6638,7 +13262,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OP\|300](https://tcgplayer-cdn.tcgplayer.com/product/165740_in_1000x1000.jpg) | **Design:** OP<br>**Card #:** [Dialga GX (Secret)](https://www.tcgplayer.com/product/165740)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $79.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6670,6 +13326,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OR\|300](https://tcgplayer-cdn.tcgplayer.com/product/165727_in_1000x1000.jpg) | **Design:** OR<br>**Card #:** [Zygarde GX (Secret)](https://www.tcgplayer.com/product/165727)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $61.58 |
 
 
@@ -6686,7 +13358,39 @@ Unique designs: **601**
 
 
 
-| ![Design OS\|300](https://tcgplayer-cdn.tcgplayer.com/product/165708_in_1000x1000.jpg) | **Design:** OS<br>**Card #:** [Naganadel GX (Secret)](https://www.tcgplayer.com/product/165708)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OS\|300](https://tcgplayer-cdn.tcgplayer.com/product/165708_in_1000x1000.jpg) | **Design:** OS<br>**Card #:** [Naganadel GX (Secret)](https://www.tcgplayer.com/product/165708)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6718,7 +13422,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OU\|300](https://tcgplayer-cdn.tcgplayer.com/product/165669_in_1000x1000.jpg) | **Design:** OU<br>**Card #:** [Palkia GX (Secret)](https://www.tcgplayer.com/product/165669)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $42.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6750,7 +13486,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OW\|300](https://tcgplayer-cdn.tcgplayer.com/product/157788_in_1000x1000.jpg) | **Design:** OW<br>**Card #:** [Lunala GX (Secret Rare)](https://www.tcgplayer.com/product/157788)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $65.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6782,6 +13550,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OY\|300](https://tcgplayer-cdn.tcgplayer.com/product/157786_in_1000x1000.jpg) | **Design:** OY<br>**Card #:** [Unit Energy GRW (Secret Rare)](https://www.tcgplayer.com/product/157786)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.87 |
 
 
@@ -6798,7 +13582,39 @@ Unique designs: **601**
 
 
 
-| ![Design OZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/157785_in_1000x1000.jpg) | **Design:** OZ<br>**Card #:** [Peeking Red Card (Secret Rare)](https://www.tcgplayer.com/product/157785)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/157785_in_1000x1000.jpg) | **Design:** OZ<br>**Card #:** [Peeking Red Card (Secret Rare)](https://www.tcgplayer.com/product/157785)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6830,7 +13646,39 @@ Unique designs: **601**
 
 
 
-| ![Design PB\|300](https://tcgplayer-cdn.tcgplayer.com/product/157783_in_1000x1000.jpg) | **Design:** PB<br>**Card #:** [Escape Board (Secret Rare)](https://www.tcgplayer.com/product/157783)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PB\|300](https://tcgplayer-cdn.tcgplayer.com/product/157783_in_1000x1000.jpg) | **Design:** PB<br>**Card #:** [Escape Board (Secret Rare)](https://www.tcgplayer.com/product/157783)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6862,6 +13710,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PD\|300](https://tcgplayer-cdn.tcgplayer.com/product/157781_in_1000x1000.jpg) | **Design:** PD<br>**Card #:** [Palkia GX (Secret Rare)](https://www.tcgplayer.com/product/157781)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.95 |
 
 
@@ -6878,7 +13742,39 @@ Unique designs: **601**
 
 
 
-| ![Design PE\|300](https://tcgplayer-cdn.tcgplayer.com/product/157780_in_1000x1000.jpg) | **Design:** PE<br>**Card #:** [Dialga GX (Secret Rare)](https://www.tcgplayer.com/product/157780)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $47.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PE\|300](https://tcgplayer-cdn.tcgplayer.com/product/157780_in_1000x1000.jpg) | **Design:** PE<br>**Card #:** [Dialga GX (Secret Rare)](https://www.tcgplayer.com/product/157780)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $46.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6910,7 +13806,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PG\|300](https://tcgplayer-cdn.tcgplayer.com/product/157778_in_1000x1000.jpg) | **Design:** PG<br>**Card #:** [Celesteela GX (Secret Rare)](https://www.tcgplayer.com/product/157778)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6942,7 +13870,39 @@ Unique designs: **601**
 
 
 
-| ![Design PI\|300](https://tcgplayer-cdn.tcgplayer.com/product/157776_in_1000x1000.jpg) | **Design:** PI<br>**Card #:** [Xurkitree GX (Secret Rare)](https://www.tcgplayer.com/product/157776)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $34.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PI\|300](https://tcgplayer-cdn.tcgplayer.com/product/157776_in_1000x1000.jpg) | **Design:** PI<br>**Card #:** [Xurkitree GX (Secret Rare)](https://www.tcgplayer.com/product/157776)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $34.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6974,7 +13934,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PK\|300](https://tcgplayer-cdn.tcgplayer.com/product/157774_in_1000x1000.jpg) | **Design:** PK<br>**Card #:** [Pheromosa GX (Secret Rare)](https://www.tcgplayer.com/product/157774)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $21.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7006,7 +13998,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PM\|300](https://tcgplayer-cdn.tcgplayer.com/product/149149_in_1000x1000.jpg) | **Design:** PM<br>**Card #:** [Water Energy (Secret)](https://www.tcgplayer.com/product/149149)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7038,7 +14062,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PO\|300](https://tcgplayer-cdn.tcgplayer.com/product/149147_in_1000x1000.jpg) | **Design:** PO<br>**Card #:** [Counter Energy (Secret)](https://www.tcgplayer.com/product/149147)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7070,7 +14126,39 @@ Unique designs: **601**
 
 
 
-| ![Design PQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/149145_in_1000x1000.jpg) | **Design:** PQ<br>**Card #:** [Counter Catcher (Secret)](https://www.tcgplayer.com/product/149145)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/149145_in_1000x1000.jpg) | **Design:** PQ<br>**Card #:** [Counter Catcher (Secret)](https://www.tcgplayer.com/product/149145)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7102,7 +14190,39 @@ Unique designs: **601**
 
 
 
-| ![Design PS\|300](https://tcgplayer-cdn.tcgplayer.com/product/149139_in_1000x1000.jpg) | **Design:** PS<br>**Card #:** [Alolan Exeggutor GX (Secret)](https://www.tcgplayer.com/product/149139)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PS\|300](https://tcgplayer-cdn.tcgplayer.com/product/149139_in_1000x1000.jpg) | **Design:** PS<br>**Card #:** [Alolan Exeggutor GX (Secret)](https://www.tcgplayer.com/product/149139)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $23.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7134,7 +14254,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PU\|300](https://tcgplayer-cdn.tcgplayer.com/product/149135_in_1000x1000.jpg) | **Design:** PU<br>**Card #:** [Guzzlord GX (Secret)](https://www.tcgplayer.com/product/149135)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7166,7 +14318,39 @@ Unique designs: **601**
 
 
 
-| ![Design PW\|300](https://tcgplayer-cdn.tcgplayer.com/product/149131_in_1000x1000.jpg) | **Design:** PW<br>**Card #:** [Nihilego GX (Secret)](https://www.tcgplayer.com/product/149131)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PW\|300](https://tcgplayer-cdn.tcgplayer.com/product/149131_in_1000x1000.jpg) | **Design:** PW<br>**Card #:** [Nihilego GX (Secret)](https://www.tcgplayer.com/product/149131)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $19.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7198,7 +14382,39 @@ Unique designs: **601**
 
 
 
-| ![Design PY\|300](https://tcgplayer-cdn.tcgplayer.com/product/149127_in_1000x1000.jpg) | **Design:** PY<br>**Card #:** [Gyarados GX (Secret)](https://www.tcgplayer.com/product/149127)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $85.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PY\|300](https://tcgplayer-cdn.tcgplayer.com/product/149127_in_1000x1000.jpg) | **Design:** PY<br>**Card #:** [Gyarados GX (Secret)](https://www.tcgplayer.com/product/149127)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $86.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7230,6 +14446,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QA\|300](https://tcgplayer-cdn.tcgplayer.com/product/146735_in_1000x1000.jpg) | **Design:** QA<br>**Card #:** [Entei GX (Secret)](https://www.tcgplayer.com/product/146735)<br>**Set:** Shining Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $33.36 |
 
 
@@ -7246,7 +14478,39 @@ Unique designs: **601**
 
 
 
-| ![Design QB\|300](https://tcgplayer-cdn.tcgplayer.com/product/146716_in_1000x1000.jpg) | **Design:** QB<br>**Card #:** [Zoroark GX (Secret)](https://www.tcgplayer.com/product/146716)<br>**Set:** Shining Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QB\|300](https://tcgplayer-cdn.tcgplayer.com/product/146716_in_1000x1000.jpg) | **Design:** QB<br>**Card #:** [Zoroark GX (Secret)](https://www.tcgplayer.com/product/146716)<br>**Set:** Shining Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7278,7 +14542,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QD\|300](https://tcgplayer-cdn.tcgplayer.com/product/138643_in_1000x1000.jpg) | **Design:** QD<br>**Card #:** [Super Scoop Up (Secret)](https://www.tcgplayer.com/product/138643)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7310,7 +14606,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QF\|300](https://tcgplayer-cdn.tcgplayer.com/product/138636_in_1000x1000.jpg) | **Design:** QF<br>**Card #:** [Darkness Energy (Secret)](https://www.tcgplayer.com/product/138636)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $59.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7342,7 +14670,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QH\|300](https://tcgplayer-cdn.tcgplayer.com/product/138634_in_1000x1000.jpg) | **Design:** QH<br>**Card #:** [Choice Band (Secret)](https://www.tcgplayer.com/product/138634)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7374,7 +14734,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/138632_in_1000x1000.jpg) | **Design:** QJ<br>**Card #:** [Rescue Stretcher (Secret)](https://www.tcgplayer.com/product/138632)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7406,7 +14798,39 @@ Unique designs: **601**
 
 
 
-| ![Design QL\|300](https://tcgplayer-cdn.tcgplayer.com/product/138623_in_1000x1000.jpg) | **Design:** QL<br>**Card #:** [Bodybuilding Dumbbells (Secret)](https://www.tcgplayer.com/product/138623)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QL\|300](https://tcgplayer-cdn.tcgplayer.com/product/138623_in_1000x1000.jpg) | **Design:** QL<br>**Card #:** [Bodybuilding Dumbbells (Secret)](https://www.tcgplayer.com/product/138623)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7438,7 +14862,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QN\|300](https://tcgplayer-cdn.tcgplayer.com/product/131064_in_1000x1000.jpg) | **Design:** QN<br>**Card #:** [Lightning Energy (Secret)](https://www.tcgplayer.com/product/131064)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7470,7 +14926,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QP\|300](https://tcgplayer-cdn.tcgplayer.com/product/131062_in_1000x1000.jpg) | **Design:** QP<br>**Card #:** [Double Colorless Energy (Secret)](https://www.tcgplayer.com/product/131062)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7502,7 +14990,39 @@ Unique designs: **601**
 
 
 
-| ![Design QR\|300](https://tcgplayer-cdn.tcgplayer.com/product/131060_in_1000x1000.jpg) | **Design:** QR<br>**Card #:** [Max Potion (Secret)](https://www.tcgplayer.com/product/131060)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QR\|300](https://tcgplayer-cdn.tcgplayer.com/product/131060_in_1000x1000.jpg) | **Design:** QR<br>**Card #:** [Max Potion (Secret)](https://www.tcgplayer.com/product/131060)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7534,6 +15054,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QT\|300](https://tcgplayer-cdn.tcgplayer.com/product/131058_in_1000x1000.jpg) | **Design:** QT<br>**Card #:** [Enhanced Hammer (Secret)](https://www.tcgplayer.com/product/131058)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.80 |
 
 
@@ -7550,7 +15086,6 @@ Unique designs: **601**
 
 
 
-| ![Design QU\|300](https://tcgplayer-cdn.tcgplayer.com/product/131057_in_1000x1000.jpg) | **Design:** QU<br>**Card #:** [Aqua Patch (Secret)](https://www.tcgplayer.com/product/131057)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.61 |
 
 
 
@@ -7566,7 +15101,56 @@ Unique designs: **601**
 
 
 
-| ![Design QV\|300](https://tcgplayer-cdn.tcgplayer.com/product/131056_in_1000x1000.jpg) | **Design:** QV<br>**Card #:** [Primarina GX (Secret)](https://www.tcgplayer.com/product/131056)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $48.69 |
+
+| ![Design QU\|300](https://tcgplayer-cdn.tcgplayer.com/product/131057_in_1000x1000.jpg) | **Design:** QU<br>**Card #:** [Aqua Patch (Secret)](https://www.tcgplayer.com/product/131057)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QV\|300](https://tcgplayer-cdn.tcgplayer.com/product/131056_in_1000x1000.jpg) | **Design:** QV<br>**Card #:** [Primarina GX (Secret)](https://www.tcgplayer.com/product/131056)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $46.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7598,7 +15182,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QX\|300](https://tcgplayer-cdn.tcgplayer.com/product/131054_in_1000x1000.jpg) | **Design:** QX<br>**Card #:** [Decidueye GX (Secret)](https://www.tcgplayer.com/product/131054)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7630,7 +15246,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/131018_in_1000x1000.jpg) | **Design:** QZ<br>**Card #:** [Kommo-o GX (Secret)](https://www.tcgplayer.com/product/131018)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7662,7 +15310,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RB\|300](https://tcgplayer-cdn.tcgplayer.com/product/130999_in_1000x1000.jpg) | **Design:** RB<br>**Card #:** [Metagross GX (Secret)](https://www.tcgplayer.com/product/130999)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $44.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7694,7 +15374,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RD\|300](https://tcgplayer-cdn.tcgplayer.com/product/130970_in_1000x1000.jpg) | **Design:** RD<br>**Card #:** [Tapu Lele GX (Secret)](https://www.tcgplayer.com/product/130970)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $37.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7726,7 +15438,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RF\|300](https://tcgplayer-cdn.tcgplayer.com/product/130953_in_1000x1000.jpg) | **Design:** RF<br>**Card #:** [Tapu Koko GX (Secret)](https://www.tcgplayer.com/product/130953)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7758,7 +15502,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RH\|300](https://tcgplayer-cdn.tcgplayer.com/product/130940_in_1000x1000.jpg) | **Design:** RH<br>**Card #:** [Wishiwashi GX (Secret)](https://www.tcgplayer.com/product/130940)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $23.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7790,7 +15566,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/130766_in_1000x1000.jpg) | **Design:** RJ<br>**Card #:** [Turtonator GX (Secret)](https://www.tcgplayer.com/product/130766)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7822,6 +15630,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RL\|300](https://tcgplayer-cdn.tcgplayer.com/product/127201_in_1000x1000.jpg) | **Design:** RL<br>**Card #:** [Psychic Energy (Secret)](https://www.tcgplayer.com/product/127201)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.94 |
 
 
@@ -7838,7 +15662,39 @@ Unique designs: **601**
 
 
 
-| ![Design RM\|300](https://tcgplayer-cdn.tcgplayer.com/product/127200_in_1000x1000.jpg) | **Design:** RM<br>**Card #:** [Ultra Ball (Secret)](https://www.tcgplayer.com/product/127200)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $30.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RM\|300](https://tcgplayer-cdn.tcgplayer.com/product/127200_in_1000x1000.jpg) | **Design:** RM<br>**Card #:** [Ultra Ball (Secret)](https://www.tcgplayer.com/product/127200)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $30.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7870,7 +15726,39 @@ Unique designs: **601**
 
 
 
-| ![Design RO\|300](https://tcgplayer-cdn.tcgplayer.com/product/127198_in_1000x1000.jpg) | **Design:** RO<br>**Card #:** [Rotom Dex (Secret)](https://www.tcgplayer.com/product/127198)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RO\|300](https://tcgplayer-cdn.tcgplayer.com/product/127198_in_1000x1000.jpg) | **Design:** RO<br>**Card #:** [Rotom Dex (Secret)](https://www.tcgplayer.com/product/127198)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7902,7 +15790,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/127196_in_1000x1000.jpg) | **Design:** RQ<br>**Card #:** [Gumshoos GX (Secret)](https://www.tcgplayer.com/product/127196)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7934,6 +15854,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RS\|300](https://tcgplayer-cdn.tcgplayer.com/product/127194_in_1000x1000.jpg) | **Design:** RS<br>**Card #:** [Solgaleo GX (Secret)](https://www.tcgplayer.com/product/127194)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $20.13 |
 
 
@@ -7950,7 +15886,6 @@ Unique designs: **601**
 
 
 
-| ![Design RT\|300](https://tcgplayer-cdn.tcgplayer.com/product/127193_in_1000x1000.jpg) | **Design:** RT<br>**Card #:** [Umbreon GX (Secret)](https://www.tcgplayer.com/product/127193)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $118.74 |
 
 
 
@@ -7966,7 +15901,8 @@ Unique designs: **601**
 
 
 
-| ![Design RU\|300](https://tcgplayer-cdn.tcgplayer.com/product/127192_in_1000x1000.jpg) | **Design:** RU<br>**Card #:** [Lunala GX (Secret)](https://www.tcgplayer.com/product/127192)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.45 |
+
+| ![Design RT\|300](https://tcgplayer-cdn.tcgplayer.com/product/127193_in_1000x1000.jpg) | **Design:** RT<br>**Card #:** [Umbreon GX (Secret)](https://www.tcgplayer.com/product/127193)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $118.16 |
 
 
 
@@ -7982,7 +15918,6 @@ Unique designs: **601**
 
 
 
-| ![Design RV\|300](https://tcgplayer-cdn.tcgplayer.com/product/127191_in_1000x1000.jpg) | **Design:** RV<br>**Card #:** [Espeon GX (Secret)](https://www.tcgplayer.com/product/127191)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $54.79 |
 
 
 
@@ -7998,7 +15933,88 @@ Unique designs: **601**
 
 
 
-| ![Design RW\|300](https://tcgplayer-cdn.tcgplayer.com/product/127190_in_1000x1000.jpg) | **Design:** RW<br>**Card #:** [Lapras GX (Secret)](https://www.tcgplayer.com/product/127190)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $31.63 |
+
+| ![Design RU\|300](https://tcgplayer-cdn.tcgplayer.com/product/127192_in_1000x1000.jpg) | **Design:** RU<br>**Card #:** [Lunala GX (Secret)](https://www.tcgplayer.com/product/127192)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RV\|300](https://tcgplayer-cdn.tcgplayer.com/product/127191_in_1000x1000.jpg) | **Design:** RV<br>**Card #:** [Espeon GX (Secret)](https://www.tcgplayer.com/product/127191)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $55.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RW\|300](https://tcgplayer-cdn.tcgplayer.com/product/127190_in_1000x1000.jpg) | **Design:** RW<br>**Card #:** [Lapras GX (Secret)](https://www.tcgplayer.com/product/127190)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $31.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8030,7 +16046,6 @@ Unique designs: **601**
 
 
 
-| ![Design RY\|300](https://tcgplayer-cdn.tcgplayer.com/product/124126_in_1000x1000.jpg) | **Design:** RY<br>**Card #:** [Here Comes Team Rocket!](https://www.tcgplayer.com/product/124126)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $0.89 |
 
 
 
@@ -8046,7 +16061,8 @@ Unique designs: **601**
 
 
 
-| ![Design RZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/124125_in_1000x1000.jpg) | **Design:** RZ<br>**Card #:** [Imakuni?'s Doduo](https://www.tcgplayer.com/product/124125)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.00 |
+
+| ![Design RY\|300](https://tcgplayer-cdn.tcgplayer.com/product/124126_in_1000x1000.jpg) | **Design:** RY<br>**Card #:** [Here Comes Team Rocket!](https://www.tcgplayer.com/product/124126)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $0.87 |
 
 
 
@@ -8062,7 +16078,71 @@ Unique designs: **601**
 
 
 
-| ![Design SA\|300](https://tcgplayer-cdn.tcgplayer.com/product/124124_in_1000x1000.jpg) | **Design:** SA<br>**Card #:** [Surfing Pikachu](https://www.tcgplayer.com/product/124124)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/124125_in_1000x1000.jpg) | **Design:** RZ<br>**Card #:** [Imakuni?'s Doduo](https://www.tcgplayer.com/product/124125)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SA\|300](https://tcgplayer-cdn.tcgplayer.com/product/124124_in_1000x1000.jpg) | **Design:** SA<br>**Card #:** [Surfing Pikachu](https://www.tcgplayer.com/product/124124)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8094,7 +16174,39 @@ Unique designs: **601**
 
 
 
-| ![Design SC\|300](https://tcgplayer-cdn.tcgplayer.com/product/124122_in_1000x1000.jpg) | **Design:** SC<br>**Card #:** [Exeggutor](https://www.tcgplayer.com/product/124122)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SC\|300](https://tcgplayer-cdn.tcgplayer.com/product/124122_in_1000x1000.jpg) | **Design:** SC<br>**Card #:** [Exeggutor](https://www.tcgplayer.com/product/124122)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8126,7 +16238,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SE\|300](https://tcgplayer-cdn.tcgplayer.com/product/121239_in_1000x1000.jpg) | **Design:** SE<br>**Card #:** [Volcanion EX (Secret)](https://www.tcgplayer.com/product/121239)<br>**Set:** XY - Steam Siege<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8158,7 +16302,39 @@ Unique designs: **601**
 
 
 
-| ![Design SG\|300](https://tcgplayer-cdn.tcgplayer.com/product/111531_in_1000x1000.jpg) | **Design:** SG<br>**Card #:** [Gyarados EX (Secret)](https://www.tcgplayer.com/product/111531)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $213.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SG\|300](https://tcgplayer-cdn.tcgplayer.com/product/111531_in_1000x1000.jpg) | **Design:** SG<br>**Card #:** [Gyarados EX (Secret)](https://www.tcgplayer.com/product/111531)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $214.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8190,7 +16366,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SI\|300](https://tcgplayer-cdn.tcgplayer.com/product/107282_in_1000x1000.jpg) | **Design:** SI<br>**Card #:** [Mewtwo EX (163 Secret Full Art)](https://www.tcgplayer.com/product/107282)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $251.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8222,7 +16430,39 @@ Unique designs: **601**
 
 
 
-| ![Design SK\|300](https://tcgplayer-cdn.tcgplayer.com/product/101521_in_1000x1000.jpg) | **Design:** SK<br>**Card #:** [Energy Retrieval](https://www.tcgplayer.com/product/101521)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SK\|300](https://tcgplayer-cdn.tcgplayer.com/product/101521_in_1000x1000.jpg) | **Design:** SK<br>**Card #:** [Energy Retrieval](https://www.tcgplayer.com/product/101521)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8254,7 +16494,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SM\|300](https://tcgplayer-cdn.tcgplayer.com/product/98145_in_1000x1000.jpg) | **Design:** SM<br>**Card #:** [Energy Switch](https://www.tcgplayer.com/product/98145)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $24.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8286,7 +16558,39 @@ Unique designs: **601**
 
 
 
-| ![Design SO\|300](https://tcgplayer-cdn.tcgplayer.com/product/96061_in_1000x1000.jpg) | **Design:** SO<br>**Card #:** [Switch (163 Secret Rare)](https://www.tcgplayer.com/product/96061)<br>**Set:** XY - Primal Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SO\|300](https://tcgplayer-cdn.tcgplayer.com/product/96061_in_1000x1000.jpg) | **Design:** SO<br>**Card #:** [Switch (163 Secret Rare)](https://www.tcgplayer.com/product/96061)<br>**Set:** XY - Primal Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8318,7 +16622,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/96059_in_1000x1000.jpg) | **Design:** SQ<br>**Card #:** [Dive Ball (161 Secret Rare)](https://www.tcgplayer.com/product/96059)<br>**Set:** XY - Primal Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $23.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8350,7 +16686,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SS\|300](https://tcgplayer-cdn.tcgplayer.com/product/94688_in_1000x1000.jpg) | **Design:** SS<br>**Card #:** [M Gengar EX (121 Secret Rare)](https://www.tcgplayer.com/product/94688)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $513.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8382,6 +16750,22 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SU\|300](https://tcgplayer-cdn.tcgplayer.com/product/92292_in_1000x1000.jpg) | **Design:** SU<br>**Card #:** [M Lucario EX (Secret)](https://www.tcgplayer.com/product/92292)<br>**Set:** XY - Furious Fists<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $147.93 |
 
 
@@ -8398,7 +16782,6 @@ Unique designs: **601**
 
 
 
-| ![Design SV\|300](https://tcgplayer-cdn.tcgplayer.com/product/92291_in_1000x1000.jpg) | **Design:** SV<br>**Card #:** [M Heracross EX (Secret)](https://www.tcgplayer.com/product/92291)<br>**Set:** XY - Furious Fists<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $49.18 |
 
 
 
@@ -8414,7 +16797,56 @@ Unique designs: **601**
 
 
 
-| ![Design SW\|300](https://tcgplayer-cdn.tcgplayer.com/product/91247_in_1000x1000.jpg) | **Design:** SW<br>**Card #:** [M Kangaskhan EX (109 Secret Rare)](https://www.tcgplayer.com/product/91247)<br>**Set:** XY - Flashfire<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $73.25 |
+
+| ![Design SV\|300](https://tcgplayer-cdn.tcgplayer.com/product/92291_in_1000x1000.jpg) | **Design:** SV<br>**Card #:** [M Heracross EX (Secret)](https://www.tcgplayer.com/product/92291)<br>**Set:** XY - Furious Fists<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $48.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SW\|300](https://tcgplayer-cdn.tcgplayer.com/product/91247_in_1000x1000.jpg) | **Design:** SW<br>**Card #:** [M Kangaskhan EX (109 Secret Rare)](https://www.tcgplayer.com/product/91247)<br>**Set:** XY - Flashfire<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $72.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8446,7 +16878,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SY\|300](https://tcgplayer-cdn.tcgplayer.com/product/91245_in_1000x1000.jpg) | **Design:** SY<br>**Card #:** [M Charizard EX (Y) (Secret)](https://www.tcgplayer.com/product/91245)<br>**Set:** XY - Flashfire<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $299.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8478,7 +16942,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TA\|300](https://tcgplayer-cdn.tcgplayer.com/product/90739_in_1000x1000.jpg) | **Design:** TA<br>**Card #:** [Zekrom (115 Full Art Secret Rare)](https://www.tcgplayer.com/product/90739)<br>**Set:** Legendary Treasures<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $496.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8510,7 +17006,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TC\|300](https://tcgplayer-cdn.tcgplayer.com/product/90719_in_1000x1000.jpg) | **Design:** TC<br>**Card #:** [Zapdos (150)](https://www.tcgplayer.com/product/90719)<br>**Set:** Supreme Victors<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $255.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8542,7 +17070,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TE\|300](https://tcgplayer-cdn.tcgplayer.com/product/90135_in_1000x1000.jpg) | **Design:** TE<br>**Card #:** [Ultra Ball](https://www.tcgplayer.com/product/90135)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1199.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8574,7 +17134,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TG\|300](https://tcgplayer-cdn.tcgplayer.com/product/89644_in_1000x1000.jpg) | **Design:** TG<br>**Card #:** [Surfing Pikachu](https://www.tcgplayer.com/product/89644)<br>**Set:** Rising Rivals<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $427.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8606,7 +17198,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TI\|300](https://tcgplayer-cdn.tcgplayer.com/product/89171_in_1000x1000.jpg) | **Design:** TI<br>**Card #:** [Shining Tyranitar](https://www.tcgplayer.com/product/89171)<br>**Set:** Neo Destiny<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4099.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8638,7 +17262,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TK\|300](https://tcgplayer-cdn.tcgplayer.com/product/89169_in_1000x1000.jpg) | **Design:** TK<br>**Card #:** [Shining Raichu](https://www.tcgplayer.com/product/89169)<br>**Set:** Neo Destiny<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $597.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8670,7 +17326,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TM\|300](https://tcgplayer-cdn.tcgplayer.com/product/89167_in_1000x1000.jpg) | **Design:** TM<br>**Card #:** [Shining Mewtwo](https://www.tcgplayer.com/product/89167)<br>**Set:** Neo Destiny<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8702,7 +17390,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TO\|300](https://tcgplayer-cdn.tcgplayer.com/product/89165_in_1000x1000.jpg) | **Design:** TO<br>**Card #:** [Shining Kabutops](https://www.tcgplayer.com/product/89165)<br>**Set:** Neo Destiny<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1399.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8734,7 +17454,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/89163_in_1000x1000.jpg) | **Design:** TQ<br>**Card #:** [Shining Charizard](https://www.tcgplayer.com/product/89163)<br>**Set:** Neo Destiny<br>**Rarity:** Secret Rare Gold ★<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8766,7 +17518,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TS\|300](https://tcgplayer-cdn.tcgplayer.com/product/89072_in_1000x1000.jpg) | **Design:** TS<br>**Card #:** [Serperior](https://www.tcgplayer.com/product/89072)<br>**Set:** Dragons Exalted<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $147.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8798,7 +17582,39 @@ Unique designs: **601**
 
 
 
-| ![Design TU\|300](https://tcgplayer-cdn.tcgplayer.com/product/88804_in_1000x1000.jpg) | **Design:** TU<br>**Card #:** [Rocky Helmet (Secret)](https://www.tcgplayer.com/product/88804)<br>**Set:** Boundaries Crossed<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $39.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TU\|300](https://tcgplayer-cdn.tcgplayer.com/product/88804_in_1000x1000.jpg) | **Design:** TU<br>**Card #:** [Rocky Helmet (Secret)](https://www.tcgplayer.com/product/88804)<br>**Set:** Boundaries Crossed<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $39.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8830,7 +17646,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TW\|300](https://tcgplayer-cdn.tcgplayer.com/product/88783_in_1000x1000.jpg) | **Design:** TW<br>**Card #:** [Rocket's Persian ex](https://www.tcgplayer.com/product/88783)<br>**Set:** EX Unseen Forces<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $210.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8862,7 +17710,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TY\|300](https://tcgplayer-cdn.tcgplayer.com/product/88711_in_1000x1000.jpg) | **Design:** TY<br>**Card #:** [Reshiram (114 Full Art Secret Rare)](https://www.tcgplayer.com/product/88711)<br>**Set:** Legendary Treasures<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $351.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8894,7 +17774,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UA\|300](https://tcgplayer-cdn.tcgplayer.com/product/88598_in_1000x1000.jpg) | **Design:** UA<br>**Card #:** [Rare Candy (105 Secret Rare)](https://www.tcgplayer.com/product/88598)<br>**Set:** Plasma Blast<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $231.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8926,7 +17838,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UC\|300](https://tcgplayer-cdn.tcgplayer.com/product/88107_in_1000x1000.jpg) | **Design:** UC<br>**Card #:** [Pikachu (Delta Species)](https://www.tcgplayer.com/product/88107)<br>**Set:** EX Legend Maker<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $252.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8958,7 +17902,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88091_in_1000x1000.jpg) | **Design:** UE<br>**Card #:** [Pikachu](https://www.tcgplayer.com/product/88091)<br>**Set:** Rising Rivals<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $394.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8990,7 +17966,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87566_in_1000x1000.jpg) | **Design:** UG<br>**Card #:** [Moltres ex](https://www.tcgplayer.com/product/87566)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $72.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9022,7 +18030,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87400_in_1000x1000.jpg) | **Design:** UI<br>**Card #:** [Mew](https://www.tcgplayer.com/product/87400)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $499.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9054,7 +18094,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87267_in_1000x1000.jpg) | **Design:** UK<br>**Card #:** [Max Potion (121 Secret Rare)](https://www.tcgplayer.com/product/87267)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $39.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9086,7 +18158,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UM\|300](https://tcgplayer-cdn.tcgplayer.com/product/86544_in_1000x1000.jpg) | **Design:** UM<br>**Card #:** [Krookodile](https://www.tcgplayer.com/product/86544)<br>**Set:** Dragons Exalted<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $99.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9118,7 +18222,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UO\|300](https://tcgplayer-cdn.tcgplayer.com/product/86396_in_1000x1000.jpg) | **Design:** UO<br>**Card #:** [Kabutops (150)](https://www.tcgplayer.com/product/86396)<br>**Set:** Skyridge<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1000.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9150,7 +18286,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86240_in_1000x1000.jpg) | **Design:** UQ<br>**Card #:** [Hydreigon](https://www.tcgplayer.com/product/86240)<br>**Set:** Next Destinies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $283.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9182,7 +18350,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design US\|300](https://tcgplayer-cdn.tcgplayer.com/product/86094_in_1000x1000.jpg) | **Design:** US<br>**Card #:** [Hitmonchan](https://www.tcgplayer.com/product/86094)<br>**Set:** Platinum<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9214,7 +18414,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UU\|300](https://tcgplayer-cdn.tcgplayer.com/product/85921_in_1000x1000.jpg) | **Design:** UU<br>**Card #:** [Groudon](https://www.tcgplayer.com/product/85921)<br>**Set:** EX Hidden Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $113.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9246,7 +18478,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UW\|300](https://tcgplayer-cdn.tcgplayer.com/product/85825_in_1000x1000.jpg) | **Design:** UW<br>**Card #:** [Golem](https://www.tcgplayer.com/product/85825)<br>**Set:** Skyridge<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $350.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9278,7 +18542,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UY\|300](https://tcgplayer-cdn.tcgplayer.com/product/85626_in_1000x1000.jpg) | **Design:** UY<br>**Card #:** [Garchomp (120 Secret Rare)](https://www.tcgplayer.com/product/85626)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $900.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9310,7 +18606,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85535_in_1000x1000.jpg) | **Design:** VA<br>**Card #:** [Flying Pikachu](https://www.tcgplayer.com/product/85535)<br>**Set:** Rising Rivals<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $338.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9342,7 +18670,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85351_in_1000x1000.jpg) | **Design:** VC<br>**Card #:** [Exeggcute (102 Secret Rare)](https://www.tcgplayer.com/product/85351)<br>**Set:** Plasma Blast<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $174.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9374,7 +18734,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85184_in_1000x1000.jpg) | **Design:** VE<br>**Card #:** [Emboar](https://www.tcgplayer.com/product/85184)<br>**Set:** Next Destinies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $199.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9406,7 +18798,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85041_in_1000x1000.jpg) | **Design:** VG<br>**Card #:** [Dusknoir (104 Secret Rare)](https://www.tcgplayer.com/product/85041)<br>**Set:** Plasma Blast<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9438,7 +18862,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VI\|300](https://tcgplayer-cdn.tcgplayer.com/product/84485_in_1000x1000.jpg) | **Design:** VI<br>**Card #:** [Crobat (147)](https://www.tcgplayer.com/product/84485)<br>**Set:** Skyridge<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $239.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9470,7 +18926,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84227_in_1000x1000.jpg) | **Design:** VK<br>**Card #:** [Charmeleon](https://www.tcgplayer.com/product/84227)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $127.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9502,7 +18990,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VM\|300](https://tcgplayer-cdn.tcgplayer.com/product/84216_in_1000x1000.jpg) | **Design:** VM<br>**Card #:** [Charmander](https://www.tcgplayer.com/product/84216)<br>**Set:** Stormfront<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $211.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9534,7 +19054,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VO\|300](https://tcgplayer-cdn.tcgplayer.com/product/84208_in_1000x1000.jpg) | **Design:** VO<br>**Card #:** [Charmander](https://www.tcgplayer.com/product/84208)<br>**Set:** EX Dragon<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $330.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9566,7 +19118,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84190_in_1000x1000.jpg) | **Design:** VQ<br>**Card #:** [Charizard](https://www.tcgplayer.com/product/84190)<br>**Set:** Stormfront<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $527.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9598,7 +19182,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VS\|300](https://tcgplayer-cdn.tcgplayer.com/product/84186_in_1000x1000.jpg) | **Design:** VS<br>**Card #:** [Charizard](https://www.tcgplayer.com/product/84186)<br>**Set:** Skyridge<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2999.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9630,7 +19246,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VU\|300](https://tcgplayer-cdn.tcgplayer.com/product/84150_in_1000x1000.jpg) | **Design:** VU<br>**Card #:** [Celebi ex](https://www.tcgplayer.com/product/84150)<br>**Set:** EX Unseen Forces<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $999.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9662,7 +19310,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VW\|300](https://tcgplayer-cdn.tcgplayer.com/product/83897_in_1000x1000.jpg) | **Design:** VW<br>**Card #:** [Blastoise](https://www.tcgplayer.com/product/83897)<br>**Set:** Plasma Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1099.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9694,7 +19374,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VY\|300](https://tcgplayer-cdn.tcgplayer.com/product/83654_in_1000x1000.jpg) | **Design:** VY<br>**Card #:** [Articuno ex](https://www.tcgplayer.com/product/83654)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $337.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9726,7 +19438,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83610_in_1000x1000.jpg) | **Design:** WA<br>**Card #:** [Archeops](https://www.tcgplayer.com/product/83610)<br>**Set:** Dark Explorers<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $170.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9758,7 +19502,39 @@ Unique designs: **601**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WC\|300](https://tcgplayer-cdn.tcgplayer.com/product/83450_in_1000x1000.jpg) | **Design:** WC<br>**Card #:** [Absol](https://www.tcgplayer.com/product/83450)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $210.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716509_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Igglybuff 120/128](https://www.tcgplayer.com/product/716509)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716509_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Igglybuff 120/128](https://www.tcgplayer.com/product/716509)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201290_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Igglybuff 168/236](https://www.tcgplayer.com/product/201290)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $2.63 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/200353_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togepi & Cleffa & Igglybuff GX 143/236](https://www.tcgplayer.com/product/200353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $56.35 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201290_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Igglybuff 168/236](https://www.tcgplayer.com/product/201290)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $2.60 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **11**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86263_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Igglybuff 44/123](https://www.tcgplayer.com/product/86263)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $8.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/200353_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togepi & Cleffa & Igglybuff GX 143/236](https://www.tcgplayer.com/product/200353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $56.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86263_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Igglybuff 44/123](https://www.tcgplayer.com/product/86263)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $8.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86261_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Igglybuff 21/100](https://www.tcgplayer.com/product/86261)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $7.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86259_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Igglybuff 36/53](https://www.tcgplayer.com/product/86259)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $16.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86257_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Igglybuff 40/75](https://www.tcgplayer.com/product/86257)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $22.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

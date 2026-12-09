@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noivern (Energy Symbol Pattern) 157/217](https://www.tcgplayer.com/product/677115)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noivern (Friend Ball) 157/217](https://www.tcgplayer.com/product/676975)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noivern (Energy Symbol Pattern) 157/217](https://www.tcgplayer.com/product/677115)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noivern (Friend Ball) 157/217](https://www.tcgplayer.com/product/676975)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623555_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noivern 128/159](https://www.tcgplayer.com/product/629760)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610446_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Noivern ex 091/131](https://www.tcgplayer.com/product/610446)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610446_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Noivern ex 091/131](https://www.tcgplayer.com/product/610446)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497571_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noivern ex 153/193](https://www.tcgplayer.com/product/497571)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.86 |
 
 
 
@@ -286,7 +541,8 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/535541_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Noivern ex - 220/091](https://www.tcgplayer.com/product/535541)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.68 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497571_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noivern ex 153/193](https://www.tcgplayer.com/product/497571)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.81 |
 
 
 
@@ -302,7 +558,6 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534431_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Noivern ex - 069/091](https://www.tcgplayer.com/product/534431)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
 
 
 
@@ -318,7 +573,88 @@ Unique designs: **24**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497657_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Noivern ex - 246/193](https://www.tcgplayer.com/product/497657)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.88 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/535541_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Noivern ex - 220/091](https://www.tcgplayer.com/product/535541)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534431_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Noivern ex - 069/091](https://www.tcgplayer.com/product/534431)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497657_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Noivern ex - 246/193](https://www.tcgplayer.com/product/497657)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **24**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/250578_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Noivern V - SWSH148](https://www.tcgplayer.com/product/250578)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/250578_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Noivern V - SWSH148](https://www.tcgplayer.com/product/250578)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **24**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246743_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Noivern V (Full Art) 195/203](https://www.tcgplayer.com/product/246743)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.17 |
 
 
 
@@ -398,7 +765,8 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246742_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Noivern V 117/203](https://www.tcgplayer.com/product/246742)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.86 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246743_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Noivern V (Full Art) 195/203](https://www.tcgplayer.com/product/246743)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.25 |
 
 
 
@@ -414,7 +782,71 @@ Unique designs: **24**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197832_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Noivern GX SV78/SV94](https://www.tcgplayer.com/product/197832)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $19.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246742_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Noivern V 117/203](https://www.tcgplayer.com/product/246742)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197832_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Noivern GX SV78/SV94](https://www.tcgplayer.com/product/197832)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $19.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/179081_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Noivern - 77/111 (Cosmos Holo) 077/111](https://www.tcgplayer.com/product/179081)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/138595_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Noivern GX (Secret) 160/147](https://www.tcgplayer.com/product/138595)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $34.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/138593_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Noivern GX 99/147](https://www.tcgplayer.com/product/138593)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/107231_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Noivern 112/162](https://www.tcgplayer.com/product/107231)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/98025_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Noivern (#30 - Holo) 30/30](https://www.tcgplayer.com/product/98025)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/92257_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Noivern 77/111](https://www.tcgplayer.com/product/92257)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/92257_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Noivern 77/111](https://www.tcgplayer.com/product/92257)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

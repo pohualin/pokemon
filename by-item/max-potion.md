@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87266_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Max Potion - 2014 (Michikazu Tsuda) 94/98](https://www.tcgplayer.com/product/480902)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,6 +230,14 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87266_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Max Potion - 2012 (Chase Moloney) 94/98](https://www.tcgplayer.com/product/480577)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.25 |
 
 
@@ -126,7 +246,23 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87266_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Max Potion 94/98](https://www.tcgplayer.com/product/87266)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87266_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Max Potion 94/98](https://www.tcgplayer.com/product/87266)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +278,23 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131060_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Max Potion (Secret) 164/145](https://www.tcgplayer.com/product/131060)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.52 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131060_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Max Potion (Secret) 164/145](https://www.tcgplayer.com/product/131060)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.57 |
+
+
+
+
+
+
+
+
 
 
 
@@ -158,6 +310,14 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111634_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Max Potion 103/122](https://www.tcgplayer.com/product/111634)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
@@ -166,7 +326,23 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87267_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Max Potion (121 Secret Rare) 121/116](https://www.tcgplayer.com/product/87267)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $39.51 |
+
+
+
+
+
+
+
+
 
 
 

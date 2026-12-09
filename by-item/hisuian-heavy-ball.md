@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hisuian Heavy Ball - 2023 (Shao Tong Yen) 146/189](https://www.tcgplayer.com/product/542093)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,6 +230,14 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hisuian Heavy Ball - 2022 (Sebastian Lashmet) 146/189](https://www.tcgplayer.com/product/485001)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |
 
 
@@ -126,7 +246,23 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hisuian Heavy Ball 146/189](https://www.tcgplayer.com/product/272398)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hisuian Heavy Ball 146/189](https://www.tcgplayer.com/product/272398)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
 
 
 

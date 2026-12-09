@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **29**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675912_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Diglett (Energy Symbol Pattern) 100/217](https://www.tcgplayer.com/product/677072)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675912_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Diglett (Energy Symbol Pattern) 100/217](https://www.tcgplayer.com/product/677072)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675912_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Diglett 100/217](https://www.tcgplayer.com/product/675912)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516215_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Diglett 050/165](https://www.tcgplayer.com/product/516215)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241741_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Diglett 076/198](https://www.tcgplayer.com/product/241741)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **29**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219471_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Diglett 084/189](https://www.tcgplayer.com/product/219471)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219471_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Diglett 084/189](https://www.tcgplayer.com/product/219471)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189220_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Diglett 121/214](https://www.tcgplayer.com/product/189220)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **29**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189184_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Diglett 85/214](https://www.tcgplayer.com/product/189184)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189220_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Diglett 121/214](https://www.tcgplayer.com/product/189220)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189184_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Diglett 85/214](https://www.tcgplayer.com/product/189184)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **29**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157695_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Diglett 78/156](https://www.tcgplayer.com/product/157695)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157695_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Diglett 78/156](https://www.tcgplayer.com/product/157695)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **29**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126958_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Diglett 86/149](https://www.tcgplayer.com/product/126958)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -398,7 +765,56 @@ Unique designs: **29**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124068_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Diglett 55/108](https://www.tcgplayer.com/product/124068)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126958_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Diglett 86/149](https://www.tcgplayer.com/product/126958)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124068_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Diglett 55/108](https://www.tcgplayer.com/product/124068)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **29**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/113696_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Diglett 38/83](https://www.tcgplayer.com/product/113696)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/113696_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Diglett 38/83](https://www.tcgplayer.com/product/113696)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42390_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Diglett 047/102](https://www.tcgplayer.com/product/42390)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84826_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Diglett 61/102](https://www.tcgplayer.com/product/84826)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84824_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Diglett 72/127](https://www.tcgplayer.com/product/84824)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84822_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Diglett 50/100](https://www.tcgplayer.com/product/84822)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,6 +1166,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84820_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Diglett 106/165](https://www.tcgplayer.com/product/84820)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $4.73 |
 
 
@@ -606,7 +1198,39 @@ Unique designs: **29**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84819_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Diglett 52/82](https://www.tcgplayer.com/product/84819)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84819_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Diglett 52/82](https://www.tcgplayer.com/product/84819)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,6 @@ Unique designs: **29**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83961_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Brock's Diglett 067/132](https://www.tcgplayer.com/product/83961)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.77 |
 
 
 
@@ -654,7 +1277,56 @@ Unique designs: **29**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42491_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Diglett 071/130](https://www.tcgplayer.com/product/42491)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.72 |
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83961_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Brock's Diglett 067/132](https://www.tcgplayer.com/product/83961)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/42491_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Diglett 071/130](https://www.tcgplayer.com/product/42491)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

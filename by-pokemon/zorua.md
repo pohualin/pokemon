@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **39** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zorua 066/103](https://www.tcgplayer.com/product/728039)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726564_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zorua - 112/103](https://www.tcgplayer.com/product/726564)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.35 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zorua 066/103](https://www.tcgplayer.com/product/728039)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **31**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Zorua - 122/128](https://www.tcgplayer.com/product/716511)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **31**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/716488_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zorua 095/128](https://www.tcgplayer.com/product/716488)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726564_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zorua - 112/103](https://www.tcgplayer.com/product/726564)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.13 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623524_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zorua - 097/159 (Cosmos Holo)](https://www.tcgplayer.com/product/704448)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $2.04 |
 
 
 
@@ -238,10 +379,10 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623524_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zorua 097/159](https://www.tcgplayer.com/product/623524)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Zorua - 122/128](https://www.tcgplayer.com/product/716511)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -254,7 +395,138 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/696686_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Zorua - 145/128](https://www.tcgplayer.com/product/696686)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/716488_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zorua 095/128](https://www.tcgplayer.com/product/716488)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623524_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zorua - 097/159 (Cosmos Holo)](https://www.tcgplayer.com/product/704448)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $2.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623524_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zorua 097/159](https://www.tcgplayer.com/product/623524)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/696686_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Zorua - 145/128](https://www.tcgplayer.com/product/696686)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/675948_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [N's Zorua (Poke Ball) 136/217](https://www.tcgplayer.com/product/676960)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/675948_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [N's Zorua 136/217](https://www.tcgplayer.com/product/675948)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/675948_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [N's Zorua (Poke Ball) 136/217](https://www.tcgplayer.com/product/676960)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -318,7 +590,6 @@ Unique designs: **31**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642173_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zorua (Poke Ball Pattern) 061/086](https://www.tcgplayer.com/product/642415)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.65 |
 
 
 
@@ -334,7 +605,88 @@ Unique designs: **31**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642173_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zorua (Master Ball Pattern) 061/086](https://www.tcgplayer.com/product/642343)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $5.37 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/675948_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [N's Zorua 136/217](https://www.tcgplayer.com/product/675948)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642173_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zorua (Poke Ball Pattern) 061/086](https://www.tcgplayer.com/product/642415)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642173_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zorua (Master Ball Pattern) 061/086](https://www.tcgplayer.com/product/642343)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $5.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,6 @@ Unique designs: **31**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642255_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zorua - 142/086](https://www.tcgplayer.com/product/642255)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.16 |
 
 
 
@@ -382,7 +733,8 @@ Unique designs: **31**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/625181_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [N's Zorua - 189 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/625182)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $35.74 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642255_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zorua - 142/086](https://www.tcgplayer.com/product/642255)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $26.98 |
 
 
 
@@ -398,7 +750,71 @@ Unique designs: **31**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/625181_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [N's Zorua - 189](https://www.tcgplayer.com/product/625181)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/625181_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [N's Zorua - 189 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/625182)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $35.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/625181_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [N's Zorua - 189](https://www.tcgplayer.com/product/625181)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **31**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/560341_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zorua - 031/064](https://www.tcgplayer.com/product/560341)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/560341_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zorua - 031/064](https://www.tcgplayer.com/product/560341)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,6 @@ Unique designs: **31**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146714_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zorua 52/73](https://www.tcgplayer.com/product/146714)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
 
@@ -478,7 +925,56 @@ Unique designs: **31**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/283954_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hisuian Zorua 075/196](https://www.tcgplayer.com/product/283954)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146714_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zorua 52/73](https://www.tcgplayer.com/product/146714)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/283954_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hisuian Zorua 075/196](https://www.tcgplayer.com/product/283954)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253384_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zorua 170/264](https://www.tcgplayer.com/product/253384)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -526,7 +1038,6 @@ Unique designs: **31**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/246899_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Zorua 102/203](https://www.tcgplayer.com/product/246899)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -542,7 +1053,56 @@ Unique designs: **31**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/197784_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zorua SV25/SV94](https://www.tcgplayer.com/product/197784)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.10 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/246899_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Zorua 102/203](https://www.tcgplayer.com/product/246899)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/197784_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zorua SV25/SV94](https://www.tcgplayer.com/product/197784)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/149385_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zorua - SM83](https://www.tcgplayer.com/product/149385)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.43 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **31**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/107209_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Zorua (90)](https://www.tcgplayer.com/product/107209)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/107209_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Zorua (90)](https://www.tcgplayer.com/product/107209)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/98711_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Zorua (#23) 23/30](https://www.tcgplayer.com/product/98711)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90764_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zorua 72/146](https://www.tcgplayer.com/product/90764)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/90762_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Zorua (70)](https://www.tcgplayer.com/product/90762)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $1.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **31**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/90760_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zorua - BW12](https://www.tcgplayer.com/product/90760)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $74.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/90760_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zorua - BW12](https://www.tcgplayer.com/product/90760)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $76.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,6 +1486,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/90758_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Zorua - 9/12 009/012](https://www.tcgplayer.com/product/90758)<br>**Set:** McDonald's Promos 2011<br>**Rarity:** Promo<br>**Market:** $9.62 |
 
 
@@ -766,7 +1518,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/90757_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Zorua 70/114](https://www.tcgplayer.com/product/90757)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

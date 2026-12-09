@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew - 004/131 (Cosmos Holo)](https://www.tcgplayer.com/product/703841)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew - 004/131 (Cosmos Holo)](https://www.tcgplayer.com/product/703841)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew (Master Ball Pattern) 004/131](https://www.tcgplayer.com/product/610640)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.44 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew (Poke Ball Pattern) 004/131](https://www.tcgplayer.com/product/610539)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew (Master Ball Pattern) 004/131](https://www.tcgplayer.com/product/610640)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.48 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew 004/131](https://www.tcgplayer.com/product/610359)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -238,7 +413,88 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Budew - 016/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677005)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew (Poke Ball Pattern) 004/131](https://www.tcgplayer.com/product/610539)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Budew 004/131](https://www.tcgplayer.com/product/610359)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Budew - 016/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677005)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Budew - 016/217](https://www.tcgplayer.com/product/675828)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **5**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676033_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Budew - 221/217](https://www.tcgplayer.com/product/676033)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.09 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675828_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Budew - 016/217](https://www.tcgplayer.com/product/675828)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676033_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Budew - 221/217](https://www.tcgplayer.com/product/676033)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84010_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Budew 43/130](https://www.tcgplayer.com/product/84010)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $4.46 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84011_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Budew 33/100](https://www.tcgplayer.com/product/84011)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $10.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

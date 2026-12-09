@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Volcarona (Master Ball Pattern) 016/086](https://www.tcgplayer.com/product/642641)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $16.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642553_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volcarona - 100/086](https://www.tcgplayer.com/product/642553)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $45.61 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623456_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Volcarona 029/159](https://www.tcgplayer.com/product/623456)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642553_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volcarona - 100/086](https://www.tcgplayer.com/product/642553)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $45.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623456_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Volcarona 029/159](https://www.tcgplayer.com/product/623456)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509747_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volcarona - Armarouge 46 041/197](https://www.tcgplayer.com/product/557072)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509747_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volcarona 041/197](https://www.tcgplayer.com/product/509747)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509747_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volcarona - Armarouge 46 041/197](https://www.tcgplayer.com/product/557072)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509747_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volcarona 041/197](https://www.tcgplayer.com/product/509747)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241676_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Volcarona - 024/198 (#44 Cinderace Stamped)](https://www.tcgplayer.com/product/268165)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241676_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Volcarona - 024/198 (#27 Cinderace Stamped)](https://www.tcgplayer.com/product/268164)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.32 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241676_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Volcarona - 024/198 (#44 Cinderace Stamped)](https://www.tcgplayer.com/product/268165)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241676_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Volcarona - 024/198 (#27 Cinderace Stamped)](https://www.tcgplayer.com/product/268164)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246718_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Volcarona V (Full Art) 170/203](https://www.tcgplayer.com/product/246718)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.42 |
 
 
 
@@ -366,7 +701,56 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246715_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Volcarona V 021/203](https://www.tcgplayer.com/product/246715)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.02 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246718_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Volcarona V (Full Art) 170/203](https://www.tcgplayer.com/product/246718)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246715_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Volcarona V 021/203](https://www.tcgplayer.com/product/246715)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201641_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Volcarona GX (Secret) 252/236](https://www.tcgplayer.com/product/201641)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $21.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/201639_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Volcarona GX 35/236](https://www.tcgplayer.com/product/201639)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/126202_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Volcarona - 15/114 (Pokemon League) [4th Place] 015/114](https://www.tcgplayer.com/product/126205)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $21.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/126202_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Volcarona - 15/114 (Pokemon League) [2nd Place] 015/114](https://www.tcgplayer.com/product/126203)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $32.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/121004_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Volcarona 15/114](https://www.tcgplayer.com/product/121004)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/100622_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Volcarona (17)](https://www.tcgplayer.com/product/100622)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Holo Rare ★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90403_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Volcarona - BW40 (Prerelease)](https://www.tcgplayer.com/product/90403)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $32.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90405_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Volcarona (Team Plasma) 13/101](https://www.tcgplayer.com/product/90405)<br>**Set:** Plasma Blast<br>**Rarity:** Rare ★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **23**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90402_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Volcarona 21/101](https://www.tcgplayer.com/product/90402)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90402_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Volcarona 21/101](https://www.tcgplayer.com/product/90402)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

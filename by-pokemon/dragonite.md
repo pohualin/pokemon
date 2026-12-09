@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **71** across **38** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **60**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **60**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/710757_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Dragonite ex - 091](https://www.tcgplayer.com/product/710757)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.89 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **60**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675964_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Dragonite ex - 152/217](https://www.tcgplayer.com/product/704432)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $15.53 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/710757_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Dragonite ex - 091](https://www.tcgplayer.com/product/710757)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.79 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **60**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675964_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Dragonite ex - 152/217](https://www.tcgplayer.com/product/675964)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.49 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **60**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676107_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Dragonite ex - 295/217](https://www.tcgplayer.com/product/676107)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Hyper Rare Gold ◇<br>**Market:** $117.92 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675964_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Dragonite ex - 152/217](https://www.tcgplayer.com/product/704432)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $15.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675964_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Dragonite ex - 152/217](https://www.tcgplayer.com/product/675964)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676107_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Dragonite ex - 295/217](https://www.tcgplayer.com/product/676107)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Hyper Rare Gold ◇<br>**Market:** $117.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **60**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676083_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Dragonite ex - 271/217](https://www.tcgplayer.com/product/676083)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $22.08 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **60**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516712_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonite 149/165 (Cosmos Holo)](https://www.tcgplayer.com/product/662053)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $5.45 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676083_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Dragonite ex - 271/217](https://www.tcgplayer.com/product/676083)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $21.63 |
 
 
 
@@ -270,7 +494,6 @@ Unique designs: **60**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516712_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonite 149/165](https://www.tcgplayer.com/product/516712)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
 
 
 
@@ -286,7 +509,88 @@ Unique designs: **60**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/614381_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dragonite 012/015](https://www.tcgplayer.com/product/614381)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $4.89 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516712_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonite 149/165 (Cosmos Holo)](https://www.tcgplayer.com/product/662053)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $5.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516712_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonite 149/165](https://www.tcgplayer.com/product/516712)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $1.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/614381_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dragonite 012/015](https://www.tcgplayer.com/product/614381)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $4.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451784_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dragonite (Silver Tempest Stamped) 131/195](https://www.tcgplayer.com/product/547707)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $39.84 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **60**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451784_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dragonite - 131/195](https://www.tcgplayer.com/product/515350)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451784_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dragonite - 131/195](https://www.tcgplayer.com/product/515350)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **60**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451784_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dragonite 131/195](https://www.tcgplayer.com/product/451784)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451784_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dragonite 131/195](https://www.tcgplayer.com/product/451784)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $1.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **60**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509646_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dragonite ex 159/197](https://www.tcgplayer.com/product/509646)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509646_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dragonite ex 159/197](https://www.tcgplayer.com/product/509646)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,6 @@ Unique designs: **60**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/277014_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dragonite VSTAR (Secret) 081/078](https://www.tcgplayer.com/product/277014)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $41.00 |
 
 
 
@@ -446,8 +861,8 @@ Unique designs: **60**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/277006_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dragonite V (Full Art) 076/078](https://www.tcgplayer.com/product/277006)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.63 |
 
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/277014_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dragonite VSTAR (Secret) 081/078](https://www.tcgplayer.com/product/277014)<br>**Set:** Pokemon GO<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $41.21 |
 
 
 
@@ -462,7 +877,6 @@ Unique designs: **60**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/276964_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dragonite VSTAR 050/078](https://www.tcgplayer.com/product/276964)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.66 |
 
 
 
@@ -478,9 +892,9 @@ Unique designs: **60**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/276962_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Dragonite V 049/078](https://www.tcgplayer.com/product/276962)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.77 |
 
 
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/277006_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dragonite V (Full Art) 076/078](https://www.tcgplayer.com/product/277006)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.88 |
 
 
 
@@ -494,7 +908,6 @@ Unique designs: **60**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/275844_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Dragonite V - SWSH235](https://www.tcgplayer.com/product/275844)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.54 |
 
 
 
@@ -510,7 +923,122 @@ Unique designs: **60**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/275843_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dragonite VSTAR - SWSH236](https://www.tcgplayer.com/product/275843)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.74 |
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/276964_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dragonite VSTAR 050/078](https://www.tcgplayer.com/product/276964)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/276962_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Dragonite V 049/078](https://www.tcgplayer.com/product/276962)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/275844_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Dragonite V - SWSH235](https://www.tcgplayer.com/product/275844)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/275843_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dragonite VSTAR - SWSH236](https://www.tcgplayer.com/product/275843)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/195146_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dragonite - 151/236 (Cracked Ice Holo)](https://www.tcgplayer.com/product/196721)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $59.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,6 @@ Unique designs: **60**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/247298_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dragonite V - SWSH154](https://www.tcgplayer.com/product/247298)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.21 |
 
 
 
@@ -590,7 +1149,8 @@ Unique designs: **60**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/246758_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dragonite V (Alternate Full Art) 192/203](https://www.tcgplayer.com/product/246758)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $433.07 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/247298_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dragonite V - SWSH154](https://www.tcgplayer.com/product/247298)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.03 |
 
 
 
@@ -606,7 +1166,71 @@ Unique designs: **60**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/246757_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Dragonite V (Full Art) 191/203](https://www.tcgplayer.com/product/246757)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/246758_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dragonite V (Alternate Full Art) 192/203](https://www.tcgplayer.com/product/246758)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $431.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/246757_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Dragonite V (Full Art) 191/203](https://www.tcgplayer.com/product/246757)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/233835_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dragonite - 5/20 (Dragon Vault) 005/020](https://www.tcgplayer.com/product/233835)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $41.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1326,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/185033_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dragonite - 2/146 (National Championships) [Staff] 002/146](https://www.tcgplayer.com/product/185033)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $997.00 |
 
 
@@ -686,7 +1358,6 @@ Unique designs: **60**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/183906_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dragonite - 119/181 (Cosmos Holo)](https://www.tcgplayer.com/product/218439)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $7.07 |
 
 
 
@@ -702,7 +1373,56 @@ Unique designs: **60**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/183906_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dragonite 119/181](https://www.tcgplayer.com/product/183906)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $9.65 |
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/183906_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dragonite - 119/181 (Cosmos Holo)](https://www.tcgplayer.com/product/218439)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $7.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/183906_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Dragonite 119/181](https://www.tcgplayer.com/product/183906)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $9.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/195149_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Dragonite GX (Full Art) 229/236](https://www.tcgplayer.com/product/195149)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1518,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/98088_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Dragonite (Cosmos Holo) 52/108](https://www.tcgplayer.com/product/179683)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $170.81 |
 
 
@@ -782,7 +1550,39 @@ Unique designs: **60**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/98088_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Dragonite (52 Delta) 52/108](https://www.tcgplayer.com/product/98088)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $31.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/98088_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Dragonite (52 Delta) 52/108](https://www.tcgplayer.com/product/98088)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $31.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,6 +1614,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/175497_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dragonite GX (Full Art) 67/70](https://www.tcgplayer.com/product/175497)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $77.67 |
 
 
@@ -830,7 +1646,39 @@ Unique designs: **60**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/175450_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Dragonite GX 37/70](https://www.tcgplayer.com/product/175450)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/175450_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Dragonite GX 37/70](https://www.tcgplayer.com/product/175450)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/153312_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Dragonite - 83/116 (Cosmos Holo) 083/116](https://www.tcgplayer.com/product/153312)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $59.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1774,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/126968_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Dragonite 96/149](https://www.tcgplayer.com/product/126968)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $4.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1838,39 @@ Unique designs: **60**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/124085_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Dragonite EX 72/108](https://www.tcgplayer.com/product/124085)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/124085_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Dragonite EX 72/108](https://www.tcgplayer.com/product/124085)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1902,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/98087_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Dragonite (51)](https://www.tcgplayer.com/product/98087)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $4.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1966,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/92254_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Dragonite EX (108 Full Art) 108/111](https://www.tcgplayer.com/product/92254)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $166.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2030,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/86738_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Light Dragonite 014/105](https://www.tcgplayer.com/product/86738)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $699.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2094,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/84919_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Dragonite ex (Delta Species) 91/101](https://www.tcgplayer.com/product/84919)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $374.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2158,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/84917_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Dragonite (Delta Species) 3/113](https://www.tcgplayer.com/product/84917)<br>**Set:** EX Delta Species<br>**Rarity:** Holo Rare ★<br>**Market:** $449.50 |
 
 
@@ -1102,7 +2190,39 @@ Unique designs: **60**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/84916_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Dragonite 83/116](https://www.tcgplayer.com/product/84916)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $32.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/84916_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Dragonite 83/116](https://www.tcgplayer.com/product/84916)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $32.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1134,7 +2254,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/84914_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Dragonite 18/102](https://www.tcgplayer.com/product/84914)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $27.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1166,7 +2318,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84912_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Dragonite (43) 043/165](https://www.tcgplayer.com/product/84912)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $133.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1198,7 +2382,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84909_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Dragonite (Movie Promo) 05/53](https://www.tcgplayer.com/product/84909)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $57.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1230,7 +2446,39 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84586_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Dark Dragonite (22)](https://www.tcgplayer.com/product/84586)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $71.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1262,6 +2510,22 @@ Unique designs: **60**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84584_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Dark Dragonite (5) 05/82](https://www.tcgplayer.com/product/84584)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $535.91 |
 
 
@@ -1278,7 +2542,39 @@ Unique designs: **60**
 
 
 
-| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/44427_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Dragonite (19)](https://www.tcgplayer.com/product/44427)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $106.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/44427_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Dragonite (19)](https://www.tcgplayer.com/product/44427)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $106.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

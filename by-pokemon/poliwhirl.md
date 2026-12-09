@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550086_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwhirl 042/167](https://www.tcgplayer.com/product/550086)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poliwhirl - 176/165](https://www.tcgplayer.com/product/517034)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $34.36 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550086_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwhirl 042/167](https://www.tcgplayer.com/product/550086)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poliwhirl - 176/165](https://www.tcgplayer.com/product/517034)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $34.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283904_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poliwhirl 031/196](https://www.tcgplayer.com/product/283904)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/231416_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Poliwhirl - 37/95 (League Promo) 037/095](https://www.tcgplayer.com/product/231416)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $38.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126902_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Poliwhirl 31/149](https://www.tcgplayer.com/product/126902)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124037_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwhirl 24/108](https://www.tcgplayer.com/product/124037)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/107035)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $36.80 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124037_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwhirl 24/108](https://www.tcgplayer.com/product/124037)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/42380)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/107035)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $36.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/42380)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88268_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Poliwhirl 37/95](https://www.tcgplayer.com/product/88268)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $6.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **19**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88266_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Poliwhirl 68/115](https://www.tcgplayer.com/product/88266)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $2.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88266_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Poliwhirl 68/115](https://www.tcgplayer.com/product/88266)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $2.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **19**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88264_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Poliwhirl 089/165](https://www.tcgplayer.com/product/88264)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $27.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88264_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Poliwhirl 089/165](https://www.tcgplayer.com/product/88264)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $28.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88262_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Poliwhirl 44/75](https://www.tcgplayer.com/product/88262)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $13.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42520_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Poliwhirl 057/130](https://www.tcgplayer.com/product/42520)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42520_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Poliwhirl 057/130](https://www.tcgplayer.com/product/42520)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

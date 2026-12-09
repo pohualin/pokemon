@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/484990_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie - 2022 (Rikuto Ohashi)](https://www.tcgplayer.com/product/485026)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208495_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marnie - 169/202](https://www.tcgplayer.com/product/476085)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $3.11 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **7**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208495_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marnie - 169/202](https://www.tcgplayer.com/product/208812)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208495_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marnie - 169/202](https://www.tcgplayer.com/product/208812)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/245872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie - SWSH121](https://www.tcgplayer.com/product/245872)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $25.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/245872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie - SWSH121](https://www.tcgplayer.com/product/245872)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $24.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/223056_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Marnie 56/73](https://www.tcgplayer.com/product/223056)<br>**Set:** Champion's Path<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208496_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Marnie (Full Art) 200/202](https://www.tcgplayer.com/product/208496)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208496_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Marnie (Full Art) 200/202](https://www.tcgplayer.com/product/208496)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

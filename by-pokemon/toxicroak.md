@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560334_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Toxicroak 024/064](https://www.tcgplayer.com/product/560334)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **21**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488019_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Toxicroak ex - 131/198](https://www.tcgplayer.com/product/488019)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.59 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **21**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497530_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Toxicroak 115/193](https://www.tcgplayer.com/product/497530)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488019_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Toxicroak ex - 131/198](https://www.tcgplayer.com/product/488019)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.58 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **21**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/490090_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Toxicroak ex - 232/198](https://www.tcgplayer.com/product/490090)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497530_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Toxicroak 115/193](https://www.tcgplayer.com/product/497530)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/490090_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Toxicroak ex - 232/198](https://www.tcgplayer.com/product/490090)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90013_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Toxicroak G - DP41](https://www.tcgplayer.com/product/90013)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $66.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **21**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90012_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Toxicroak G 40/127](https://www.tcgplayer.com/product/90012)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $1.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90012_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Toxicroak G 40/127](https://www.tcgplayer.com/product/90012)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90008_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Toxicroak 31/100](https://www.tcgplayer.com/product/90008)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **21**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253380_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Toxicroak 166/264](https://www.tcgplayer.com/product/253380)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253380_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Toxicroak 166/264](https://www.tcgplayer.com/product/253380)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/165716_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Toxicroak 64/131](https://www.tcgplayer.com/product/165716)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/138537_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Toxicroak 55/147](https://www.tcgplayer.com/product/138537)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/91240_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Toxicroak EX (102 Full Art) 102/106](https://www.tcgplayer.com/product/91240)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90011_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Toxicroak 63/113](https://www.tcgplayer.com/product/90011)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **21**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90009_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Toxicroak 11/99](https://www.tcgplayer.com/product/90009)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90009_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Toxicroak 11/99](https://www.tcgplayer.com/product/90009)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $3.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -543,6 +1087,22 @@ Unique designs: **21**
 
 
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90007_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Toxicroak 36/123](https://www.tcgplayer.com/product/90007)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

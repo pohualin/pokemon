@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716492_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hydreigon 099/128](https://www.tcgplayer.com/product/716492)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716492_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hydreigon 099/128](https://www.tcgplayer.com/product/716492)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642278_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hydreigon ex - 161/086](https://www.tcgplayer.com/product/642278)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.03 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642177_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hydreigon ex 067/086](https://www.tcgplayer.com/product/642177)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.42 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642278_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hydreigon ex - 161/086](https://www.tcgplayer.com/product/642278)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642177_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hydreigon ex 067/086](https://www.tcgplayer.com/product/642177)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589967_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hydreigon ex - 240/191](https://www.tcgplayer.com/product/589967)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.12 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/589966_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hydreigon ex - 223/191](https://www.tcgplayer.com/product/589966)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.83 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589967_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hydreigon ex - 240/191](https://www.tcgplayer.com/product/589967)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.10 |
 
 
 
@@ -270,7 +494,6 @@ Unique designs: **28**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/589965_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hydreigon ex - 119/191](https://www.tcgplayer.com/product/589965)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
 
 
 
@@ -286,7 +509,8 @@ Unique designs: **28**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hydreigon (Cosmos Holo) 140/193](https://www.tcgplayer.com/product/556978)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $20.58 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/589966_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hydreigon ex - 223/191](https://www.tcgplayer.com/product/589966)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.74 |
 
 
 
@@ -302,7 +526,103 @@ Unique designs: **28**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hydreigon 140/193](https://www.tcgplayer.com/product/497645)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/589965_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hydreigon ex - 119/191](https://www.tcgplayer.com/product/589965)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hydreigon (Cosmos Holo) 140/193](https://www.tcgplayer.com/product/556978)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $20.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hydreigon 140/193](https://www.tcgplayer.com/product/497645)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219423_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hydreigon - 110/189 [Thank You]](https://www.tcgplayer.com/product/228310)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/91392_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hydreigon - 98/124 (Cosmos Holo) 098/124](https://www.tcgplayer.com/product/227089)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/218582_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hydreigon - SWSH037 (Prerelease)](https://www.tcgplayer.com/product/218583)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/175431_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hydreigon 33/70](https://www.tcgplayer.com/product/175431)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/173089_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hydreigon - 62/111 (Cracked Ice Holo) 062/111](https://www.tcgplayer.com/product/173089)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,6 @@ Unique designs: **28**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/121213_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hydreigon BREAK 87/114](https://www.tcgplayer.com/product/121213)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.20 |
 
 
 
@@ -510,7 +989,8 @@ Unique designs: **28**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/121212_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Hydreigon 86/114](https://www.tcgplayer.com/product/121212)<br>**Set:** XY - Steam Siege<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/121213_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hydreigon BREAK 87/114](https://www.tcgplayer.com/product/121213)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.29 |
 
 
 
@@ -526,7 +1006,71 @@ Unique designs: **28**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/98139_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Hydreigon EX (103 Full Art) 103/108](https://www.tcgplayer.com/product/98139)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/121212_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Hydreigon 86/114](https://www.tcgplayer.com/product/121212)<br>**Set:** XY - Steam Siege<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/98139_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Hydreigon EX (103 Full Art) 103/108](https://www.tcgplayer.com/product/98139)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/94642_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Hydreigon 74/119](https://www.tcgplayer.com/product/94642)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86243_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hydreigon 99/113](https://www.tcgplayer.com/product/86243)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $11.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **28**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86241_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Hydreigon (97)](https://www.tcgplayer.com/product/86241)<br>**Set:** Dragons Exalted<br>**Rarity:** Holo Rare ★<br>**Market:** $4.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86241_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Hydreigon (97)](https://www.tcgplayer.com/product/86241)<br>**Set:** Dragons Exalted<br>**Rarity:** Holo Rare ★<br>**Market:** $4.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86239_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Hydreigon 79/101](https://www.tcgplayer.com/product/86239)<br>**Set:** Noble Victories<br>**Rarity:** Holo Rare ★<br>**Market:** $10.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

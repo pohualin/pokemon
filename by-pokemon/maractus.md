@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642457_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maractus (Poke Ball Pattern) 008/086](https://www.tcgplayer.com/product/642702)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642457_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maractus (Poke Ball Pattern) 008/086](https://www.tcgplayer.com/product/642702)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642457_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maractus 008/086](https://www.tcgplayer.com/product/642457)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
@@ -206,7 +398,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642542_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Maractus - 093/086](https://www.tcgplayer.com/product/642542)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.50 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maractus - 160/159](https://www.tcgplayer.com/product/623587)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.79 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642542_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Maractus - 093/086](https://www.tcgplayer.com/product/642542)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maractus - 160/159](https://www.tcgplayer.com/product/623587)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534136_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Maractus 003/091](https://www.tcgplayer.com/product/534136)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253086_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Maractus 012/264](https://www.tcgplayer.com/product/253086)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253086_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Maractus 012/264](https://www.tcgplayer.com/product/253086)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/91143_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Maractus 10/106](https://www.tcgplayer.com/product/91143)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87190_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Maractus 16/124](https://www.tcgplayer.com/product/87190)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87188_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Maractus (12)](https://www.tcgplayer.com/product/87188)<br>**Set:** Black and White<br>**Rarity:** Rare ★<br>**Market:** $1.07 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87187_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Maractus (11)](https://www.tcgplayer.com/product/87187)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

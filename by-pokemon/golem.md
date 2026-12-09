@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623473_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Golem 046/159](https://www.tcgplayer.com/product/623473)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517021_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golem ex - 189/165](https://www.tcgplayer.com/product/517021)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.71 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623473_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Golem 046/159](https://www.tcgplayer.com/product/623473)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516574_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golem ex - 076/165](https://www.tcgplayer.com/product/516574)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.05 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253342_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golem 137/264](https://www.tcgplayer.com/product/253342)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517021_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golem ex - 189/165](https://www.tcgplayer.com/product/517021)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516574_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golem ex - 076/165](https://www.tcgplayer.com/product/516574)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253342_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golem 137/264](https://www.tcgplayer.com/product/253342)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197679_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golem 35/68](https://www.tcgplayer.com/product/197679)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183810_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Golem 37/181](https://www.tcgplayer.com/product/183810)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149129_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Golem GX (Secret) 113/111](https://www.tcgplayer.com/product/149129)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149057_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Golem GX 34/111](https://www.tcgplayer.com/product/149057)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113704_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Golem EX 46/83](https://www.tcgplayer.com/product/113704)<br>**Set:** Generations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/91180_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Golem 47/106](https://www.tcgplayer.com/product/91180)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **28**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85831_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golem ex 91/97](https://www.tcgplayer.com/product/85831)<br>**Set:** EX Dragon<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $80.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85831_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golem ex 91/97](https://www.tcgplayer.com/product/85831)<br>**Set:** EX Dragon<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $82.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85829_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Golem 19/99](https://www.tcgplayer.com/product/85829)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85827_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Golem 6/92](https://www.tcgplayer.com/product/85827)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $14.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85825_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Golem 148/144](https://www.tcgplayer.com/product/85825)<br>**Set:** Skyridge<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $350.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85822_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Golem 024/110](https://www.tcgplayer.com/product/85822)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $5.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83967_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Brock's Golem 020/132](https://www.tcgplayer.com/product/83967)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $34.84 |
 
 
@@ -590,7 +1166,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/44438_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Golem 36/62](https://www.tcgplayer.com/product/44438)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $6.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

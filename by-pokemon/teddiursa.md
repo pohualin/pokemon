@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Teddiursa 122/189](https://www.tcgplayer.com/product/272359)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246848_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Teddiursa 126/203](https://www.tcgplayer.com/product/246848)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272359_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Teddiursa 122/189](https://www.tcgplayer.com/product/272359)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219336_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Teddiursa 138/189](https://www.tcgplayer.com/product/219336)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246848_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Teddiursa 126/203](https://www.tcgplayer.com/product/246848)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219336_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Teddiursa 138/189](https://www.tcgplayer.com/product/219336)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/107240_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Teddiursa 121/162](https://www.tcgplayer.com/product/107240)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/107240_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Teddiursa 121/162](https://www.tcgplayer.com/product/107240)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89861_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Teddiursa 75/101](https://www.tcgplayer.com/product/89861)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89861_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Teddiursa 75/101](https://www.tcgplayer.com/product/89861)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89859_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Teddiursa 65/95](https://www.tcgplayer.com/product/89859)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $1.02 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89858_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Teddiursa 105/123](https://www.tcgplayer.com/product/89858)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $7.18 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89859_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Teddiursa 65/95](https://www.tcgplayer.com/product/89859)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $1.05 |
 
 
 
@@ -318,7 +590,6 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89857_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Teddiursa 77/115](https://www.tcgplayer.com/product/89857)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $1.79 |
 
 
 
@@ -334,7 +605,88 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89856_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Teddiursa 109/144](https://www.tcgplayer.com/product/89856)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $21.23 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89858_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Teddiursa 105/123](https://www.tcgplayer.com/product/89858)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $7.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89857_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Teddiursa 77/115](https://www.tcgplayer.com/product/89857)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89856_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Teddiursa 109/144](https://www.tcgplayer.com/product/89856)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $20.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -351,6 +703,22 @@ Unique designs: **13**
 
 
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89855_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Teddiursa 65/75](https://www.tcgplayer.com/product/89855)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $5.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

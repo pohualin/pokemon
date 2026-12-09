@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lunatone - 074/132 (Cosmos Holo)](https://www.tcgplayer.com/product/703861)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.39 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lunatone - 074/132 (Non-Holo)](https://www.tcgplayer.com/product/696440)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lunatone - 074/132](https://www.tcgplayer.com/product/671625)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lunatone - 074/132 (Non-Holo)](https://www.tcgplayer.com/product/696440)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lunatone - 074/132](https://www.tcgplayer.com/product/671625)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675917_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lunatone (Energy Symbol Pattern) 105/217](https://www.tcgplayer.com/product/677077)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675917_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lunatone (Dusk Ball) 105/217](https://www.tcgplayer.com/product/676937)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675917_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lunatone (Energy Symbol Pattern) 105/217](https://www.tcgplayer.com/product/677077)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675917_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lunatone (Dusk Ball) 105/217](https://www.tcgplayer.com/product/676937)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654598_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lunatone - 004 [Staff]](https://www.tcgplayer.com/product/656825)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $60.82 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654598_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lunatone - 004](https://www.tcgplayer.com/product/654598)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $14.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654598_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lunatone - 004](https://www.tcgplayer.com/product/654598)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $14.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509871_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lunatone 092/197](https://www.tcgplayer.com/product/509871)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478179_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lunatone 062/159](https://www.tcgplayer.com/product/478179)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478179_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lunatone 062/159](https://www.tcgplayer.com/product/478179)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86924_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lunatone (36) - 2006 (Miska Saari)](https://www.tcgplayer.com/product/477785)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,6 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478028_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lunatone GG11/GG70](https://www.tcgplayer.com/product/478028)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.26 |
 
 
 
@@ -446,7 +861,56 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86925_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lunatone (20) - 2006 (Miska Saari)](https://www.tcgplayer.com/product/477779)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.99 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478028_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lunatone GG11/GG70](https://www.tcgplayer.com/product/478028)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86925_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lunatone (20) - 2006 (Miska Saari)](https://www.tcgplayer.com/product/477779)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $3.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,6 @@ Unique designs: **18**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276972_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lunatone 034/078](https://www.tcgplayer.com/product/276972)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -494,7 +957,56 @@ Unique designs: **18**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/219447_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lunatone 072/189](https://www.tcgplayer.com/product/219447)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276972_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lunatone 034/078](https://www.tcgplayer.com/product/276972)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/219447_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lunatone 072/189](https://www.tcgplayer.com/product/219447)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/138554_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lunatone 68/147](https://www.tcgplayer.com/product/138554)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,6 @@ Unique designs: **18**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86929_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lunatone 73/135](https://www.tcgplayer.com/product/86929)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.92 |
 
 
 
@@ -574,7 +1117,56 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86928_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lunatone 25/102](https://www.tcgplayer.com/product/86928)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86929_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lunatone 73/135](https://www.tcgplayer.com/product/86929)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86928_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lunatone 25/102](https://www.tcgplayer.com/product/86928)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1198,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86926_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lunatone 76/106](https://www.tcgplayer.com/product/86926)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
@@ -622,7 +1230,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86923_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lunatone 8/100](https://www.tcgplayer.com/product/86923)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $43.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

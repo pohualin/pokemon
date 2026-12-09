@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83763_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bebe's Search - 2010 (Yuka Furusawa) 89/111](https://www.tcgplayer.com/product/480011)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83763_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bebe's Search - 2010 (Michael Pramawat) 89/111](https://www.tcgplayer.com/product/479999)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83763_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bebe's Search - 2009 (Jason Martinez) 89/111](https://www.tcgplayer.com/product/479861)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,6 +294,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83763_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bebe's Search - 2009 (Tsubasa Nakamura) 89/111](https://www.tcgplayer.com/product/479859)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.15 |
 
 
@@ -158,7 +310,23 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83763_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bebe's Search 89/111](https://www.tcgplayer.com/product/83763)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83763_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bebe's Search 89/111](https://www.tcgplayer.com/product/83763)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +342,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83762_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bebe's Search - 2008 (Dylan Lefavour) 119/132](https://www.tcgplayer.com/product/479749)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $6.00 |
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +374,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83761_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bebe's Search - 109/123 (Cosmos Holofoil)](https://www.tcgplayer.com/product/177128)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.31 |
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +406,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/123194_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bebe's Search - 89/111 (League Promo) 089/111](https://www.tcgplayer.com/product/123194)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
 
 
 

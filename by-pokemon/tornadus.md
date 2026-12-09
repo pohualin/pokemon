@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tornadus 085/103](https://www.tcgplayer.com/product/726544)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tornadus 085/103](https://www.tcgplayer.com/product/726544)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644835_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tornadus - 210](https://www.tcgplayer.com/product/644835)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644835_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tornadus - 210](https://www.tcgplayer.com/product/644835)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus (Master Ball Pattern) 078/086](https://www.tcgplayer.com/product/642361)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $10.20 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus 078/086](https://www.tcgplayer.com/product/642193)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus 078/086](https://www.tcgplayer.com/product/642193)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263849_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tornadus - 126/172](https://www.tcgplayer.com/product/489327)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89978_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tornadus EX - 2012 (Zachary Bokhari) 90/108](https://www.tcgplayer.com/product/480641)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226600_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tornadus - 142/185 (Cosmos Holo)](https://www.tcgplayer.com/product/266915)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241807_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tornadus VMAX (Secret) 209/198](https://www.tcgplayer.com/product/241807)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241805_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tornadus V (Alternate Full Art) 185/198](https://www.tcgplayer.com/product/241805)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.27 |
 
 
@@ -414,7 +814,6 @@ Unique designs: **23**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241804_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tornadus V (Full Art) 184/198](https://www.tcgplayer.com/product/241804)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.87 |
 
 
 
@@ -430,7 +829,56 @@ Unique designs: **23**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241803_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tornadus V 124/198](https://www.tcgplayer.com/product/241803)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241804_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tornadus V (Full Art) 184/198](https://www.tcgplayer.com/product/241804)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241803_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tornadus V 124/198](https://www.tcgplayer.com/product/241803)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/170033_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Tornadus GX - SM134](https://www.tcgplayer.com/product/170033)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89979_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Tornadus EX - BW96 (Prerelease)](https://www.tcgplayer.com/product/89979)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $19.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89982_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Tornadus EX (Team Plasma) (114 Full Art) 114/116](https://www.tcgplayer.com/product/89982)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $126.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89980_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Tornadus EX (108 Full Art) 108/108](https://www.tcgplayer.com/product/89980)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $80.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89976_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Tornadus 108/113](https://www.tcgplayer.com/product/89976)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89974_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Tornadus 89/98](https://www.tcgplayer.com/product/89974)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

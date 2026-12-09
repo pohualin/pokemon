@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **49** across **30** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716510_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lugia 121/128](https://www.tcgplayer.com/product/716510)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **40**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/86905_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lugia 149/147](https://www.tcgplayer.com/product/714386)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $137.11 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716510_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lugia 121/128](https://www.tcgplayer.com/product/716510)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/86905_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lugia 149/147](https://www.tcgplayer.com/product/714386)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $134.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610437_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lugia ex (Prismatic Evolutions Stamped) 082/131](https://www.tcgplayer.com/product/657882)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $7.80 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610437_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lugia ex 082/131](https://www.tcgplayer.com/product/610437)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.26 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610437_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lugia ex (Prismatic Evolutions Stamped) 082/131](https://www.tcgplayer.com/product/657882)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $7.77 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/450289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lugia V - 2023 (Gabriel Fernandez) 138/195](https://www.tcgplayer.com/product/541767)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610437_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lugia ex 082/131](https://www.tcgplayer.com/product/610437)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/450289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lugia V - 2023 (Gabriel Fernandez) 138/195](https://www.tcgplayer.com/product/541767)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/450289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lugia V 138/195](https://www.tcgplayer.com/product/450289)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.23 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451396_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lugia VSTAR - 2023 (Gabriel Fernandez) 139/195](https://www.tcgplayer.com/product/541766)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.82 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/450289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lugia V 138/195](https://www.tcgplayer.com/product/450289)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451396_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lugia VSTAR - 2023 (Gabriel Fernandez) 139/195](https://www.tcgplayer.com/product/541766)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451396_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lugia VSTAR 139/195](https://www.tcgplayer.com/product/451396)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.05 |
 
 
 
@@ -334,7 +637,8 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527905_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lugia ex 017/034](https://www.tcgplayer.com/product/527905)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.72 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451396_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lugia VSTAR 139/195](https://www.tcgplayer.com/product/451396)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.80 |
 
 
 
@@ -350,7 +654,71 @@ Unique designs: **40**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/505996_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lugia V - SWSH301](https://www.tcgplayer.com/product/505996)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $43.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527905_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lugia ex 017/034](https://www.tcgplayer.com/product/527905)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/505996_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lugia V - SWSH301](https://www.tcgplayer.com/product/505996)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $43.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86912_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lugia ex 105/115](https://www.tcgplayer.com/product/86912)<br>**Set:** EX Unseen Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2500.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **40**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451995_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lugia VSTAR (Secret) (202)](https://www.tcgplayer.com/product/451995)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451995_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lugia VSTAR (Secret) (202)](https://www.tcgplayer.com/product/451995)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **40**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451833_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lugia V (Full Art) 185/195](https://www.tcgplayer.com/product/451833)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451833_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lugia V (Full Art) 185/195](https://www.tcgplayer.com/product/451833)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,6 @@ Unique designs: **40**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226588_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lugia 132/185](https://www.tcgplayer.com/product/226588)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $1.87 |
 
 
 
@@ -494,7 +957,56 @@ Unique designs: **40**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/224363_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lugia - SWSH069 (Prerelease)](https://www.tcgplayer.com/product/224364)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $43.81 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226588_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lugia 132/185](https://www.tcgplayer.com/product/226588)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/224363_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lugia - SWSH069 (Prerelease)](https://www.tcgplayer.com/product/224364)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $43.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97708_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lugia - 29/115 (Pokemon Rocks America) 029/115](https://www.tcgplayer.com/product/221299)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $127.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **40**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/219340_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lugia 140/189](https://www.tcgplayer.com/product/219340)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/219340_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lugia 140/189](https://www.tcgplayer.com/product/219340)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,6 +1166,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/178982_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lugia GX (Secret) 227/214](https://www.tcgplayer.com/product/178982)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $422.68 |
 
 
@@ -606,7 +1198,39 @@ Unique designs: **40**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/178981_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lugia GX (Full Art) 207/214](https://www.tcgplayer.com/product/178981)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $135.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/178981_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lugia GX (Full Art) 207/214](https://www.tcgplayer.com/product/178981)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $145.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/148428_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Shining Lugia - SM82](https://www.tcgplayer.com/product/148428)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $158.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1326,22 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/121950_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lugia XY156](https://www.tcgplayer.com/product/121950)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $52.85 |
 
 
@@ -686,7 +1358,6 @@ Unique designs: **40**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/117854_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Lugia BREAK 79/124](https://www.tcgplayer.com/product/117854)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $46.80 |
 
 
 
@@ -702,7 +1373,56 @@ Unique designs: **40**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/117853_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lugia 78/124](https://www.tcgplayer.com/product/117853)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $7.18 |
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/117854_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Lugia BREAK 79/124](https://www.tcgplayer.com/product/117854)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $46.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/117853_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lugia 78/124](https://www.tcgplayer.com/product/117853)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $7.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/101490_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Lugia EX 68/98](https://www.tcgplayer.com/product/101490)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86915_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Lugia EX (Team Plasma) 102/113](https://www.tcgplayer.com/product/86915)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $83.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86913_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Lugia EX (Team Plasma) 108/135](https://www.tcgplayer.com/product/86913)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $126.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/86910_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Lugia 15/95](https://www.tcgplayer.com/product/86910)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $207.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1710,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86908_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Lugia 14/132](https://www.tcgplayer.com/product/86908)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $432.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1774,39 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/86906_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Lugia 29/115](https://www.tcgplayer.com/product/86906)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $34.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1838,39 @@ Unique designs: **40**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/86903_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Lugia 009/111](https://www.tcgplayer.com/product/86903)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $901.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/86903_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Lugia 009/111](https://www.tcgplayer.com/product/86903)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $1,300.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

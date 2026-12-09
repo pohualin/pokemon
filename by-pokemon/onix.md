@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **33** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **33**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654409_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Onix 070/132](https://www.tcgplayer.com/product/654409)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **33**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527895_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Onix 010/034](https://www.tcgplayer.com/product/527895)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $10.77 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654409_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Onix 070/132](https://www.tcgplayer.com/product/654409)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527895_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Onix 010/034](https://www.tcgplayer.com/product/527895)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $10.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **33**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516664_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Onix 095/165](https://www.tcgplayer.com/product/516664)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516664_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Onix 095/165](https://www.tcgplayer.com/product/516664)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87880_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Onix 69/109](https://www.tcgplayer.com/product/87880)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $1.15 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **33**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276981_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Onix 036/078](https://www.tcgplayer.com/product/276981)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276981_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Onix 036/078](https://www.tcgplayer.com/product/276981)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **33**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/234244_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Onix 068/163](https://www.tcgplayer.com/product/234244)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/234244_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Onix 068/163](https://www.tcgplayer.com/product/234244)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/200973_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Onix - 9/12 009/012](https://www.tcgplayer.com/product/200973)<br>**Set:** McDonald's Promos 2019<br>**Rarity:** Promo<br>**Market:** $9.29 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **33**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/197680_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Onix GX 36/68](https://www.tcgplayer.com/product/197680)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/197680_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Onix GX 36/68](https://www.tcgplayer.com/product/197680)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/178922_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Onix 109/214](https://www.tcgplayer.com/product/178922)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/125157_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Onix 71](https://www.tcgplayer.com/product/125157)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.71 |
 
 
@@ -430,7 +846,6 @@ Unique designs: **33**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/124074_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Onix 61/108](https://www.tcgplayer.com/product/124074)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -446,7 +861,56 @@ Unique designs: **33**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42400_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Onix 056/102](https://www.tcgplayer.com/product/107053)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $32.57 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/124074_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Onix 61/108](https://www.tcgplayer.com/product/124074)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42400_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Onix 056/102](https://www.tcgplayer.com/product/107053)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $33.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87886_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Onix 61/116](https://www.tcgplayer.com/product/87886)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.73 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **33**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87885_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Onix (57)](https://www.tcgplayer.com/product/87885)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87885_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Onix (57)](https://www.tcgplayer.com/product/87885)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87883_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Onix 69/100](https://www.tcgplayer.com/product/87883)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **33**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87881_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Onix 65/115](https://www.tcgplayer.com/product/87881)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87881_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Onix 65/115](https://www.tcgplayer.com/product/87881)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **33**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87878_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Onix 098/147](https://www.tcgplayer.com/product/87878)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87878_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Onix 098/147](https://www.tcgplayer.com/product/87878)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **33**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87876_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Onix 71/100](https://www.tcgplayer.com/product/87876)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87876_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Onix 71/100](https://www.tcgplayer.com/product/87876)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/83975_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Brock's Onix (69) 069/132](https://www.tcgplayer.com/product/83975)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $8.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/46477_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Onix 03/18](https://www.tcgplayer.com/product/46477)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $66.38 |
 
 
@@ -702,7 +1390,39 @@ Unique designs: **33**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/42535_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Onix 084/130](https://www.tcgplayer.com/product/42535)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/42535_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Onix 084/130](https://www.tcgplayer.com/product/42535)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

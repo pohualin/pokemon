@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **46** across **32** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **39**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **39**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kangaskhan - 114/128 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729920)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **39**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kangaskhan 114/128](https://www.tcgplayer.com/product/716506)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kangaskhan - 114/128 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729920)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **39**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675974_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Kangaskhan ex 162/217](https://www.tcgplayer.com/product/675974)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.65 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **39**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654443_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Kangaskhan ex - 104/132](https://www.tcgplayer.com/product/671629)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $21.22 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kangaskhan 114/128](https://www.tcgplayer.com/product/716506)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **39**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654443_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Kangaskhan ex - 104/132](https://www.tcgplayer.com/product/654443)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.72 |
 
 
 
@@ -238,10 +379,10 @@ Unique designs: **39**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/668509_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Kangaskhan ex - 025](https://www.tcgplayer.com/product/668509)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.26 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675974_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Kangaskhan ex 162/217](https://www.tcgplayer.com/product/675974)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.61 |
 
 
 
@@ -254,7 +395,6 @@ Unique designs: **39**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654521_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Kangaskhan ex - 182/132](https://www.tcgplayer.com/product/654521)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $63.38 |
 
 
 
@@ -270,11 +410,11 @@ Unique designs: **39**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/654503_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Kangaskhan ex - 164/132](https://www.tcgplayer.com/product/654503)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.37 |
 
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654443_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Kangaskhan ex - 104/132](https://www.tcgplayer.com/product/671629)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $21.20 |
 
 
 
@@ -286,7 +426,6 @@ Unique designs: **39**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/637413_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kangaskhan - 202 (Cosmos Holo)](https://www.tcgplayer.com/product/637413)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.56 |
 
 
 
@@ -302,12 +441,12 @@ Unique designs: **39**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/633004_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kangaskhan - 204/182](https://www.tcgplayer.com/product/633004)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.56 |
 
 
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654443_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Kangaskhan ex - 104/132](https://www.tcgplayer.com/product/654443)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.48 |
 
 
 
@@ -318,7 +457,204 @@ Unique designs: **39**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/632956_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kangaskhan - 151/182](https://www.tcgplayer.com/product/632956)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/668509_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Kangaskhan ex - 025](https://www.tcgplayer.com/product/668509)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654521_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Kangaskhan ex - 182/132](https://www.tcgplayer.com/product/654521)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $64.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/654503_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Kangaskhan ex - 164/132](https://www.tcgplayer.com/product/654503)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/637413_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kangaskhan - 202 (Cosmos Holo)](https://www.tcgplayer.com/product/637413)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/633004_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kangaskhan - 204/182](https://www.tcgplayer.com/product/633004)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/632956_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kangaskhan - 151/182](https://www.tcgplayer.com/product/632956)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/519482_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kangaskhan ex - 055](https://www.tcgplayer.com/product/519482)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.29 |
 
 
@@ -366,7 +718,6 @@ Unique designs: **39**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/517024_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kangaskhan ex - 190/165](https://www.tcgplayer.com/product/517024)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.86 |
 
 
 
@@ -382,7 +733,56 @@ Unique designs: **39**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/516581_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kangaskhan ex - 115/165](https://www.tcgplayer.com/product/516581)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.95 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/517024_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kangaskhan ex - 190/165](https://www.tcgplayer.com/product/517024)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/516581_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kangaskhan ex - 115/165](https://www.tcgplayer.com/product/516581)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/91216_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Kangaskhan EX - 2014 (Michikazu Tsuda) 79/106](https://www.tcgplayer.com/product/480901)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.11 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **39**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/91216_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Kangaskhan EX 79/106](https://www.tcgplayer.com/product/91216)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/91216_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Kangaskhan EX 79/106](https://www.tcgplayer.com/product/91216)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/91215_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Kangaskhan EX 78/106](https://www.tcgplayer.com/product/91215)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/219328_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Kangaskhan - 133/189](https://www.tcgplayer.com/product/220095)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/219082_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Kangaskhan - 55/70 (#53 Charizard Stamped) 055/070](https://www.tcgplayer.com/product/219083)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/218574_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Kangaskhan - SWSH038 (Prerelease) [Staff]](https://www.tcgplayer.com/product/218576)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $98.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **39**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197692_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Kangaskhan 47/68](https://www.tcgplayer.com/product/197692)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197692_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Kangaskhan 47/68](https://www.tcgplayer.com/product/197692)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **39**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/192084_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Kangaskhan GX - SM188](https://www.tcgplayer.com/product/192084)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/192084_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Kangaskhan GX - SM188](https://www.tcgplayer.com/product/192084)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/175485_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Kangaskhan 55/70](https://www.tcgplayer.com/product/175485)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/126971_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Kangaskhan 99/149](https://www.tcgplayer.com/product/126971)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,6 +1422,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/106983_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Kangaskhan (21)](https://www.tcgplayer.com/product/106983)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $17.73 |
 
 
@@ -734,7 +1454,39 @@ Unique designs: **39**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/91247_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [M Kangaskhan EX (109 Secret Rare) 109/106](https://www.tcgplayer.com/product/91247)<br>**Set:** XY - Flashfire<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $73.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/91247_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [M Kangaskhan EX (109 Secret Rare) 109/106](https://www.tcgplayer.com/product/91247)<br>**Set:** XY - Flashfire<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $72.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1518,39 @@ Unique designs: **39**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86424_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Kangaskhan 71/101](https://www.tcgplayer.com/product/86424)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86424_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Kangaskhan 71/101](https://www.tcgplayer.com/product/86424)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1582,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/86422_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Kangaskhan 38/100](https://www.tcgplayer.com/product/86422)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1646,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86420_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Kangaskhan 088/147](https://www.tcgplayer.com/product/86420)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $14.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1710,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/45131_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Kangaskhan (5) 05/64](https://www.tcgplayer.com/product/45131)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $85.25 |
 
 
@@ -878,7 +1742,39 @@ Unique designs: **39**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/42498_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Kangaskhan 026/130](https://www.tcgplayer.com/product/42498)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $6.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/42498_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Kangaskhan 026/130](https://www.tcgplayer.com/product/42498)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $6.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

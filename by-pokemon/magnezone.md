@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **41** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **33**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589994_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magnezone 060/191](https://www.tcgplayer.com/product/589994)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589994_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magnezone 060/191](https://www.tcgplayer.com/product/589994)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **33**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/486612_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magnezone ex - 065/198](https://www.tcgplayer.com/product/486612)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **33**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509829_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magnezone 065/197](https://www.tcgplayer.com/product/509829)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/486612_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magnezone ex - 065/198](https://www.tcgplayer.com/product/486612)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509829_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magnezone 065/197](https://www.tcgplayer.com/product/509829)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/484944_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magnezone (Japanese 11th Movie Commemoration Set) 004/009](https://www.tcgplayer.com/product/484944)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $11.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87118_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magnezone - 2011 (Gustavo Wada) 96/102](https://www.tcgplayer.com/product/480426)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **33**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478036_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magnezone GG18/GG70](https://www.tcgplayer.com/product/478036)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.11 |
 
 
 
@@ -334,7 +637,8 @@ Unique designs: **33**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/284153_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magnezone VSTAR (Secret) 198/196](https://www.tcgplayer.com/product/284153)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.72 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478036_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magnezone GG18/GG70](https://www.tcgplayer.com/product/478036)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.05 |
 
 
 
@@ -350,7 +654,6 @@ Unique designs: **33**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/284117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magnezone V (Full Art) 175/196](https://www.tcgplayer.com/product/284117)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.48 |
 
 
 
@@ -366,7 +669,8 @@ Unique designs: **33**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/283931_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magnezone VSTAR 057/196](https://www.tcgplayer.com/product/283931)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/284153_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magnezone VSTAR (Secret) 198/196](https://www.tcgplayer.com/product/284153)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.73 |
 
 
 
@@ -382,7 +686,103 @@ Unique designs: **33**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/283930_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magnezone V 056/196](https://www.tcgplayer.com/product/283930)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/284117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magnezone V (Full Art) 175/196](https://www.tcgplayer.com/product/284117)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/283931_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magnezone VSTAR 057/196](https://www.tcgplayer.com/product/283931)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/283930_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magnezone V 056/196](https://www.tcgplayer.com/product/283930)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/272310_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magnezone 107/189](https://www.tcgplayer.com/product/272310)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.25 |
 
 
@@ -430,7 +846,6 @@ Unique designs: **33**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/273158_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magnezone - SWSH208](https://www.tcgplayer.com/product/273158)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.13 |
 
 
 
@@ -446,7 +861,56 @@ Unique designs: **33**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197792_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magnezone SV29/SV94](https://www.tcgplayer.com/product/197792)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.36 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/273158_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magnezone - SWSH208](https://www.tcgplayer.com/product/273158)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197792_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magnezone SV29/SV94](https://www.tcgplayer.com/product/197792)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/168356_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Magnezone (Team Plasma) - 46/135 046/135](https://www.tcgplayer.com/product/168356)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/158201_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Magnezone - 83/156 (League Challenge) [2nd Place] 083/156](https://www.tcgplayer.com/product/166502)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/158201_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Magnezone - 83/156 (League Challenge) [1st Place] 083/156](https://www.tcgplayer.com/product/166500)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $23.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1134,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/166498_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Magnezone - 36/131 (Prerelease Kit Exclusive) 036/131](https://www.tcgplayer.com/product/166498)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 
 
@@ -590,7 +1166,6 @@ Unique designs: **33**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/165687_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magnezone 36/131](https://www.tcgplayer.com/product/165687)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $0.68 |
 
 
 
@@ -606,7 +1181,56 @@ Unique designs: **33**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/157700_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Magnezone 83/156](https://www.tcgplayer.com/product/157700)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $0.49 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/165687_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magnezone 36/131](https://www.tcgplayer.com/product/165687)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/157700_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Magnezone 83/156](https://www.tcgplayer.com/product/157700)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/107173_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Magnezone 54/162](https://www.tcgplayer.com/product/107173)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.07 |
 
 
@@ -654,7 +1294,6 @@ Unique designs: **33**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/91239_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Magnezone EX (101 Full Art) 101/106](https://www.tcgplayer.com/product/91239)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.84 |
 
 
 
@@ -670,7 +1309,56 @@ Unique designs: **33**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/91168_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Magnezone EX 35/106](https://www.tcgplayer.com/product/91168)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.15 |
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/91239_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Magnezone EX (101 Full Art) 101/106](https://www.tcgplayer.com/product/91239)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/91168_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Magnezone EX 35/106](https://www.tcgplayer.com/product/91168)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1390,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87120_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Magnezone (Team Plasma) 46/135](https://www.tcgplayer.com/product/87120)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $5.43 |
 
 
@@ -718,7 +1422,39 @@ Unique designs: **33**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87119_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Magnezone 47/135](https://www.tcgplayer.com/product/87119)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87119_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Magnezone 47/135](https://www.tcgplayer.com/product/87119)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87116_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Magnezone - DP32](https://www.tcgplayer.com/product/87116)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $5.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,6 +1550,22 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/87114_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Magnezone (5)](https://www.tcgplayer.com/product/87114)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $5.96 |
 
 
@@ -798,7 +1582,39 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87113_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Magnezone 8/130](https://www.tcgplayer.com/product/87113)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $13.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

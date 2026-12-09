@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arven's Greedent - 159/182 (Cosmos Holo)](https://www.tcgplayer.com/product/668438)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.75 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arven's Greedent - 159/182](https://www.tcgplayer.com/product/632961)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arven's Greedent - 159/182 (Cosmos Holo)](https://www.tcgplayer.com/product/668438)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.74 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633005_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arven's Greedent - 205/182](https://www.tcgplayer.com/product/633005)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632961_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arven's Greedent - 159/182](https://www.tcgplayer.com/product/632961)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633005_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arven's Greedent - 205/182](https://www.tcgplayer.com/product/633005)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535203_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Greedent 206/091](https://www.tcgplayer.com/product/535203)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535203_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Greedent 206/091](https://www.tcgplayer.com/product/535203)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/488043_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Greedent 152/198](https://www.tcgplayer.com/product/488043)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/477051_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Greedent V 120/159](https://www.tcgplayer.com/product/477051)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/477051_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Greedent V 120/159](https://www.tcgplayer.com/product/477051)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253317_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Greedent VMAX 218/264](https://www.tcgplayer.com/product/253317)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.29 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **18**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253316_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Greedent V 217/264](https://www.tcgplayer.com/product/253316)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253316_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Greedent V 217/264](https://www.tcgplayer.com/product/253316)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/253157_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Greedent V (Alternate Full Art) 257/264](https://www.tcgplayer.com/product/253157)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.69 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253156_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Greedent V (Full Art) 256/264](https://www.tcgplayer.com/product/253156)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253156_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Greedent V (Full Art) 256/264](https://www.tcgplayer.com/product/253156)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,6 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/232530_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Greedent V 053/072](https://www.tcgplayer.com/product/232530)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
 
 
 
@@ -414,7 +797,56 @@ Unique designs: **18**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/232488_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Greedent SV100/SV122](https://www.tcgplayer.com/product/232488)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.32 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/232530_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Greedent V 053/072](https://www.tcgplayer.com/product/232530)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/232488_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Greedent SV100/SV122](https://www.tcgplayer.com/product/232488)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213252_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Greedent 152/192](https://www.tcgplayer.com/product/213252)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213252_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Greedent 152/192](https://www.tcgplayer.com/product/213252)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

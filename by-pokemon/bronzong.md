@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **29**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bronzong 064/084](https://www.tcgplayer.com/product/704821)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bronzong 064/084](https://www.tcgplayer.com/product/704821)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610422_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzong (Master Ball Pattern) 067/131](https://www.tcgplayer.com/product/610685)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $4.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **29**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610422_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzong 067/131](https://www.tcgplayer.com/product/610422)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610422_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzong 067/131](https://www.tcgplayer.com/product/610422)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542813_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bronzong 069/162](https://www.tcgplayer.com/product/542813)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84000_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bronzong G - 2010 (Yuta Komatsuda) 41/127](https://www.tcgplayer.com/product/480014)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84000_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bronzong G 41/127](https://www.tcgplayer.com/product/84000)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234181_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bronzong 102/163](https://www.tcgplayer.com/product/234181)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234181_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bronzong 102/163](https://www.tcgplayer.com/product/234181)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **29**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272482_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bronzong TG11/TG30](https://www.tcgplayer.com/product/272482)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.84 |
 
 
 
@@ -398,7 +765,56 @@ Unique designs: **29**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272337_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bronzong 112/189](https://www.tcgplayer.com/product/272337)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272482_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bronzong TG11/TG30](https://www.tcgplayer.com/product/272482)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272337_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bronzong 112/189](https://www.tcgplayer.com/product/272337)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/234279_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bronzong - SWSH091 (Prerelease)](https://www.tcgplayer.com/product/234279)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183883_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Bronzong 101/181](https://www.tcgplayer.com/product/183883)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **29**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/117837_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bronzong BREAK 62/124](https://www.tcgplayer.com/product/117837)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/117837_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bronzong BREAK 62/124](https://www.tcgplayer.com/product/117837)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/107215_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bronzong 96/162](https://www.tcgplayer.com/product/107215)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/96383_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bronzong - XY21 (Prerelease)](https://www.tcgplayer.com/product/96383)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $13.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83999_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Bronzong E4 16/111](https://www.tcgplayer.com/product/83999)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $2.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83997_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Bronzong 15/102](https://www.tcgplayer.com/product/83997)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $21.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/83995_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Bronzong (14)](https://www.tcgplayer.com/product/83995)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **29**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83993_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Bronzong 16/100](https://www.tcgplayer.com/product/83993)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83993_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Bronzong 16/100](https://www.tcgplayer.com/product/83993)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $1.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -703,6 +1407,22 @@ Unique designs: **29**
 
 
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/83992_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Bronzong 6/123](https://www.tcgplayer.com/product/83992)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $5.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Sirfetch'd - 095/192 (Cosmos Holo)](https://www.tcgplayer.com/product/268052)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Sirfetch'd 095/192](https://www.tcgplayer.com/product/213183)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Sirfetch'd 095/192](https://www.tcgplayer.com/product/213183)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232432_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Sirfetch'd SV064/SV122](https://www.tcgplayer.com/product/232432)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.35 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226607_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Sirfetch'd V (Full Art) 174/185](https://www.tcgplayer.com/product/226607)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.91 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232432_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Sirfetch'd SV064/SV122](https://www.tcgplayer.com/product/232432)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226607_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Sirfetch'd V (Full Art) 174/185](https://www.tcgplayer.com/product/226607)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219495_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Sirfetch'd - 98/189 (Cracked Ice holo) 098/189](https://www.tcgplayer.com/product/220096)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $5.03 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **6**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219495_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Sirfetch'd 098/189](https://www.tcgplayer.com/product/219495)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219495_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Sirfetch'd 098/189](https://www.tcgplayer.com/product/219495)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/644350_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Victini - 171/086](https://www.tcgplayer.com/product/642546)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $563.13 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642623_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zekrom ex - 172/086](https://www.tcgplayer.com/product/642623)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $503.46 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/644350_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Victini - 171/086](https://www.tcgplayer.com/product/642546)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $561.51 |
 
 
 
@@ -206,7 +366,71 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642289_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Reshiram ex - 173/086](https://www.tcgplayer.com/product/642289)<br>**Set:** SV: White Flare<br>**Rarity:** Black White Rare<br>**Market:** $400.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642623_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zekrom ex - 172/086](https://www.tcgplayer.com/product/642623)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $501.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642289_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Reshiram ex - 173/086](https://www.tcgplayer.com/product/642289)<br>**Set:** SV: White Flare<br>**Rarity:** Black White Rare<br>**Market:** $400.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

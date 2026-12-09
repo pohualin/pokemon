@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon (Poke Ball Pattern) 002/086](https://www.tcgplayer.com/product/642363)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon (Poke Ball Pattern) 002/086](https://www.tcgplayer.com/product/642363)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon 002/086](https://www.tcgplayer.com/product/642117)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642203_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swadloon - 088/086](https://www.tcgplayer.com/product/642203)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642203_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swadloon - 088/086](https://www.tcgplayer.com/product/642203)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194924_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swadloon 8/236](https://www.tcgplayer.com/product/194924)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89669_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swadloon 11/113](https://www.tcgplayer.com/product/89669)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89667_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swadloon 2/101](https://www.tcgplayer.com/product/89667)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89666_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swadloon (6)](https://www.tcgplayer.com/product/89666)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89666_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swadloon (6)](https://www.tcgplayer.com/product/89666)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -335,6 +671,22 @@ Unique designs: **10**
 
 
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89665_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Swadloon (5)](https://www.tcgplayer.com/product/89665)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

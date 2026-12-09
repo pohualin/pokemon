@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/647306_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothitelle - 211](https://www.tcgplayer.com/product/647306)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/647306_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothitelle - 211](https://www.tcgplayer.com/product/647306)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothitelle (Master Ball Pattern) 043/086](https://www.tcgplayer.com/product/642326)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $12.68 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothitelle 043/086](https://www.tcgplayer.com/product/642155)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothitelle 043/086](https://www.tcgplayer.com/product/642155)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85851_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gothitelle - 2013 (Ian Whiton) 47/98](https://www.tcgplayer.com/product/480698)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $2.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219454_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gothitelle 075/189](https://www.tcgplayer.com/product/219454)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/130960_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gothitelle 54/145](https://www.tcgplayer.com/product/130960)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219454_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gothitelle 075/189](https://www.tcgplayer.com/product/219454)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/130960_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gothitelle 54/145](https://www.tcgplayer.com/product/130960)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85854_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gothitelle 72/113](https://www.tcgplayer.com/product/85854)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85852_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gothitelle (48)](https://www.tcgplayer.com/product/85852)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $1.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85852_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gothitelle (48)](https://www.tcgplayer.com/product/85852)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

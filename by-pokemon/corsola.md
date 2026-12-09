@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Corsola 37/115](https://www.tcgplayer.com/product/84440)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.80 |
 
 
@@ -190,7 +366,6 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Galarian Corsola 117/264](https://www.tcgplayer.com/product/253283)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232411_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Corsola SV049/SV122](https://www.tcgplayer.com/product/232411)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.67 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Galarian Corsola 117/264](https://www.tcgplayer.com/product/253283)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -222,7 +398,71 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213164_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Corsola 078/192](https://www.tcgplayer.com/product/213164)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232411_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Corsola SV049/SV122](https://www.tcgplayer.com/product/232411)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213164_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Corsola 078/192](https://www.tcgplayer.com/product/213164)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **14**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Corsola 36/149](https://www.tcgplayer.com/product/126907)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **14**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111535_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Corsola 29/122](https://www.tcgplayer.com/product/111535)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Corsola 36/149](https://www.tcgplayer.com/product/126907)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111535_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Corsola 29/122](https://www.tcgplayer.com/product/111535)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84443_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Corsola 37/123](https://www.tcgplayer.com/product/84443)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,6 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84441_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Corsola 84/132](https://www.tcgplayer.com/product/84441)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 
 
 
@@ -350,7 +669,56 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84439_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Corsola 32/101](https://www.tcgplayer.com/product/84439)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $3.15 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84441_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Corsola 84/132](https://www.tcgplayer.com/product/84441)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84439_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Corsola 32/101](https://www.tcgplayer.com/product/84439)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84437_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Corsola 37/75](https://www.tcgplayer.com/product/84437)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $29.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

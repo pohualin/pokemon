@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704769_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armarouge (What's Your Favorite Stamp) 012/084](https://www.tcgplayer.com/product/705528)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $105.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704769_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armarouge (What's Your Favorite Stamp) 012/084](https://www.tcgplayer.com/product/705528)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $107.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704843_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Armarouge - 086/084](https://www.tcgplayer.com/product/704843)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.85 |
 
 
 
@@ -206,8 +381,8 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589870_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Armarouge 034/191](https://www.tcgplayer.com/product/589870)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704843_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Armarouge - 086/084](https://www.tcgplayer.com/product/704843)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.66 |
 
 
 
@@ -222,7 +397,6 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/556445_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Armarouge ex (Armarouge 60) 105](https://www.tcgplayer.com/product/556445)<br>**Set:** Battle Academy 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $2.72 |
 
 
 
@@ -238,9 +412,9 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/547653_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Armarouge ex - 125](https://www.tcgplayer.com/product/547653)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.09 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589870_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Armarouge 034/191](https://www.tcgplayer.com/product/589870)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -254,7 +428,6 @@ Unique designs: **12**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534497_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Armarouge - 115/091](https://www.tcgplayer.com/product/534497)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.40 |
 
 
 
@@ -270,7 +443,122 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/534156_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Armarouge - 015/091](https://www.tcgplayer.com/product/534156)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/556445_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Armarouge ex (Armarouge 60) 105](https://www.tcgplayer.com/product/556445)<br>**Set:** Battle Academy 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $2.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/547653_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Armarouge ex - 125](https://www.tcgplayer.com/product/547653)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534497_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Armarouge - 115/091](https://www.tcgplayer.com/product/534497)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/534156_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Armarouge - 015/091](https://www.tcgplayer.com/product/534156)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/523636_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Armarouge ex 027/182](https://www.tcgplayer.com/product/523636)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/523636_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Armarouge ex 027/182](https://www.tcgplayer.com/product/523636)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/487883_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armarouge - 041/198 (Line Holo)](https://www.tcgplayer.com/product/505042)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $4.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/487883_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armarouge - 041/198 (Line Holo)](https://www.tcgplayer.com/product/505042)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $4.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/509756_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Armarouge 044/197](https://www.tcgplayer.com/product/509756)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/490063_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Armarouge - 203/198](https://www.tcgplayer.com/product/490063)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/490063_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Armarouge - 203/198](https://www.tcgplayer.com/product/490063)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

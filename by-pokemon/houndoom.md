@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **55** across **37** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **45**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **45**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632991_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Houndoom - 191/182](https://www.tcgplayer.com/product/632991)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632991_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Houndoom - 191/182](https://www.tcgplayer.com/product/632991)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **45**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610418_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Houndoom (Master Ball Pattern) 063/131](https://www.tcgplayer.com/product/610682)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $10.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610418_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Houndoom (Master Ball Pattern) 063/131](https://www.tcgplayer.com/product/610682)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $10.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610418_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Houndoom 063/131](https://www.tcgplayer.com/product/610418)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **45**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509893_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Houndoom 133/197](https://www.tcgplayer.com/product/509893)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **45**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560377_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Houndoom - 066/064](https://www.tcgplayer.com/product/560377)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $46.74 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509893_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Houndoom 133/197](https://www.tcgplayer.com/product/509893)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560377_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Houndoom - 066/064](https://www.tcgplayer.com/product/560377)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $48.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487874_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Houndoom - Armarouge 27 034/198](https://www.tcgplayer.com/product/557050)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487874_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Houndoom 034/198](https://www.tcgplayer.com/product/515650)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **45**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487874_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Houndoom - 034/198](https://www.tcgplayer.com/product/487874)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487874_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Houndoom - 034/198](https://www.tcgplayer.com/product/487874)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **45**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509894_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Houndoom ex 134/197](https://www.tcgplayer.com/product/509894)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509894_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Houndoom ex 134/197](https://www.tcgplayer.com/product/509894)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234227_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Houndoom - 096/163](https://www.tcgplayer.com/product/234560)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **45**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/264217_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Houndoom TG10/TG30](https://www.tcgplayer.com/product/264217)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/264217_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Houndoom TG10/TG30](https://www.tcgplayer.com/product/264217)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84612_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dark Houndoom - 037/109](https://www.tcgplayer.com/product/84612)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $25.97 |
 
 
@@ -494,7 +974,6 @@ Unique designs: **45**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/234278_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Houndoom - SWSH090 (Prerelease)](https://www.tcgplayer.com/product/234278)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $18.75 |
 
 
 
@@ -510,7 +989,8 @@ Unique designs: **45**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/234104_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Houndoom (Secret) 179/163](https://www.tcgplayer.com/product/234104)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.28 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/234278_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Houndoom - SWSH090 (Prerelease)](https://www.tcgplayer.com/product/234278)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $18.95 |
 
 
 
@@ -526,7 +1006,6 @@ Unique designs: **45**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/219298_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Houndoom V (Full Art) 178/189](https://www.tcgplayer.com/product/219298)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.38 |
 
 
 
@@ -542,7 +1021,8 @@ Unique designs: **45**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/219234_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Houndoom V 021/189](https://www.tcgplayer.com/product/219234)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.75 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/234104_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Houndoom (Secret) 179/163](https://www.tcgplayer.com/product/234104)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.29 |
 
 
 
@@ -558,7 +1038,103 @@ Unique designs: **45**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/178851_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Houndoom 46/214](https://www.tcgplayer.com/product/178851)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/219298_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Houndoom V (Full Art) 178/189](https://www.tcgplayer.com/product/219298)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/219234_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Houndoom V 021/189](https://www.tcgplayer.com/product/219234)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/178851_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Houndoom 46/214](https://www.tcgplayer.com/product/178851)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/149082_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Houndoom 59/111](https://www.tcgplayer.com/product/149082)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/107272_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Houndoom EX (Full Art) 153/162](https://www.tcgplayer.com/product/107272)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $38.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **45**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/107140_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Houndoom EX 21/162](https://www.tcgplayer.com/product/107140)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/107140_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Houndoom EX 21/162](https://www.tcgplayer.com/product/107140)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89828_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Team Magma's Houndoom - 10/95](https://www.tcgplayer.com/product/89828)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $282.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **45**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86214_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Houndoom E4 65/111](https://www.tcgplayer.com/product/86214)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $2.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86214_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Houndoom E4 65/111](https://www.tcgplayer.com/product/86214)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $2.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,7 +1486,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86212_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Houndoom 75/124](https://www.tcgplayer.com/product/86212)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $6.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86210_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Houndoom (Prime) 82/90](https://www.tcgplayer.com/product/86210)<br>**Set:** Undaunted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $399.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86208_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Houndoom 57/146](https://www.tcgplayer.com/product/86208)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $5.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **45**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/86206_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Houndoom 7/115](https://www.tcgplayer.com/product/86206)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $86.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/86206_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Houndoom 7/115](https://www.tcgplayer.com/product/86206)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $88.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/86204_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Houndoom (23)](https://www.tcgplayer.com/product/86204)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $43.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/86202_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Houndoom (14) 014/147](https://www.tcgplayer.com/product/86202)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $67.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -942,7 +1870,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/86199_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Houndoom (H11)](https://www.tcgplayer.com/product/86200)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -974,7 +1934,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/86198_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Houndoom 08/64](https://www.tcgplayer.com/product/86198)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $580.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1006,6 +1998,22 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/84611_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Dark Houndoom - 005/109](https://www.tcgplayer.com/product/84611)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $50.00 |
 
 
@@ -1022,7 +2030,39 @@ Unique designs: **45**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/84610_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Dark Houndoom 007/105](https://www.tcgplayer.com/product/84610)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $299.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

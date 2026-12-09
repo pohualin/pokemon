@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Minun - 194/182](https://www.tcgplayer.com/product/523875)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $38.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Minun - 194/182](https://www.tcgplayer.com/product/523875)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $38.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253246_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Minun 090/264](https://www.tcgplayer.com/product/253246)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/146686_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Minun 34/73](https://www.tcgplayer.com/product/146686)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87494_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Minun 48/113](https://www.tcgplayer.com/product/87494)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $3.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87492_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Minun - HGSS17](https://www.tcgplayer.com/product/87492)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $103.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **20**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87490_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Minun 71](https://www.tcgplayer.com/product/87490)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $24.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87490_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Minun 71](https://www.tcgplayer.com/product/87490)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $24.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87488_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Minun 32/132](https://www.tcgplayer.com/product/87488)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $8.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87486_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Minun 6/12](https://www.tcgplayer.com/product/87486)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $23.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87484_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Minun 41/107](https://www.tcgplayer.com/product/87484)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $13.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87482_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Minun 67/101](https://www.tcgplayer.com/product/87482)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $32.84 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87481_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Minun 7/97](https://www.tcgplayer.com/product/87481)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $110.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mabosstiff 058/084](https://www.tcgplayer.com/product/704815)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arven's Mabosstiff ex 139/182](https://www.tcgplayer.com/product/671109)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.05 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mabosstiff 058/084](https://www.tcgplayer.com/product/704815)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arven's Mabosstiff ex 139/182](https://www.tcgplayer.com/product/632946)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633035_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arven's Mabosstiff ex 235/182](https://www.tcgplayer.com/product/633035)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.92 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arven's Mabosstiff ex 139/182](https://www.tcgplayer.com/product/671109)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.01 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633018_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arven's Mabosstiff ex 218/182](https://www.tcgplayer.com/product/633018)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.39 |
 
 
 
@@ -238,7 +379,122 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542255_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mabosstiff ex 086](https://www.tcgplayer.com/product/542255)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.39 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arven's Mabosstiff ex 139/182](https://www.tcgplayer.com/product/632946)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633035_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arven's Mabosstiff ex 235/182](https://www.tcgplayer.com/product/633035)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633018_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arven's Mabosstiff ex 218/182](https://www.tcgplayer.com/product/633018)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542255_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mabosstiff ex 086](https://www.tcgplayer.com/product/542255)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/485871_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mabosstiff 063/091](https://www.tcgplayer.com/product/534425)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/485871_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mabosstiff 063/091](https://www.tcgplayer.com/product/534425)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497656_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mabosstiff 143/193](https://www.tcgplayer.com/product/497656)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490076_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mabosstiff 218/198](https://www.tcgplayer.com/product/490076)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490076_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mabosstiff 218/198](https://www.tcgplayer.com/product/490076)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

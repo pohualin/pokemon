@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **4**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **4**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234115_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cheryl - 123/163](https://www.tcgplayer.com/product/476104)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
 
 
 
@@ -58,11 +114,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234096_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cheryl (Secret) 173/163](https://www.tcgplayer.com/product/234096)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.71 |
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234069_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cheryl (Full Art) 159/163](https://www.tcgplayer.com/product/234069)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.65 |
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234069_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cheryl (Full Art) 159/163](https://www.tcgplayer.com/product/234069)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.50 |
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662212_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawmot - 034/094 (Cosmos Holo)](https://www.tcgplayer.com/product/696233)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.09 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662212_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawmot 034/094](https://www.tcgplayer.com/product/662212)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662212_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawmot - 034/094 (Cosmos Holo)](https://www.tcgplayer.com/product/696233)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662212_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawmot 034/094](https://www.tcgplayer.com/product/662212)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497487_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pawmot 076/193](https://www.tcgplayer.com/product/497487)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497487_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pawmot 076/193](https://www.tcgplayer.com/product/497487)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487752_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawmot - 006 (Prerelease) [Staff]](https://www.tcgplayer.com/product/522648)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $56.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487931_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawmot - 076/198](https://www.tcgplayer.com/product/515435)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487931_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawmot - 076/198](https://www.tcgplayer.com/product/494955)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.19 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487931_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawmot - 076/198](https://www.tcgplayer.com/product/487931)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487931_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawmot - 076/198](https://www.tcgplayer.com/product/487931)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490069_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pawmot - 209/198](https://www.tcgplayer.com/product/490069)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490069_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pawmot - 209/198](https://www.tcgplayer.com/product/490069)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

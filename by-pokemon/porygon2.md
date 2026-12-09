@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon2 154/182](https://www.tcgplayer.com/product/630827)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon2 154/182](https://www.tcgplayer.com/product/630827)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,6 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523824_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon2 143/182](https://www.tcgplayer.com/product/523824)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **17**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284064_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Porygon2 141/196](https://www.tcgplayer.com/product/284064)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523824_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon2 143/182](https://www.tcgplayer.com/product/523824)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284064_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Porygon2 141/196](https://www.tcgplayer.com/product/284064)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88326_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon2 - 49/106 (Prerelease) [Staff]](https://www.tcgplayer.com/product/232871)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $252.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88326_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon2 49/106](https://www.tcgplayer.com/product/88326)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $3.14 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **17**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189258_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon2 156/214](https://www.tcgplayer.com/product/189258)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189258_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon2 156/214](https://www.tcgplayer.com/product/189258)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/101487_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Porygon2 65/98](https://www.tcgplayer.com/product/101487)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88328_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon2 - HGSS23](https://www.tcgplayer.com/product/88328)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $21.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **17**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88325_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Porygon2 25/113](https://www.tcgplayer.com/product/88325)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88325_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Porygon2 25/113](https://www.tcgplayer.com/product/88325)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $3.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **17**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88323_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Porygon2 028/147](https://www.tcgplayer.com/product/88323)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $18.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88323_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Porygon2 028/147](https://www.tcgplayer.com/product/88323)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $20.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84640_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dark Porygon2 008/105](https://www.tcgplayer.com/product/84640)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $90.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

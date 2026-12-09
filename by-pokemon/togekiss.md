@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675894_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togekiss - 082/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677056)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675894_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togekiss - 082/217 (Love Ball)](https://www.tcgplayer.com/product/676916)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675894_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togekiss - 082/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677056)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675894_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togekiss - 082/217 (Love Ball)](https://www.tcgplayer.com/product/676916)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676047_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togekiss - 235/217](https://www.tcgplayer.com/product/676047)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676047_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togekiss - 235/217](https://www.tcgplayer.com/product/676047)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590078_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Togekiss 072/191](https://www.tcgplayer.com/product/590078)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togekiss - 085/197 (Cosmos Holo)](https://www.tcgplayer.com/product/552783)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.50 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590078_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Togekiss 072/191](https://www.tcgplayer.com/product/590078)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togekiss - 085/197 (Cosmos Holo)](https://www.tcgplayer.com/product/552783)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togekiss 085/197](https://www.tcgplayer.com/product/509840)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togekiss 085/197](https://www.tcgplayer.com/product/509840)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/513426_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Togekiss - 038 (Prerelease)](https://www.tcgplayer.com/product/513426)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226598_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Togekiss VMAX 141/185](https://www.tcgplayer.com/product/226598)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226598_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Togekiss VMAX 141/185](https://www.tcgplayer.com/product/226598)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226596_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Togekiss V 140/185](https://www.tcgplayer.com/product/226596)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.87 |
 
 
 
@@ -398,7 +765,8 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272258_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Togekiss 057/189](https://www.tcgplayer.com/product/272258)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226596_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Togekiss V 140/185](https://www.tcgplayer.com/product/226596)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
 
 
 
@@ -414,7 +782,6 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226599_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Togekiss VMAX (Secret) 191/185](https://www.tcgplayer.com/product/226599)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.70 |
 
 
 
@@ -430,7 +797,8 @@ Unique designs: **19**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226597_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Togekiss V (Full Art) 178/185](https://www.tcgplayer.com/product/226597)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.86 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272258_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Togekiss 057/189](https://www.tcgplayer.com/product/272258)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
 
 
 
@@ -446,7 +814,103 @@ Unique designs: **19**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189236_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Togekiss 138/214](https://www.tcgplayer.com/product/189236)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $2.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226599_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Togekiss VMAX (Secret) 191/185](https://www.tcgplayer.com/product/226599)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226597_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Togekiss V (Full Art) 178/185](https://www.tcgplayer.com/product/226597)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189236_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Togekiss 138/214](https://www.tcgplayer.com/product/189236)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **19**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/111566_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Togekiss EX 83/122](https://www.tcgplayer.com/product/111566)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/111566_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Togekiss EX 83/122](https://www.tcgplayer.com/product/111566)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **19**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98081_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Togekiss (45)](https://www.tcgplayer.com/product/98081)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $1.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98081_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Togekiss (45)](https://www.tcgplayer.com/product/98081)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1070,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89925_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Togekiss 104/135](https://www.tcgplayer.com/product/89925)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $3.78 |
 
 
@@ -558,7 +1102,39 @@ Unique designs: **19**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89924_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Togekiss 9/90](https://www.tcgplayer.com/product/89924)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $24.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89924_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Togekiss 9/90](https://www.tcgplayer.com/product/89924)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $24.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -575,6 +1151,22 @@ Unique designs: **19**
 
 
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89923_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Togekiss 11/106](https://www.tcgplayer.com/product/89923)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $28.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

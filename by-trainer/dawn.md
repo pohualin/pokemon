@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn - 087/094 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729913)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn - 087/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704409)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn - 087/094 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729913)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn - 087/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704409)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn - 087/094 (Ultra Ball League)](https://www.tcgplayer.com/product/702300)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $174.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn (Regional Championship) 087/094](https://www.tcgplayer.com/product/673433)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $27.31 |
 
 
@@ -286,7 +558,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn 087/094](https://www.tcgplayer.com/product/660414)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662150_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dawn - 129/094](https://www.tcgplayer.com/product/662150)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.58 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660414_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dawn 087/094](https://www.tcgplayer.com/product/660414)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662149_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dawn - 118/094](https://www.tcgplayer.com/product/662149)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662150_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dawn - 129/094](https://www.tcgplayer.com/product/662150)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662149_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dawn - 118/094](https://www.tcgplayer.com/product/662149)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

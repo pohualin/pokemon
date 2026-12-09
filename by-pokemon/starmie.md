@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **39** across **31** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **36**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **36**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684360_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Starmie ex - 021/088](https://www.tcgplayer.com/product/704437)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $6.92 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **36**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684360_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Starmie ex - 021/088](https://www.tcgplayer.com/product/684360)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.47 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684360_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Starmie ex - 021/088](https://www.tcgplayer.com/product/704437)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $6.94 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **36**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684362_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Starmie ex - 118/088](https://www.tcgplayer.com/product/684362)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.84 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **36**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684361_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Starmie ex - 102/088](https://www.tcgplayer.com/product/684361)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.14 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684360_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Starmie ex - 021/088](https://www.tcgplayer.com/product/684360)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **36**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/630814_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misty's Starmie 047/182](https://www.tcgplayer.com/product/630814)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -238,10 +379,10 @@ Unique designs: **36**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534510_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starmie 119/091](https://www.tcgplayer.com/product/534510)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.16 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684362_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Starmie ex - 118/088](https://www.tcgplayer.com/product/684362)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.29 |
 
 
 
@@ -254,7 +395,6 @@ Unique designs: **36**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527990_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Starmie 005/034](https://www.tcgplayer.com/product/527990)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.24 |
 
 
 
@@ -270,11 +410,11 @@ Unique designs: **36**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516684_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Starmie 121/165](https://www.tcgplayer.com/product/516684)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684361_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Starmie ex - 102/088](https://www.tcgplayer.com/product/684361)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.70 |
 
 
 
@@ -286,7 +426,6 @@ Unique designs: **36**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272230_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Starmie V - 030/189](https://www.tcgplayer.com/product/513817)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.88 |
 
 
 
@@ -302,12 +441,12 @@ Unique designs: **36**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272230_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Starmie V 030/189](https://www.tcgplayer.com/product/272230)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
 
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/630814_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misty's Starmie 047/182](https://www.tcgplayer.com/product/630814)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -318,7 +457,6 @@ Unique designs: **36**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272484_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Starmie V TG13/TG30](https://www.tcgplayer.com/product/272484)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $94.35 |
 
 
 
@@ -334,7 +472,221 @@ Unique designs: **36**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272418_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Starmie V (Full Art) 166/189](https://www.tcgplayer.com/product/272418)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.41 |
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534510_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starmie 119/091](https://www.tcgplayer.com/product/534510)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527990_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Starmie 005/034](https://www.tcgplayer.com/product/527990)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516684_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Starmie 121/165](https://www.tcgplayer.com/product/516684)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272230_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Starmie V - 030/189](https://www.tcgplayer.com/product/513817)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272230_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Starmie V 030/189](https://www.tcgplayer.com/product/272230)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272484_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Starmie V TG13/TG30](https://www.tcgplayer.com/product/272484)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $97.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272418_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Starmie V (Full Art) 166/189](https://www.tcgplayer.com/product/272418)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/253184_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Starmie 053/264](https://www.tcgplayer.com/product/253184)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **36**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197658_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Starmie GX 14/68](https://www.tcgplayer.com/product/197658)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197658_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Starmie GX 14/68](https://www.tcgplayer.com/product/197658)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,6 @@ Unique designs: **36**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/149037_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Starmie 16/111](https://www.tcgplayer.com/product/149037)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $1.17 |
 
 
 
@@ -430,7 +829,56 @@ Unique designs: **36**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/124045_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Starmie BREAK 32/108](https://www.tcgplayer.com/product/124045)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.45 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/149037_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Starmie 16/111](https://www.tcgplayer.com/product/149037)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/124045_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Starmie BREAK 32/108](https://www.tcgplayer.com/product/124045)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/107149_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Starmie 30/162](https://www.tcgplayer.com/product/107149)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42409_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Starmie 064/102](https://www.tcgplayer.com/product/42409)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89541_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Starmie - 030/113 (Delta Species)](https://www.tcgplayer.com/product/89541)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $19.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89539_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Starmie 34/146](https://www.tcgplayer.com/product/89539)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,6 +1166,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89537_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Starmie 5](https://www.tcgplayer.com/product/89537)<br>**Set:** Rumble<br>**Rarity:** Promo<br>**Market:** $169.99 |
 
 
@@ -606,7 +1198,39 @@ Unique designs: **36**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89536_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Starmie 53/123](https://www.tcgplayer.com/product/89536)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89536_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Starmie 53/123](https://www.tcgplayer.com/product/89536)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,6 @@ Unique designs: **36**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89534_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Starmie 71/146](https://www.tcgplayer.com/product/89534)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
 
 
 
@@ -654,7 +1277,56 @@ Unique designs: **36**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/89533_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Starmie 48/107](https://www.tcgplayer.com/product/89533)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $5.00 |
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89534_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Starmie 71/146](https://www.tcgplayer.com/product/89534)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/89533_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Starmie 48/107](https://www.tcgplayer.com/product/89533)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $5.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,7 +1358,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/89530_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Starmie (44) 044/144](https://www.tcgplayer.com/product/89530)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $24.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -718,7 +1422,39 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/89528_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Starmie (H28)](https://www.tcgplayer.com/product/89528)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $575.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -750,6 +1486,22 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87546_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Misty's Starmie 056/132](https://www.tcgplayer.com/product/87546)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $17.16 |
 
 
@@ -766,7 +1518,39 @@ Unique designs: **36**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42545_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Starmie 094/130](https://www.tcgplayer.com/product/42545)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42545_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Starmie 094/130](https://www.tcgplayer.com/product/42545)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

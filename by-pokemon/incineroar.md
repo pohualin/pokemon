@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542908_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Incineroar ex - 187/162](https://www.tcgplayer.com/product/542908)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.87 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542778_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Incineroar ex - 034/162](https://www.tcgplayer.com/product/542778)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.85 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542908_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Incineroar ex - 187/162](https://www.tcgplayer.com/product/542908)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.82 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451663_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Incineroar 032/195](https://www.tcgplayer.com/product/451663)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542778_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Incineroar ex - 034/162](https://www.tcgplayer.com/product/542778)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451663_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Incineroar 032/195](https://www.tcgplayer.com/product/451663)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131302_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Incineroar - 26/149 (Pokemon League) 026/149](https://www.tcgplayer.com/product/131729)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.29 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131302_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Incineroar - 026/149 (Cracked Ice Holo)](https://www.tcgplayer.com/product/131302)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.25 |
 
 
 
@@ -254,7 +477,56 @@ Unique designs: **14**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/222329_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Incineroar V 08/73](https://www.tcgplayer.com/product/222329)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131302_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Incineroar - 026/149 (Cracked Ice Holo)](https://www.tcgplayer.com/product/131302)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/222329_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Incineroar V 08/73](https://www.tcgplayer.com/product/222329)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183879_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Incineroar GX (Secret) 188/181](https://www.tcgplayer.com/product/183879)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $28.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/183877_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Incineroar GX 97/181](https://www.tcgplayer.com/product/183877)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/133822_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Incineroar GX - SM38](https://www.tcgplayer.com/product/133822)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $19.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/133822_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Incineroar GX - SM38](https://www.tcgplayer.com/product/133822)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $19.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,6 @@ Unique designs: **14**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126898_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Incineroar GX 27/149](https://www.tcgplayer.com/product/126898)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.11 |
 
 
 
@@ -398,7 +765,56 @@ Unique designs: **14**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126897_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Incineroar 26/149](https://www.tcgplayer.com/product/126897)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126898_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Incineroar GX 27/149](https://www.tcgplayer.com/product/126898)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126897_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Incineroar 26/149](https://www.tcgplayer.com/product/126897)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

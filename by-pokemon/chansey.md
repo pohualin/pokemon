@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550231_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chansey - 187/167](https://www.tcgplayer.com/product/550231)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $45.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550231_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chansey - 187/167](https://www.tcgplayer.com/product/550231)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $45.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527902_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chansey 015/034](https://www.tcgplayer.com/product/527902)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $12.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/488031_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chansey 144/198](https://www.tcgplayer.com/product/488031)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **27**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84177_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chansey 58/123](https://www.tcgplayer.com/product/84177)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84177_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chansey 58/123](https://www.tcgplayer.com/product/84177)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $2.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,6 @@ Unique designs: **27**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84175_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chansey 76/123](https://www.tcgplayer.com/product/84175)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.45 |
 
 
 
@@ -302,7 +573,8 @@ Unique designs: **27**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276965_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chansey 051/078](https://www.tcgplayer.com/product/276965)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84175_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chansey 76/123](https://www.tcgplayer.com/product/84175)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.47 |
 
 
 
@@ -318,7 +590,71 @@ Unique designs: **27**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253296_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chansey 202/264](https://www.tcgplayer.com/product/253296)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276965_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chansey 051/078](https://www.tcgplayer.com/product/276965)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253296_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chansey 202/264](https://www.tcgplayer.com/product/253296)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/219115_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chansey - 46/68 (#5 Pikachu Stamped) 046/068](https://www.tcgplayer.com/product/219115)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.63 |
 
 
@@ -366,7 +718,6 @@ Unique designs: **27**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197691_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chansey 46/68](https://www.tcgplayer.com/product/197691)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 
 
 
@@ -382,7 +733,8 @@ Unique designs: **27**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/180458_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Chansey - 10/12 010/012](https://www.tcgplayer.com/product/180458)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $9.63 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197691_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chansey 46/68](https://www.tcgplayer.com/product/197691)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 
 
 
@@ -398,7 +750,6 @@ Unique designs: **27**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178973_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Chansey 152/214](https://www.tcgplayer.com/product/178973)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.98 |
 
 
 
@@ -414,7 +765,8 @@ Unique designs: **27**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131019_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Chansey 101/145](https://www.tcgplayer.com/product/131019)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/180458_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Chansey - 10/12 010/012](https://www.tcgplayer.com/product/180458)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $9.28 |
 
 
 
@@ -430,7 +782,103 @@ Unique designs: **27**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/124083_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Chansey 70/108](https://www.tcgplayer.com/product/124083)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178973_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Chansey 152/214](https://www.tcgplayer.com/product/178973)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131019_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Chansey 101/145](https://www.tcgplayer.com/product/131019)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/124083_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Chansey 70/108](https://www.tcgplayer.com/product/124083)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/42371_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Chansey 003/102](https://www.tcgplayer.com/product/42371)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $45.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84180_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Chansey ex 96/109](https://www.tcgplayer.com/product/84180)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $124.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84178_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Chansey (80)](https://www.tcgplayer.com/product/84178)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84174_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Chansey 20/115](https://www.tcgplayer.com/product/84174)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $5.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **27**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84172_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Chansey 072/165](https://www.tcgplayer.com/product/84172)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $8.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84172_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Chansey 072/165](https://www.tcgplayer.com/product/84172)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $9.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,6 +1230,22 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84170_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Chansey 031/105](https://www.tcgplayer.com/product/84170)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $52.21 |
 
 
@@ -638,7 +1262,39 @@ Unique designs: **27**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42471_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Chansey 003/130](https://www.tcgplayer.com/product/42471)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $34.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42471_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Chansey 003/130](https://www.tcgplayer.com/product/42471)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $34.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

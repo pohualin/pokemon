@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Arbok 113/182](https://www.tcgplayer.com/product/632921)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **21**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542897_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arbok - 176/162](https://www.tcgplayer.com/product/542897)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $22.45 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Arbok 113/182](https://www.tcgplayer.com/product/632921)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542897_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arbok - 176/162](https://www.tcgplayer.com/product/542897)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $22.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **21**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/517014_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arbok ex - 185/165](https://www.tcgplayer.com/product/517014)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.70 |
 
 
 
@@ -222,7 +413,56 @@ Unique designs: **21**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/515956_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Arbok ex - 024/165](https://www.tcgplayer.com/product/515956)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.52 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/517014_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arbok ex - 185/165](https://www.tcgplayer.com/product/517014)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/515956_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Arbok ex - 024/165](https://www.tcgplayer.com/product/515956)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197671_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Arbok 27/68](https://www.tcgplayer.com/product/197671)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/146705_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Arbok 37/73](https://www.tcgplayer.com/product/146705)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84564_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dark Arbok (19)](https://www.tcgplayer.com/product/84564)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $12.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86504_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Koga's Arbok 025/132](https://www.tcgplayer.com/product/86504)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $18.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **21**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84563_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dark Arbok (2) 02/82](https://www.tcgplayer.com/product/84563)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $70.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84563_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dark Arbok (2) 02/82](https://www.tcgplayer.com/product/84563)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $71.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83571_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Arbok 48/146](https://www.tcgplayer.com/product/83571)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83569_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Arbok (35) 035/165](https://www.tcgplayer.com/product/83569)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $15.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83566_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Arbok (3) 003/165](https://www.tcgplayer.com/product/83566)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $124.99 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **21**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/44433_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Arbok 31/62](https://www.tcgplayer.com/product/44433)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $4.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/44433_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Arbok 31/62](https://www.tcgplayer.com/product/44433)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $4.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

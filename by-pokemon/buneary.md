@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662139_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buneary 083/094](https://www.tcgplayer.com/product/662139)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662139_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buneary 083/094](https://www.tcgplayer.com/product/662139)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610438_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Buneary (Master Ball Pattern) 083/131](https://www.tcgplayer.com/product/610697)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610438_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Buneary (Master Ball Pattern) 083/131](https://www.tcgplayer.com/product/610697)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610438_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Buneary 083/131](https://www.tcgplayer.com/product/610438)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253309_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Buneary 212/264](https://www.tcgplayer.com/product/253309)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/91221_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Buneary 84/106](https://www.tcgplayer.com/product/91221)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/91221_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Buneary 84/106](https://www.tcgplayer.com/product/91221)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84044_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Buneary 55/99](https://www.tcgplayer.com/product/84044)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84044_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Buneary 55/99](https://www.tcgplayer.com/product/84044)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,6 @@ Unique designs: **15**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84038_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Buneary 012/017](https://www.tcgplayer.com/product/84042)<br>**Set:** POP Series 9<br>**Rarity:** Common ●<br>**Market:** $0.90 |
 
 
 
@@ -366,7 +701,8 @@ Unique designs: **15**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84038_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Buneary 012/017](https://www.tcgplayer.com/product/84038)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $37.99 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84038_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Buneary 012/017](https://www.tcgplayer.com/product/84042)<br>**Set:** POP Series 9<br>**Rarity:** Common ●<br>**Market:** $0.91 |
 
 
 
@@ -382,7 +718,71 @@ Unique designs: **15**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84041_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Buneary - DP06](https://www.tcgplayer.com/product/84041)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $9.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84038_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Buneary 012/017](https://www.tcgplayer.com/product/84038)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $38.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84041_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Buneary - DP06](https://www.tcgplayer.com/product/84041)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $9.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +814,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84039_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Buneary 53/100](https://www.tcgplayer.com/product/84039)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.80 |
 
 
@@ -430,7 +846,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84037_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Buneary 73/130](https://www.tcgplayer.com/product/84037)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

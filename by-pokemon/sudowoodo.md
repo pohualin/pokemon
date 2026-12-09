@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693550_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sudowoodo 043/086](https://www.tcgplayer.com/product/693550)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Sudowoodo 093/182](https://www.tcgplayer.com/product/632902)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693550_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sudowoodo 043/086](https://www.tcgplayer.com/product/693550)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497622_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sudowoodo - 219/193](https://www.tcgplayer.com/product/497622)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $28.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Sudowoodo 093/182](https://www.tcgplayer.com/product/632902)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497622_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sudowoodo - 219/193](https://www.tcgplayer.com/product/497622)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $28.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/130976_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sudowoodo - 2017 (Kabu Fukase) 66/145](https://www.tcgplayer.com/product/481909)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/130976_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sudowoodo 66/145](https://www.tcgplayer.com/product/130976)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **20**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283982_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sudowoodo 094/196](https://www.tcgplayer.com/product/283982)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283982_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sudowoodo 094/196](https://www.tcgplayer.com/product/283982)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208409_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sudowoodo 100/202](https://www.tcgplayer.com/product/208409)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197777_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sudowoodo SV20/SV94](https://www.tcgplayer.com/product/197777)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111606_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sudowoodo 67/122](https://www.tcgplayer.com/product/111606)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **20**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89595_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sudowoodo 48/100](https://www.tcgplayer.com/product/89595)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89595_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sudowoodo 48/100](https://www.tcgplayer.com/product/89595)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **20**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89593_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Sudowoodo 15/115](https://www.tcgplayer.com/product/89593)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $60.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89593_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Sudowoodo 15/115](https://www.tcgplayer.com/product/89593)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $60.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89591_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Sudowoodo 036/147](https://www.tcgplayer.com/product/89591)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $62.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89589_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Sudowoodo (H24)](https://www.tcgplayer.com/product/89589)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $167.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89589_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Sudowoodo (H24)](https://www.tcgplayer.com/product/89589)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $172.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

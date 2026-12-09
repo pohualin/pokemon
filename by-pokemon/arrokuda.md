@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,6 +134,14 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -78,7 +150,23 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arrokuda 062/182](https://www.tcgplayer.com/product/632875)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arrokuda 062/182](https://www.tcgplayer.com/product/632875)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +182,6 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234283_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arrokuda - SWSH093](https://www.tcgplayer.com/product/234283)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.28 |
 
 
 
@@ -102,7 +189,32 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232384_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arrokuda SV031/SV122](https://www.tcgplayer.com/product/232384)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.49 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234283_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arrokuda - SWSH093](https://www.tcgplayer.com/product/234283)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232384_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arrokuda SV031/SV122](https://www.tcgplayer.com/product/232384)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.52 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213133_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Arrokuda 052/192](https://www.tcgplayer.com/product/213133)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
 
 
 

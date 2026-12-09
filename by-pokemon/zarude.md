@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726536_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zarude 071/103](https://www.tcgplayer.com/product/726536)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726536_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zarude 071/103](https://www.tcgplayer.com/product/726536)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704813_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zarude (What's Your Favorite Stamp) 056/084](https://www.tcgplayer.com/product/705527)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $73.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704813_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zarude (What's Your Favorite Stamp) 056/084](https://www.tcgplayer.com/product/705527)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $75.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/706193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zarude - 088 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/706199)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $16.28 |
 
 
 
@@ -238,7 +445,8 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/706193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zarude - 088](https://www.tcgplayer.com/product/706193)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.86 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/706193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zarude - 088 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/706199)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $16.00 |
 
 
 
@@ -254,7 +462,6 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/637662_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zarude - 199 (Cosmos Holo)](https://www.tcgplayer.com/product/637662)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -270,7 +477,88 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/590099_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zarude 011/191](https://www.tcgplayer.com/product/590099)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/706193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zarude - 088](https://www.tcgplayer.com/product/706193)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/637662_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zarude - 199 (Cosmos Holo)](https://www.tcgplayer.com/product/637662)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/590099_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zarude 011/191](https://www.tcgplayer.com/product/590099)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263704_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zarude V 016/172](https://www.tcgplayer.com/product/263704)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263704_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zarude V 016/172](https://www.tcgplayer.com/product/263704)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241668_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zarude 019/198](https://www.tcgplayer.com/product/241668)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241668_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zarude 019/198](https://www.tcgplayer.com/product/241668)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,6 +718,22 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226389_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zarude V (Full Art) 167/185](https://www.tcgplayer.com/product/226389)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.31 |
 
 
@@ -382,7 +750,39 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226388_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zarude V 022/185](https://www.tcgplayer.com/product/226388)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226388_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zarude V 022/185](https://www.tcgplayer.com/product/226388)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497509_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oranguru 094/193](https://www.tcgplayer.com/product/497509)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/126985_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oranguru - 113/149 (SM Base Set)](https://www.tcgplayer.com/product/131303)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478155_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oranguru 119/159](https://www.tcgplayer.com/product/478155)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **15**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208468_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Oranguru - 148/202](https://www.tcgplayer.com/product/228258)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208468_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Oranguru - 148/202](https://www.tcgplayer.com/product/228258)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **15**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272429_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oranguru V (Full Art) 179/189](https://www.tcgplayer.com/product/272429)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
 
 
 
@@ -318,7 +605,8 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272375_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oranguru V 133/189](https://www.tcgplayer.com/product/272375)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.78 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272429_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oranguru V (Full Art) 179/189](https://www.tcgplayer.com/product/272429)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
 
 
 
@@ -334,7 +622,6 @@ Unique designs: **15**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/264219_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oranguru TG12/TG30](https://www.tcgplayer.com/product/264219)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.41 |
 
 
 
@@ -350,7 +637,88 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232486_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Oranguru SV098/SV122](https://www.tcgplayer.com/product/232486)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.86 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272375_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oranguru V 133/189](https://www.tcgplayer.com/product/272375)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/264219_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oranguru TG12/TG30](https://www.tcgplayer.com/product/264219)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232486_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Oranguru SV098/SV122](https://www.tcgplayer.com/product/232486)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **15**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197817_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Oranguru SV44/SV94](https://www.tcgplayer.com/product/197817)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197817_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Oranguru SV44/SV94](https://www.tcgplayer.com/product/197817)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/157731_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Oranguru 114/156](https://www.tcgplayer.com/product/157731)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +878,22 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/127187_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Oranguru - SM13 (Prerelease)](https://www.tcgplayer.com/product/127188)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $24.27 |
 
 
@@ -462,7 +910,39 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/127187_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Oranguru - SM13 (Prerelease) [Staff]](https://www.tcgplayer.com/product/127187)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $47.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

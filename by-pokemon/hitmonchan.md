@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516676_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmonchan 107/165](https://www.tcgplayer.com/product/516676)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246871_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hitmonchan 081/203](https://www.tcgplayer.com/product/246871)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516676_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmonchan 107/165](https://www.tcgplayer.com/product/516676)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246871_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hitmonchan 081/203](https://www.tcgplayer.com/product/246871)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/183852_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hitmonchan 74/181](https://www.tcgplayer.com/product/183852)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/131307_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hitmonchan - 62/108 (XY Evolutions) 062/108](https://www.tcgplayer.com/product/131307)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.94 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124075_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hitmonchan 62/108](https://www.tcgplayer.com/product/124075)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124075_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hitmonchan 62/108](https://www.tcgplayer.com/product/124075)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86098_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hitmonchan - 2 002/009](https://www.tcgplayer.com/product/86098)<br>**Set:** Best of Promos<br>**Rarity:** Promo<br>**Market:** $45.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42415_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hitmonchan 007/102](https://www.tcgplayer.com/product/107002)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Holo Rare ★<br>**Market:** $225.00 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **24**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42415_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hitmonchan 007/102](https://www.tcgplayer.com/product/42415)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $23.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42415_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hitmonchan 007/102](https://www.tcgplayer.com/product/42415)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $25.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88774_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Rocket's Hitmonchan ex 98/109](https://www.tcgplayer.com/product/88774)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $199.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86099_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hitmonchan ex 98/109](https://www.tcgplayer.com/product/86099)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $148.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **24**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86096_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Hitmonchan 57/95](https://www.tcgplayer.com/product/86096)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86096_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Hitmonchan 57/95](https://www.tcgplayer.com/product/86096)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86094_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Hitmonchan 129/127](https://www.tcgplayer.com/product/86094)<br>**Set:** Platinum<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86092_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Hitmonchan 24/115](https://www.tcgplayer.com/product/86092)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $6.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **24**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86090_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Hitmonchan 069/105](https://www.tcgplayer.com/product/86090)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $8.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86090_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Hitmonchan 069/105](https://www.tcgplayer.com/product/86090)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $8.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -559,6 +1119,22 @@ Unique designs: **24**
 
 
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/42496_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hitmonchan 008/130](https://www.tcgplayer.com/product/42496)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $26.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

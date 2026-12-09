@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726566_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Azurill - 115/103](https://www.tcgplayer.com/product/726566)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.66 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **6**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726541_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Azurill 080/103](https://www.tcgplayer.com/product/726541)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726566_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Azurill - 115/103](https://www.tcgplayer.com/product/726566)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.48 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201190_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Azurill 146/236](https://www.tcgplayer.com/product/201190)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $8.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726541_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Azurill 080/103](https://www.tcgplayer.com/product/726541)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201190_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Azurill 146/236](https://www.tcgplayer.com/product/201190)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $9.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **6**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83689_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Azurill 20/113](https://www.tcgplayer.com/product/83689)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $12.29 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **6**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83688_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Azurill 31/100](https://www.tcgplayer.com/product/83688)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $7.47 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83689_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Azurill 20/113](https://www.tcgplayer.com/product/83689)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $12.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83688_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Azurill 31/100](https://www.tcgplayer.com/product/83688)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $7.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

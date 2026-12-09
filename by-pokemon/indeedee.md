@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/594388_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Indeedee - 154](https://www.tcgplayer.com/product/594388)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.38 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Indeedee 093/191](https://www.tcgplayer.com/product/589968)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Indeedee 093/191](https://www.tcgplayer.com/product/589968)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488045_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Indeedee 153/198](https://www.tcgplayer.com/product/488045)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488045_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Indeedee 153/198](https://www.tcgplayer.com/product/488045)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253318_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Indeedee 127/264](https://www.tcgplayer.com/product/253318)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232547_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Indeedee 056/072](https://www.tcgplayer.com/product/232547)<br>**Set:** Shining Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232547_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Indeedee 056/072](https://www.tcgplayer.com/product/232547)<br>**Set:** Shining Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **13**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232507_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Indeedee V SV114/SV122](https://www.tcgplayer.com/product/232507)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $0.92 |
 
 
 
@@ -334,7 +637,8 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232484_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Indeedee V 039/072](https://www.tcgplayer.com/product/232484)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232507_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Indeedee V SV114/SV122](https://www.tcgplayer.com/product/232507)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $0.91 |
 
 
 
@@ -350,7 +654,71 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232425_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Indeedee SV059/SV122](https://www.tcgplayer.com/product/232425)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232484_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Indeedee V 039/072](https://www.tcgplayer.com/product/232484)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232425_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Indeedee SV059/SV122](https://www.tcgplayer.com/product/232425)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208400_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Indeedee V (Full Art) 192/202](https://www.tcgplayer.com/product/208400)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208400_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Indeedee V (Full Art) 192/202](https://www.tcgplayer.com/product/208400)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -399,6 +799,22 @@ Unique designs: **13**
 
 
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/206052_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Indeedee V 091/202](https://www.tcgplayer.com/product/206052)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

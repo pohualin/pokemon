@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Applin (Master Ball Pattern) 009/131](https://www.tcgplayer.com/product/610644)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.75 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Applin (Poke Ball Pattern) 009/131](https://www.tcgplayer.com/product/610543)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Applin (Master Ball Pattern) 009/131](https://www.tcgplayer.com/product/610644)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Applin (Poke Ball Pattern) 009/131](https://www.tcgplayer.com/product/610543)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589866_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Applin 138/191](https://www.tcgplayer.com/product/589866)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589866_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Applin 138/191](https://www.tcgplayer.com/product/589866)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **11**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550229_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Applin - 185/167](https://www.tcgplayer.com/product/550229)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.59 |
 
 
 
@@ -270,7 +509,56 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550170_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Applin - 126/167](https://www.tcgplayer.com/product/550170)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550229_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Applin - 185/167](https://www.tcgplayer.com/product/550229)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550170_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Applin - 126/167](https://www.tcgplayer.com/product/550170)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,6 @@ Unique designs: **11**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246832_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Applin 017/203](https://www.tcgplayer.com/product/246832)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -318,7 +605,56 @@ Unique designs: **11**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213093_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Applin - 020/192 (Cosmos Holo)](https://www.tcgplayer.com/product/245146)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.33 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246832_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Applin 017/203](https://www.tcgplayer.com/product/246832)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213093_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Applin - 020/192 (Cosmos Holo)](https://www.tcgplayer.com/product/245146)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232359_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Applin SV012/SV122](https://www.tcgplayer.com/product/232359)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.53 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **11**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213094_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Applin (21) 021/192](https://www.tcgplayer.com/product/213094)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213094_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Applin (21) 021/192](https://www.tcgplayer.com/product/213094)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

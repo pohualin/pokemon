@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **5** across **4** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/171001_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [PokeNav 140/168](https://www.tcgplayer.com/product/171001)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
 
 
 
@@ -58,11 +114,23 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88244_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokenav 81/106](https://www.tcgplayer.com/product/88244)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88243_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokenav 88/109](https://www.tcgplayer.com/product/88243)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88243_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokenav 88/109](https://www.tcgplayer.com/product/88243)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
 
 
 

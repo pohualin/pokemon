@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seel - 116 (Cosmos Holo)](https://www.tcgplayer.com/product/731807)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seel - 116 (Cosmos Holo)](https://www.tcgplayer.com/product/731807)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662226_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seel 021/094](https://www.tcgplayer.com/product/662226)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478128_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seel 029/159](https://www.tcgplayer.com/product/478128)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -238,7 +462,39 @@ Unique designs: **21**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283906_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seel 033/196](https://www.tcgplayer.com/product/283906)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283906_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seel 033/196](https://www.tcgplayer.com/product/283906)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,6 +526,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124041_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Seel 28/108](https://www.tcgplayer.com/product/124041)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -286,7 +558,39 @@ Unique designs: **21**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/117777_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Seel 15/124](https://www.tcgplayer.com/product/117777)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/117777_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Seel 15/124](https://www.tcgplayer.com/product/117777)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **21**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42384_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Seel 041/102](https://www.tcgplayer.com/product/42384)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42384_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Seel 041/102](https://www.tcgplayer.com/product/42384)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89054_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Seel 125](https://www.tcgplayer.com/product/89054)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **21**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89052_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Seel 78/112](https://www.tcgplayer.com/product/89052)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89052_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Seel 78/112](https://www.tcgplayer.com/product/89052)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89050_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Seel (94) 094/144](https://www.tcgplayer.com/product/89050)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $42.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89048_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Seel 081/105](https://www.tcgplayer.com/product/89048)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $3.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +942,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87543_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Misty's Seel 088/132](https://www.tcgplayer.com/product/87543)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $4.23 |
 
 
@@ -494,7 +974,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/42524_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Seel 061/130](https://www.tcgplayer.com/product/42524)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

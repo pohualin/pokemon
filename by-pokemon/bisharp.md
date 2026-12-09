@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp (Energy Symbol Pattern) 147/217](https://www.tcgplayer.com/product/677107)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp (Energy Symbol Pattern) 147/217](https://www.tcgplayer.com/product/677107)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bisharp 147/217](https://www.tcgplayer.com/product/675959)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642516_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bisharp (Poke Ball Pattern) 065/086](https://www.tcgplayer.com/product/642758)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642516_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bisharp (Poke Ball Pattern) 065/086](https://www.tcgplayer.com/product/642758)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642516_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bisharp 065/086](https://www.tcgplayer.com/product/642516)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **25**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bisharp - 143/086](https://www.tcgplayer.com/product/642597)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bisharp - 143/086](https://www.tcgplayer.com/product/642597)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509936_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bisharp 149/197](https://www.tcgplayer.com/product/509936)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **25**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/535130_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bisharp 186/091](https://www.tcgplayer.com/product/535130)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/535130_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bisharp 186/091](https://www.tcgplayer.com/product/535130)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478231_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bisharp 093/159](https://www.tcgplayer.com/product/478231)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **25**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234193_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bisharp 104/163](https://www.tcgplayer.com/product/234193)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234193_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bisharp 104/163](https://www.tcgplayer.com/product/234193)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201179_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bisharp 135/236](https://www.tcgplayer.com/product/201179)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/180721_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bisharp - 64/114 (Cosmos Holo) 064/114](https://www.tcgplayer.com/product/180721)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/98176_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bisharp (#30 Holo) 30/30](https://www.tcgplayer.com/product/98176)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83849_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bisharp (Team Plasma) (74)](https://www.tcgplayer.com/product/83849)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **25**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83848_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bisharp (Team Plasma) (73)](https://www.tcgplayer.com/product/83848)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83848_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bisharp (Team Plasma) (73)](https://www.tcgplayer.com/product/83848)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,6 @@ Unique designs: **25**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83846_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bisharp 82/146](https://www.tcgplayer.com/product/83846)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 
 
 
@@ -574,7 +1117,8 @@ Unique designs: **25**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83845_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Bisharp (79)](https://www.tcgplayer.com/product/83845)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.50 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83846_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bisharp 82/146](https://www.tcgplayer.com/product/83846)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
 
 
 
@@ -590,7 +1134,71 @@ Unique designs: **25**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83844_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Bisharp (72)](https://www.tcgplayer.com/product/83844)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83845_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Bisharp (79)](https://www.tcgplayer.com/product/83845)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83844_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Bisharp (72)](https://www.tcgplayer.com/product/83844)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83842_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Bisharp (76)](https://www.tcgplayer.com/product/83842)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

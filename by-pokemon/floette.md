@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Floette ex - 035/086](https://www.tcgplayer.com/product/693511)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,6 +430,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487959_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Floette 092/198](https://www.tcgplayer.com/product/487959)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
@@ -238,7 +462,6 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Floette 072/203](https://www.tcgplayer.com/product/246852)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
 
@@ -254,7 +477,8 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201196_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floette 151/236](https://www.tcgplayer.com/product/201196)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.60 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Floette 072/203](https://www.tcgplayer.com/product/246852)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
 
@@ -270,7 +494,71 @@ Unique designs: **13**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/165743_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Floette 85/131](https://www.tcgplayer.com/product/165743)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201196_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floette 151/236](https://www.tcgplayer.com/product/201196)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/165743_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Floette 85/131](https://www.tcgplayer.com/product/165743)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floette 102/162](https://www.tcgplayer.com/product/107221)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123479_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Floette XY139](https://www.tcgplayer.com/product/123479)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $2.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123479_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Floette XY139](https://www.tcgplayer.com/product/123479)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/91202_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Floette (65)](https://www.tcgplayer.com/product/91202)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 
 
@@ -366,7 +718,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/91201_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Floette (64)](https://www.tcgplayer.com/product/91201)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

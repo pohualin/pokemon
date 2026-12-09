@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maushold - 125/128](https://www.tcgplayer.com/product/716514)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -174,8 +317,8 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716228_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Maushold - 146/128](https://www.tcgplayer.com/product/716228)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.11 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maushold - 125/128](https://www.tcgplayer.com/product/716514)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -190,7 +333,6 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589998_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maushold 158/191](https://www.tcgplayer.com/product/589998)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -206,9 +348,9 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535215_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maushold - 210/091](https://www.tcgplayer.com/product/535215)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $29.86 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716228_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Maushold - 146/128](https://www.tcgplayer.com/product/716228)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.89 |
 
 
 
@@ -222,7 +364,6 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534436_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Maushold - 074/091](https://www.tcgplayer.com/product/534436)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -238,10 +379,10 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523914_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Maushold ex - 233/182](https://www.tcgplayer.com/product/523914)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.96 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589998_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maushold 158/191](https://www.tcgplayer.com/product/589998)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
 
@@ -254,7 +395,6 @@ Unique designs: **10**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523836_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Maushold ex 155/182](https://www.tcgplayer.com/product/523836)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.45 |
 
 
 
@@ -270,11 +410,11 @@ Unique designs: **10**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497629_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Maushold - 226/193](https://www.tcgplayer.com/product/497629)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $83.31 |
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535215_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maushold - 210/091](https://www.tcgplayer.com/product/535215)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $30.20 |
 
 
 
@@ -286,7 +426,6 @@ Unique designs: **10**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497588_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Maushold 168/193](https://www.tcgplayer.com/product/497588)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 
 
 
@@ -302,7 +441,188 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488057_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Maushold 161/198](https://www.tcgplayer.com/product/488057)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534436_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Maushold - 074/091](https://www.tcgplayer.com/product/534436)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523914_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Maushold ex - 233/182](https://www.tcgplayer.com/product/523914)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523836_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Maushold ex 155/182](https://www.tcgplayer.com/product/523836)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497629_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Maushold - 226/193](https://www.tcgplayer.com/product/497629)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $83.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497588_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Maushold 168/193](https://www.tcgplayer.com/product/497588)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488057_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Maushold 161/198](https://www.tcgplayer.com/product/488057)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

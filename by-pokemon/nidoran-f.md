@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoran F 055/103](https://www.tcgplayer.com/product/726531)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoran F 055/103](https://www.tcgplayer.com/product/726531)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632922_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Nidoran F 114/182](https://www.tcgplayer.com/product/632922)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632922_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Nidoran F 114/182](https://www.tcgplayer.com/product/632922)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87719_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoran F - 2009 (David Cohen) 71/111](https://www.tcgplayer.com/product/479931)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87719_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoran F 71/111](https://www.tcgplayer.com/product/87719)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87717_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoran F 70/112](https://www.tcgplayer.com/product/87717)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,6 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/106357_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nidoran F 082/130](https://www.tcgplayer.com/product/106357)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.54 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **18**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nidoran (F) 66/160](https://www.tcgplayer.com/product/95964)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/106357_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nidoran F 082/130](https://www.tcgplayer.com/product/106357)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nidoran (F) 66/160](https://www.tcgplayer.com/product/95964)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87721_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidoran F 40/116](https://www.tcgplayer.com/product/87721)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87718_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Nidoran F 91/123](https://www.tcgplayer.com/product/87718)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87715_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Nidoran F 082/110](https://www.tcgplayer.com/product/87715)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,6 @@ Unique designs: **18**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85720_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Giovanni's Nidoran F 075/132](https://www.tcgplayer.com/product/85720)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.55 |
 
 
 
@@ -478,7 +925,56 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/45160_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nidoran F 57/64](https://www.tcgplayer.com/product/45160)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.11 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85720_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Giovanni's Nidoran F 075/132](https://www.tcgplayer.com/product/85720)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/45160_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nidoran F 57/64](https://www.tcgplayer.com/product/45160)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

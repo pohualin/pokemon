@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Energy Symbol Pattern) 009/217](https://www.tcgplayer.com/product/676999)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Friend Ball) 009/217](https://www.tcgplayer.com/product/676859)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Energy Symbol Pattern) 009/217](https://www.tcgplayer.com/product/676999)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef 009/217](https://www.tcgplayer.com/product/675821)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654348_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bayleef 009/132](https://www.tcgplayer.com/product/654348)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Friend Ball) 009/217](https://www.tcgplayer.com/product/676859)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef 009/217](https://www.tcgplayer.com/product/675821)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654348_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bayleef 009/132](https://www.tcgplayer.com/product/654348)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,6 +462,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83746_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bayleef 35/115](https://www.tcgplayer.com/product/83746)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
 
 
@@ -254,7 +494,39 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178804_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bayleef 7/214](https://www.tcgplayer.com/product/178804)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178804_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bayleef 7/214](https://www.tcgplayer.com/product/178804)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111505_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bayleef 2/122](https://www.tcgplayer.com/product/111505)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83749_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bayleef 40/95](https://www.tcgplayer.com/product/83749)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +686,22 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83747_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bayleef 41/123](https://www.tcgplayer.com/product/83747)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |
 
 
@@ -366,7 +718,6 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83745_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bayleef 071/165](https://www.tcgplayer.com/product/83745)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $17.22 |
 
 
 
@@ -382,7 +733,56 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83744_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bayleef (29) 029/111](https://www.tcgplayer.com/product/83744)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $5.25 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83745_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bayleef 071/165](https://www.tcgplayer.com/product/83745)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $17.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83744_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bayleef (29) 029/111](https://www.tcgplayer.com/product/83744)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -399,6 +799,22 @@ Unique designs: **13**
 
 
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83743_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bayleef (28) 028/111](https://www.tcgplayer.com/product/83743)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $11.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

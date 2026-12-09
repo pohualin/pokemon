@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662206_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oricorio ex - 018/094](https://www.tcgplayer.com/product/704449)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.89 |
 
 
 
@@ -190,7 +349,8 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662206_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oricorio ex - 018/094](https://www.tcgplayer.com/product/662206)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662206_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oricorio ex - 018/094](https://www.tcgplayer.com/product/704449)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.85 |
 
 
 
@@ -206,7 +366,6 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/664010_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oricorio ex - 024](https://www.tcgplayer.com/product/664010)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.76 |
 
 
 
@@ -222,7 +381,8 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662207_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oricorio ex - 110/094](https://www.tcgplayer.com/product/662207)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662206_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Oricorio ex - 018/094](https://www.tcgplayer.com/product/662206)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.65 |
 
 
 
@@ -238,7 +398,103 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623492_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oricorio 065/159](https://www.tcgplayer.com/product/623492)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/664010_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oricorio ex - 024](https://www.tcgplayer.com/product/664010)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662207_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Oricorio ex - 110/094](https://www.tcgplayer.com/product/662207)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623492_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Oricorio 065/159](https://www.tcgplayer.com/product/623492)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590012_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oricorio - 026/191](https://www.tcgplayer.com/product/590012)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590012_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Oricorio - 026/191](https://www.tcgplayer.com/product/590012)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253158_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oricorio - 042/264](https://www.tcgplayer.com/product/489325)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 
 
@@ -318,7 +622,6 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253158_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oricorio 042/264](https://www.tcgplayer.com/product/253158)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 
 
 
@@ -334,7 +637,56 @@ Unique designs: **28**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/534494_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oricorio 113/091](https://www.tcgplayer.com/product/534494)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.62 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253158_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oricorio 042/264](https://www.tcgplayer.com/product/253158)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/534494_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Oricorio 113/091](https://www.tcgplayer.com/product/534494)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **28**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497444_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Oricorio 033/193](https://www.tcgplayer.com/product/497444)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497444_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Oricorio 033/193](https://www.tcgplayer.com/product/497444)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,6 @@ Unique designs: **28**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/273585_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Oricorio - SWSH210](https://www.tcgplayer.com/product/273585)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.54 |
 
 
 
@@ -414,7 +797,56 @@ Unique designs: **28**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253404_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Oricorio - SWSH168 (Prerelease)](https://www.tcgplayer.com/product/253404)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.44 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/273585_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Oricorio - SWSH210](https://www.tcgplayer.com/product/273585)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253404_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Oricorio - SWSH168 (Prerelease)](https://www.tcgplayer.com/product/253404)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/201270_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Oricorio GX (Full Art) 217/236](https://www.tcgplayer.com/product/201270)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170874_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Oricorio (55)](https://www.tcgplayer.com/product/170874)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/139857_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Oricorio - 56/145 (Pokemon League) 056/145](https://www.tcgplayer.com/product/139857)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.94 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **28**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/134920_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Oricorio - 46/145 (Pokemon League) 046/145](https://www.tcgplayer.com/product/134920)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/134920_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Oricorio - 46/145 (Pokemon League) 046/145](https://www.tcgplayer.com/product/134920)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/133845_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Oricorio - 55/145 (League Challenge) [4th Place] 055/045](https://www.tcgplayer.com/product/133845)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,7 +1166,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/133842_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Oricorio - 55/145 (League Challenge) [2nd Place] 055/145](https://www.tcgplayer.com/product/133843)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -622,7 +1230,39 @@ Unique designs: **28**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/131089_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Oricorio - SM19 (Prerelease) [Staff]](https://www.tcgplayer.com/product/131090)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $102.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/131089_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Oricorio - SM19 (Prerelease) [Staff]](https://www.tcgplayer.com/product/131090)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $102.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -654,7 +1294,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/130962_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Oricorio (56)](https://www.tcgplayer.com/product/130962)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -686,6 +1358,22 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/130950_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Oricorio (46)](https://www.tcgplayer.com/product/130950)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 
 
@@ -702,7 +1390,39 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/130760_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Oricorio (14)](https://www.tcgplayer.com/product/130760)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

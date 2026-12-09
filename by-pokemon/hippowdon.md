@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632914_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hippowdon 106/182](https://www.tcgplayer.com/product/632914)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon (Master Ball Pattern) 053/131](https://www.tcgplayer.com/product/610675)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $5.75 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632914_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hippowdon 106/182](https://www.tcgplayer.com/product/632914)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon (Master Ball Pattern) 053/131](https://www.tcgplayer.com/product/610675)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $5.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon 053/131](https://www.tcgplayer.com/product/610408)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,6 +494,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246880_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hippowdon 085/203](https://www.tcgplayer.com/product/246880)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
@@ -270,7 +526,39 @@ Unique designs: **14**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219487_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hippowdon 094/189](https://www.tcgplayer.com/product/219487)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219487_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hippowdon 094/189](https://www.tcgplayer.com/product/219487)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/95986_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hippowdon 88/160](https://www.tcgplayer.com/product/95986)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,6 +654,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86087_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hippowdon E4 42/111](https://www.tcgplayer.com/product/86087)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
 
 
@@ -350,7 +686,39 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86086_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hippowdon 66/99](https://www.tcgplayer.com/product/86086)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86086_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hippowdon 66/99](https://www.tcgplayer.com/product/86086)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +750,22 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86084_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hippowdon 21/100](https://www.tcgplayer.com/product/86084)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $2.26 |
 
 
@@ -398,7 +782,39 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86083_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hippowdon 29/130](https://www.tcgplayer.com/product/86083)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

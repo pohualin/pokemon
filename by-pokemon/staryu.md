@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **30** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684374_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Staryu 020/088](https://www.tcgplayer.com/product/684374)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630813_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misty's Staryu 046/182](https://www.tcgplayer.com/product/630813)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684374_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Staryu 020/088](https://www.tcgplayer.com/product/684374)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -190,7 +334,71 @@ Unique designs: **31**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534508_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Staryu 118/091](https://www.tcgplayer.com/product/534508)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630813_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misty's Staryu 046/182](https://www.tcgplayer.com/product/630813)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534508_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Staryu 118/091](https://www.tcgplayer.com/product/534508)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,6 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516683_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Staryu 120/165](https://www.tcgplayer.com/product/516683)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -238,7 +445,56 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263729_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Staryu 030/172](https://www.tcgplayer.com/product/263729)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516683_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Staryu 120/165](https://www.tcgplayer.com/product/516683)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263729_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Staryu 030/172](https://www.tcgplayer.com/product/263729)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/197657_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Staryu 13/68](https://www.tcgplayer.com/product/197657)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **31**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149036_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Staryu 15/111](https://www.tcgplayer.com/product/149036)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149036_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Staryu 15/111](https://www.tcgplayer.com/product/149036)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **31**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111528_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Staryu 25/122](https://www.tcgplayer.com/product/111528)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111528_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Staryu 25/122](https://www.tcgplayer.com/product/111528)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/107148_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Staryu 29/162](https://www.tcgplayer.com/product/107148)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **31**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42410_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Staryu 065/102](https://www.tcgplayer.com/product/42410)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42410_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Staryu 065/102](https://www.tcgplayer.com/product/42410)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89554_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Staryu 33/146](https://www.tcgplayer.com/product/89554)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,6 +910,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89552_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Staryu 84/123](https://www.tcgplayer.com/product/89552)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $2.32 |
 
 
@@ -478,7 +942,39 @@ Unique designs: **31**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89551_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Staryu 83/111](https://www.tcgplayer.com/product/89551)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89551_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Staryu 83/111](https://www.tcgplayer.com/product/89551)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89549_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Staryu - 085/113](https://www.tcgplayer.com/product/89549)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89547_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Staryu 77/107](https://www.tcgplayer.com/product/89547)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $1.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1134,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89545_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Staryu (104)](https://www.tcgplayer.com/product/89545)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $38.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1198,39 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89542_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Staryu 56/64](https://www.tcgplayer.com/product/89542)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1262,22 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87547_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Misty's Staryu 090/132](https://www.tcgplayer.com/product/87547)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.61 |
 
 
@@ -654,7 +1294,39 @@ Unique designs: **31**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42546_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Staryu 095/130](https://www.tcgplayer.com/product/42546)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42546_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Staryu 095/130](https://www.tcgplayer.com/product/42546)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

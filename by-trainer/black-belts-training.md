@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676067_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Black Belt's Training 255/217](https://www.tcgplayer.com/product/676067)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.60 |
 
 
 
@@ -206,7 +381,8 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/664825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Black Belt's Training 219](https://www.tcgplayer.com/product/664825)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.27 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676067_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Black Belt's Training 255/217](https://www.tcgplayer.com/product/676067)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.64 |
 
 
 
@@ -222,7 +398,6 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/664824_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Black Belt's Training 220](https://www.tcgplayer.com/product/664824)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.30 |
 
 
 
@@ -238,7 +413,88 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623572_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Black Belt's Training 145/159](https://www.tcgplayer.com/product/623572)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/664825_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Black Belt's Training 219](https://www.tcgplayer.com/product/664825)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/664824_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Black Belt's Training 220](https://www.tcgplayer.com/product/664824)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623572_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Black Belt's Training 145/159](https://www.tcgplayer.com/product/623572)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,6 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623570_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Black Belt's Training 143/159](https://www.tcgplayer.com/product/623570)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -286,7 +541,56 @@ Unique designs: **10**
 
 
 
-| ![Design G (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610454_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Black Belt's Training 099/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610610)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623570_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Black Belt's Training 143/159](https://www.tcgplayer.com/product/623570)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610454_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Black Belt's Training 099/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610610)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
-| ![Design H (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610453_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Black Belt's Training 098/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610609)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610453_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Black Belt's Training 098/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610609)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **10**
 
 
 
-| ![Design I (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610452_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Black Belt's Training 097/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610608)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610452_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Black Belt's Training 097/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610608)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **10**
 
 
 
-| ![Design J (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Black Belt's Training 096/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610607)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J (Poké Ball Pattern)\|300](https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Black Belt's Training 096/131 (Poké Ball Pattern)](https://www.tcgplayer.com/product/610607)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -399,6 +799,22 @@ Unique designs: **10**
 
 
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Black Belt's Training 096/131](https://www.tcgplayer.com/product/610451)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

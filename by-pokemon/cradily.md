@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cradily 006/142](https://www.tcgplayer.com/product/567232)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cradily 006/142](https://www.tcgplayer.com/product/567232)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84457_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cradily ex 90/95](https://www.tcgplayer.com/product/84457)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $78.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84455_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cradily 4/101](https://www.tcgplayer.com/product/84455)<br>**Set:** Plasma Blast<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84453_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cradily 7/108](https://www.tcgplayer.com/product/84453)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $11.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84451_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cradily 3/100](https://www.tcgplayer.com/product/84451)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $13.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84451_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cradily 3/100](https://www.tcgplayer.com/product/84451)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $14.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

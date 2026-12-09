@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fighting Gong - 116/132 (Cosmos Holo)](https://www.tcgplayer.com/product/703859)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fighting Gong - 116/132](https://www.tcgplayer.com/product/671561)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fighting Gong - 116/132 (Cosmos Holo)](https://www.tcgplayer.com/product/703859)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
 
 
 
@@ -238,7 +430,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fighting Gong - 116/132](https://www.tcgplayer.com/product/654455)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -254,7 +445,8 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675999_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fighting Gong 187/217](https://www.tcgplayer.com/product/675999)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fighting Gong - 116/132](https://www.tcgplayer.com/product/671561)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -270,7 +462,103 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654507_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fighting Gong - 168/132](https://www.tcgplayer.com/product/654507)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fighting Gong - 116/132](https://www.tcgplayer.com/product/654455)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675999_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fighting Gong 187/217](https://www.tcgplayer.com/product/675999)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654507_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fighting Gong - 168/132](https://www.tcgplayer.com/product/654507)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

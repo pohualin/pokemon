@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gabite - 103/182](https://www.tcgplayer.com/product/678048)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gabite (Cosmos Holo) 103/182](https://www.tcgplayer.com/product/637612)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $1.01 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gabite - 103/182](https://www.tcgplayer.com/product/678048)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gabite (Cosmos Holo) 103/182](https://www.tcgplayer.com/product/637612)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675922_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gabite (Energy Symbol Pattern) 110/217](https://www.tcgplayer.com/product/677081)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675922_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gabite (Poke Ball) 110/217](https://www.tcgplayer.com/product/676941)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675922_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gabite (Poke Ball) 110/217](https://www.tcgplayer.com/product/676941)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523765_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gabite 095/182](https://www.tcgplayer.com/product/523765)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523765_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gabite 095/182](https://www.tcgplayer.com/product/523765)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197807_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gabite SV39/SV94](https://www.tcgplayer.com/product/197807)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.05 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195066_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gabite 113/236](https://www.tcgplayer.com/product/195066)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195066_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gabite 113/236](https://www.tcgplayer.com/product/195066)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85597_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gabite - 48/123 (Prerelease) [Staff]](https://www.tcgplayer.com/product/164205)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $214.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/164204_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gabite - 48/124 (Prerelease)](https://www.tcgplayer.com/product/164204)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $44.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/164202_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gabite - 59/147 (Championship Promo) 059/147](https://www.tcgplayer.com/product/164202)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $65.45 |
 
 
@@ -414,7 +814,39 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157715_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gabite 98/156](https://www.tcgplayer.com/product/157715)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157715_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gabite 98/156](https://www.tcgplayer.com/product/157715)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/111608_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gabite 69/122](https://www.tcgplayer.com/product/111608)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85601_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gabite (89)](https://www.tcgplayer.com/product/85601)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $5.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +1006,22 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85599_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gabite 59](https://www.tcgplayer.com/product/85599)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $3.58 |
 
 
@@ -526,7 +1038,39 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85598_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gabite 008/017](https://www.tcgplayer.com/product/85598)<br>**Set:** POP Series 9<br>**Rarity:** Uncommon ◆<br>**Market:** $3.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

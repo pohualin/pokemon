@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684434_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drapion - 097/088](https://www.tcgplayer.com/product/684434)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684434_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Drapion - 097/088](https://www.tcgplayer.com/product/684434)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284018_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drapion V - 2023 (Gabriel Fernandez) 118/196](https://www.tcgplayer.com/product/541771)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284018_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drapion V - 2023 (Gabriel Fernandez) 118/196](https://www.tcgplayer.com/product/541771)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284018_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drapion V 118/196](https://www.tcgplayer.com/product/284018)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284018_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drapion V 118/196](https://www.tcgplayer.com/product/284018)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,6 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284021_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drapion VSTAR 119/196](https://www.tcgplayer.com/product/284021)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
 
 
 
@@ -270,7 +509,8 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drapion V GG49/GG70](https://www.tcgplayer.com/product/478076)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.80 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284021_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drapion VSTAR 119/196](https://www.tcgplayer.com/product/284021)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.88 |
 
 
 
@@ -286,7 +526,71 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284155_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drapion VSTAR (Secret) 200/196](https://www.tcgplayer.com/product/284155)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drapion V GG49/GG70](https://www.tcgplayer.com/product/478076)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284155_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drapion VSTAR (Secret) 200/196](https://www.tcgplayer.com/product/284155)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,6 +622,22 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226559_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drapion V (Full Art) 175/185](https://www.tcgplayer.com/product/226559)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.74 |
 
 
@@ -334,7 +654,39 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226558_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drapion V 106/185](https://www.tcgplayer.com/product/226558)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226558_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drapion V 106/185](https://www.tcgplayer.com/product/226558)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/195105_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Drapion 134/236](https://www.tcgplayer.com/product/195105)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,7 +782,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/111595_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Drapion 54/122](https://www.tcgplayer.com/product/111595)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -430,7 +846,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84926_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Drapion LV.X 123/127](https://www.tcgplayer.com/product/84926)<br>**Set:** Platinum<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $81.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -462,7 +910,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84924_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Drapion 4/102](https://www.tcgplayer.com/product/84924)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $6.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -494,7 +974,39 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84922_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Drapion 23/130](https://www.tcgplayer.com/product/84922)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

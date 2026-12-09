@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197796_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Celesteela SV32/SV94](https://www.tcgplayer.com/product/197796)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197796_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Celesteela SV32/SV94](https://www.tcgplayer.com/product/197796)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189320_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Celesteela GX (Full Art) 208/214](https://www.tcgplayer.com/product/189320)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170925_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Celesteela - 100/168 (Pokemon League)](https://www.tcgplayer.com/product/175279)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170925_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Celesteela - 100/168 (Pokemon League)](https://www.tcgplayer.com/product/175279)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/172934_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Celesteela - SM131 (Prerelease)](https://www.tcgplayer.com/product/172935)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $7.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157778_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Celesteela GX (Secret Rare) 162/156](https://www.tcgplayer.com/product/157778)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149382_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Celesteela GX - SM67](https://www.tcgplayer.com/product/149382)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $6.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

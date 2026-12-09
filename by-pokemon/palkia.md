@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **48** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **39**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **39**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palkia 020/128](https://www.tcgplayer.com/product/716453)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **39**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87919_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Palkia LV.X 106/106](https://www.tcgplayer.com/product/716203)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $7.01 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Palkia 020/128](https://www.tcgplayer.com/product/716453)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87919_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Palkia LV.X 106/106](https://www.tcgplayer.com/product/716203)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $6.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,6 @@ Unique designs: **39**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523649_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Palkia - 040/182 (Cosmos Holo)](https://www.tcgplayer.com/product/602871)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -222,7 +413,8 @@ Unique designs: **39**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523649_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Palkia 040/182](https://www.tcgplayer.com/product/523649)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523649_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Palkia - 040/182 (Cosmos Holo)](https://www.tcgplayer.com/product/602871)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -238,7 +430,71 @@ Unique designs: **39**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590017_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Palkia 136/191](https://www.tcgplayer.com/product/590017)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523649_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Palkia 040/182](https://www.tcgplayer.com/product/523649)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590017_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Palkia 136/191](https://www.tcgplayer.com/product/590017)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272240_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Origin Forme Palkia VSTAR - 2022 (Rikuto Ohashi) 040/189](https://www.tcgplayer.com/product/485008)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272239_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Origin Forme Palkia V - 039/189](https://www.tcgplayer.com/product/513802)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **39**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272239_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Origin Forme Palkia V 039/189](https://www.tcgplayer.com/product/272239)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272239_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Origin Forme Palkia V 039/189](https://www.tcgplayer.com/product/272239)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87907_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Palkia 26/106](https://www.tcgplayer.com/product/87907)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $5.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -398,6 +782,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87920_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Palkia LV.X - DP18](https://www.tcgplayer.com/product/87920)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $76.90 |
 
 
@@ -414,7 +814,6 @@ Unique designs: **39**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/478097_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) GG67/GG70](https://www.tcgplayer.com/product/478097)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $91.22 |
 
 
 
@@ -430,7 +829,8 @@ Unique designs: **39**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/449512_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Origin Forme Palkia V SWSH253](https://www.tcgplayer.com/product/449512)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.57 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/478097_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) GG67/GG70](https://www.tcgplayer.com/product/478097)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $92.02 |
 
 
 
@@ -446,7 +846,71 @@ Unique designs: **39**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/449511_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Origin Forme Palkia VSTAR SWSH254](https://www.tcgplayer.com/product/449511)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/449512_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Origin Forme Palkia V SWSH253](https://www.tcgplayer.com/product/449512)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/449511_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Origin Forme Palkia VSTAR SWSH254](https://www.tcgplayer.com/product/449511)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,6 @@ Unique designs: **39**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/272446_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) (192)](https://www.tcgplayer.com/product/272446)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.81 |
 
 
 
@@ -494,7 +957,56 @@ Unique designs: **39**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/272419_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Origin Forme Palkia V (Alternate Full Art) 167/189](https://www.tcgplayer.com/product/272419)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $87.33 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/272446_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Origin Forme Palkia VSTAR (Secret) (192)](https://www.tcgplayer.com/product/272446)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/272419_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Origin Forme Palkia V (Alternate Full Art) 167/189](https://www.tcgplayer.com/product/272419)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $87.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -526,7 +1038,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/216822_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Palkia - 26/106 (Cosmos Holo) 026/106](https://www.tcgplayer.com/product/228152)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $8.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -558,7 +1102,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/201360_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Arceus & Dialga & Palkia GX (Secret) 258/236](https://www.tcgplayer.com/product/201360)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $109.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -590,6 +1166,22 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/201337_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Arceus & Dialga & Palkia GX (Full Art) 220/236](https://www.tcgplayer.com/product/201337)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $62.10 |
 
 
@@ -606,7 +1198,39 @@ Unique designs: **39**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/201204_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Arceus & Dialga & Palkia GX 156/236](https://www.tcgplayer.com/product/201204)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/201204_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Arceus & Dialga & Palkia GX 156/236](https://www.tcgplayer.com/product/201204)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1262,39 @@ Unique designs: **39**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/165668_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Palkia GX (Full Art) 119/131](https://www.tcgplayer.com/product/165668)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/165668_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Palkia GX (Full Art) 119/131](https://www.tcgplayer.com/product/165668)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1326,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/157781_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Palkia GX (Secret Rare) 165/156](https://www.tcgplayer.com/product/157781)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1390,39 @@ Unique designs: **39**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/157718_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Palkia GX 101/156](https://www.tcgplayer.com/product/157718)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/157718_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Palkia GX 101/156](https://www.tcgplayer.com/product/157718)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1454,6 @@ Unique designs: **39**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/111537_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Palkia EX 31/122](https://www.tcgplayer.com/product/111537)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.25 |
 
 
 
@@ -750,7 +1469,56 @@ Unique designs: **39**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/108605_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Palkia (Full Art Promo) XY75](https://www.tcgplayer.com/product/108605)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $108.91 |
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/111537_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Palkia EX 31/122](https://www.tcgplayer.com/product/111537)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/108605_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Palkia (Full Art Promo) XY75](https://www.tcgplayer.com/product/108605)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $111.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -782,7 +1550,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87917_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Palkia G 12/127](https://www.tcgplayer.com/product/87917)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $36.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -814,7 +1614,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/87915_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Palkia EX (Team Plasma) 66/101](https://www.tcgplayer.com/product/87915)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $25.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -846,7 +1678,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87911_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Palkia 19/95](https://www.tcgplayer.com/product/87911)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $25.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -878,7 +1742,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87909_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Palkia - DP27](https://www.tcgplayer.com/product/87909)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $28.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -910,7 +1806,39 @@ Unique designs: **39**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87906_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Palkia 11/130](https://www.tcgplayer.com/product/87906)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $40.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

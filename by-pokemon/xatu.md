@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu - 072/182 (Non-Holo)](https://www.tcgplayer.com/product/528428)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
@@ -190,7 +366,39 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu 072/182](https://www.tcgplayer.com/product/523725)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu 072/182](https://www.tcgplayer.com/product/523725)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90666_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Xatu 11/95](https://www.tcgplayer.com/product/90666)<br>**Set:** Unleashed<br>**Rarity:** Holo Rare ★<br>**Market:** $11.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/526590_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xatu - 059 (Prerelease)](https://www.tcgplayer.com/product/526590)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Rare ★<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **21**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534171_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xatu - 026/091](https://www.tcgplayer.com/product/534171)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534171_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xatu - 026/091](https://www.tcgplayer.com/product/534171)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213163_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Xatu 077/192](https://www.tcgplayer.com/product/213163)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +686,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178899_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Xatu 88/214](https://www.tcgplayer.com/product/178899)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +750,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98065_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Xatu 29/108](https://www.tcgplayer.com/product/98065)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +814,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90667_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Xatu 56/113](https://www.tcgplayer.com/product/90667)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +878,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90664_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Xatu 49/115](https://www.tcgplayer.com/product/90664)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +942,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90662_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Xatu 55/100](https://www.tcgplayer.com/product/90662)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +1006,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90660_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Xatu 52/75](https://www.tcgplayer.com/product/90660)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $3.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1070,39 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90658_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Xatu (H32)](https://www.tcgplayer.com/product/90658)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $210.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

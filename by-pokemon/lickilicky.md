@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,7 +134,23 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284062_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lickilicky 139/196](https://www.tcgplayer.com/product/284062)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
@@ -94,7 +182,23 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lickilicky 114/163](https://www.tcgplayer.com/product/234155)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lickilicky 114/163](https://www.tcgplayer.com/product/234155)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,6 +214,14 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189255_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lickilicky 153/214](https://www.tcgplayer.com/product/189255)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 
 
@@ -118,7 +230,23 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/157720_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lickilicky 103/156](https://www.tcgplayer.com/product/157720)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/157720_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lickilicky 103/156](https://www.tcgplayer.com/product/157720)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86715_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lickilicky C 30](https://www.tcgplayer.com/product/86715)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $8.01 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,6 +294,14 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86713_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lickilicky 33/127](https://www.tcgplayer.com/product/86713)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $2.54 |
 
 
@@ -158,7 +310,23 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86712_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lickilicky 12/132](https://www.tcgplayer.com/product/86712)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $18.29 |
+
+
+
+
+
+
+
+
 
 
 
