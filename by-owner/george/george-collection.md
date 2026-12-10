@@ -12,7 +12,7 @@
 | Budew | 1 | 1 of 5 | $3.47 | $4.63 |
 | Eevee | 12 | 12 of 86 | — | $17.79 |
 | Espeon | 1 | 1 of 40 | — | $0.25 |
-| Exeggutor | 1 | 1 of 51 | $1.99 | $3.86 |
+| Exeggutor | 2 | 2 of 51 | $2.69 | $4.83 |
 | Flareon | 1 | 1 of 37 | — | $18.63 |
 | Glaceon | 2 | 2 of 30 | — | $0.69 |
 | Gourgeist | 1 | 1 of 8 | $0.98 | $0.94 |
@@ -20,14 +20,16 @@
 | Jolteon | 1 | 1 of 37 | — | $0.32 |
 | Kommo-o | 1 | 1 of 12 | $0.75 | $0.87 |
 | Leafeon | 1 | 1 of 32 | — | $0.24 |
+| Meowth | 1 | 1 of 71 | $2.20 | $2.47 |
 | Mew | 1 | 1 of 54 | $1.99 | $5.94 |
 | Sacred Charm | 1 | — | $0.50 | $0.70 |
 | Sylveon | 2 | 2 of 34 | — | $24.56 |
 | Umbreon | 1 | 1 of 46 | — | $1.42 |
 | Vaporeon | 1 | 1 of 34 | — | $0.45 |
-| **Total** | **30** | **29 of 545** | **$13.66** | **$85.69** |
+| Wigglytuff | 1 | 1 of 31 | $3.48 | $5.00 |
+| **Total** | **33** | **32 of 647** | **$20.04** | **$94.13** |
 
-Market value is a marketplace snapshot — catalogue 2026-12-09 for every card — not what was paid.
+Market value is a marketplace snapshot — catalogue 2026-12-09 for ordered rows; rows already in the file keep the value they had — not what was paid.
 
 **Paid** is the card price from the orders for the owned copies, before shipping and tax.
 
@@ -51,6 +53,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-09 for every card �
 | ![Eevee V SWSH065\|300](https://tcgplayer-cdn.tcgplayer.com/product/220317_in_1000x1000.jpg) | **Design:** AD of 86<br>**Card #:** [Eevee V SWSH065](https://www.tcgplayer.com/product/220317)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Owned:** 1<br>**Market:** $5.79<br>**All printings:** [Eevee](../../by-pokemon/eevee.md) |
 | ![Espeon 086/197\|300](https://tcgplayer-cdn.tcgplayer.com/product/509848_in_1000x1000.jpg) | **Design:** H of 40<br>**Card #:** [Espeon 086/197](https://www.tcgplayer.com/product/509848)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Owned:** 1<br>**Market:** $0.25<br>**All printings:** [Espeon](../../by-pokemon/espeon.md) |
 | ![Alolan Exeggutor GX 74/111\|300](https://tcgplayer-cdn.tcgplayer.com/product/149100_in_1000x1000.jpg) | **Design:** AJ of 51<br>**Card #:** [Alolan Exeggutor GX 74/111](https://www.tcgplayer.com/product/149100)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.99<br>**Market:** $3.86<br>**All printings:** [Exeggutor](../../by-pokemon/exeggutor.md) |
+| ![Alolan Exeggutor 129/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716218_in_1000x1000.jpg) | **Design:** B of 51<br>**Card #:** [Alolan Exeggutor 129/128](https://www.tcgplayer.com/product/716218)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.70<br>**Market:** $0.97<br>**All printings:** [Exeggutor](../../by-pokemon/exeggutor.md) |
 | ![Flareon TG01/TG30\|300](https://tcgplayer-cdn.tcgplayer.com/product/264210_in_1000x1000.jpg) | **Design:** I of 37<br>**Card #:** [Flareon TG01/TG30](https://www.tcgplayer.com/product/264210)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Owned:** 1<br>**Market:** $18.63<br>**All printings:** [Flareon](../../by-pokemon/flareon.md) |
 | ![Glaceon 025/131\|300](https://tcgplayer-cdn.tcgplayer.com/product/550098_in_1000x1000.jpg) | **Design:** A of 30<br>**Card #:** [Glaceon 025/131](https://www.tcgplayer.com/product/550098)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Owned:** 1<br>**Market:** $0.27<br>**All printings:** [Glaceon](../../by-pokemon/glaceon.md) |
 | ![Glaceon 038/189\|300](https://tcgplayer-cdn.tcgplayer.com/product/272238_in_1000x1000.jpg) | **Design:** K of 30<br>**Card #:** [Glaceon 038/189](https://www.tcgplayer.com/product/272238)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Owned:** 1<br>**Market:** $0.42<br>**All printings:** [Glaceon](../../by-pokemon/glaceon.md) |
@@ -59,9 +62,11 @@ Market value is a marketplace snapshot — catalogue 2026-12-09 for every card �
 | ![Jolteon 029/131\|300](https://tcgplayer-cdn.tcgplayer.com/product/516698_in_1000x1000.jpg) | **Design:** B of 37<br>**Card #:** [Jolteon 029/131](https://www.tcgplayer.com/product/516698)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Owned:** 1<br>**Market:** $0.32<br>**All printings:** [Jolteon](../../by-pokemon/jolteon.md) |
 | ![Kommo-o 143/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/717621_in_1000x1000.jpg) | **Design:** C of 12<br>**Card #:** [Kommo-o 143/128](https://www.tcgplayer.com/product/717621)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.75<br>**Market:** $0.87<br>**All printings:** [Kommo-o](../../by-pokemon/kommo-o.md) |
 | ![Leafeon 011/167\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A of 32<br>**Card #:** [Leafeon 011/167](https://www.tcgplayer.com/product/550055)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Owned:** 1<br>**Market:** $0.24<br>**All printings:** [Leafeon](../../by-pokemon/leafeon.md) |
+| ![Galarian Meowth 141/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716226_in_1000x1000.jpg) | **Design:** B of 71<br>**Card #:** [Galarian Meowth 141/128](https://www.tcgplayer.com/product/716226)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.20<br>**Market:** $2.47<br>**All printings:** [Meowth](../../by-pokemon/meowth.md) |
 | ![Mew V - 2023 (Vance Kelley)\|300](https://tcgplayer-cdn.tcgplayer.com/product/253274_in_1000x1000.jpg) | **Design:** J of 54<br>**Card #:** [Mew V - 2023 (Vance Kelley)](https://www.tcgplayer.com/product/253274)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.99<br>**Market:** $5.94<br>**All printings:** [Mew](../../by-pokemon/mew.md) |
 | ![Sacred Charm 122/094\|300](https://tcgplayer-cdn.tcgplayer.com/product/662224_in_1000x1000.jpg) | **Design:** —<br>**Card #:** [Sacred Charm 122/094](https://www.tcgplayer.com/product/662224)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.70 |
 | ![Sylveon 022/064\|300](https://tcgplayer-cdn.tcgplayer.com/product/560332_in_1000x1000.jpg) | **Design:** I of 34<br>**Card #:** [Sylveon 022/064](https://www.tcgplayer.com/product/560332)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Owned:** 1<br>**Market:** $0.34<br>**All printings:** [Sylveon](../../by-pokemon/sylveon.md) |
 | ![Sylveon GX 92/145\|300](https://tcgplayer-cdn.tcgplayer.com/product/131006_in_1000x1000.jpg) | **Design:** AC of 34<br>**Card #:** [Sylveon GX 92/145](https://www.tcgplayer.com/product/131006)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Owned:** 1<br>**Market:** $24.22<br>**All printings:** [Sylveon](../../by-pokemon/sylveon.md) |
 | ![Umbreon 009/015\|300](https://tcgplayer-cdn.tcgplayer.com/product/614378_in_1000x1000.jpg) | **Design:** G of 46<br>**Card #:** [Umbreon 009/015](https://www.tcgplayer.com/product/614378)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Owned:** 1<br>**Market:** $1.42<br>**All printings:** [Umbreon](../../by-pokemon/umbreon.md) |
 | ![Vaporeon 134/165\|300](https://tcgplayer-cdn.tcgplayer.com/product/516697_in_1000x1000.jpg) | **Design:** A of 34<br>**Card #:** [Vaporeon 134/165](https://www.tcgplayer.com/product/516697)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Owned:** 1<br>**Market:** $0.45<br>**All printings:** [Vaporeon](../../by-pokemon/vaporeon.md) |
+| ![Wigglytuff 105/094\|300](https://tcgplayer-cdn.tcgplayer.com/product/662240_in_1000x1000.jpg) | **Design:** A of 31<br>**Card #:** [Wigglytuff 105/094](https://www.tcgplayer.com/product/662240)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $3.48<br>**Market:** $5.00<br>**All printings:** [Wigglytuff](../../by-pokemon/wigglytuff.md) |

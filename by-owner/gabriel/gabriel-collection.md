@@ -12,21 +12,26 @@
 | Black Belt's Training | 5 | 5 of 10 | — | $0.71 |
 | Cetitan | 1 | 1 of 8 | $0.20 | $0.52 |
 | Clamperl | 1 | 1 of 8 | $2.58 | $3.27 |
+| Dreepy | 1 | 1 of 8 | $1.99 | $4.03 |
 | Earthen Seal Stone | 1 | 1 of 1 | $0.01 | $0.17 |
 | Electrode | 1 | 1 of 47 | $0.10 | $0.30 |
 | Greedent | 1 | 1 of 18 | $1.69 | $2.97 |
 | Kingler | 1 | 1 of 12 | $0.50 | $0.81 |
 | Mabosstiff | 5 | 5 of 8 | $20.58 | $24.01 |
 | Maschiff | 5 | 5 of 7 | — | $1.02 |
+| Noibat | 1 | 1 of 17 | $3.50 | $4.75 |
+| Pawmi | 1 | 1 of 10 | $1.49 | $2.78 |
 | Quaquaval | 1 | 1 of 9 | $0.35 | $0.61 |
 | Raboot | 1 | 1 of 8 | $4.91 | $7.64 |
+| Raticate | 1 | 1 of 30 | $1.00 | $1.67 |
 | Regidrago | 1 | 1 of 8 | $0.49 | $0.76 |
 | Scraggy | 1 | 1 of 21 | $0.75 | $0.92 |
 | Shaymin | 1 | 1 of 37 | $0.50 | $0.83 |
 | Zamazenta | 1 | 1 of 20 | $0.60 | $0.83 |
-| **Total** | **29** | **29 of 266** | **$34.36** | **$47.56** |
+| Zapdos | 1 | 1 of 58 | $2.00 | $1.91 |
+| **Total** | **34** | **34 of 389** | **$44.34** | **$62.70** |
 
-Market value is a marketplace snapshot — catalogue 2026-12-09 for every card — not what was paid.
+Market value is a marketplace snapshot — catalogue 2026-12-09 for ordered rows; rows already in the file keep the value they had — not what was paid.
 
 **Paid** is the card price from the orders for the owned copies, before shipping and tax.
 
@@ -43,6 +48,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-09 for every card �
 | ![Black Belt's Training 143/159\|300](https://tcgplayer-cdn.tcgplayer.com/product/623570_in_1000x1000.jpg) | **Design:** F of 10<br>**Card #:** [Black Belt's Training 143/159](https://www.tcgplayer.com/product/623570)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Owned:** 1<br>**Market:** $0.18<br>**All printings:** [Black Belt's Training](../../by-trainer/black-belts-training.md) |
 | ![Cetitan ex 065/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632878_in_1000x1000.jpg) | **Design:** B of 8<br>**Card #:** [Cetitan ex 065/182](https://www.tcgplayer.com/product/632878)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.20<br>**Market:** $0.52<br>**All printings:** [Cetitan](../../by-pokemon/cetitan.md) |
 | ![Clamperl 195/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632995_in_1000x1000.jpg) | **Design:** A of 8<br>**Card #:** [Clamperl 195/182](https://www.tcgplayer.com/product/632995)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.58<br>**Market:** $3.27<br>**All printings:** [Clamperl](../../by-pokemon/clamperl.md) |
+| ![Dreepy 247/217\|300](https://tcgplayer-cdn.tcgplayer.com/product/676059_in_1000x1000.jpg) | **Design:** C of 8<br>**Card #:** [Dreepy 247/217](https://www.tcgplayer.com/product/676059)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.99<br>**Market:** $4.03<br>**All printings:** [Dreepy](../../by-pokemon/dreepy.md) |
 | ![Earthen Seal Stone - 154/195\|300](https://tcgplayer-cdn.tcgplayer.com/product/451802_in_1000x1000.jpg) | **Design:** A of 1<br>**Card #:** [Earthen Seal Stone - 154/195](https://www.tcgplayer.com/product/451802)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.01<br>**Market:** $0.17<br>**All printings:** [Earthen Seal Stone](../../by-item/earthen-seal-stone.md) |
 | ![Electrode 046/185\|300](https://tcgplayer-cdn.tcgplayer.com/product/226437_in_1000x1000.jpg) | **Design:** L of 47<br>**Card #:** [Electrode 046/185](https://www.tcgplayer.com/product/226437)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.10<br>**Market:** $0.30<br>**All printings:** [Electrode](../../by-pokemon/electrode.md) |
 | ![Arven's Greedent 205/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/633005_in_1000x1000.jpg) | **Design:** B of 18<br>**Card #:** [Arven's Greedent 205/182](https://www.tcgplayer.com/product/633005)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.69<br>**Market:** $2.97<br>**All printings:** [Greedent](../../by-pokemon/greedent.md) |
@@ -57,9 +63,13 @@ Market value is a marketplace snapshot — catalogue 2026-12-09 for every card �
 | ![Arven's Maschiff 138/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632945_in_1000x1000.jpg) | **Design:** B of 7<br>**Card #:** [Arven's Maschiff 138/182](https://www.tcgplayer.com/product/632945)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Owned:** 1<br>**Market:** $0.11<br>**All printings:** [Maschiff](../../by-pokemon/maschiff.md) |
 | ![Maschiff 141/193\|300](https://tcgplayer-cdn.tcgplayer.com/product/497648_in_1000x1000.jpg) | **Design:** C of 7<br>**Card #:** [Maschiff 141/193](https://www.tcgplayer.com/product/497648)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Owned:** 1<br>**Market:** $0.14<br>**All printings:** [Maschiff](../../by-pokemon/maschiff.md) |
 | ![Maschiff 071\|300](https://tcgplayer-cdn.tcgplayer.com/product/536075_in_1000x1000.jpg) | **Design:** E of 7<br>**Card #:** [Maschiff 071](https://www.tcgplayer.com/product/536075)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Owned:** 1<br>**Market:** $0.49<br>**All printings:** [Maschiff](../../by-pokemon/maschiff.md) |
+| ![Noibat 169/159\|300](https://tcgplayer-cdn.tcgplayer.com/product/623596_in_1000x1000.jpg) | **Design:** B of 17<br>**Card #:** [Noibat 169/159](https://www.tcgplayer.com/product/623596)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $3.50<br>**Market:** $4.75<br>**All printings:** [Noibat](../../by-pokemon/noibat.md) |
+| ![Pawmi 226/091\|300](https://tcgplayer-cdn.tcgplayer.com/product/534739_in_1000x1000.jpg) | **Design:** F of 10<br>**Card #:** [Pawmi 226/091](https://www.tcgplayer.com/product/534739)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.49<br>**Market:** $2.78<br>**All printings:** [Pawmi](../../by-pokemon/pawmi.md) |
 | ![Quaquaval ex 035\|300](https://tcgplayer-cdn.tcgplayer.com/product/513874_in_1000x1000.jpg) | **Design:** E of 9<br>**Card #:** [Quaquaval ex 035](https://www.tcgplayer.com/product/513874)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.35<br>**Market:** $0.61<br>**All printings:** [Quaquaval](../../by-pokemon/quaquaval.md) |
 | ![Raboot 147/142\|300](https://tcgplayer-cdn.tcgplayer.com/product/567427_in_1000x1000.jpg) | **Design:** C of 8<br>**Card #:** [Raboot 147/142](https://www.tcgplayer.com/product/567427)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $4.91<br>**Market:** $7.64<br>**All printings:** [Raboot](../../by-pokemon/raboot.md) |
+| ![Raticate 099/088\|300](https://tcgplayer-cdn.tcgplayer.com/product/684439_in_1000x1000.jpg) | **Design:** A of 30<br>**Card #:** [Raticate 099/088](https://www.tcgplayer.com/product/684439)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.00<br>**Market:** $1.67<br>**All printings:** [Raticate](../../by-pokemon/raticate.md) |
 | ![Regidrago V - 2024 (Evan Pavelski) 135/195\|300](https://tcgplayer-cdn.tcgplayer.com/product/451788_in_1000x1000.jpg) | **Design:** B of 8<br>**Card #:** [Regidrago V - 2024 (Evan Pavelski) 135/195](https://www.tcgplayer.com/product/451788)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.49<br>**Market:** $0.76<br>**All printings:** [Regidrago](../../by-pokemon/regidrago.md) |
 | ![Scraggy 140/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B of 21<br>**Card #:** [Scraggy 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.75<br>**Market:** $0.92<br>**All printings:** [Scraggy](../../by-pokemon/scraggy.md) |
 | ![Shaymin V - 013/172\|300](https://tcgplayer-cdn.tcgplayer.com/product/263608_in_1000x1000.jpg) | **Design:** I of 37<br>**Card #:** [Shaymin V - 013/172](https://www.tcgplayer.com/product/263608)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.83<br>**All printings:** [Shaymin](../../by-pokemon/shaymin.md) |
 | ![Zamazenta V SWSH019\|300](https://tcgplayer-cdn.tcgplayer.com/product/214234_in_1000x1000.jpg) | **Design:** Q of 20<br>**Card #:** [Zamazenta V SWSH019](https://www.tcgplayer.com/product/214234)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.60<br>**Market:** $0.83<br>**All printings:** [Zamazenta](../../by-pokemon/zamazenta.md) |
+| ![Zapdos 133/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716221_in_1000x1000.jpg) | **Design:** C of 58<br>**Card #:** [Zapdos 133/128](https://www.tcgplayer.com/product/716221)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.00<br>**Market:** $1.91<br>**All printings:** [Zapdos](../../by-pokemon/zapdos.md) |

@@ -2,28 +2,29 @@
 
 **Owner:** Paul
 
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-09
 
 Cards from orders that have not been marked received. When an order
 arrives, its copies move into [paul-collection.md](paul-collection.md). Orders never assign ownership.
 
-**Paid** is the order line price, before shipping and tax.
+**Paid** is the order line price, before shipping and tax. **Market**
+is the catalogue snapshot value of the copies — not what was paid.
 
 ## Summary
 
-| Order | Date | Seller | Status | Cards | Paid |
-|---|---|---|---|---|---|
-| B497C627-52BA2E-F4D87 | 2026-12-08 | Atomic Gaming | Shipping Not Confirmed | 6 | $5.27 |
-| A0573095-B774BF-C8BAE | 2026-12-07 | CardOroGaming | Shipped With Tracking | 5 | $5.76 |
-| 840C56DE-2ED958-9C2E8 | 2026-12-05 | The Collection Realm | Shipped With Tracking | 6 | $11.03 |
-| 45634A8B-9145FA-39211 | 2026-12-05 | Mosswood TCG | Shipped With Tracking | 5 | $6.39 |
-| 840C56DE-102184-F30E7 | 2026-12-02 | The Collection Realm | Shipped With Tracking | 6 | $7.02 |
-| CB6805B7-E0CDA2-32600 | 2026-12-01 | KFG TCG | Shipped With Tracking | 4 | $6.88 |
-| 80FD26FB-745E5E-3749E | 2026-12-01 | Sunburst Gaming | Shipped Without Tracking | 5 | $5.73 |
-| 19D6DE03-D6A16C-5AF52 | 2026-12-01 | PlutarchTCG | Shipped Without Tracking | 3 | $5.04 |
-| FDF5CB8F-7745DD-7C6ED | 2026-11-25 | TCG Michigan Pulls | Shipped With Tracking | 2 | $8.10 |
-| 4390932A-92CEDD-0F3A4 | 2026-11-21 | Chase and Cask | Shipped Without Tracking | 7 | $17.68 |
-| **Total** | | | | **49** | **$78.90** |
+| Order | Date | Seller | Status | Cards | Paid | Market |
+|---|---|---|---|---|---|---|
+| B497C627-52BA2E-F4D87 | 2026-12-08 | Atomic Gaming | Shipping Not Confirmed | 6 | $5.27 | $8.23 |
+| A0573095-B774BF-C8BAE | 2026-12-07 | CardOroGaming | Shipped With Tracking | 5 | $5.76 | $8.61 |
+| 840C56DE-2ED958-9C2E8 | 2026-12-05 | The Collection Realm | Shipped With Tracking | 6 | $11.03 | $16.60 |
+| 45634A8B-9145FA-39211 | 2026-12-05 | Mosswood TCG | Shipped With Tracking | 5 | $6.39 | $9.81 |
+| 840C56DE-102184-F30E7 | 2026-12-02 | The Collection Realm | Shipped With Tracking | 6 | $7.02 | $10.60 |
+| CB6805B7-E0CDA2-32600 | 2026-12-01 | KFG TCG | Shipped With Tracking | 4 | $6.88 | $11.74 |
+| 80FD26FB-745E5E-3749E | 2026-12-01 | Sunburst Gaming | Shipped Without Tracking | 5 | $5.73 | $8.41 |
+| 19D6DE03-D6A16C-5AF52 | 2026-12-01 | PlutarchTCG | Shipped Without Tracking | 3 | $5.04 | $7.61 |
+| FDF5CB8F-7745DD-7C6ED | 2026-11-25 | TCG Michigan Pulls | Shipped With Tracking | 2 | $8.10 | $11.14 |
+| 4390932A-92CEDD-0F3A4 | 2026-11-21 | Chase and Cask | Shipped Without Tracking | 7 | $17.68 | $26.50 |
+| **Total** | | | | **49** | **$78.90** | **$119.25** |
 
 ---
 

@@ -190,7 +190,7 @@ Unique designs: **69**
 
 
 
-**Last updated:** 2026-12-09 01:58
+**Last updated:** 2026-12-09 16:32
 
 
 
@@ -318,7 +318,7 @@ Unique designs: **69**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/633044_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Levincia](https://www.tcgplayer.com/product/633044)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.41 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/633044_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Levincia](https://www.tcgplayer.com/product/633044)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.21 |
 
 
 
@@ -350,7 +350,7 @@ Unique designs: **69**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633043_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jamming Tower](https://www.tcgplayer.com/product/633043)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.67 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633043_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jamming Tower](https://www.tcgplayer.com/product/633043)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.61 |
 
 
 
@@ -382,7 +382,7 @@ Unique designs: **69**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633042_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Crobat ex - 242/182](https://www.tcgplayer.com/product/633042)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $9.75 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633042_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Crobat ex - 242/182](https://www.tcgplayer.com/product/633042)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $9.69 |
 
 
 
@@ -414,7 +414,7 @@ Unique designs: **69**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633041_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cynthia's Garchomp ex - 241/182](https://www.tcgplayer.com/product/633041)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $20.84 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633041_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cynthia's Garchomp ex - 241/182](https://www.tcgplayer.com/product/633041)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $20.92 |
 
 
 
@@ -446,7 +446,7 @@ Unique designs: **69**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633040_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Team Rocket's Mewtwo ex - 240/182](https://www.tcgplayer.com/product/633040)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $44.45 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/633040_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Team Rocket's Mewtwo ex - 240/182](https://www.tcgplayer.com/product/633040)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $44.14 |
 
 
 
@@ -478,7 +478,7 @@ Unique designs: **69**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633039_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ethan's Ho-Oh ex - 239/182](https://www.tcgplayer.com/product/633039)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $18.84 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/633039_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ethan's Ho-Oh ex - 239/182](https://www.tcgplayer.com/product/633039)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $18.70 |
 
 
 
@@ -510,7 +510,7 @@ Unique designs: **69**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/623617_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spiky Energy - 190/159](https://www.tcgplayer.com/product/623617)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.16 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/623617_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spiky Energy - 190/159](https://www.tcgplayer.com/product/623617)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.18 |
 
 
 
@@ -542,7 +542,7 @@ Unique designs: **69**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623616_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [N's Zoroark ex - 189/159](https://www.tcgplayer.com/product/623616)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $12.41 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623616_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [N's Zoroark ex - 189/159](https://www.tcgplayer.com/product/623616)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $12.50 |
 
 
 
@@ -574,7 +574,7 @@ Unique designs: **69**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/623615_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Iono's Bellibolt ex - 188/159](https://www.tcgplayer.com/product/623615)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.86 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/623615_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Iono's Bellibolt ex - 188/159](https://www.tcgplayer.com/product/623615)<br>**Set:** SV09: Journey Together<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.81 |
 
 
 
@@ -606,7 +606,7 @@ Unique designs: **69**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/567486_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Terapagos ex - 180/131](https://www.tcgplayer.com/product/610535)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.44 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/567486_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Terapagos ex - 180/131](https://www.tcgplayer.com/product/610535)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.50 |
 
 
 
@@ -638,7 +638,7 @@ Unique designs: **69**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/567486_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Terapagos ex - 173/142](https://www.tcgplayer.com/product/567486)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $11.05 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/567486_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Terapagos ex - 173/142](https://www.tcgplayer.com/product/567486)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $10.82 |
 
 
 
@@ -670,7 +670,7 @@ Unique designs: **69**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/610534_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pikachu ex - 179/131](https://www.tcgplayer.com/product/610534)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $40.82 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/610534_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pikachu ex - 179/131](https://www.tcgplayer.com/product/610534)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $40.61 |
 
 
 
@@ -766,7 +766,7 @@ Unique designs: **69**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/610532_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Teal Mask Ogerpon ex - 177/131](https://www.tcgplayer.com/product/610532)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.47 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/610532_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Teal Mask Ogerpon ex - 177/131](https://www.tcgplayer.com/product/610532)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.63 |
 
 
 
@@ -798,7 +798,7 @@ Unique designs: **69**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/610532_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Teal Mask Ogerpon ex - 221/167](https://www.tcgplayer.com/product/550265)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $10.06 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/610532_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Teal Mask Ogerpon ex - 221/167](https://www.tcgplayer.com/product/550265)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $10.19 |
 
 
 
@@ -830,7 +830,7 @@ Unique designs: **69**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/610531_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Iron Leaves ex](https://www.tcgplayer.com/product/610531)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.40 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/610531_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Iron Leaves ex](https://www.tcgplayer.com/product/610531)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.41 |
 
 
 
@@ -894,7 +894,7 @@ Unique designs: **69**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/593861_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jet Energy](https://www.tcgplayer.com/product/593861)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.73 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/593861_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jet Energy](https://www.tcgplayer.com/product/593861)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.76 |
 
 
 
@@ -926,7 +926,7 @@ Unique designs: **69**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/593859_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Night Stretcher - 251/191](https://www.tcgplayer.com/product/593859)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.82 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/593859_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Night Stretcher - 251/191](https://www.tcgplayer.com/product/593859)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.72 |
 
 
 
@@ -958,7 +958,7 @@ Unique designs: **69**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/593857_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gravity Mountain - 250/191](https://www.tcgplayer.com/product/593857)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $11.45 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/593857_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gravity Mountain - 250/191](https://www.tcgplayer.com/product/593857)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $11.98 |
 
 
 
@@ -990,7 +990,7 @@ Unique designs: **69**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/593856_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Counter Gain - 249/191](https://www.tcgplayer.com/product/593856)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.79 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/593856_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Counter Gain - 249/191](https://www.tcgplayer.com/product/593856)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.78 |
 
 
 
@@ -1054,7 +1054,7 @@ Unique designs: **69**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/593169_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pikachu ex - 247/191](https://www.tcgplayer.com/product/593169)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $60.57 |
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/593169_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pikachu ex - 247/191](https://www.tcgplayer.com/product/593169)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $60.36 |
 
 
 
@@ -1086,7 +1086,7 @@ Unique designs: **69**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/567491_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bravery Charm](https://www.tcgplayer.com/product/567491)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.08 |
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/567491_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Bravery Charm](https://www.tcgplayer.com/product/567491)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.06 |
 
 
 
@@ -1118,7 +1118,7 @@ Unique designs: **69**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/567490_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Area Zero Underdepths - 174/142](https://www.tcgplayer.com/product/567490)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.00 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/567490_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Area Zero Underdepths - 174/142](https://www.tcgplayer.com/product/567490)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.05 |
 
 
 
@@ -1150,7 +1150,7 @@ Unique designs: **69**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/560410_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Basic Metal Energy](https://www.tcgplayer.com/product/560410)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $28.30 |
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/560410_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Basic Metal Energy](https://www.tcgplayer.com/product/560410)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $28.33 |
 
 
 
@@ -1182,7 +1182,7 @@ Unique designs: **69**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/560409_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Basic Darkness Energy](https://www.tcgplayer.com/product/560409)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $51.34 |
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/560409_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Basic Darkness Energy](https://www.tcgplayer.com/product/560409)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $51.51 |
 
 
 
@@ -1214,7 +1214,7 @@ Unique designs: **69**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/560408_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Powerglass - 097/064](https://www.tcgplayer.com/product/560408)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $14.75 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/560408_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Powerglass - 097/064](https://www.tcgplayer.com/product/560408)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $14.74 |
 
 
 
@@ -1406,7 +1406,7 @@ Unique designs: **69**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/550267_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Buddy-Buddy Poffin](https://www.tcgplayer.com/product/550267)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $11.11 |
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/550267_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Buddy-Buddy Poffin](https://www.tcgplayer.com/product/550267)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $11.16 |
 
 
 
@@ -1438,7 +1438,7 @@ Unique designs: **69**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/550266_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Bloodmoon Ursaluna ex - 222/167](https://www.tcgplayer.com/product/550266)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.34 |
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/550266_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Bloodmoon Ursaluna ex - 222/167](https://www.tcgplayer.com/product/550266)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.23 |
 
 
 
@@ -1470,7 +1470,7 @@ Unique designs: **69**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/542939_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Raging Bolt ex - 218/162](https://www.tcgplayer.com/product/542939)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $13.45 |
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/542939_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Raging Bolt ex - 218/162](https://www.tcgplayer.com/product/542939)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $13.46 |
 
 
 
@@ -1502,7 +1502,7 @@ Unique designs: **69**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/542938_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Iron Boulder ex - 217/162](https://www.tcgplayer.com/product/542938)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.72 |
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/542938_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Iron Boulder ex - 217/162](https://www.tcgplayer.com/product/542938)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.65 |
 
 
 
@@ -1662,7 +1662,7 @@ Unique designs: **69**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/535127_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Ting-Lu ex - 275/193](https://www.tcgplayer.com/product/497696)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.66 |
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/535127_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Ting-Lu ex - 275/193](https://www.tcgplayer.com/product/497696)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.64 |
 
 
 
@@ -1822,7 +1822,7 @@ Unique designs: **69**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/523947_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Reversal Energy - 266/182](https://www.tcgplayer.com/product/523947)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.14 |
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/523947_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Reversal Energy - 266/182](https://www.tcgplayer.com/product/523947)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.17 |
 
 
 
@@ -1854,7 +1854,7 @@ Unique designs: **69**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/523946_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Luxurious Cape - 265/182](https://www.tcgplayer.com/product/523946)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.39 |
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/523946_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Luxurious Cape - 265/182](https://www.tcgplayer.com/product/523946)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.40 |
 
 
 
@@ -1886,7 +1886,7 @@ Unique designs: **69**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/523945_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Counter Catcher - 264/182](https://www.tcgplayer.com/product/523945)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.87 |
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/523945_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Counter Catcher - 264/182](https://www.tcgplayer.com/product/523945)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.90 |
 
 
 
@@ -1918,7 +1918,7 @@ Unique designs: **69**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/523944_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Beach Court - 263/182](https://www.tcgplayer.com/product/523944)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.82 |
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/523944_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Beach Court - 263/182](https://www.tcgplayer.com/product/523944)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.80 |
 
 
 
@@ -1982,7 +1982,7 @@ Unique designs: **69**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/523942_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Iron Valiant ex - 261/182](https://www.tcgplayer.com/product/523942)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $5.43 |
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/523942_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Iron Valiant ex - 261/182](https://www.tcgplayer.com/product/523942)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $5.45 |
 
 
 
@@ -2046,7 +2046,7 @@ Unique designs: **69**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517053_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Basic Psychic Energy - 207/165](https://www.tcgplayer.com/product/517053)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.40 |
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517053_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Basic Psychic Energy - 207/165](https://www.tcgplayer.com/product/517053)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.37 |
 
 
 
@@ -2078,7 +2078,7 @@ Unique designs: **69**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/517052_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Switch - 206/165](https://www.tcgplayer.com/product/517052)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.53 |
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/517052_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Switch - 206/165](https://www.tcgplayer.com/product/517052)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $2.50 |
 
 
 
@@ -2110,7 +2110,7 @@ Unique designs: **69**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/517051_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Mew ex - 205/165](https://www.tcgplayer.com/product/517051)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $25.41 |
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/517051_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Mew ex - 205/165](https://www.tcgplayer.com/product/517051)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $25.57 |
 
 
 
@@ -2142,7 +2142,7 @@ Unique designs: **69**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/509992_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Basic Fire Energy - 230/197](https://www.tcgplayer.com/product/509992)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.16 |
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/509992_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Basic Fire Energy - 230/197](https://www.tcgplayer.com/product/509992)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.08 |
 
 
 
@@ -2174,7 +2174,7 @@ Unique designs: **69**
 
 
 
-| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/509990_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Artazon - 229/197](https://www.tcgplayer.com/product/509990)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.46 |
+| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/509990_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Artazon - 229/197](https://www.tcgplayer.com/product/509990)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.47 |
 
 
 
@@ -2206,7 +2206,7 @@ Unique designs: **69**
 
 
 
-| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/509989_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Charizard ex - 228/197](https://www.tcgplayer.com/product/509989)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $37.83 |
+| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/509989_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Charizard ex - 228/197](https://www.tcgplayer.com/product/509989)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $37.33 |
 
 
 
@@ -2238,7 +2238,7 @@ Unique designs: **69**
 
 
 
-| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/497701_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Basic Water Energy - 279/193](https://www.tcgplayer.com/product/497701)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.48 |
+| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/497701_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Basic Water Energy - 279/193](https://www.tcgplayer.com/product/497701)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.45 |
 
 
 
@@ -2270,7 +2270,7 @@ Unique designs: **69**
 
 
 
-| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/497700_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Basic Grass Energy - 278/193](https://www.tcgplayer.com/product/497700)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.45 |
+| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/497700_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Basic Grass Energy - 278/193](https://www.tcgplayer.com/product/497700)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.35 |
 
 
 
@@ -2302,7 +2302,7 @@ Unique designs: **69**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497699_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Superior Energy Retrieval - 277/193](https://www.tcgplayer.com/product/497699)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.85 |
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497699_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Superior Energy Retrieval - 277/193](https://www.tcgplayer.com/product/497699)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $1.87 |
 
 
 
@@ -2366,7 +2366,7 @@ Unique designs: **69**
 
 
 
-| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/497695_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Chien-Pao ex - 274/193](https://www.tcgplayer.com/product/497695)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.68 |
+| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/497695_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Chien-Pao ex - 274/193](https://www.tcgplayer.com/product/497695)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.94 |
 
 
 
@@ -2398,7 +2398,7 @@ Unique designs: **69**
 
 
 
-| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/497694_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Quaquaval ex - 273/193](https://www.tcgplayer.com/product/497694)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.36 |
+| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/497694_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Quaquaval ex - 273/193](https://www.tcgplayer.com/product/497694)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.51 |
 
 
 
@@ -2430,7 +2430,7 @@ Unique designs: **69**
 
 
 
-| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497693_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Skeledirge ex - 272/193](https://www.tcgplayer.com/product/497693)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.60 |
+| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497693_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Skeledirge ex - 272/193](https://www.tcgplayer.com/product/497693)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.66 |
 
 
 
@@ -2526,7 +2526,7 @@ Unique designs: **69**
 
 
 
-| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/490296_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Rare Candy - 256/198](https://www.tcgplayer.com/product/490296)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.13 |
+| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/490296_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Rare Candy - 256/198](https://www.tcgplayer.com/product/490296)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.15 |
 
 
 
@@ -2558,7 +2558,7 @@ Unique designs: **69**
 
 
 
-| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/490295_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Basic Lightning Energy - 257/198](https://www.tcgplayer.com/product/490295)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.32 |
+| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/490295_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Basic Lightning Energy - 257/198](https://www.tcgplayer.com/product/490295)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.20 |
 
 
 
@@ -2590,7 +2590,7 @@ Unique designs: **69**
 
 
 
-| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/490294_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Basic Fighting Energy - 258/198](https://www.tcgplayer.com/product/490294)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.62 |
+| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/490294_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Basic Fighting Energy - 258/198](https://www.tcgplayer.com/product/490294)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.06 |
 
 
 
@@ -2654,7 +2654,7 @@ Unique designs: **69**
 
 
 
-| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/490043_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Miraidon ex - 253/198](https://www.tcgplayer.com/product/490043)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.79 |
+| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/490043_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Miraidon ex - 253/198](https://www.tcgplayer.com/product/490043)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.80 |
 
 
 
