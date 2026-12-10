@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -254,7 +446,135 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 185/193 - 2024 (Fernando Cifuentes)](https://www.tcgplayer.com/product/637559)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 185/193 (Cosmos Foil)](https://www.tcgplayer.com/product/545695)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.69 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 2023 (Tord Reklev) 185/193](https://www.tcgplayer.com/product/542056)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 185/193 (Cosmos Foil)](https://www.tcgplayer.com/product/545695)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 2023 (Tord Reklev) 185/193](https://www.tcgplayer.com/product/542056)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 2023 (Gabriel Fernandez) 185/193](https://www.tcgplayer.com/product/541783)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 185/193 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/516562)<br>**Set:** League & Championship Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $299.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 185/193](https://www.tcgplayer.com/product/497557)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iono - 185/193](https://www.tcgplayer.com/product/497557)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/689024_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iono - 2025 (Yuya Okita)](https://www.tcgplayer.com/product/690467)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,6 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/545661_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iono - 124](https://www.tcgplayer.com/product/545661)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.57 |
 
 
 
@@ -862,7 +1661,8 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535101_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iono - 237/091](https://www.tcgplayer.com/product/535101)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.81 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/545661_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iono - 124](https://www.tcgplayer.com/product/545661)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.52 |
 
 
 
@@ -894,7 +1694,135 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534442_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iono - 080/091](https://www.tcgplayer.com/product/534442)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535101_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iono - 237/091](https://www.tcgplayer.com/product/535101)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534442_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iono - 080/091](https://www.tcgplayer.com/product/534442)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497669_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Iono - 254/193](https://www.tcgplayer.com/product/497669)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497669_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Iono - 254/193](https://www.tcgplayer.com/product/497669)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

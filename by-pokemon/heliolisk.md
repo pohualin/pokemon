@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675876_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heliolisk - 064/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677043)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675876_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heliolisk - 064/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677043)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675876_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heliolisk - 064/217](https://www.tcgplayer.com/product/675876)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -414,7 +765,8 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676041_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heliolisk - 229/217](https://www.tcgplayer.com/product/676041)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.38 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675876_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heliolisk - 064/217](https://www.tcgplayer.com/product/675876)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -446,7 +798,135 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654392_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Heliolisk 053/132](https://www.tcgplayer.com/product/654392)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676041_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heliolisk - 229/217](https://www.tcgplayer.com/product/676041)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654392_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Heliolisk 053/132](https://www.tcgplayer.com/product/654392)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550221_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Heliolisk - 177/167](https://www.tcgplayer.com/product/550221)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.49 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550115_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Heliolisk - 071/167](https://www.tcgplayer.com/product/550115)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550221_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Heliolisk - 177/167](https://www.tcgplayer.com/product/550221)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550115_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Heliolisk - 071/167](https://www.tcgplayer.com/product/550115)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Heliolisk 099/264](https://www.tcgplayer.com/product/253255)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201302_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Heliolisk 180/236](https://www.tcgplayer.com/product/201302)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/165689_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Heliolisk 38/131](https://www.tcgplayer.com/product/165689)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/100505_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Heliolisk - XY47](https://www.tcgplayer.com/product/100505)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $5.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/94163_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Heliolisk 30/119](https://www.tcgplayer.com/product/94163)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/91170_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Heliolisk 37/106](https://www.tcgplayer.com/product/91170)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

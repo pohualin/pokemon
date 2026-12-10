@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Bulu - 065/064](https://www.tcgplayer.com/product/560376)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Bulu - 065/064](https://www.tcgplayer.com/product/560376)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234082_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Bulu - 016/163](https://www.tcgplayer.com/product/234562)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234082_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Bulu - 016/163](https://www.tcgplayer.com/product/234562)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tapu Bulu GX SV91/SV94](https://www.tcgplayer.com/product/197845)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.06 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/178840_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tapu Bulu 37/214](https://www.tcgplayer.com/product/178840)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/178840_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tapu Bulu 37/214](https://www.tcgplayer.com/product/178840)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138639_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tapu Bulu GX (Secret) 149/147](https://www.tcgplayer.com/product/138639)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $11.52 |
 
 
@@ -574,7 +1118,6 @@ Unique designs: **9**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138638_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tapu Bulu GX (Full Art) 130/147](https://www.tcgplayer.com/product/138638)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.98 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/131727_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tapu Bulu GX - SM32](https://www.tcgplayer.com/product/131727)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.15 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138638_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tapu Bulu GX (Full Art) 130/147](https://www.tcgplayer.com/product/138638)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/131727_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tapu Bulu GX - SM32](https://www.tcgplayer.com/product/131727)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

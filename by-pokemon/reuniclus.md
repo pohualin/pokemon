@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/647309_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Reuniclus - 212](https://www.tcgplayer.com/product/647309)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.90 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642491_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reuniclus (Poke Ball Pattern) 039/086](https://www.tcgplayer.com/product/642735)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/647309_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Reuniclus - 212](https://www.tcgplayer.com/product/647309)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642491_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reuniclus (Poke Ball Pattern) 039/086](https://www.tcgplayer.com/product/642735)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642491_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Reuniclus 039/086](https://www.tcgplayer.com/product/642491)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542892_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Reuniclus - 171/162](https://www.tcgplayer.com/product/542892)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.14 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542816_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reuniclus - 072/162](https://www.tcgplayer.com/product/542816)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542892_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Reuniclus - 171/162](https://www.tcgplayer.com/product/542892)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542816_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reuniclus - 072/162](https://www.tcgplayer.com/product/542816)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88719_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Reuniclus 57/114](https://www.tcgplayer.com/product/88719)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $3.17 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **12**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451732_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Reuniclus 078/195](https://www.tcgplayer.com/product/451732)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451732_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Reuniclus 078/195](https://www.tcgplayer.com/product/451732)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88724_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Reuniclus 76/113](https://www.tcgplayer.com/product/88724)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88722_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Reuniclus 126/124](https://www.tcgplayer.com/product/88722)<br>**Set:** Dragons Exalted<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $148.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88720_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Reuniclus (52)](https://www.tcgplayer.com/product/88720)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

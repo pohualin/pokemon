@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/183954_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Communication - 2019 (Kaya Lichtleitner) 152/181](https://www.tcgplayer.com/product/482099)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88223_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Communication - 2013 (Ian Whiton) 99/114](https://www.tcgplayer.com/product/480727)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88223_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Communication - 2011 (Ross Cawthon) 99/114](https://www.tcgplayer.com/product/480446)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +294,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88223_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Communication - 2011 (Gustavo Wada) 99/114](https://www.tcgplayer.com/product/480443)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
 
 
 
@@ -166,7 +326,23 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/216702_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Communication - 152b/181](https://www.tcgplayer.com/product/216702)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/216702_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Communication - 152b/181](https://www.tcgplayer.com/product/216702)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
 
 
 
@@ -182,7 +358,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/183955_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Communication (Secret) 196/181](https://www.tcgplayer.com/product/183955)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.10 |
+
+
+
+
+
+
+
+
 
 
 
@@ -198,7 +390,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98699_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Communication (Excadrill) 24/30](https://www.tcgplayer.com/product/98699)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
 
 
 
@@ -214,7 +422,23 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Communication (#22) 22/30](https://www.tcgplayer.com/product/88221)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642423)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642351)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.70 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642423)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642182_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klinklang (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642351)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642263_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klinklang - 141/086](https://www.tcgplayer.com/product/642263)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $30.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Klinklang 101/142](https://www.tcgplayer.com/product/567327)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623532_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Klinklang 105/159](https://www.tcgplayer.com/product/623532)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623532_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Klinklang 105/159](https://www.tcgplayer.com/product/623532)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263824_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Klinklang 104/172](https://www.tcgplayer.com/product/263824)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213006_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Klinklang - 76/114 (Cracked Ice Holo) 076/114](https://www.tcgplayer.com/product/213006)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/121202_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Klinklang 73/114](https://www.tcgplayer.com/product/121202)<br>**Set:** XY - Steam Siege<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
 
 
@@ -734,7 +1438,71 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86488_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Klinklang (Team Plasma) 90/135](https://www.tcgplayer.com/product/86488)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $2.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86488_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Klinklang (Team Plasma) 90/135](https://www.tcgplayer.com/product/86488)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $2.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86486_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Klinklang 76/98](https://www.tcgplayer.com/product/86486)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $1.03 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86485_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Klinklang 76/114](https://www.tcgplayer.com/product/86485)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

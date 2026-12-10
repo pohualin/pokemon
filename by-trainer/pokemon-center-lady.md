@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/481785_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Center Lady - 2017 (Zachary Bokhari) 68/93](https://www.tcgplayer.com/product/481893)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/91230_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Center Lady - 2015 (Patrick Martinez) 93/106](https://www.tcgplayer.com/product/481235)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/91230_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Center Lady 93/106](https://www.tcgplayer.com/product/91230)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/223060_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokemon Center Lady 60/73](https://www.tcgplayer.com/product/223060)<br>**Set:** Champion's Path<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197724_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Center Lady 64/68](https://www.tcgplayer.com/product/197724)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197724_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Center Lady 64/68](https://www.tcgplayer.com/product/197724)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -366,7 +718,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91243_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Center Lady (105 Full Art) 105/106](https://www.tcgplayer.com/product/91243)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $54.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

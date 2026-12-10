@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -254,7 +446,135 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Petrel - 176/182](https://www.tcgplayer.com/product/671314)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.71 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Petrel - 176/182](https://www.tcgplayer.com/product/632976)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Petrel - 176/182](https://www.tcgplayer.com/product/632976)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676019_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Petrel 207/217](https://www.tcgplayer.com/product/676019)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633026_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Petrel - 226/182](https://www.tcgplayer.com/product/633026)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.30 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676019_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Petrel 207/217](https://www.tcgplayer.com/product/676019)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633026_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Petrel - 226/182](https://www.tcgplayer.com/product/633026)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

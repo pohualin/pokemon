@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **5** across **4** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wally's Training 85/106](https://www.tcgplayer.com/product/90465)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
+
+
+
+
 
 
 
@@ -58,11 +114,23 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90464_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wally's Training 89/100](https://www.tcgplayer.com/product/90464)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/125148_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wally's Training 89](https://www.tcgplayer.com/product/125148)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $3.70 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90464_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wally's Training 89/100](https://www.tcgplayer.com/product/90464)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/125148_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wally's Training 89](https://www.tcgplayer.com/product/125148)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $3.93 |
+
+
+
+
 
 
 

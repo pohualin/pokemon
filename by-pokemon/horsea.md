@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **29**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560320_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Horsea - 010/064 (Cosmos Holo)](https://www.tcgplayer.com/product/562172)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560320_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Horsea - 010/064 (Cosmos Holo)](https://www.tcgplayer.com/product/562172)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **29**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560378_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Horsea - 067/064](https://www.tcgplayer.com/product/560378)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.15 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **29**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523639_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Horsea 030/182](https://www.tcgplayer.com/product/523639)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560378_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Horsea - 067/064](https://www.tcgplayer.com/product/560378)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.26 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **29**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516583_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Horsea 116/165](https://www.tcgplayer.com/product/516583)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523639_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Horsea 030/182](https://www.tcgplayer.com/product/523639)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516583_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Horsea 116/165](https://www.tcgplayer.com/product/516583)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86192_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Horsea 49/95](https://www.tcgplayer.com/product/86192)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234154_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Horsea 031/163](https://www.tcgplayer.com/product/234154)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234154_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Horsea 031/163](https://www.tcgplayer.com/product/234154)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/180449_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Horsea - 3/12 003/012](https://www.tcgplayer.com/product/180449)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $15.80 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **29**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/175371_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Horsea (16)](https://www.tcgplayer.com/product/175371)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/175371_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Horsea (16)](https://www.tcgplayer.com/product/175371)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/138509_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Horsea 29/147](https://www.tcgplayer.com/product/138509)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **29**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/125118_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Horsea 58](https://www.tcgplayer.com/product/125118)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/125118_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Horsea 58](https://www.tcgplayer.com/product/125118)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87533_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Misty's Horsea 087/132](https://www.tcgplayer.com/product/87533)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86196_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Horsea - 050/101 (Delta Species)](https://www.tcgplayer.com/product/86196)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86194_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Horsea (Delta Species) 66/110](https://www.tcgplayer.com/product/86194)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86191_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Horsea 102/146](https://www.tcgplayer.com/product/86191)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86189_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Horsea - 58/97](https://www.tcgplayer.com/product/86189)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,6 +2334,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86187_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Horsea (85) 085/147](https://www.tcgplayer.com/product/86187)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $10.34 |
 
 
@@ -1214,7 +2398,6 @@ Unique designs: **29**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86186_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Horsea (84) 084/147](https://www.tcgplayer.com/product/86186)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $9.79 |
 
 
 
@@ -1246,7 +2429,8 @@ Unique designs: **29**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86185_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Horsea 062/111](https://www.tcgplayer.com/product/86185)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $5.54 |
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86186_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Horsea (84) 084/147](https://www.tcgplayer.com/product/86186)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $9.82 |
 
 
 
@@ -1278,7 +2462,135 @@ Unique designs: **29**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/44451_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Horsea 49/62](https://www.tcgplayer.com/product/44451)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86185_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Horsea 062/111](https://www.tcgplayer.com/product/86185)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $5.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/44451_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Horsea 49/62](https://www.tcgplayer.com/product/44451)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

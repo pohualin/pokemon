@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **50** across **39** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **44**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **44**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Clefairy ex - 056/159](https://www.tcgplayer.com/product/648674)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $5.31 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **44**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Clefairy ex - 056/159](https://www.tcgplayer.com/product/623483)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.46 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Clefairy ex - 056/159](https://www.tcgplayer.com/product/648674)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $5.30 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **44**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684415_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clefairy - 094/088](https://www.tcgplayer.com/product/684415)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.34 |
 
 
 
@@ -446,9 +764,9 @@ Unique designs: **44**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Clefairy - 030/088](https://www.tcgplayer.com/product/684414)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Clefairy ex - 056/159](https://www.tcgplayer.com/product/623483)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.38 |
 
 
 
@@ -478,7 +796,6 @@ Unique designs: **44**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675886_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clefairy (Energy Symbol Pattern) 074/217](https://www.tcgplayer.com/product/677050)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -510,10 +827,10 @@ Unique designs: **44**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675886_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clefairy (Love Ball) 074/217](https://www.tcgplayer.com/product/676910)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684415_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clefairy - 094/088](https://www.tcgplayer.com/product/684415)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.15 |
 
 
 
@@ -542,7 +859,6 @@ Unique designs: **44**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675886_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clefairy 074/217](https://www.tcgplayer.com/product/675886)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -574,11 +890,11 @@ Unique designs: **44**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676092_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lillie's Clefairy ex - 280/217](https://www.tcgplayer.com/product/676092)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $91.77 |
 
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Clefairy - 030/088](https://www.tcgplayer.com/product/684414)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -606,7 +922,6 @@ Unique designs: **44**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/675888_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lillie's Clefairy ex - 076/217](https://www.tcgplayer.com/product/675888)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.32 |
 
 
 
@@ -638,12 +953,12 @@ Unique designs: **44**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/628317_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lillie's Clefairy ex - 195](https://www.tcgplayer.com/product/628317)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $13.49 |
 
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675886_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clefairy (Energy Symbol Pattern) 074/217](https://www.tcgplayer.com/product/677050)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -670,7 +985,6 @@ Unique designs: **44**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623611_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lillie's Clefairy ex - 184/159](https://www.tcgplayer.com/product/623611)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $79.13 |
 
 
 
@@ -702,13 +1016,13 @@ Unique designs: **44**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/623600_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lillie's Clefairy ex - 173/159](https://www.tcgplayer.com/product/623600)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.29 |
 
 
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675886_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clefairy (Love Ball) 074/217](https://www.tcgplayer.com/product/676910)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -734,7 +1048,461 @@ Unique designs: **44**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550122_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Clefairy 078/167](https://www.tcgplayer.com/product/550122)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675886_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Clefairy 074/217](https://www.tcgplayer.com/product/675886)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676092_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lillie's Clefairy ex - 280/217](https://www.tcgplayer.com/product/676092)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $91.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/675888_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lillie's Clefairy ex - 076/217](https://www.tcgplayer.com/product/675888)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/628317_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lillie's Clefairy ex - 195](https://www.tcgplayer.com/product/628317)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $13.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/623611_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lillie's Clefairy ex - 184/159](https://www.tcgplayer.com/product/623611)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $79.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/623600_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lillie's Clefairy ex - 173/159](https://www.tcgplayer.com/product/623600)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550122_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Clefairy 078/167](https://www.tcgplayer.com/product/550122)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **44**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/516030_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Clefairy 035/165](https://www.tcgplayer.com/product/516030)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/516030_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Clefairy 035/165](https://www.tcgplayer.com/product/516030)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/283936_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Clefairy 062/196](https://www.tcgplayer.com/product/283936)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/276363_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Clefairy - 381/SM-P (Dream League)](https://www.tcgplayer.com/product/276363)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $500.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/226461_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Clefairy 063/185](https://www.tcgplayer.com/product/226461)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **44**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213160_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Clefairy 074/192](https://www.tcgplayer.com/product/213160)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213160_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Clefairy 074/192](https://www.tcgplayer.com/product/213160)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2142,38 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/197683_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Clefairy (39)](https://www.tcgplayer.com/product/197683)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
@@ -1118,7 +2206,6 @@ Unique designs: **44**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197682_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Clefairy (38)](https://www.tcgplayer.com/product/197682)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
 
@@ -1150,7 +2237,104 @@ Unique designs: **44**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/189230_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Clefairy 132/214](https://www.tcgplayer.com/product/189230)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197682_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Clefairy (38)](https://www.tcgplayer.com/product/197682)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/189230_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Clefairy 132/214](https://www.tcgplayer.com/product/189230)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,6 +2398,38 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/131002_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Clefairy 88/145](https://www.tcgplayer.com/product/131002)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 
 
@@ -1246,7 +2462,6 @@ Unique designs: **44**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/124076_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Clefairy 63/108](https://www.tcgplayer.com/product/124076)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $4.95 |
 
 
 
@@ -1278,7 +2493,8 @@ Unique designs: **44**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/113708_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Clefairy 50/83](https://www.tcgplayer.com/product/113708)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $2.25 |
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/124076_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Clefairy 63/108](https://www.tcgplayer.com/product/124076)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $4.90 |
 
 
 
@@ -1310,7 +2526,135 @@ Unique designs: **44**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/111617_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Clefairy 81/122](https://www.tcgplayer.com/product/111617)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/113708_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Clefairy 50/83](https://www.tcgplayer.com/product/113708)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/111617_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Clefairy 81/122](https://www.tcgplayer.com/product/111617)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $3.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42393_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Clefairy 005/102](https://www.tcgplayer.com/product/42393)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $53.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/98193_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Clefairy (#13) 13/30](https://www.tcgplayer.com/product/98193)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $10.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/92247_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Clefairy (69)](https://www.tcgplayer.com/product/92247)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **44**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85288_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Erika's Clefairy 025/132](https://www.tcgplayer.com/product/85288)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $32.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85288_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Erika's Clefairy 025/132](https://www.tcgplayer.com/product/85288)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $34.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,6 @@ Unique designs: **44**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84359_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Clefairy 54/95](https://www.tcgplayer.com/product/84359)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $1.10 |
 
 
 
@@ -1662,7 +3261,104 @@ Unique designs: **44**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84358_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Clefairy 60/123](https://www.tcgplayer.com/product/84358)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.36 |
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84359_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Clefairy 54/95](https://www.tcgplayer.com/product/84359)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84358_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Clefairy 60/123](https://www.tcgplayer.com/product/84358)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/84356_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Clefairy 77/130](https://www.tcgplayer.com/product/84356)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $1.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,7 +3550,71 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/84354_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Clefairy 59/112](https://www.tcgplayer.com/product/84354)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $2.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,6 +3678,38 @@ Unique designs: **44**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84352_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Clefairy 030/111](https://www.tcgplayer.com/product/84352)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $23.20 |
 
 
@@ -1886,7 +3742,71 @@ Unique designs: **44**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/42483_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Clefairy 006/130](https://www.tcgplayer.com/product/42483)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $28.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/42483_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Clefairy 006/130](https://www.tcgplayer.com/product/42483)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $28.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

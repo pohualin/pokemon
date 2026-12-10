@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642669)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.69 |
 
 
 
@@ -382,7 +701,8 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr 048/086](https://www.tcgplayer.com/product/642500)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642669)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.73 |
 
 
 
@@ -414,7 +734,135 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642581_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gurdurr - 126/086](https://www.tcgplayer.com/product/642581)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr 048/086](https://www.tcgplayer.com/product/642500)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642581_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gurdurr - 126/086](https://www.tcgplayer.com/product/642581)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234250_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gurdurr 074/163](https://www.tcgplayer.com/product/234250)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234250_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gurdurr 074/163](https://www.tcgplayer.com/product/234250)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85984_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gurdurr 66/146](https://www.tcgplayer.com/product/85984)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85982_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gurdurr 59/108](https://www.tcgplayer.com/product/85982)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85980_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gurdurr 60/114](https://www.tcgplayer.com/product/85980)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623428_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Caterpie 001/159](https://www.tcgplayer.com/product/623428)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517016_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Caterpie - 172/165](https://www.tcgplayer.com/product/517016)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.27 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623428_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Caterpie 001/159](https://www.tcgplayer.com/product/623428)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **22**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502559_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Caterpie - 010/165](https://www.tcgplayer.com/product/502559)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517016_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Caterpie - 172/165](https://www.tcgplayer.com/product/517016)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502559_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Caterpie - 010/165](https://www.tcgplayer.com/product/502559)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213071_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Caterpie 001/192](https://www.tcgplayer.com/product/213071)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197643_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Caterpie 1/68](https://www.tcgplayer.com/product/197643)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **22**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/152816_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Caterpie 1/30](https://www.tcgplayer.com/product/152816)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -606,8 +1149,8 @@ Unique designs: **22**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138271_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Caterpie 1/147](https://www.tcgplayer.com/product/138271)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/152816_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Caterpie 1/30](https://www.tcgplayer.com/product/152816)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -638,7 +1181,6 @@ Unique designs: **22**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126872_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Caterpie 1/149](https://www.tcgplayer.com/product/126872)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -670,7 +1212,169 @@ Unique designs: **22**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124016_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Caterpie 3/108](https://www.tcgplayer.com/product/124016)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138271_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Caterpie 1/147](https://www.tcgplayer.com/product/138271)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126872_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Caterpie 1/149](https://www.tcgplayer.com/product/126872)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124016_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Caterpie 3/108](https://www.tcgplayer.com/product/124016)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42388_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Caterpie 045/102](https://www.tcgplayer.com/product/107042)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $53.82 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **22**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42388_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Caterpie 045/102](https://www.tcgplayer.com/product/42388)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42388_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Caterpie 045/102](https://www.tcgplayer.com/product/42388)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **22**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84138_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Caterpie 57/123](https://www.tcgplayer.com/product/84138)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84138_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Caterpie 57/123](https://www.tcgplayer.com/product/84138)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84136_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Caterpie 56/112](https://www.tcgplayer.com/product/84136)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84134_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Caterpie 069/110](https://www.tcgplayer.com/product/84134)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **22**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42487_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Caterpie 068/130](https://www.tcgplayer.com/product/42487)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42487_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Caterpie 068/130](https://www.tcgplayer.com/product/42487)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seviper 062/094](https://www.tcgplayer.com/product/660413)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seviper 062/094](https://www.tcgplayer.com/product/660413)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497635_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seviper 137/193](https://www.tcgplayer.com/product/497635)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
@@ -414,7 +798,71 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488016_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seviper 128/198](https://www.tcgplayer.com/product/488016)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488016_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seviper 128/198](https://www.tcgplayer.com/product/488016)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **17**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241776_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seviper 102/198](https://www.tcgplayer.com/product/241776)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **17**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197769_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seviper SV15/SV94](https://www.tcgplayer.com/product/197769)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.29 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241776_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seviper 102/198](https://www.tcgplayer.com/product/241776)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197769_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seviper SV15/SV94](https://www.tcgplayer.com/product/197769)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/139088_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Seviper - SM46 (Prerelease)](https://www.tcgplayer.com/product/139088)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $8.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **17**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/97055_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Aqua's Seviper 9/34](https://www.tcgplayer.com/product/97055)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/97055_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Aqua's Seviper 9/34](https://www.tcgplayer.com/product/97055)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89088_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Seviper 51/95](https://www.tcgplayer.com/product/89088)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 
 
@@ -734,7 +1438,71 @@ Unique designs: **17**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89087_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Seviper 61/127](https://www.tcgplayer.com/product/89087)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89087_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Seviper 61/127](https://www.tcgplayer.com/product/89087)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89085_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Seviper 23/108](https://www.tcgplayer.com/product/89085)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89083_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Seviper 20/106](https://www.tcgplayer.com/product/89083)<br>**Set:** EX Emerald<br>**Rarity:** Rare ★<br>**Market:** $2.46 |
 
 
@@ -894,7 +1758,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89082_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Seviper 11/100](https://www.tcgplayer.com/product/89082)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $31.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

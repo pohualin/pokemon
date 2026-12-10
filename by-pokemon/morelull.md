@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590009_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Morelull 008/191](https://www.tcgplayer.com/product/590009)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590009_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Morelull 008/191](https://www.tcgplayer.com/product/590009)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/186004_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Morelull (Holo Common) 3/18](https://www.tcgplayer.com/product/186004)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
@@ -414,7 +798,71 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Morelull 147/214](https://www.tcgplayer.com/product/178966)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Morelull 147/214](https://www.tcgplayer.com/product/178966)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138591_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Morelull 97/147](https://www.tcgplayer.com/product/138591)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126887_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morelull 16/149](https://www.tcgplayer.com/product/126887)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126887_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morelull 16/149](https://www.tcgplayer.com/product/126887)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

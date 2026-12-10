@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623429_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Metapod 002/159](https://www.tcgplayer.com/product/623429)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502560_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Metapod 011/165](https://www.tcgplayer.com/product/502560)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623429_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Metapod 002/159](https://www.tcgplayer.com/product/623429)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Metapod 002/264](https://www.tcgplayer.com/product/253072)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213072_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Metapod 002/192](https://www.tcgplayer.com/product/213072)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502560_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Metapod 011/165](https://www.tcgplayer.com/product/502560)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197644_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Metapod 2/68](https://www.tcgplayer.com/product/197644)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Metapod 002/264](https://www.tcgplayer.com/product/253072)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213072_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Metapod 002/192](https://www.tcgplayer.com/product/213072)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197644_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Metapod 2/68](https://www.tcgplayer.com/product/197644)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138272_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Metapod 2/147](https://www.tcgplayer.com/product/138272)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138272_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Metapod 2/147](https://www.tcgplayer.com/product/138272)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/124017_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Metapod 4/108](https://www.tcgplayer.com/product/124017)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/124017_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Metapod 4/108](https://www.tcgplayer.com/product/124017)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42398_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Metapod 054/102](https://www.tcgplayer.com/product/107051)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $26.33 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **19**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42398_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Metapod 054/102](https://www.tcgplayer.com/product/42398)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42398_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Metapod 054/102](https://www.tcgplayer.com/product/42398)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87391_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Metapod 46/123](https://www.tcgplayer.com/product/87391)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $2.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87389_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Metapod 39/112](https://www.tcgplayer.com/product/87389)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87387_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Metapod 054/110](https://www.tcgplayer.com/product/87387)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42533_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Metapod 081/130](https://www.tcgplayer.com/product/42533)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42533_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Metapod 081/130](https://www.tcgplayer.com/product/42533)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

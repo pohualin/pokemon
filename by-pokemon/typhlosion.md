@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion - 034/182 (Cosmos Holo)](https://www.tcgplayer.com/product/704414)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion - 034/182 (Cosmos Holo)](https://www.tcgplayer.com/product/704414)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $2.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion - 034/182 (Non-holo)](https://www.tcgplayer.com/product/637651)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion - 034/182 (Non-holo)](https://www.tcgplayer.com/product/637651)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion (Prerelease) 034/182](https://www.tcgplayer.com/product/633107)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $9.60 |
 
 
@@ -478,7 +926,6 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion 034/182](https://www.tcgplayer.com/product/630809)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -510,7 +957,8 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632990_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Typhlosion - 190/182](https://www.tcgplayer.com/product/632990)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.57 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630809_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Typhlosion 034/182](https://www.tcgplayer.com/product/630809)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -542,7 +990,135 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90107_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Typhlosion - 2011 (Christopher Kan) 110/123](https://www.tcgplayer.com/product/480514)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632990_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Typhlosion - 190/182](https://www.tcgplayer.com/product/632990)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $19.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90107_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Typhlosion - 2011 (Christopher Kan) 110/123](https://www.tcgplayer.com/product/480514)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/275167_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hisuian Typhlosion V - SWSH237](https://www.tcgplayer.com/product/275167)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.34 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **30**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272253_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Typhlosion - 052/189 (GameStop Exclusive)](https://www.tcgplayer.com/product/274412)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.63 |
 
 
 
@@ -670,8 +1277,8 @@ Unique designs: **30**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272253_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Typhlosion 052/189](https://www.tcgplayer.com/product/272253)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.55 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272253_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Typhlosion - 052/189 (GameStop Exclusive)](https://www.tcgplayer.com/product/274412)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.68 |
 
 
 
@@ -702,7 +1309,6 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272709_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Typhlosion V (Full Art) 169/189](https://www.tcgplayer.com/product/272709)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.29 |
 
 
 
@@ -734,9 +1340,9 @@ Unique designs: **30**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272447_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hisuian Typhlosion VSTAR (Secret) 193/189](https://www.tcgplayer.com/product/272447)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.80 |
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272253_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hisuian Typhlosion 052/189](https://www.tcgplayer.com/product/272253)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
 
 
 
@@ -766,7 +1372,6 @@ Unique designs: **30**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hisuian Typhlosion VSTAR 054/189](https://www.tcgplayer.com/product/272255)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.28 |
 
 
 
@@ -798,10 +1403,10 @@ Unique designs: **30**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272254_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Typhlosion V 053/189](https://www.tcgplayer.com/product/272254)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
 
 
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272709_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Typhlosion V (Full Art) 169/189](https://www.tcgplayer.com/product/272709)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.31 |
 
 
 
@@ -830,7 +1435,266 @@ Unique designs: **30**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/189758_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Typhlosion - SM185](https://www.tcgplayer.com/product/189758)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $7.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272447_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hisuian Typhlosion VSTAR (Secret) 193/189](https://www.tcgplayer.com/product/272447)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272255_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hisuian Typhlosion VSTAR 054/189](https://www.tcgplayer.com/product/272255)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272254_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Typhlosion V 053/189](https://www.tcgplayer.com/product/272254)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/189758_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Typhlosion - SM185](https://www.tcgplayer.com/product/189758)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $7.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/125038_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Typhlosion - 32/123 (Cracked Ice Holo) 032/123](https://www.tcgplayer.com/product/153262)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $33.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/141255_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Typhlosion - 20/162 (Cosmos Holo) 020/162](https://www.tcgplayer.com/product/141255)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/97709_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Typhlosion - 17/115 (EX Unseen Forces) 017/115](https://www.tcgplayer.com/product/97709)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $19.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90111_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Typhlosion ex 99/100](https://www.tcgplayer.com/product/90111)<br>**Set:** EX Sandstorm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $275.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90109_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Typhlosion 35/95](https://www.tcgplayer.com/product/90109)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $6.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90106_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Typhlosion 32/123](https://www.tcgplayer.com/product/90106)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $11.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90104_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Typhlosion - 034 (Epic Collection Value Boxes)](https://www.tcgplayer.com/product/90104)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $50.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/90102_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Typhlosion (65) 065/165](https://www.tcgplayer.com/product/90102)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $41.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/90100_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Typhlosion (28) 028/165](https://www.tcgplayer.com/product/90100)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $206.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,6 +2910,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/90098_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Typhlosion (17) 017/111](https://www.tcgplayer.com/product/90098)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $452.48 |
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **30**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84659_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Typhlosion 010/105](https://www.tcgplayer.com/product/84659)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $214.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84659_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Typhlosion 010/105](https://www.tcgplayer.com/product/84659)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $213.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

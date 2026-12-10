@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632856_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Houndour 037/182](https://www.tcgplayer.com/product/632856)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632856_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Houndour 037/182](https://www.tcgplayer.com/product/632856)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610417_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Houndour (Poke Ball Pattern) 062/131](https://www.tcgplayer.com/product/610580)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610417_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Houndour 062/131](https://www.tcgplayer.com/product/610417)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610417_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Houndour (Poke Ball Pattern) 062/131](https://www.tcgplayer.com/product/610580)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610417_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Houndour 062/131](https://www.tcgplayer.com/product/610417)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509890_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Houndour - 131/197](https://www.tcgplayer.com/product/509890)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487873_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Houndour - Armarouge 39 033/198](https://www.tcgplayer.com/product/557053)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487873_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Houndour - Armarouge 7 033/198](https://www.tcgplayer.com/product/557051)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509951_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Houndour - 204/197](https://www.tcgplayer.com/product/509951)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509951_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Houndour - 204/197](https://www.tcgplayer.com/product/509951)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234226_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Houndour 095/163](https://www.tcgplayer.com/product/234226)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149081_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Houndour 58/111](https://www.tcgplayer.com/product/149081)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **32**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89832_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Team Magma's Houndour - 63/95](https://www.tcgplayer.com/product/89832)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $3.59 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149081_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Houndour 58/111](https://www.tcgplayer.com/product/149081)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89832_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Team Magma's Houndour - 63/95](https://www.tcgplayer.com/product/89832)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89830_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Magma's Houndour - 35/95](https://www.tcgplayer.com/product/89830)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $5.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **32**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86233_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Houndour 74/124](https://www.tcgplayer.com/product/86233)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86233_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Houndour 74/124](https://www.tcgplayer.com/product/86233)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86231_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Houndour (54)](https://www.tcgplayer.com/product/86231)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86229_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Houndour 103/146](https://www.tcgplayer.com/product/86229)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86227_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Houndour 60/115](https://www.tcgplayer.com/product/86227)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86225_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Houndour - 059/109](https://www.tcgplayer.com/product/86225)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $4.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **32**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/86223_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Houndour 113/165](https://www.tcgplayer.com/product/86223)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $10.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/86223_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Houndour 113/165](https://www.tcgplayer.com/product/86223)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $11.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **32**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86221_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Houndour (86) 086/147](https://www.tcgplayer.com/product/86221)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86221_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Houndour (86) 086/147](https://www.tcgplayer.com/product/86221)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $8.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86219_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Houndour 043/105](https://www.tcgplayer.com/product/86219)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $27.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,6 +2910,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86217_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Houndour (24)](https://www.tcgplayer.com/product/86217)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $45.72 |
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86216_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Houndour (5) 05/75](https://www.tcgplayer.com/product/86216)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $435.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

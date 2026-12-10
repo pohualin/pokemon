@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219379_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Toxapex 052/189](https://www.tcgplayer.com/product/219379)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
@@ -382,7 +734,71 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219175_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Toxapex - 97/236 (Mewtwo Stamped) 097/236](https://www.tcgplayer.com/product/219175)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219175_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Toxapex - 97/236 (Mewtwo Stamped) 097/236](https://www.tcgplayer.com/product/219175)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/178878_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Toxapex 69/214](https://www.tcgplayer.com/product/178878)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/130964_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Toxapex GX (Full Art) 136/145](https://www.tcgplayer.com/product/130964)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/130964_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Toxapex GX (Full Art) 136/145](https://www.tcgplayer.com/product/130964)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126934_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Toxapex 63/149](https://www.tcgplayer.com/product/126934)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126934_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Toxapex 63/149](https://www.tcgplayer.com/product/126934)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

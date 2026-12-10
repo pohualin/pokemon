@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642178_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferroseed (Poke Ball Pattern) 068/086](https://www.tcgplayer.com/product/642419)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
@@ -382,7 +734,71 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642178_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferroseed (Master Ball Pattern) 068/086](https://www.tcgplayer.com/product/642347)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642178_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferroseed (Master Ball Pattern) 068/086](https://www.tcgplayer.com/product/642347)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642259_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferroseed - 148/086](https://www.tcgplayer.com/product/642259)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642259_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferroseed - 148/086](https://www.tcgplayer.com/product/642259)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451774_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ferroseed 121/195](https://www.tcgplayer.com/product/451774)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208441_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ferroseed 130/202](https://www.tcgplayer.com/product/208441)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208441_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ferroseed 130/202](https://www.tcgplayer.com/product/208441)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/111612_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ferroseed 79/122](https://www.tcgplayer.com/product/111612)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **12**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85426_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ferroseed (71)](https://www.tcgplayer.com/product/85426)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85426_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ferroseed (71)](https://www.tcgplayer.com/product/85426)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -735,6 +1471,38 @@ Unique designs: **12**
 
 
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85425_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ferroseed (70)](https://www.tcgplayer.com/product/85425)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

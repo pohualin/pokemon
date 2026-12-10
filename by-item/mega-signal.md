@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -254,7 +446,135 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Signal - 121/132 (GYM)](https://www.tcgplayer.com/product/714849)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Promo<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Signal - 121/132](https://www.tcgplayer.com/product/671542)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Signal - 121/132](https://www.tcgplayer.com/product/654460)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -542,7 +1021,8 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676005_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Signal 193/217](https://www.tcgplayer.com/product/676005)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Signal - 121/132](https://www.tcgplayer.com/product/654460)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -574,7 +1054,135 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654510_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Signal - 171/132](https://www.tcgplayer.com/product/654510)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676005_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Signal 193/217](https://www.tcgplayer.com/product/676005)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654510_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Signal - 171/132](https://www.tcgplayer.com/product/654510)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

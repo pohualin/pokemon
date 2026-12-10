@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642508_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scolipede (Poke Ball Pattern) 056/086](https://www.tcgplayer.com/product/642750)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642508_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scolipede (Poke Ball Pattern) 056/086](https://www.tcgplayer.com/product/642750)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642508_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scolipede 056/086](https://www.tcgplayer.com/product/642508)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scolipede - 134/086](https://www.tcgplayer.com/product/642589)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.86 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642508_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scolipede 056/086](https://www.tcgplayer.com/product/642508)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scolipede - 134/086](https://www.tcgplayer.com/product/642589)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88968_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scolipede - 54/114 (Cracked Ice Holo)](https://www.tcgplayer.com/product/532125)<br>**Set:** Blister Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $20.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241782_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scolipede 107/198](https://www.tcgplayer.com/product/241782)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
@@ -574,7 +1118,6 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138540_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scolipede 58/147](https://www.tcgplayer.com/product/138540)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **10**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/91460_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Scolipede - 40/98 (BW Emerging Powers) 040/098](https://www.tcgplayer.com/product/91460)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.30 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138540_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scolipede 58/147](https://www.tcgplayer.com/product/138540)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/91460_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Scolipede - 40/98 (BW Emerging Powers) 040/098](https://www.tcgplayer.com/product/91460)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88970_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Scolipede 74/149](https://www.tcgplayer.com/product/88970)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $4.34 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88969_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Scolipede 40/98](https://www.tcgplayer.com/product/88969)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

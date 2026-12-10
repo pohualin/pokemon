@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchling 086/103](https://www.tcgplayer.com/product/728048)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchling 086/103](https://www.tcgplayer.com/product/728048)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567348_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fletchling 121/142](https://www.tcgplayer.com/product/567348)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -414,7 +798,6 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497582_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fletchling 163/193](https://www.tcgplayer.com/product/497582)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **22**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451799_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fletchling 150/195](https://www.tcgplayer.com/product/451799)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497582_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fletchling 163/193](https://www.tcgplayer.com/product/497582)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451799_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fletchling 150/195](https://www.tcgplayer.com/product/451799)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219364_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Fletchling 151/189](https://www.tcgplayer.com/product/219364)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **22**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195181_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fletchling 179/236](https://www.tcgplayer.com/product/195181)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195181_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fletchling 179/236](https://www.tcgplayer.com/product/195181)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/131027_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Fletchling 109/145](https://www.tcgplayer.com/product/131027)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/118823_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fletchling 16/30](https://www.tcgplayer.com/product/118823)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **22**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/113768_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Fletchling RC25/RC32](https://www.tcgplayer.com/product/113768)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/113768_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Fletchling RC25/RC32](https://www.tcgplayer.com/product/113768)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98329_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Fletchling 4/30](https://www.tcgplayer.com/product/98329)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **22**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97966_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fletchling 1/30](https://www.tcgplayer.com/product/98147)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $3.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97966_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fletchling 1/30](https://www.tcgplayer.com/product/98147)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $3.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fletchling 82/108](https://www.tcgplayer.com/product/98118)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/94657_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Fletchling 89/119](https://www.tcgplayer.com/product/94657)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85508_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Fletchling 31/39](https://www.tcgplayer.com/product/85508)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85507_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Fletchling 113/146](https://www.tcgplayer.com/product/85507)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

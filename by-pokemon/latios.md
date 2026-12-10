@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **45** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Latios 101/132](https://www.tcgplayer.com/product/654440)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **40**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523727_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Latios - 073/182 (Cosmos Holo)](https://www.tcgplayer.com/product/604413)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **40**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523727_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Latios 073/182](https://www.tcgplayer.com/product/523727)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523727_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Latios - 073/182 (Cosmos Holo)](https://www.tcgplayer.com/product/604413)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589987_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Latios - 203/191](https://www.tcgplayer.com/product/589987)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.28 |
 
 
 
@@ -478,7 +828,169 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589986_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Latios - 077/191](https://www.tcgplayer.com/product/589986)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523727_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Latios 073/182](https://www.tcgplayer.com/product/523727)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589987_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Latios - 203/191](https://www.tcgplayer.com/product/589987)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589986_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Latios - 077/191](https://www.tcgplayer.com/product/589986)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253351_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Latios 194/264](https://www.tcgplayer.com/product/253351)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195006_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Latios GX 78/236](https://www.tcgplayer.com/product/195006)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195007_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Latios GX (Full Art) 223/236](https://www.tcgplayer.com/product/195007)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **40**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183899_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Latias & Latios GX (Alternate Full Art) 170/181](https://www.tcgplayer.com/product/183899)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4,766.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183899_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Latias & Latios GX (Alternate Full Art) 170/181](https://www.tcgplayer.com/product/183899)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4,141.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183897_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Latias & Latios GX 113/181](https://www.tcgplayer.com/product/183897)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $96.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/170935_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Latios Prism Star 108/168](https://www.tcgplayer.com/product/170935)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Prism Rare ★<br>**Market:** $38.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **40**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/146700_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Latios 41/73](https://www.tcgplayer.com/product/146700)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/146700_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Latios 41/73](https://www.tcgplayer.com/product/146700)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $1.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/108609_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Latios (Full Art Promo) XY79](https://www.tcgplayer.com/product/108609)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $124.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/102804_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Latios - XY65](https://www.tcgplayer.com/product/102804)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $18.32 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **40**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/98368_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Latios (#30 Holo) 30/30](https://www.tcgplayer.com/product/98368)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $6.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/98368_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Latios (#30 Holo) 30/30](https://www.tcgplayer.com/product/98368)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $6.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/98138_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [M Latios EX (102 Full Art) 102/108](https://www.tcgplayer.com/product/98138)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $100.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/98095_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [M Latios EX 59/108](https://www.tcgplayer.com/product/98095)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86667_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Latios - HGSS11 (Cracked Ice Holo)](https://www.tcgplayer.com/product/97706)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $544.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/97088_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Latios - 22/110 (Holo) 022/110](https://www.tcgplayer.com/product/97088)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $102.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86675_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Latios ex (Delta Species) 96/101](https://www.tcgplayer.com/product/86675)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $425.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86673_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Latios ex 94/97](https://www.tcgplayer.com/product/86673)<br>**Set:** EX Dragon<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $274.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **40**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/86671_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Latios (Delta Species) 22/110](https://www.tcgplayer.com/product/86671)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $22.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/86671_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Latios (Delta Species) 22/110](https://www.tcgplayer.com/product/86671)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $23.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86669_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Latios (Delta Species) 9/113](https://www.tcgplayer.com/product/86669)<br>**Set:** EX Delta Species<br>**Rarity:** Holo Rare ★<br>**Market:** $206.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/86666_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Latios 004/017](https://www.tcgplayer.com/product/86666)<br>**Set:** POP Series 7<br>**Rarity:** Rare ★<br>**Market:** $31.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/86664_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Latios 2/10](https://www.tcgplayer.com/product/86664)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $34.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

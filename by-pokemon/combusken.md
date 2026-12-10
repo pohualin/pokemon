@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/92185_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Combusken 13/111](https://www.tcgplayer.com/product/92185)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632860_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Combusken 041/182](https://www.tcgplayer.com/product/632860)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Combusken 023/159](https://www.tcgplayer.com/product/623450)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632860_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Combusken 041/182](https://www.tcgplayer.com/product/632860)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Combusken 023/159](https://www.tcgplayer.com/product/623450)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84401_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Combusken - 28/109](https://www.tcgplayer.com/product/84401)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $3.40 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219236_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Combusken 023/189](https://www.tcgplayer.com/product/219236)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/148727_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Combusken - 13/111 (State Championships) 013/111](https://www.tcgplayer.com/product/209543)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $12.45 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219236_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Combusken 023/189](https://www.tcgplayer.com/product/219236)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/148727_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Combusken - 13/111 (State Championships) 013/111](https://www.tcgplayer.com/product/209543)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $12.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/148727_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Combusken - 13/111 (Arena Cup Championships) 013/111](https://www.tcgplayer.com/product/148727)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $35.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170840_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Combusken 27/168](https://www.tcgplayer.com/product/170840)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84413_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Combusken 16/108](https://www.tcgplayer.com/product/84413)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
 
 
@@ -766,7 +1502,6 @@ Unique designs: **23**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84412_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Combusken 45/127](https://www.tcgplayer.com/product/84412)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
 
 
 
@@ -798,7 +1533,104 @@ Unique designs: **23**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84411_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Combusken 35/106](https://www.tcgplayer.com/product/84411)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $1.96 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84412_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Combusken 45/127](https://www.tcgplayer.com/product/84412)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84411_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Combusken 35/106](https://www.tcgplayer.com/product/84411)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $1.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84409_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Combusken 006/017](https://www.tcgplayer.com/product/84409)<br>**Set:** POP Series 4<br>**Rarity:** Uncommon ◆<br>**Market:** $21.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84407_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Combusken - 016/100](https://www.tcgplayer.com/product/84407)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84405_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Combusken 007/017](https://www.tcgplayer.com/product/84405)<br>**Set:** POP Series 3<br>**Rarity:** Uncommon ◆<br>**Market:** $21.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84403_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Combusken 2/10](https://www.tcgplayer.com/product/84403)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.55 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **23**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84402_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Combusken 25/97](https://www.tcgplayer.com/product/84402)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84402_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Combusken 25/97](https://www.tcgplayer.com/product/84402)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84399_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Combusken - 009 (e-League) [Winner]](https://www.tcgplayer.com/product/84399)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $279.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

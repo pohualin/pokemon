@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland (Master Ball Pattern) 076/086](https://www.tcgplayer.com/product/642358)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $12.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland (Master Ball Pattern) 076/086](https://www.tcgplayer.com/product/642358)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $12.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642270_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stoutland - 156/086](https://www.tcgplayer.com/product/642270)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.65 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509713_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stoutland 172/197](https://www.tcgplayer.com/product/509713)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509713_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stoutland 172/197](https://www.tcgplayer.com/product/509713)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **14**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246872_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stoutland 135/203](https://www.tcgplayer.com/product/246872)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **14**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234159_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Stoutland V 117/163](https://www.tcgplayer.com/product/234159)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246872_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stoutland 135/203](https://www.tcgplayer.com/product/246872)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234159_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Stoutland V 117/163](https://www.tcgplayer.com/product/234159)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **14**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201359_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Stoutland (Secret) 248/236](https://www.tcgplayer.com/product/201359)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201359_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Stoutland (Secret) 248/236](https://www.tcgplayer.com/product/201359)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/126977_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Stoutland 105/149](https://www.tcgplayer.com/product/126977)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89572_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Stoutland 122/149](https://www.tcgplayer.com/product/89572)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $6.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89572_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Stoutland 122/149](https://www.tcgplayer.com/product/89572)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $6.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89570_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Stoutland 83/114](https://www.tcgplayer.com/product/89570)<br>**Set:** Black and White<br>**Rarity:** Rare ★<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

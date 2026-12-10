@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642159_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boldore (Master Ball Pattern) 047/086](https://www.tcgplayer.com/product/642329)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $15.08 |
 
 
 
@@ -382,7 +701,8 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642159_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boldore 047/086](https://www.tcgplayer.com/product/642159)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642159_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boldore (Master Ball Pattern) 047/086](https://www.tcgplayer.com/product/642329)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $15.01 |
 
 
 
@@ -414,7 +734,135 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642241_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Boldore - 128/086](https://www.tcgplayer.com/product/642241)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642159_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Boldore 047/086](https://www.tcgplayer.com/product/642159)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642241_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Boldore - 128/086](https://www.tcgplayer.com/product/642241)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/173093_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Boldore - 51/98 (Cracked Ice Holo) 051/098](https://www.tcgplayer.com/product/173093)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $6.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94507_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Boldore 49/119](https://www.tcgplayer.com/product/94507)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83934_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Boldore (52)](https://www.tcgplayer.com/product/83934)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 
 
@@ -638,7 +1246,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83933_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Boldore (51)](https://www.tcgplayer.com/product/83933)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

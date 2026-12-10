@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whismur 148/182](https://www.tcgplayer.com/product/523829)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whismur 148/182](https://www.tcgplayer.com/product/523829)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226591_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Whismur 135/185](https://www.tcgplayer.com/product/226591)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170974_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Whismur (116)](https://www.tcgplayer.com/product/170974)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90579_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Whismur - 019 (EX Deck Tin)](https://www.tcgplayer.com/product/90579)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $17.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/94651_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Whismur 83/119](https://www.tcgplayer.com/product/94651)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90584_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Whismur 132](https://www.tcgplayer.com/product/90584)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $3.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90582_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Whismur 69/100](https://www.tcgplayer.com/product/90582)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90582_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Whismur 69/100](https://www.tcgplayer.com/product/90582)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **14**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90580_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Whismur 82/101](https://www.tcgplayer.com/product/90580)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90580_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Whismur 82/101](https://www.tcgplayer.com/product/90580)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

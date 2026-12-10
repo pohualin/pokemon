@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727577_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heatmor 024/103](https://www.tcgplayer.com/product/727577)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642131_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heatmor (Poke Ball Pattern) 019/086](https://www.tcgplayer.com/product/642376)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727577_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heatmor 024/103](https://www.tcgplayer.com/product/727577)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642131_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heatmor (Poke Ball Pattern) 019/086](https://www.tcgplayer.com/product/642376)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642131_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Heatmor 019/086](https://www.tcgplayer.com/product/642131)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542775_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Heatmor 031/162](https://www.tcgplayer.com/product/542775)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253150_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Heatmor 041/264](https://www.tcgplayer.com/product/253150)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **15**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234129_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Heatmor 026/163](https://www.tcgplayer.com/product/234129)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234129_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Heatmor 026/163](https://www.tcgplayer.com/product/234129)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208304_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Heatmor 026/202](https://www.tcgplayer.com/product/208304)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/138502_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Heatmor 24/147](https://www.tcgplayer.com/product/138502)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86046_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Heatmor 23/135](https://www.tcgplayer.com/product/86046)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86044_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Heatmor 18/101](https://www.tcgplayer.com/product/86044)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

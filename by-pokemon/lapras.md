@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **53** across **39** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **51**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **51**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716450_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lapras - 017/128](https://www.tcgplayer.com/product/716450)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **51**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/696683_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lapras - 131/128](https://www.tcgplayer.com/product/696683)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.39 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716450_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lapras - 017/128](https://www.tcgplayer.com/product/716450)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **51**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684329_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lapras ex 022/088](https://www.tcgplayer.com/product/684329)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **51**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632994_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misty's Lapras - 194/182](https://www.tcgplayer.com/product/632994)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.13 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/696683_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lapras - 131/128](https://www.tcgplayer.com/product/696683)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684329_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lapras ex 022/088](https://www.tcgplayer.com/product/684329)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632994_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misty's Lapras - 194/182](https://www.tcgplayer.com/product/632994)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **51**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/596421_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lapras ex - 164](https://www.tcgplayer.com/product/596421)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/596421_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lapras ex - 164](https://www.tcgplayer.com/product/596421)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/567257_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lapras 031/142](https://www.tcgplayer.com/product/567257)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **51**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/567448_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lapras ex - 158/142](https://www.tcgplayer.com/product/567448)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/567448_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lapras ex - 158/142](https://www.tcgplayer.com/product/567448)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **51**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/534158_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lapras 016/091](https://www.tcgplayer.com/product/534158)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/534158_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lapras 016/091](https://www.tcgplayer.com/product/534158)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **51**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/516694_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lapras 131/165](https://www.tcgplayer.com/product/516694)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/516694_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lapras 131/165](https://www.tcgplayer.com/product/516694)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,6 @@ Unique designs: **51**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/477049_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lapras GG05/GG70](https://www.tcgplayer.com/product/477049)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.80 |
 
 
 
@@ -798,7 +1533,104 @@ Unique designs: **51**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/208347_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lapras - 048/202 (Holiday Calendar)](https://www.tcgplayer.com/product/283291)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.62 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/477049_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lapras GG05/GG70](https://www.tcgplayer.com/product/477049)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/208347_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lapras - 048/202 (Holiday Calendar)](https://www.tcgplayer.com/product/283291)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,6 @@ Unique designs: **51**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/281485_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lapras - 6/15 006/015](https://www.tcgplayer.com/product/281485)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.41 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **51**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/276957_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lapras 023/078](https://www.tcgplayer.com/product/276957)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/281485_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lapras - 6/15 006/015](https://www.tcgplayer.com/product/281485)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/276957_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lapras 023/078](https://www.tcgplayer.com/product/276957)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/253185_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lapras 054/264](https://www.tcgplayer.com/product/253185)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
@@ -990,7 +1950,6 @@ Unique designs: **51**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/241682_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lapras 029/198](https://www.tcgplayer.com/product/241682)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -1022,8 +1981,8 @@ Unique designs: **51**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/232502_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lapras VMAX SV111/SV122](https://www.tcgplayer.com/product/232502)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.52 |
 
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/241682_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lapras 029/198](https://www.tcgplayer.com/product/241682)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -1054,7 +2013,6 @@ Unique designs: **51**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/232501_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lapras V SV110/SV122](https://www.tcgplayer.com/product/232501)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.75 |
 
 
 
@@ -1086,9 +2044,9 @@ Unique designs: **51**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/222071_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Lapras - SWSH051](https://www.tcgplayer.com/product/222071)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.39 |
 
 
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/232502_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lapras VMAX SV111/SV122](https://www.tcgplayer.com/product/232502)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.46 |
 
 
 
@@ -1118,7 +2076,6 @@ Unique designs: **51**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/208365_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lapras VMAX (Secret) 203/202](https://www.tcgplayer.com/product/208365)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.32 |
 
 
 
@@ -1150,7 +2107,234 @@ Unique designs: **51**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/208364_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Lapras V (Full Art) 189/202](https://www.tcgplayer.com/product/208364)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.11 |
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/232501_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lapras V SV110/SV122](https://www.tcgplayer.com/product/232501)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/222071_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Lapras - SWSH051](https://www.tcgplayer.com/product/222071)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/208365_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lapras VMAX (Secret) 203/202](https://www.tcgplayer.com/product/208365)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/208364_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Lapras V (Full Art) 189/202](https://www.tcgplayer.com/product/208364)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **51**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/206049_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Lapras VMAX 050/202](https://www.tcgplayer.com/product/206049)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/206049_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Lapras VMAX 050/202](https://www.tcgplayer.com/product/206049)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,6 @@ Unique designs: **51**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197661_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Lapras 17/68](https://www.tcgplayer.com/product/197661)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 
 
 
@@ -1310,7 +2557,104 @@ Unique designs: **51**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/194957_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Lapras 36/236](https://www.tcgplayer.com/product/194957)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $1.77 |
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197661_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Lapras 17/68](https://www.tcgplayer.com/product/197661)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/194957_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Lapras 36/236](https://www.tcgplayer.com/product/194957)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $1.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **51**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/178863_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Lapras 56/214](https://www.tcgplayer.com/product/178863)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/178863_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Lapras 56/214](https://www.tcgplayer.com/product/178863)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $3.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,6 @@ Unique designs: **51**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/127190_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Lapras GX (Secret) 151/149](https://www.tcgplayer.com/product/127190)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $31.76 |
 
 
 
@@ -1470,8 +2877,8 @@ Unique designs: **51**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/127011_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Lapras GX (Full Art) 139/149](https://www.tcgplayer.com/product/127011)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.16 |
 
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/127190_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Lapras GX (Secret) 151/149](https://www.tcgplayer.com/product/127190)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $33.18 |
 
 
 
@@ -1502,7 +2909,6 @@ Unique designs: **51**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/126906_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Lapras GX 35/149](https://www.tcgplayer.com/product/126906)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.86 |
 
 
 
@@ -1534,7 +2940,169 @@ Unique designs: **51**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/111534_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Lapras 28/122](https://www.tcgplayer.com/product/111534)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/127011_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Lapras GX (Full Art) 139/149](https://www.tcgplayer.com/product/127011)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/126906_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Lapras GX 35/149](https://www.tcgplayer.com/product/126906)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/111534_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Lapras 28/122](https://www.tcgplayer.com/product/111534)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/86626_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Lapras ex 99/109](https://www.tcgplayer.com/product/86626)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $210.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/86624_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Lapras 17/101](https://www.tcgplayer.com/product/86624)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,6 @@ Unique designs: **51**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86622_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Lapras (25)](https://www.tcgplayer.com/product/86622)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.60 |
 
 
 
@@ -1758,7 +3453,104 @@ Unique designs: **51**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/86621_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Lapras - HGSS14](https://www.tcgplayer.com/product/86621)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $31.65 |
+
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86622_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Lapras (25)](https://www.tcgplayer.com/product/86622)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/86621_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Lapras - HGSS14](https://www.tcgplayer.com/product/86621)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $31.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **51**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/86619_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Lapras 79/127](https://www.tcgplayer.com/product/86619)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $3.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/86619_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Lapras 79/127](https://www.tcgplayer.com/product/86619)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $3.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,7 +3742,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/86617_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Lapras 8/92](https://www.tcgplayer.com/product/86617)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $53.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1950,6 +3870,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/46469_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Lapras 12/18](https://www.tcgplayer.com/product/46469)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $83.11 |
 
 
@@ -1982,7 +3934,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/44419_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Lapras (10)](https://www.tcgplayer.com/product/44419)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $240.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

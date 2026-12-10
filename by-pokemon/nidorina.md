@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716484_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nidorina 088/128](https://www.tcgplayer.com/product/716484)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713260_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidorina - 101 (30th Celebration) (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/713261)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $74.08 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713260_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidorina - 101 (30th Celebration)](https://www.tcgplayer.com/product/713260)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.36 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713260_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidorina - 101 (30th Celebration) (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/713261)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $75.61 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **18**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Nidorina 115/182](https://www.tcgplayer.com/product/632923)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -478,7 +828,169 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516000_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidorina 030/165](https://www.tcgplayer.com/product/516000)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713260_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidorina - 101 (30th Celebration)](https://www.tcgplayer.com/product/713260)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Nidorina 115/182](https://www.tcgplayer.com/product/632923)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516000_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidorina 030/165](https://www.tcgplayer.com/product/516000)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87737_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidorina 73/111](https://www.tcgplayer.com/product/87737)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87735_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nidorina 40/112](https://www.tcgplayer.com/product/87735)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $2.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95965_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nidorina 67/160](https://www.tcgplayer.com/product/95965)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87739_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidorina 41/116](https://www.tcgplayer.com/product/87739)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87736_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Nidorina 56/123](https://www.tcgplayer.com/product/87736)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **18**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87734_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nidorina 083/144](https://www.tcgplayer.com/product/87734)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $12.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87734_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nidorina 083/144](https://www.tcgplayer.com/product/87734)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $13.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85722_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Giovanni's Nidorina 044/132](https://www.tcgplayer.com/product/85722)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $5.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42516_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nidorina 053/130](https://www.tcgplayer.com/product/42516)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42516_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nidorina 053/130](https://www.tcgplayer.com/product/42516)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

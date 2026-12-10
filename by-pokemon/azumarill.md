@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Azumarill 068/128](https://www.tcgplayer.com/product/716467)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675896_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Azumarill ex 084/217](https://www.tcgplayer.com/product/675896)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Azumarill 068/128](https://www.tcgplayer.com/product/716467)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675896_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Azumarill ex 084/217](https://www.tcgplayer.com/product/675896)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Azumarill 074/191](https://www.tcgplayer.com/product/589872)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567260_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Azumarill 034/142](https://www.tcgplayer.com/product/567260)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Azumarill 074/191](https://www.tcgplayer.com/product/589872)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542809_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Azumarill 065/162](https://www.tcgplayer.com/product/542809)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567260_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Azumarill 034/142](https://www.tcgplayer.com/product/567260)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542809_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Azumarill 065/162](https://www.tcgplayer.com/product/542809)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253190_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Azumarill 059/264](https://www.tcgplayer.com/product/253190)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138515_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Azumarill 35/147](https://www.tcgplayer.com/product/138515)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,6 @@ Unique designs: **24**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/120153_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Azumarill 77/114](https://www.tcgplayer.com/product/120153)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $1.46 |
 
 
 
@@ -702,7 +1341,8 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96002_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Azumarill (Alpha) 104/160](https://www.tcgplayer.com/product/96002)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $10.89 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/120153_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Azumarill 77/114](https://www.tcgplayer.com/product/120153)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |
 
 
 
@@ -734,7 +1374,135 @@ Unique designs: **24**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/96001_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Azumarill 103/160](https://www.tcgplayer.com/product/96001)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96002_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Azumarill (Alpha) 104/160](https://www.tcgplayer.com/product/96002)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $10.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/96001_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Azumarill 103/160](https://www.tcgplayer.com/product/96001)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $1.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83687_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Azumarill (Delta Species) 19/113](https://www.tcgplayer.com/product/83687)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $9.75 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **24**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83686_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Azumarill 37/149](https://www.tcgplayer.com/product/83686)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83686_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Azumarill 37/149](https://www.tcgplayer.com/product/83686)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83684_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Azumarill 18/130](https://www.tcgplayer.com/product/83684)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $3.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83682_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Azumarill 1/109](https://www.tcgplayer.com/product/83682)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $61.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/83680_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Azumarill 004/147](https://www.tcgplayer.com/product/83680)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $35.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83678_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Azumarill 002/111](https://www.tcgplayer.com/product/83678)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $110.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

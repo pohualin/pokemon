@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **41** across **36** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **41**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **41**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716195_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Jigglypuff 69/132](https://www.tcgplayer.com/product/716195)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $5.23 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **41**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jigglypuff 076/094](https://www.tcgplayer.com/product/662171)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716195_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Jigglypuff 69/132](https://www.tcgplayer.com/product/716195)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $5.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jigglypuff 076/094](https://www.tcgplayer.com/product/662171)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **41**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535174_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jigglypuff 198/091](https://www.tcgplayer.com/product/535174)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $16.98 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **41**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516108_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jigglypuff 039/165](https://www.tcgplayer.com/product/516108)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535174_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jigglypuff 198/091](https://www.tcgplayer.com/product/535174)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $17.06 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **41**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497496_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jigglypuff 083/193](https://www.tcgplayer.com/product/497496)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516108_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jigglypuff 039/165](https://www.tcgplayer.com/product/516108)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497496_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jigglypuff 083/193](https://www.tcgplayer.com/product/497496)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **41**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253268_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Jigglypuff 110/264](https://www.tcgplayer.com/product/253268)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **41**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219441_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Jigglypuff 067/189](https://www.tcgplayer.com/product/219441)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253268_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Jigglypuff 110/264](https://www.tcgplayer.com/product/253268)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219441_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Jigglypuff 067/189](https://www.tcgplayer.com/product/219441)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201286_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mega Lopunny & Jigglypuff GX (Alternate Full Art) 226/236](https://www.tcgplayer.com/product/201286)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $293.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/201284_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mega Lopunny & Jigglypuff GX 165/236](https://www.tcgplayer.com/product/201284)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/191902_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jigglypuff - 71/111 (Build-A-Bear Workshop Exclusive) 071/111](https://www.tcgplayer.com/product/191902)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $93.22 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **41**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/189232_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Jigglypuff 134/214](https://www.tcgplayer.com/product/189232)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/189232_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Jigglypuff 134/214](https://www.tcgplayer.com/product/189232)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $1.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **41**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/178952_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Jigglypuff 133/214](https://www.tcgplayer.com/product/178952)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/178952_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Jigglypuff 133/214](https://www.tcgplayer.com/product/178952)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/149097_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Jigglypuff 71/111](https://www.tcgplayer.com/product/149097)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **41**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/117840_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Jigglypuff 65/124](https://www.tcgplayer.com/product/117840)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/117840_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Jigglypuff 65/124](https://www.tcgplayer.com/product/117840)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/98192_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Jigglypuff (#12) 12/30](https://www.tcgplayer.com/product/98192)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $17.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86322_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Jigglypuff (87)](https://www.tcgplayer.com/product/86322)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $2.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **41**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86320_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Jigglypuff 78/99](https://www.tcgplayer.com/product/86320)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86320_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Jigglypuff 78/99](https://www.tcgplayer.com/product/86320)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,6 +2462,38 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86318_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Jigglypuff 72/106](https://www.tcgplayer.com/product/86318)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $9.74 |
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **41**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86317_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Jigglypuff 53/100](https://www.tcgplayer.com/product/86317)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86317_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Jigglypuff 53/100](https://www.tcgplayer.com/product/86317)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $1.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86315_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Jigglypuff 63/101](https://www.tcgplayer.com/product/86315)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/86313_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Jigglypuff 068/144](https://www.tcgplayer.com/product/86313)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $40.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/86309_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Jigglypuff 07/53](https://www.tcgplayer.com/product/86309)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $38.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,6 +3038,38 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/46482_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Jigglypuff 08/18](https://www.tcgplayer.com/product/46482)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $78.92 |
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **41**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/45157_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Jigglypuff 54/64](https://www.tcgplayer.com/product/45157)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $8.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/45157_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Jigglypuff 54/64](https://www.tcgplayer.com/product/45157)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $8.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1599,6 +3199,38 @@ Unique designs: **41**
 
 
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/42529_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Jigglypuff 077/130](https://www.tcgplayer.com/product/42529)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $1.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

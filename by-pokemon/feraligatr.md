@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/692118_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Feraligatr ex - 036](https://www.tcgplayer.com/product/692118)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.76 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676086_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Feraligatr ex - 274/217](https://www.tcgplayer.com/product/676086)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $63.40 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/692118_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Feraligatr ex - 036](https://www.tcgplayer.com/product/692118)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.59 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675855_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Feraligatr ex - 043/217](https://www.tcgplayer.com/product/675855)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **26**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/620104_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Feraligatr - 213 (Illustration Contest 2024)](https://www.tcgplayer.com/product/620104)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.17 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676086_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Feraligatr ex - 274/217](https://www.tcgplayer.com/product/676086)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $63.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675855_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Feraligatr ex - 043/217](https://www.tcgplayer.com/product/675855)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/620104_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Feraligatr - 213 (Illustration Contest 2024)](https://www.tcgplayer.com/product/620104)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542785_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Feraligatr - 041/162](https://www.tcgplayer.com/product/543956)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **26**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542785_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Feraligatr 041/162](https://www.tcgplayer.com/product/542785)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542785_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Feraligatr 041/162](https://www.tcgplayer.com/product/542785)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85417_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Feraligatr 4/115](https://www.tcgplayer.com/product/85417)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $125.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **26**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/543950_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Feraligatr - 089 (Prerelease)](https://www.tcgplayer.com/product/543950)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.32 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253188_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Feraligatr 057/264](https://www.tcgplayer.com/product/253188)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/543950_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Feraligatr - 089 (Prerelease)](https://www.tcgplayer.com/product/543950)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253188_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Feraligatr 057/264](https://www.tcgplayer.com/product/253188)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125040_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Feraligatr - 20/123 (Cracked Ice Holo) 020/123](https://www.tcgplayer.com/product/153258)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $30.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/146673_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Feraligatr 20/73](https://www.tcgplayer.com/product/146673)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 
 
@@ -830,7 +1630,6 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94747_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Feraligatr - 17/119 (Cosmos Holo) 017/119](https://www.tcgplayer.com/product/141247)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.07 |
 
 
 
@@ -862,7 +1661,104 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94747_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Feraligatr - 17/119 (XY Phantom Forces) 017/119](https://www.tcgplayer.com/product/94747)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94747_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Feraligatr - 17/119 (Cosmos Holo) 017/119](https://www.tcgplayer.com/product/141247)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94747_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Feraligatr - 17/119 (XY Phantom Forces) 017/119](https://www.tcgplayer.com/product/94747)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85424_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Feraligatr ex 103/115](https://www.tcgplayer.com/product/85424)<br>**Set:** EX Unseen Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $159.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85422_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Feraligatr 25/95](https://www.tcgplayer.com/product/85422)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $11.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85420_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Feraligatr (Prime) 108/123](https://www.tcgplayer.com/product/85420)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $130.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85418_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Feraligatr 8/123](https://www.tcgplayer.com/product/85418)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $39.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85415_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Feraligatr (46) 046/165](https://www.tcgplayer.com/product/85415)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $26.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85413_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Feraligatr (5) 005/111](https://www.tcgplayer.com/product/85413)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $503.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84594_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Feraligatr 005/105](https://www.tcgplayer.com/product/84594)<br>**Set:** Neo Destiny<br>**Rarity:** Holo Rare ★<br>**Market:** $316.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

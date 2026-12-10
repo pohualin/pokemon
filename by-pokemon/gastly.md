@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **44** across **38** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684429_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastly - 048/088](https://www.tcgplayer.com/product/704417)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684429_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastly 048/088](https://www.tcgplayer.com/product/684429)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684429_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastly - 048/088](https://www.tcgplayer.com/product/704417)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675935_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gastly - 123/217 (Cosmos Holo)](https://www.tcgplayer.com/product/677399)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684429_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gastly 048/088](https://www.tcgplayer.com/product/684429)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675935_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gastly - 123/217 (Cosmos Holo)](https://www.tcgplayer.com/product/677399)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675935_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gastly (Dusk Ball) 123/217](https://www.tcgplayer.com/product/676949)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675935_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gastly (Dusk Ball) 123/217](https://www.tcgplayer.com/product/676949)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/660495_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gastly 054/094](https://www.tcgplayer.com/product/660495)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **35**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542846_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gastly - 102/162](https://www.tcgplayer.com/product/570320)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542846_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gastly - 102/162](https://www.tcgplayer.com/product/570320)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **35**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542898_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gastly - 177/162](https://www.tcgplayer.com/product/542898)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $75.67 |
 
 
 
@@ -638,7 +1213,8 @@ Unique designs: **35**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534417_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gastly 055/091](https://www.tcgplayer.com/product/534417)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542898_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gastly - 177/162](https://www.tcgplayer.com/product/542898)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $75.89 |
 
 
 
@@ -670,7 +1246,135 @@ Unique designs: **35**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516661_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gastly 092/165](https://www.tcgplayer.com/product/516661)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534417_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gastly 055/091](https://www.tcgplayer.com/product/534417)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516661_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gastly 092/165](https://www.tcgplayer.com/product/516661)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **35**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283938_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gastly 064/196](https://www.tcgplayer.com/product/283938)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -766,7 +1469,8 @@ Unique designs: **35**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85653_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gastly - 2009 (Jason Martinez) 62/100](https://www.tcgplayer.com/product/479901)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $8.17 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283938_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gastly 064/196](https://www.tcgplayer.com/product/283938)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -798,7 +1502,135 @@ Unique designs: **35**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85653_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gastly 62/100](https://www.tcgplayer.com/product/85653)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $4.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85653_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gastly - 2009 (Jason Martinez) 62/100](https://www.tcgplayer.com/product/479901)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $8.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85653_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gastly 62/100](https://www.tcgplayer.com/product/85653)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $4.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **35**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241714_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gastly 055/198](https://www.tcgplayer.com/product/241714)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241714_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gastly 055/198](https://www.tcgplayer.com/product/241714)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/200969_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gastly - 7/12 007/012](https://www.tcgplayer.com/product/200969)<br>**Set:** McDonald's Promos 2019<br>**Rarity:** Promo<br>**Market:** $18.10 |
 
 
@@ -958,7 +1886,71 @@ Unique designs: **35**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/189168_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gastly (68)](https://www.tcgplayer.com/product/189168)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/189168_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gastly (68)](https://www.tcgplayer.com/product/189168)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **35**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/149059_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gastly 36/111](https://www.tcgplayer.com/product/149059)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -1054,7 +2045,104 @@ Unique designs: **35**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/124061_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gastly 47/108](https://www.tcgplayer.com/product/124061)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/149059_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gastly 36/111](https://www.tcgplayer.com/product/149059)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/124061_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gastly 47/108](https://www.tcgplayer.com/product/124061)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/113691_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gastly 33/83](https://www.tcgplayer.com/product/113691)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **35**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/107177_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gastly 58/162](https://www.tcgplayer.com/product/107177)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/107177_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gastly 58/162](https://www.tcgplayer.com/product/107177)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42394_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Gastly 050/102](https://www.tcgplayer.com/product/42394)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88871_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Sabrina's Gastly (96) 096/132](https://www.tcgplayer.com/product/88871)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $14.29 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **35**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88870_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Sabrina's Gastly 093/132](https://www.tcgplayer.com/product/88870)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $13.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88870_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Sabrina's Gastly 093/132](https://www.tcgplayer.com/product/88870)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $13.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85655_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Gastly (64)](https://www.tcgplayer.com/product/85655)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85652_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Gastly 82/130](https://www.tcgplayer.com/product/85652)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,6 +2974,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85650_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Gastly 63/112](https://www.tcgplayer.com/product/85650)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $1.68 |
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **35**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85649_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gastly 109/165](https://www.tcgplayer.com/product/85649)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $7.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85649_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gastly 109/165](https://www.tcgplayer.com/product/85649)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $7.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85647_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Gastly 065/105](https://www.tcgplayer.com/product/85647)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $19.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,6 +3294,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/44435_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Gastly 33/62](https://www.tcgplayer.com/product/44435)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $8.69 |
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/42495_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Gastly 075/130](https://www.tcgplayer.com/product/42495)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

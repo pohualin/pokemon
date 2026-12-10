@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726558_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sprigatito - 105/103](https://www.tcgplayer.com/product/726558)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.34 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726513_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sprigatito - 012/103](https://www.tcgplayer.com/product/726513)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726558_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sprigatito - 105/103](https://www.tcgplayer.com/product/726558)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.20 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/709975_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sprigatito -  061](https://www.tcgplayer.com/product/709975)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.01 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676063_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sprigatito ex 251/217](https://www.tcgplayer.com/product/676063)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.76 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726513_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sprigatito - 012/103](https://www.tcgplayer.com/product/726513)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/709975_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sprigatito -  061](https://www.tcgplayer.com/product/709975)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676063_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sprigatito ex 251/217](https://www.tcgplayer.com/product/676063)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497423_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sprigatito - 012/193 (Pokemon Horizons Stamp)](https://www.tcgplayer.com/product/602874)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $8.74 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **14**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497423_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sprigatito - 012/193](https://www.tcgplayer.com/product/568512)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **14**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497423_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sprigatito - 012/193](https://www.tcgplayer.com/product/497423)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497423_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sprigatito - 012/193](https://www.tcgplayer.com/product/568512)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497423_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sprigatito - 012/193](https://www.tcgplayer.com/product/497423)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **14**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/542468_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sprigatito ex - 087](https://www.tcgplayer.com/product/542468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.13 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **14**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/537971_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sprigatito - 076](https://www.tcgplayer.com/product/537971)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $13.10 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/542468_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sprigatito ex - 087](https://www.tcgplayer.com/product/542468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/537971_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sprigatito - 076](https://www.tcgplayer.com/product/537971)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $12.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/497424_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sprigatito - 013/193 (Summer 2023 Collector Chest)](https://www.tcgplayer.com/product/505063)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 
 
 
@@ -734,7 +1405,8 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/497424_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sprigatito - 013/193](https://www.tcgplayer.com/product/497424)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/497424_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sprigatito - 013/193 (Summer 2023 Collector Chest)](https://www.tcgplayer.com/product/505063)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 
 
 
@@ -766,7 +1438,135 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/497599_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sprigatito - 196/193](https://www.tcgplayer.com/product/497599)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $43.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/497424_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sprigatito - 013/193](https://www.tcgplayer.com/product/497424)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/497599_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sprigatito - 196/193](https://www.tcgplayer.com/product/497599)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $44.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **14**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/475417_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sprigatito 013/198](https://www.tcgplayer.com/product/475417)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/475417_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sprigatito 013/198](https://www.tcgplayer.com/product/475417)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -863,6 +1727,38 @@ Unique designs: **14**
 
 
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/477184_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sprigatito - 001](https://www.tcgplayer.com/product/477184)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

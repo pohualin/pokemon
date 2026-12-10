@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704860_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Excadrill ex - 103/084](https://www.tcgplayer.com/product/704860)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.45 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Excadrill ex - 065/084](https://www.tcgplayer.com/product/704822)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704860_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Excadrill ex - 103/084](https://www.tcgplayer.com/product/704860)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.44 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642620_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Excadrill ex - 168/086](https://www.tcgplayer.com/product/642620)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.70 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642612_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Excadrill ex - 160/086](https://www.tcgplayer.com/product/642612)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.78 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Excadrill ex - 065/084](https://www.tcgplayer.com/product/704822)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642620_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Excadrill ex - 168/086](https://www.tcgplayer.com/product/642620)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642612_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Excadrill ex - 160/086](https://www.tcgplayer.com/product/642612)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589938_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Excadrill 109/191](https://www.tcgplayer.com/product/589938)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589938_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Excadrill 109/191](https://www.tcgplayer.com/product/589938)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/542830_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Excadrill - 086/162](https://www.tcgplayer.com/product/542830)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253331_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Excadrill 183/264](https://www.tcgplayer.com/product/253331)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201357_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Excadrill (Secret) 246/236](https://www.tcgplayer.com/product/201357)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201357_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Excadrill (Secret) 246/236](https://www.tcgplayer.com/product/201357)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/195074_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Excadrill 119/236](https://www.tcgplayer.com/product/195074)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/98696_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Excadrill (#30 Holo) 30/30](https://www.tcgplayer.com/product/98696)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/95995_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Excadrill (Omega) 97/160](https://www.tcgplayer.com/product/95995)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $2.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85340_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Excadrill EX 82/113](https://www.tcgplayer.com/product/85340)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85338_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Excadrill (56)](https://www.tcgplayer.com/product/85338)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85336_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Excadrill (56)](https://www.tcgplayer.com/product/85336)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

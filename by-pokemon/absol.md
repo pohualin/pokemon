@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730424_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Absol 009/015](https://www.tcgplayer.com/product/730424)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730424_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Absol 009/015](https://www.tcgplayer.com/product/730424)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Absol ex - 086/132](https://www.tcgplayer.com/product/654425)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.65 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662125_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Absol 063/094](https://www.tcgplayer.com/product/662125)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Absol ex - 086/132](https://www.tcgplayer.com/product/654425)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654519_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Absol ex - 180/132](https://www.tcgplayer.com/product/654519)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.42 |
 
 
 
@@ -478,7 +828,169 @@ Unique designs: **32**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654500_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Absol ex - 161/132](https://www.tcgplayer.com/product/654500)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.89 |
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662125_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Absol 063/094](https://www.tcgplayer.com/product/662125)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654519_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Absol ex - 180/132](https://www.tcgplayer.com/product/654519)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654500_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Absol ex - 161/132](https://www.tcgplayer.com/product/654500)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272298_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Absol - 097/189 (Cosmos Holo)](https://www.tcgplayer.com/product/554303)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $3.51 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272298_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Absol - 097/189](https://www.tcgplayer.com/product/274359)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272298_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Absol - 097/189](https://www.tcgplayer.com/product/274359)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523787_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Absol 113/182](https://www.tcgplayer.com/product/523787)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
@@ -670,7 +1310,6 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Absol ex - 214/197](https://www.tcgplayer.com/product/509964)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.26 |
 
 
 
@@ -702,7 +1341,104 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509898_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Absol ex - 135/197](https://www.tcgplayer.com/product/509898)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.16 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Absol ex - 214/197](https://www.tcgplayer.com/product/509964)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509898_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Absol ex - 135/197](https://www.tcgplayer.com/product/509898)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98076_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Absol 40/108](https://www.tcgplayer.com/product/98076)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83456_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Absol ex - 2007 (Jun Hasebe) 92/108](https://www.tcgplayer.com/product/479512)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $26.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/478212_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Absol 076/159](https://www.tcgplayer.com/product/478212)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
 
 
@@ -926,7 +1822,6 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/478034_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Absol GG16/GG70](https://www.tcgplayer.com/product/478034)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.60 |
 
 
 
@@ -958,7 +1853,104 @@ Unique designs: **32**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253378_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Absol 164/264](https://www.tcgplayer.com/product/253378)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/478034_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Absol GG16/GG70](https://www.tcgplayer.com/product/478034)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253378_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Absol 164/264](https://www.tcgplayer.com/product/253378)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/201177_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Absol 133/236](https://www.tcgplayer.com/product/201177)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/158739_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Absol - 67/116 (Moltres Legendary Battle Deck) 067/116](https://www.tcgplayer.com/product/158739)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $11.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/130993_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Absol 81/145](https://www.tcgplayer.com/product/130993)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/100512_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Absol EX - XY62](https://www.tcgplayer.com/product/100512)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $17.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83457_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Absol G 1](https://www.tcgplayer.com/product/83457)<br>**Set:** Supreme Victors<br>**Rarity:** Holo Rare ★<br>**Market:** $41.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,6 +2654,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83454_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Absol (Prime) 91/102](https://www.tcgplayer.com/product/83454)<br>**Set:** Triumphant<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $170.29 |
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **32**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83453_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Absol 21/132](https://www.tcgplayer.com/product/83453)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $17.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83453_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Absol 21/132](https://www.tcgplayer.com/product/83453)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $17.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/83451_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Absol 15/92](https://www.tcgplayer.com/product/83451)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $15.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/83449_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Absol 1/97](https://www.tcgplayer.com/product/83449)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $169.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

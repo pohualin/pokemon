@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +78,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,6 +134,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -78,7 +150,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263595_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Burmy 009/172](https://www.tcgplayer.com/product/263595)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263595_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Burmy 009/172](https://www.tcgplayer.com/product/263595)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +182,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/117765_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Burmy 2/124](https://www.tcgplayer.com/product/117765)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
 
 
 

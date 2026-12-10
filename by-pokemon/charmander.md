@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **72** across **45** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **52**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **52**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmander - 011/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704403)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $4.18 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **52**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmander - 011/094](https://www.tcgplayer.com/product/704402)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmander - 011/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704403)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $4.16 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **52**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmander 011/094](https://www.tcgplayer.com/product/662143)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **52**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charmander - 038](https://www.tcgplayer.com/product/684462)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $20.99 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmander - 011/094](https://www.tcgplayer.com/product/704402)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **52**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmander - 020/217 (Cosmos Holo)](https://www.tcgplayer.com/product/677398)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.47 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **52**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmander (Energy Symbol Pattern) 020/217](https://www.tcgplayer.com/product/677009)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662143_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmander 011/094](https://www.tcgplayer.com/product/662143)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -510,7 +795,266 @@ Unique designs: **52**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmander (Friend Ball) 020/217](https://www.tcgplayer.com/product/676869)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charmander - 038](https://www.tcgplayer.com/product/684462)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $21.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmander - 020/217 (Cosmos Holo)](https://www.tcgplayer.com/product/677398)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmander (Energy Symbol Pattern) 020/217](https://www.tcgplayer.com/product/677009)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675832_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmander (Friend Ball) 020/217](https://www.tcgplayer.com/product/676869)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Charmander - 007/091 (Cosmos Holo)](https://www.tcgplayer.com/product/641613)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **52**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587936)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.64 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **52**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165 (Cosmos Holo)](https://www.tcgplayer.com/product/586830)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.66 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587936)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165 (Cosmos Holo)](https://www.tcgplayer.com/product/586830)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165 (GameStop Exclusive)](https://www.tcgplayer.com/product/517557)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $29.42 |
 
 
@@ -766,7 +1502,6 @@ Unique designs: **52**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165](https://www.tcgplayer.com/product/502555)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -798,7 +1533,104 @@ Unique designs: **52**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534483_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Charmander - 109/091](https://www.tcgplayer.com/product/534483)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $31.74 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502555_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmander - 004/165](https://www.tcgplayer.com/product/502555)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534483_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Charmander - 109/091](https://www.tcgplayer.com/product/534483)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $31.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509703_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Charmander - 026/197](https://www.tcgplayer.com/product/523955)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.47 |
 
 
@@ -894,7 +1758,6 @@ Unique designs: **52**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509703_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Charmander 026/197](https://www.tcgplayer.com/product/509703)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -926,7 +1789,104 @@ Unique designs: **52**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/517272_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Charmander - 047 (Cosmos Holo)](https://www.tcgplayer.com/product/517272)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.44 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509703_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Charmander 026/197](https://www.tcgplayer.com/product/509703)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/517272_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Charmander - 047 (Cosmos Holo)](https://www.tcgplayer.com/product/517272)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,6 @@ Unique designs: **52**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/512035_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Charmander - 044](https://www.tcgplayer.com/product/512035)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $50.52 |
 
 
 
@@ -1022,8 +1981,8 @@ Unique designs: **52**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/502556_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Charmander - 168/165](https://www.tcgplayer.com/product/502556)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $81.92 |
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/512035_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Charmander - 044](https://www.tcgplayer.com/product/512035)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $52.48 |
 
 
 
@@ -1054,7 +2013,6 @@ Unique designs: **52**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/275829_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Charmander - SWSH232](https://www.tcgplayer.com/product/275829)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $20.61 |
 
 
 
@@ -1086,7 +2044,169 @@ Unique designs: **52**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/274436_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Charmander 008/078](https://www.tcgplayer.com/product/274436)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/502556_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Charmander - 168/165](https://www.tcgplayer.com/product/502556)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $85.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/275829_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Charmander - SWSH232](https://www.tcgplayer.com/product/275829)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $20.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/274436_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Charmander 008/078](https://www.tcgplayer.com/product/274436)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,6 @@ Unique designs: **52**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226392_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Charmander 023/185](https://www.tcgplayer.com/product/226392)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -1182,7 +2301,104 @@ Unique designs: **52**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/234282_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Charmander - SWSH092](https://www.tcgplayer.com/product/234282)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.11 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/226392_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Charmander 023/185](https://www.tcgplayer.com/product/226392)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/234282_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Charmander - SWSH092](https://www.tcgplayer.com/product/234282)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42389_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Charmander 046/102](https://www.tcgplayer.com/product/231451)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $3.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **52**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42389_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Charmander 046/102](https://www.tcgplayer.com/product/42389)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $2.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/42389_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Charmander 046/102](https://www.tcgplayer.com/product/42389)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/148153_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Charmander - 18/147 (#42 Charizard Stamped) 018/147](https://www.tcgplayer.com/product/219049)<br>**Set:** Battle Academy<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,6 +2846,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/148153_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Charmander - 18/147 (#1 Charizard Stamped) 018/147](https://www.tcgplayer.com/product/219029)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.68 |
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **52**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/148153_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Charmander - 18/147 (Premium Collection Promo) 018/147](https://www.tcgplayer.com/product/148153)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/148153_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Charmander - 18/147 (Premium Collection Promo) 018/147](https://www.tcgplayer.com/product/148153)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,6 +3038,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/197744_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Charmander SV6/SV94](https://www.tcgplayer.com/product/197744)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $24.72 |
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **52**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197649_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Charmander 7/68](https://www.tcgplayer.com/product/197649)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197649_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Charmander 7/68](https://www.tcgplayer.com/product/197649)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/186106_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Charmander - 18a/147 018a/147](https://www.tcgplayer.com/product/186106)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $10.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/183783_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Charmander (12)](https://www.tcgplayer.com/product/183783)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/175263_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Charmander 1/70](https://www.tcgplayer.com/product/175263)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $4.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/153290_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Charmander - 9/108 (Toys R Us Promo) 009/108](https://www.tcgplayer.com/product/153290)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $143.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,7 +3742,6 @@ Unique designs: **52**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124022_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Charmander 9/108](https://www.tcgplayer.com/product/124022)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
 
@@ -1918,7 +3773,104 @@ Unique designs: **52**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/113744_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Charmander RC3/RC32](https://www.tcgplayer.com/product/113744)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $17.87 |
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124022_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Charmander 9/108](https://www.tcgplayer.com/product/124022)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/113744_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Charmander RC3/RC32](https://www.tcgplayer.com/product/113744)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $18.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,7 +3934,71 @@ Unique designs: **52**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84220_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Charmander (Delta Species) 49/100](https://www.tcgplayer.com/product/84220)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $7.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84220_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Charmander (Delta Species) 49/100](https://www.tcgplayer.com/product/84220)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $8.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2046,7 +4062,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/84218_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Charmander 18/149](https://www.tcgplayer.com/product/84218)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $3.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,6 +4190,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84216_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Charmander 101/100](https://www.tcgplayer.com/product/84216)<br>**Set:** Stormfront<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $211.49 |
 
 
@@ -2142,7 +4254,71 @@ Unique designs: **52**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/84215_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Charmander 82/132](https://www.tcgplayer.com/product/84215)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $3.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/84215_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Charmander 82/132](https://www.tcgplayer.com/product/84215)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $3.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2206,7 +4382,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/84213_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Charmander 48/100](https://www.tcgplayer.com/product/84213)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $5.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2270,6 +4510,38 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/84211_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Charmander - 113/112](https://www.tcgplayer.com/product/84211)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.99 |
 
 
@@ -2302,7 +4574,71 @@ Unique designs: **52**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84210_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Charmander - 058/112](https://www.tcgplayer.com/product/84210)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84210_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Charmander - 058/112](https://www.tcgplayer.com/product/84210)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2366,7 +4702,71 @@ Unique designs: **52**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/84208_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Charmander 98/97](https://www.tcgplayer.com/product/84208)<br>**Set:** EX Dragon<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $330.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2430,7 +4830,71 @@ Unique designs: **52**
 
 
 
-| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/84206_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Charmander (97) 097/165](https://www.tcgplayer.com/product/84206)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $23.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/84206_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Charmander (97) 097/165](https://www.tcgplayer.com/product/84206)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $23.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2494,7 +4958,6 @@ Unique designs: **52**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/84204_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Charmander 50/82](https://www.tcgplayer.com/product/84204)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $11.17 |
 
 
 
@@ -2526,7 +4989,104 @@ Unique designs: **52**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/83863_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Blaine's Charmander 060/132](https://www.tcgplayer.com/product/83863)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $27.31 |
+
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/84204_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Charmander 50/82](https://www.tcgplayer.com/product/84204)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $11.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/83863_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Blaine's Charmander 060/132](https://www.tcgplayer.com/product/83863)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $26.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2590,7 +5150,71 @@ Unique designs: **52**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42488_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Charmander 069/130](https://www.tcgplayer.com/product/42488)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42488_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Charmander 069/130](https://www.tcgplayer.com/product/42488)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $2.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

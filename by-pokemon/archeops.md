@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Poke Ball Pattern) 051/086](https://www.tcgplayer.com/product/642405)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Master Ball Pattern) 051/086](https://www.tcgplayer.com/product/642333)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $11.44 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Poke Ball Pattern) 051/086](https://www.tcgplayer.com/product/642405)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops 051/086](https://www.tcgplayer.com/product/642163)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -446,7 +764,169 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642245_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Archeops - 132/086](https://www.tcgplayer.com/product/642245)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.30 |
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops (Master Ball Pattern) 051/086](https://www.tcgplayer.com/product/642333)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $11.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Archeops 051/086](https://www.tcgplayer.com/product/642163)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642245_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Archeops - 132/086](https://www.tcgplayer.com/product/642245)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/450294_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Archeops - 147/195](https://www.tcgplayer.com/product/514014)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/450294_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Archeops - 147/195](https://www.tcgplayer.com/product/453486)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/450294_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Archeops - 147/195](https://www.tcgplayer.com/product/453486)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451847_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Archeops - SWSH272 (Prerelease) [STAFF]](https://www.tcgplayer.com/product/451887)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $44.41 |
 
 
@@ -638,7 +1246,71 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451847_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Archeops - SWSH272 (Prerelease)](https://www.tcgplayer.com/product/451847)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451847_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Archeops - SWSH272 (Prerelease)](https://www.tcgplayer.com/product/451847)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83611_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Archeops 54/101](https://www.tcgplayer.com/product/83611)<br>**Set:** Plasma Blast<br>**Rarity:** Holo Rare ★<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83609_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Archeops 67/101](https://www.tcgplayer.com/product/83609)<br>**Set:** Noble Victories<br>**Rarity:** Rare ★<br>**Market:** $11.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

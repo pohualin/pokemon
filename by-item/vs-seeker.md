@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -254,7 +446,135 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLC) 031/034](https://www.tcgplayer.com/product/528207)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Kabu Fukase) 109/119](https://www.tcgplayer.com/product/481927)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Zachary Bokhari) 109/119](https://www.tcgplayer.com/product/481925)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2016 (Cody Walinski) 109/119](https://www.tcgplayer.com/product/481816)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2016 (Shunto Sadahiro) 109/119](https://www.tcgplayer.com/product/481814)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Rowan Stavenow) 109/119](https://www.tcgplayer.com/product/481274)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.72 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Patrick Martinez) 109/119](https://www.tcgplayer.com/product/481273)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Patrick Martinez) 109/119](https://www.tcgplayer.com/product/481273)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2015 (Jacob Van Wagner) 109/119](https://www.tcgplayer.com/product/481271)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.31 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker 109/119](https://www.tcgplayer.com/product/94677)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker 109/119](https://www.tcgplayer.com/product/94677)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90426_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [VS Seeker 100/112](https://www.tcgplayer.com/product/90426)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $5.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

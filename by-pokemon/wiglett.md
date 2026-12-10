@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542791_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wiglett 047/162](https://www.tcgplayer.com/product/542791)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534512_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wiglett - 121/091](https://www.tcgplayer.com/product/534512)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.53 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542791_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wiglett 047/162](https://www.tcgplayer.com/product/542791)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534512_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wiglett - 121/091](https://www.tcgplayer.com/product/534512)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523661_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wiglett - 051/182](https://www.tcgplayer.com/product/523661)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509807_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wiglett 058/197](https://www.tcgplayer.com/product/509807)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490067_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wiglett - 206/198](https://www.tcgplayer.com/product/490067)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.33 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509807_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wiglett 058/197](https://www.tcgplayer.com/product/509807)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490067_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wiglett - 206/198](https://www.tcgplayer.com/product/490067)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487903_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wiglett - 055/198](https://www.tcgplayer.com/product/487903)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487903_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wiglett - 055/198](https://www.tcgplayer.com/product/487903)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

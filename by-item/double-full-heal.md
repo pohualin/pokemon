@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **4** across **4** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,11 +82,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
 | --- | --- |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/125128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Double Full Heal 86](https://www.tcgplayer.com/product/125128)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/125128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Double Full Heal 86](https://www.tcgplayer.com/product/125128)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
 
 
 
@@ -54,11 +106,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84888_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Double Full Heal 76/106](https://www.tcgplayer.com/product/84888)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
 
 
 
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84887_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Double Full Heal 86/100](https://www.tcgplayer.com/product/84887)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+
+
+
 
 
 

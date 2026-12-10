@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -254,7 +446,135 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219315_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rose (Secret) 196/189](https://www.tcgplayer.com/product/219315)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.93 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219310_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rose (Full Art) 189/189](https://www.tcgplayer.com/product/219310)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219315_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rose (Secret) 196/189](https://www.tcgplayer.com/product/219315)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219310_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rose (Full Art) 189/189](https://www.tcgplayer.com/product/219310)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -479,6 +959,38 @@ Unique designs: **4**
 
 
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219284_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rose 168/189](https://www.tcgplayer.com/product/219284)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

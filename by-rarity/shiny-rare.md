@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **120** in **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **120**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **120**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/535956_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Paldean Tauros - 172/091](https://www.tcgplayer.com/product/535956)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.67 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **120**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535955_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oinkologne - 208/091](https://www.tcgplayer.com/product/535955)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.75 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/535956_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Paldean Tauros - 172/091](https://www.tcgplayer.com/product/535956)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.70 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **120**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/535217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flamigo](https://www.tcgplayer.com/product/535217)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.22 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **120**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535215_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maushold - 210/091](https://www.tcgplayer.com/product/535215)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $30.20 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535955_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Oinkologne - 208/091](https://www.tcgplayer.com/product/535955)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/535217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Flamigo](https://www.tcgplayer.com/product/535217)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535215_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maushold - 210/091](https://www.tcgplayer.com/product/535215)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $30.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **120**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/535213_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lechonk - 207/091](https://www.tcgplayer.com/product/535213)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/535213_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lechonk - 207/091](https://www.tcgplayer.com/product/535213)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **120**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/535201_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skwovet](https://www.tcgplayer.com/product/535201)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/535201_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skwovet](https://www.tcgplayer.com/product/535201)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **120**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/535196_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wingull](https://www.tcgplayer.com/product/535196)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.44 |
 
 
 
@@ -638,7 +1213,8 @@ Unique designs: **120**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/535193_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Snorlax](https://www.tcgplayer.com/product/535193)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $43.84 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/535196_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wingull](https://www.tcgplayer.com/product/535196)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.52 |
 
 
 
@@ -670,7 +1246,135 @@ Unique designs: **120**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/535191_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ditto](https://www.tcgplayer.com/product/535191)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $35.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/535193_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Snorlax](https://www.tcgplayer.com/product/535193)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $43.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/535191_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ditto](https://www.tcgplayer.com/product/535191)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $35.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **120**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/535183_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Doduo](https://www.tcgplayer.com/product/535183)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.30 |
 
 
 
@@ -766,8 +1469,8 @@ Unique designs: **120**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/535174_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jigglypuff](https://www.tcgplayer.com/product/535174)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $16.98 |
 
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/535183_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Doduo](https://www.tcgplayer.com/product/535183)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.37 |
 
 
 
@@ -798,7 +1501,6 @@ Unique designs: **120**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/535165_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pidgeotto](https://www.tcgplayer.com/product/535165)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.02 |
 
 
 
@@ -830,7 +1532,169 @@ Unique designs: **120**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/535163_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pidgey](https://www.tcgplayer.com/product/535163)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.68 |
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/535174_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Jigglypuff](https://www.tcgplayer.com/product/535174)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $17.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/535165_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pidgeotto](https://www.tcgplayer.com/product/535165)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/535163_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pidgey](https://www.tcgplayer.com/product/535163)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **120**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/535155_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Noibat - 194/091](https://www.tcgplayer.com/product/535155)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/535155_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Noibat - 194/091](https://www.tcgplayer.com/product/535155)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **120**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/535151_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Varoom - 192/091](https://www.tcgplayer.com/product/535151)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/535151_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Varoom - 192/091](https://www.tcgplayer.com/product/535151)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **120**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/535145_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Grafaiai](https://www.tcgplayer.com/product/535145)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.30 |
 
 
 
@@ -1054,8 +2045,8 @@ Unique designs: **120**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/535143_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Shroodle - 189/091](https://www.tcgplayer.com/product/535143)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.29 |
 
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/535145_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Grafaiai](https://www.tcgplayer.com/product/535145)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.27 |
 
 
 
@@ -1086,7 +2077,6 @@ Unique designs: **120**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/535135_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Mabosstiff - 188/091](https://www.tcgplayer.com/product/535135)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.44 |
 
 
 
@@ -1118,9 +2108,9 @@ Unique designs: **120**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/535132_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Kingambit](https://www.tcgplayer.com/product/535132)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.71 |
 
 
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/535143_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Shroodle - 189/091](https://www.tcgplayer.com/product/535143)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.28 |
 
 
 
@@ -1150,7 +2140,6 @@ Unique designs: **120**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/535130_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Bisharp](https://www.tcgplayer.com/product/535130)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.69 |
 
 
 
@@ -1182,10 +2171,10 @@ Unique designs: **120**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/535126_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Pawniard](https://www.tcgplayer.com/product/535126)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.41 |
 
 
 
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/535135_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Mabosstiff - 188/091](https://www.tcgplayer.com/product/535135)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.37 |
 
 
 
@@ -1214,7 +2203,6 @@ Unique designs: **120**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/535122_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Sableye](https://www.tcgplayer.com/product/535122)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.88 |
 
 
 
@@ -1246,11 +2234,11 @@ Unique designs: **120**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/535118_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Weavile](https://www.tcgplayer.com/product/535118)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.86 |
 
 
 
 
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/535132_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Kingambit](https://www.tcgplayer.com/product/535132)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.74 |
 
 
 
@@ -1278,7 +2266,6 @@ Unique designs: **120**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/535110_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Sneasel](https://www.tcgplayer.com/product/535110)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.67 |
 
 
 
@@ -1310,7 +2297,364 @@ Unique designs: **120**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/535097_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Murkrow](https://www.tcgplayer.com/product/535097)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.52 |
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/535130_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Bisharp](https://www.tcgplayer.com/product/535130)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/535126_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Pawniard](https://www.tcgplayer.com/product/535126)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/535122_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Sableye](https://www.tcgplayer.com/product/535122)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/535118_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Weavile](https://www.tcgplayer.com/product/535118)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/535110_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Sneasel](https://www.tcgplayer.com/product/535110)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/535097_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Murkrow](https://www.tcgplayer.com/product/535097)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,6 @@ Unique designs: **120**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/535089_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Glimmet](https://www.tcgplayer.com/product/535089)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.19 |
 
 
 
@@ -1406,8 +2749,8 @@ Unique designs: **120**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534923_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Garganacl](https://www.tcgplayer.com/product/534923)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $1.94 |
 
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/535089_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Glimmet](https://www.tcgplayer.com/product/535089)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.22 |
 
 
 
@@ -1438,7 +2781,6 @@ Unique designs: **120**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534921_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Naclstack](https://www.tcgplayer.com/product/534921)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.15 |
 
 
 
@@ -1470,9 +2812,9 @@ Unique designs: **120**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/534762_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Nacli - 176/091](https://www.tcgplayer.com/product/534762)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.36 |
 
 
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534923_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Garganacl](https://www.tcgplayer.com/product/534923)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $1.98 |
 
 
 
@@ -1502,7 +2844,201 @@ Unique designs: **120**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/534755_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Hawlucha](https://www.tcgplayer.com/product/534755)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534921_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Naclstack](https://www.tcgplayer.com/product/534921)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/534762_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Nacli - 176/091](https://www.tcgplayer.com/product/534762)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/534755_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Hawlucha](https://www.tcgplayer.com/product/534755)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **120**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/534749_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Riolu](https://www.tcgplayer.com/product/534749)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/534749_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Riolu](https://www.tcgplayer.com/product/534749)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/534730_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Primeape - 170/091](https://www.tcgplayer.com/product/534730)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,6 @@ Unique designs: **120**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/534724_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Houndstone - 168/091](https://www.tcgplayer.com/product/534724)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.54 |
 
 
 
@@ -1726,8 +3389,8 @@ Unique designs: **120**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/534704_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Tinkaton](https://www.tcgplayer.com/product/534704)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.60 |
 
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/534724_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Houndstone - 168/091](https://www.tcgplayer.com/product/534724)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.50 |
 
 
 
@@ -1758,7 +3421,6 @@ Unique designs: **120**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/534699_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Tinkatuff](https://www.tcgplayer.com/product/534699)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.30 |
 
 
 
@@ -1790,9 +3452,9 @@ Unique designs: **120**
 
 
 
-| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/534697_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Tinkatink](https://www.tcgplayer.com/product/534697)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.23 |
 
 
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/534704_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Tinkaton](https://www.tcgplayer.com/product/534704)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.50 |
 
 
 
@@ -1822,7 +3484,6 @@ Unique designs: **120**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/534694_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Flittle - 164/091](https://www.tcgplayer.com/product/534694)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.76 |
 
 
 
@@ -1854,10 +3515,10 @@ Unique designs: **120**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/534693_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Rabsca](https://www.tcgplayer.com/product/534693)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $1.88 |
 
 
 
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/534699_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Tinkatuff](https://www.tcgplayer.com/product/534699)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.22 |
 
 
 
@@ -1886,7 +3547,266 @@ Unique designs: **120**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/534687_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Ceruledge - 162/091](https://www.tcgplayer.com/product/534687)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/534697_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Tinkatink](https://www.tcgplayer.com/product/534697)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/534694_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Flittle - 164/091](https://www.tcgplayer.com/product/534694)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/534693_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Rabsca](https://www.tcgplayer.com/product/534693)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/534687_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Ceruledge - 162/091](https://www.tcgplayer.com/product/534687)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1950,7 +3870,6 @@ Unique designs: **120**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534683_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Mimikyu - 160/091](https://www.tcgplayer.com/product/534683)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $49.82 |
 
 
 
@@ -1982,7 +3901,104 @@ Unique designs: **120**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/534681_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Klefki](https://www.tcgplayer.com/product/534681)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.12 |
+
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534683_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Mimikyu - 160/091](https://www.tcgplayer.com/product/534683)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $49.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/534681_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Klefki](https://www.tcgplayer.com/product/534681)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2046,7 +4062,71 @@ Unique designs: **120**
 
 
 
-| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/534671_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Mime Jr. - 157/091](https://www.tcgplayer.com/product/534671)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/534671_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Mime Jr. - 157/091](https://www.tcgplayer.com/product/534671)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,7 +4190,71 @@ Unique designs: **120**
 
 
 
-| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/534662_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Drifloon](https://www.tcgplayer.com/product/534662)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/534662_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Drifloon](https://www.tcgplayer.com/product/534662)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/534650_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Ralts - 153/091](https://www.tcgplayer.com/product/534650)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,6 @@ Unique designs: **120**
 
 
 
-| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534642_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Natu - 151/091](https://www.tcgplayer.com/product/534642)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.69 |
 
 
 
@@ -2270,7 +4477,104 @@ Unique designs: **120**
 
 
 
-| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534636_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Cleffa](https://www.tcgplayer.com/product/534636)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.21 |
+
+| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534642_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Natu - 151/091](https://www.tcgplayer.com/product/534642)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534636_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Cleffa](https://www.tcgplayer.com/product/534636)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2334,7 +4638,71 @@ Unique designs: **120**
 
 
 
-| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/534631_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Abra](https://www.tcgplayer.com/product/534631)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/534631_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Abra](https://www.tcgplayer.com/product/534631)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2398,7 +4766,71 @@ Unique designs: **120**
 
 
 
-| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/534584_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Kilowattrel - 146/091](https://www.tcgplayer.com/product/534584)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/534584_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Kilowattrel - 146/091](https://www.tcgplayer.com/product/534584)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2462,7 +4894,6 @@ Unique designs: **120**
 
 
 
-| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/534581_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Pawmot](https://www.tcgplayer.com/product/534581)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.46 |
 
 
 
@@ -2494,8 +4925,8 @@ Unique designs: **120**
 
 
 
-| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534579_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Pawmo](https://www.tcgplayer.com/product/534579)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.17 |
 
+| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/534581_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Pawmot](https://www.tcgplayer.com/product/534581)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.43 |
 
 
 
@@ -2526,7 +4957,6 @@ Unique designs: **120**
 
 
 
-| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/534577_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Pawmi - 142/091](https://www.tcgplayer.com/product/534577)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.17 |
 
 
 
@@ -2558,7 +4988,169 @@ Unique designs: **120**
 
 
 
-| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/534576_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Toxtricity](https://www.tcgplayer.com/product/534576)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.64 |
+
+
+| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534579_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Pawmo](https://www.tcgplayer.com/product/534579)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/534577_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Pawmi - 142/091](https://www.tcgplayer.com/product/534577)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/534576_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Toxtricity](https://www.tcgplayer.com/product/534576)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2622,7 +5214,71 @@ Unique designs: **120**
 
 
 
-| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/534540_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Thundurus](https://www.tcgplayer.com/product/534540)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/534540_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Thundurus](https://www.tcgplayer.com/product/534540)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2686,6 +5342,38 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/534533_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Luxray](https://www.tcgplayer.com/product/534533)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.20 |
 
 
@@ -2718,7 +5406,6 @@ Unique designs: **120**
 
 
 
-| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Luxio](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.58 |
 
 
 
@@ -2750,8 +5437,8 @@ Unique designs: **120**
 
 
 
-| ![Design BY\|300](https://tcgplayer-cdn.tcgplayer.com/product/534528_in_1000x1000.jpg) | **Design:** BY<br>**Card #:** [Shinx](https://www.tcgplayer.com/product/534528)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.62 |
 
+| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Luxio](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.50 |
 
 
 
@@ -2782,7 +5469,6 @@ Unique designs: **120**
 
 
 
-| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534527_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Electrode](https://www.tcgplayer.com/product/534527)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.99 |
 
 
 
@@ -2814,9 +5500,9 @@ Unique designs: **120**
 
 
 
-| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/534525_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Voltorb](https://www.tcgplayer.com/product/534525)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.16 |
 
 
+| ![Design BY\|300](https://tcgplayer-cdn.tcgplayer.com/product/534528_in_1000x1000.jpg) | **Design:** BY<br>**Card #:** [Shinx](https://www.tcgplayer.com/product/534528)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.60 |
 
 
 
@@ -2846,7 +5532,201 @@ Unique designs: **120**
 
 
 
-| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/534523_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Raichu - 132/091](https://www.tcgplayer.com/product/534523)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $19.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534527_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Electrode](https://www.tcgplayer.com/product/534527)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/534525_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Voltorb](https://www.tcgplayer.com/product/534525)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/534523_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Raichu - 132/091](https://www.tcgplayer.com/product/534523)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $19.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2910,7 +5790,6 @@ Unique designs: **120**
 
 
 
-| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/534521_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Baxcalibur](https://www.tcgplayer.com/product/534521)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.63 |
 
 
 
@@ -2942,7 +5821,104 @@ Unique designs: **120**
 
 
 
-| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/534520_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Arctibax](https://www.tcgplayer.com/product/534520)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.07 |
+
+| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/534521_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Baxcalibur](https://www.tcgplayer.com/product/534521)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/534520_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Arctibax](https://www.tcgplayer.com/product/534520)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3006,7 +5982,6 @@ Unique designs: **120**
 
 
 
-| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/534518_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Tatsugiri](https://www.tcgplayer.com/product/534518)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.42 |
 
 
 
@@ -3038,8 +6013,8 @@ Unique designs: **120**
 
 
 
-| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/534517_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Dondozo](https://www.tcgplayer.com/product/534517)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.58 |
 
+| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/534518_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Tatsugiri](https://www.tcgplayer.com/product/534518)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.34 |
 
 
 
@@ -3070,7 +6045,6 @@ Unique designs: **120**
 
 
 
-| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534516_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Veluza - 125/091](https://www.tcgplayer.com/product/534516)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.22 |
 
 
 
@@ -3102,7 +6076,169 @@ Unique designs: **120**
 
 
 
-| ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534515_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Palafin - 124/091](https://www.tcgplayer.com/product/534515)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.75 |
+
+
+| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/534517_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Dondozo](https://www.tcgplayer.com/product/534517)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534516_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Veluza - 125/091](https://www.tcgplayer.com/product/534516)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534515_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Palafin - 124/091](https://www.tcgplayer.com/product/534515)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3166,7 +6302,6 @@ Unique designs: **120**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/534513_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Wugtrio - 122/091](https://www.tcgplayer.com/product/534513)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.89 |
 
 
 
@@ -3198,7 +6333,104 @@ Unique designs: **120**
 
 
 
-| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/534512_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Wiglett - 121/091](https://www.tcgplayer.com/product/534512)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.53 |
+
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/534513_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Wugtrio - 122/091](https://www.tcgplayer.com/product/534513)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/534512_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Wiglett - 121/091](https://www.tcgplayer.com/product/534512)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3262,7 +6494,71 @@ Unique designs: **120**
 
 
 
-| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/534510_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Starmie](https://www.tcgplayer.com/product/534510)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/534510_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Starmie](https://www.tcgplayer.com/product/534510)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3326,7 +6622,6 @@ Unique designs: **120**
 
 
 
-| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534507_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Slowbro](https://www.tcgplayer.com/product/534507)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $17.85 |
 
 
 
@@ -3358,8 +6653,8 @@ Unique designs: **120**
 
 
 
-| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/534504_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Slowpoke](https://www.tcgplayer.com/product/534504)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $20.18 |
 
+| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534507_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Slowbro](https://www.tcgplayer.com/product/534507)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $17.87 |
 
 
 
@@ -3390,7 +6685,6 @@ Unique designs: **120**
 
 
 
-| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/534497_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Armarouge - 115/091](https://www.tcgplayer.com/product/534497)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.36 |
 
 
 
@@ -3422,7 +6716,169 @@ Unique designs: **120**
 
 
 
-| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/534496_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Charcadet - 114/091](https://www.tcgplayer.com/product/534496)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.55 |
+
+
+| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/534504_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Slowpoke](https://www.tcgplayer.com/product/534504)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $20.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/534497_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Armarouge - 115/091](https://www.tcgplayer.com/product/534497)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/534496_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Charcadet - 114/091](https://www.tcgplayer.com/product/534496)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3486,7 +6942,71 @@ Unique designs: **120**
 
 
 
-| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/534493_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Entei](https://www.tcgplayer.com/product/534493)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $14.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/534493_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Entei](https://www.tcgplayer.com/product/534493)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $14.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3550,7 +7070,6 @@ Unique designs: **120**
 
 
 
-| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/534484_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Charmeleon - 110/091](https://www.tcgplayer.com/product/534484)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $13.34 |
 
 
 
@@ -3582,8 +7101,8 @@ Unique designs: **120**
 
 
 
-| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/534483_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Charmander - 109/091](https://www.tcgplayer.com/product/534483)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $31.74 |
 
+| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/534484_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Charmeleon - 110/091](https://www.tcgplayer.com/product/534484)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $13.43 |
 
 
 
@@ -3614,7 +7133,6 @@ Unique designs: **120**
 
 
 
-| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534482_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Rellor](https://www.tcgplayer.com/product/534482)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.05 |
 
 
 
@@ -3646,7 +7164,169 @@ Unique designs: **120**
 
 
 
-| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/534481_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Scovillain](https://www.tcgplayer.com/product/534481)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.26 |
+
+
+| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/534483_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Charmander - 109/091](https://www.tcgplayer.com/product/534483)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $31.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/534482_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Rellor](https://www.tcgplayer.com/product/534482)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/534481_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Scovillain](https://www.tcgplayer.com/product/534481)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3710,6 +7390,38 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/534478_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Toedscool - 105/091](https://www.tcgplayer.com/product/534478)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.53 |
 
 
@@ -3742,7 +7454,71 @@ Unique designs: **120**
 
 
 
-| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/534476_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Arboliva](https://www.tcgplayer.com/product/534476)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/534476_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Arboliva](https://www.tcgplayer.com/product/534476)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3806,7 +7582,6 @@ Unique designs: **120**
 
 
 
-| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/534473_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Smoliv](https://www.tcgplayer.com/product/534473)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.99 |
 
 
 
@@ -3838,7 +7613,104 @@ Unique designs: **120**
 
 
 
-| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/534472_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Abomasnow](https://www.tcgplayer.com/product/534472)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.17 |
+
+| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/534473_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Smoliv](https://www.tcgplayer.com/product/534473)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/534472_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Abomasnow](https://www.tcgplayer.com/product/534472)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3902,7 +7774,71 @@ Unique designs: **120**
 
 
 
-| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534470_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Pineco - 099/091](https://www.tcgplayer.com/product/534470)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/534470_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Pineco - 099/091](https://www.tcgplayer.com/product/534470)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3966,7 +7902,71 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/534466_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Skiploom](https://www.tcgplayer.com/product/534466)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4030,6 +8030,38 @@ Unique designs: **120**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DM\|300](https://tcgplayer-cdn.tcgplayer.com/product/534463_in_1000x1000.jpg) | **Design:** DM<br>**Card #:** [Scyther](https://www.tcgplayer.com/product/534463)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $9.75 |
 
 
@@ -4062,7 +8094,6 @@ Unique designs: **120**
 
 
 
-| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/534462_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Vileplume](https://www.tcgplayer.com/product/534462)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.72 |
 
 
 
@@ -4094,7 +8125,104 @@ Unique designs: **120**
 
 
 
-| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/534460_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Gloom](https://www.tcgplayer.com/product/534460)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.55 |
+
+| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/534462_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Vileplume](https://www.tcgplayer.com/product/534462)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/534460_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Gloom](https://www.tcgplayer.com/product/534460)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4127,6 +8255,38 @@ Unique designs: **120**
 
 
 | ![Design DP\|300](https://tcgplayer-cdn.tcgplayer.com/product/534459_in_1000x1000.jpg) | **Design:** DP<br>**Card #:** [Oddish](https://www.tcgplayer.com/product/534459)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

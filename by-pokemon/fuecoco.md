@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fuecoco ex - 147/128](https://www.tcgplayer.com/product/716229)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $8.79 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/709976_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fuecoco -  062](https://www.tcgplayer.com/product/709976)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.74 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fuecoco ex - 147/128](https://www.tcgplayer.com/product/716229)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $9.14 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fuecoco - 029/191](https://www.tcgplayer.com/product/602873)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $12.44 |
 
 
 
@@ -446,9 +764,9 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fuecoco 029/191](https://www.tcgplayer.com/product/589952)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/709976_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fuecoco -  062](https://www.tcgplayer.com/product/709976)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.81 |
 
 
 
@@ -478,7 +796,201 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/595038_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fuecoco - 192](https://www.tcgplayer.com/product/595038)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fuecoco - 029/191](https://www.tcgplayer.com/product/602873)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $12.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fuecoco 029/191](https://www.tcgplayer.com/product/589952)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/595038_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fuecoco - 192](https://www.tcgplayer.com/product/595038)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 42 023/182](https://www.tcgplayer.com/product/557040)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
 
@@ -574,8 +1085,8 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 17 023/182](https://www.tcgplayer.com/product/557039)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 42 023/182](https://www.tcgplayer.com/product/557040)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
 
@@ -606,7 +1117,6 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 14 023/182](https://www.tcgplayer.com/product/557029)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
 
@@ -638,9 +1148,9 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 1 023/182](https://www.tcgplayer.com/product/557028)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 17 023/182](https://www.tcgplayer.com/product/557039)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 
 
 
@@ -670,7 +1180,201 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco 023/182](https://www.tcgplayer.com/product/523630)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 14 023/182](https://www.tcgplayer.com/product/557029)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco - Armarouge 1 023/182](https://www.tcgplayer.com/product/557028)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523630_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fuecoco 023/182](https://www.tcgplayer.com/product/523630)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **13**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516513_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fuecoco 002/015](https://www.tcgplayer.com/product/516513)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516513_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fuecoco 002/015](https://www.tcgplayer.com/product/516513)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497445_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Fuecoco - 034/193](https://www.tcgplayer.com/product/497445)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497604_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Fuecoco - 201/193](https://www.tcgplayer.com/product/497604)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $39.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497604_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Fuecoco - 201/193](https://www.tcgplayer.com/product/497604)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $39.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/475418_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fuecoco - 036/198 (Mirage Holo)](https://www.tcgplayer.com/product/477852)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/475418_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fuecoco - 036/198 (Mirage Holo)](https://www.tcgplayer.com/product/477852)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **13**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/477182_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Fuecoco - 002](https://www.tcgplayer.com/product/477182)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/477182_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Fuecoco - 002](https://www.tcgplayer.com/product/477182)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89365_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Smoochum (Delta Species) 64/101](https://www.tcgplayer.com/product/89365)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89365_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Smoochum (Delta Species) 64/101](https://www.tcgplayer.com/product/89365)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89363_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Smoochum 30/123](https://www.tcgplayer.com/product/89363)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $6.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89361_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Smoochum 31/115](https://www.tcgplayer.com/product/89361)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $21.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89359_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Smoochum 54/64](https://www.tcgplayer.com/product/89359)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $5.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

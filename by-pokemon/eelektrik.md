@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eelektrik - 031/086 (Cosmos Holo)](https://www.tcgplayer.com/product/671320)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eelektrik (Poke Ball Pattern) 031/086](https://www.tcgplayer.com/product/642728)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eelektrik (Master Ball Pattern) 031/086](https://www.tcgplayer.com/product/642655)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $9.93 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eelektrik (Poke Ball Pattern) 031/086](https://www.tcgplayer.com/product/642728)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642483_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eelektrik (Master Ball Pattern) 031/086](https://www.tcgplayer.com/product/642655)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $10.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675872_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eelektrik (Energy Symbol Pattern) 060/217](https://www.tcgplayer.com/product/677040)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675872_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eelektrik (Energy Symbol Pattern) 060/217](https://www.tcgplayer.com/product/677040)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675872_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eelektrik 060/217](https://www.tcgplayer.com/product/675872)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642567_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eelektrik - 114/086](https://www.tcgplayer.com/product/642567)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.07 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675872_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eelektrik 060/217](https://www.tcgplayer.com/product/675872)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642567_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eelektrik - 114/086](https://www.tcgplayer.com/product/642567)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85067_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Eelektrik - 2013 (Clement Lamberton) 40/101](https://www.tcgplayer.com/product/480686)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85067_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Eelektrik 40/101](https://www.tcgplayer.com/product/85067)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283934_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Eelektrik 060/196](https://www.tcgplayer.com/product/283934)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226456_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Eelektrik 058/185](https://www.tcgplayer.com/product/226456)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/138527_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Eelektrik 45/147](https://www.tcgplayer.com/product/138527)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/95961_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Eelektrik 63/160](https://www.tcgplayer.com/product/95961)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85068_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Eelektrik 46/108](https://www.tcgplayer.com/product/85068)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

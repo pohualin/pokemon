@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516016_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nidorino 033/165](https://www.tcgplayer.com/product/516016)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516016_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nidorino 033/165](https://www.tcgplayer.com/product/516016)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/124057_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidorino 44/108](https://www.tcgplayer.com/product/124057)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42379_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidorino 037/102](https://www.tcgplayer.com/product/107034)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $34.40 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42379_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidorino 037/102](https://www.tcgplayer.com/product/42379)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42379_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidorino 037/102](https://www.tcgplayer.com/product/42379)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87748_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nidorino 44/116](https://www.tcgplayer.com/product/87748)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87746_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nidorino 74/111](https://www.tcgplayer.com/product/87746)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **16**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87745_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidorino 57/132](https://www.tcgplayer.com/product/87745)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87745_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nidorino 57/132](https://www.tcgplayer.com/product/87745)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87743_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Nidorino 056/110](https://www.tcgplayer.com/product/87743)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85723_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Giovanni's Nidorino 045/132](https://www.tcgplayer.com/product/85723)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $11.83 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **16**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/42517_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nidorino 054/130](https://www.tcgplayer.com/product/42517)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/42517_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nidorino 054/130](https://www.tcgplayer.com/product/42517)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw (Friend Ball) 042/217](https://www.tcgplayer.com/product/676887)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw 042/217](https://www.tcgplayer.com/product/675854)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw (Friend Ball) 042/217](https://www.tcgplayer.com/product/676887)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542784_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Croconaw 040/162](https://www.tcgplayer.com/product/542784)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -446,7 +764,169 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253187_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Croconaw 056/264](https://www.tcgplayer.com/product/253187)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Croconaw 042/217](https://www.tcgplayer.com/product/675854)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542784_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Croconaw 040/162](https://www.tcgplayer.com/product/542784)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253187_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Croconaw 056/264](https://www.tcgplayer.com/product/253187)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **17**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/146672_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Croconaw 19/73](https://www.tcgplayer.com/product/146672)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **17**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94149_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Croconaw 16/119](https://www.tcgplayer.com/product/94149)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/146672_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Croconaw 19/73](https://www.tcgplayer.com/product/146672)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94149_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Croconaw 16/119](https://www.tcgplayer.com/product/94149)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84504_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Croconaw (Delta Species) 27/101](https://www.tcgplayer.com/product/84504)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $9.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84502_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Croconaw (#17) 17/30](https://www.tcgplayer.com/product/84502)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84500_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Croconaw 38/123](https://www.tcgplayer.com/product/84500)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $1.72 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **17**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84499_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Croconaw 44/123](https://www.tcgplayer.com/product/84499)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $2.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84499_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Croconaw 44/123](https://www.tcgplayer.com/product/84499)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $2.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84497_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Croconaw 074/165](https://www.tcgplayer.com/product/84497)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $12.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84495_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Croconaw (31) 031/111](https://www.tcgplayer.com/product/84495)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $6.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

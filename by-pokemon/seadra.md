@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seadra 011/064](https://www.tcgplayer.com/product/560321)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seadra 011/064](https://www.tcgplayer.com/product/560321)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516584_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seadra 117/165](https://www.tcgplayer.com/product/516584)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seadra 40/95](https://www.tcgplayer.com/product/89016)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283910_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seadra 036/196](https://www.tcgplayer.com/product/283910)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234156_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seadra 032/163](https://www.tcgplayer.com/product/234156)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283910_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seadra 036/196](https://www.tcgplayer.com/product/283910)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234156_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seadra 032/163](https://www.tcgplayer.com/product/234156)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Seadra 30/147](https://www.tcgplayer.com/product/138510)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125119_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Seadra 39](https://www.tcgplayer.com/product/125119)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $1.21 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Seadra 30/147](https://www.tcgplayer.com/product/138510)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125119_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Seadra 39](https://www.tcgplayer.com/product/125119)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87541_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Misty's Seadra 009/132](https://www.tcgplayer.com/product/87541)<br>**Set:** Gym Heroes<br>**Rarity:** Holo Rare ★<br>**Market:** $137.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89020_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Seadra - 037/101 (Delta Species)](https://www.tcgplayer.com/product/89020)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89018_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Seadra (Delta Species) 52/110](https://www.tcgplayer.com/product/89018)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89015_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Seadra 70/146](https://www.tcgplayer.com/product/89015)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **23**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89013_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Seadra - 40/97](https://www.tcgplayer.com/product/89013)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89013_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Seadra - 40/97](https://www.tcgplayer.com/product/89013)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89011_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Seadra 063/110](https://www.tcgplayer.com/product/89011)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $1.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2142,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89009_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Seadra 048/111](https://www.tcgplayer.com/product/89009)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $3.30 |
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **23**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/44444_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Seadra 42/62](https://www.tcgplayer.com/product/44444)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $4.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/44444_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Seadra 42/62](https://www.tcgplayer.com/product/44444)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $4.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

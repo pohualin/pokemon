@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:02
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/120997_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega BREAK](https://www.tcgplayer.com/product/120997)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/111548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Greninja BREAK](https://www.tcgplayer.com/product/111548)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $22.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/111548_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Greninja BREAK](https://www.tcgplayer.com/product/111548)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $22.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/124059_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoking BREAK](https://www.tcgplayer.com/product/124059)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.04 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **26**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/124045_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starmie BREAK](https://www.tcgplayer.com/product/124045)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.50 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **26**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/124029_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ninetales BREAK](https://www.tcgplayer.com/product/124029)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $6.30 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/124045_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starmie BREAK](https://www.tcgplayer.com/product/124045)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/124029_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ninetales BREAK](https://www.tcgplayer.com/product/124029)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $6.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/121208_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Xerneas BREAK](https://www.tcgplayer.com/product/121208)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/121208_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Xerneas BREAK](https://www.tcgplayer.com/product/121208)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $8.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/121022_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Clawitzer BREAK](https://www.tcgplayer.com/product/121022)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.31 |
 
 
@@ -702,7 +1374,6 @@ Unique designs: **26**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121012_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pyroar BREAK](https://www.tcgplayer.com/product/121012)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.99 |
 
 
 
@@ -734,7 +1405,104 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/120150_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Talonflame BREAK](https://www.tcgplayer.com/product/120150)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.32 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121012_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pyroar BREAK](https://www.tcgplayer.com/product/121012)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/120150_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Talonflame BREAK](https://www.tcgplayer.com/product/120150)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/117837_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bronzong BREAK](https://www.tcgplayer.com/product/117837)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,6 @@ Unique designs: **26**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/117520_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Carbink BREAK](https://www.tcgplayer.com/product/117520)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.74 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **26**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/117514_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Delphox BREAK](https://www.tcgplayer.com/product/117514)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.84 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/117520_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Carbink BREAK](https://www.tcgplayer.com/product/117520)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $2.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/117514_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Delphox BREAK](https://www.tcgplayer.com/product/117514)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/111560_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Trevenant BREAK](https://www.tcgplayer.com/product/111560)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,6 +2014,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/111521_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Golduck BREAK](https://www.tcgplayer.com/product/111521)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.47 |
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **26**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/107232_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Noivern BREAK](https://www.tcgplayer.com/product/107232)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/107232_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Noivern BREAK](https://www.tcgplayer.com/product/107232)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/107211_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zoroark BREAK](https://www.tcgplayer.com/product/107211)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $7.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/107169_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Raichu BREAK](https://www.tcgplayer.com/product/107169)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $37.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

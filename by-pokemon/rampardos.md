@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rampardos ex - 100/084](https://www.tcgplayer.com/product/704857)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.93 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704802_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rampardos ex - 045/084](https://www.tcgplayer.com/product/704802)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704857_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rampardos ex - 100/084](https://www.tcgplayer.com/product/704857)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704802_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rampardos ex - 045/084](https://www.tcgplayer.com/product/704802)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/218608_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rampardos - 33/123 (Cosmos Holo) 033/123](https://www.tcgplayer.com/product/218608)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $15.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/218608_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rampardos - 33/123 (Cosmos Holo) 033/123](https://www.tcgplayer.com/product/218608)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $16.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **9**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88572_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rampardos GL 11/111](https://www.tcgplayer.com/product/88572)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $14.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88572_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rampardos GL 11/111](https://www.tcgplayer.com/product/88572)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $14.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88570_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Rampardos 005/017](https://www.tcgplayer.com/product/88570)<br>**Set:** POP Series 6<br>**Rarity:** Rare ★<br>**Market:** $10.36 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88569_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rampardos 33/123](https://www.tcgplayer.com/product/88569)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $3.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

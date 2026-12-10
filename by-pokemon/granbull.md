@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662165_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Granbull 038/094](https://www.tcgplayer.com/product/662165)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662165_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Granbull 038/094](https://www.tcgplayer.com/product/662165)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263878_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Granbull V (Full Art) 159/172](https://www.tcgplayer.com/product/263878)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263878_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Granbull V (Full Art) 159/172](https://www.tcgplayer.com/product/263878)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253282_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Granbull 116/264](https://www.tcgplayer.com/product/253282)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178957_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Granbull 138/214](https://www.tcgplayer.com/product/178957)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178957_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Granbull 138/214](https://www.tcgplayer.com/product/178957)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107218_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Granbull 99/162](https://www.tcgplayer.com/product/107218)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/97979_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Granbull (#14) 14/30](https://www.tcgplayer.com/product/97979)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85866_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Granbull 26/95](https://www.tcgplayer.com/product/85866)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85864_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Granbull 39/106](https://www.tcgplayer.com/product/85864)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85864_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Granbull 39/106](https://www.tcgplayer.com/product/85864)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85862_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Granbull 061/144](https://www.tcgplayer.com/product/85862)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $32.58 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85861_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Granbull 037/111](https://www.tcgplayer.com/product/85861)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **77** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -254,7 +446,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -382,7 +734,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ultra Ball - 128/128 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729917)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ultra Ball 128/128](https://www.tcgplayer.com/product/716517)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ultra Ball - 128/128 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729917)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ultra Ball 128/128](https://www.tcgplayer.com/product/716517)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654470_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ultra Ball - 131/132 (North America International Championship) [Staff]](https://www.tcgplayer.com/product/710359)<br>**Set:** League & Championship Cards<br>**Rarity:** Common ●<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654470_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ultra Ball - 131/132 (North America International Championship)](https://www.tcgplayer.com/product/707155)<br>**Set:** League & Championship Cards<br>**Rarity:** Common ●<br>**Market:** $26.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654470_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ultra Ball - 131/132 (Cosmos Holo)](https://www.tcgplayer.com/product/704467)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654470_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ultra Ball - 131/132 (Cosmos Holo)](https://www.tcgplayer.com/product/704467)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654470_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ultra Ball 131/132](https://www.tcgplayer.com/product/654470)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488105_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ultra Ball - 2024 (Jesse Parker) 196/198](https://www.tcgplayer.com/product/637574)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488105_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ultra Ball - 2024 (Sakuya O.) 196/198](https://www.tcgplayer.com/product/637562)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488105_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ultra Ball 196/198](https://www.tcgplayer.com/product/488105)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488105_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ultra Ball 196/198](https://www.tcgplayer.com/product/488105)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/485006_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ultra Ball - 2025 (Yuya Okita)](https://www.tcgplayer.com/product/690475)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/485006_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ultra Ball - 2022 (Andre Chiasson)](https://www.tcgplayer.com/product/485082)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/485006_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ultra Ball - 2022 (Rikuto Ohashi)](https://www.tcgplayer.com/product/485043)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,6 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ultra Ball - 264/217](https://www.tcgplayer.com/product/676076)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.41 |
 
 
 
@@ -1150,7 +2237,104 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/676025_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ultra Ball - 213/217](https://www.tcgplayer.com/product/676025)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/676076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ultra Ball - 264/217](https://www.tcgplayer.com/product/676076)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/676025_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ultra Ball - 213/217](https://www.tcgplayer.com/product/676025)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/127007_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ultra Ball - 135/149 (North America Championships) [Staff]](https://www.tcgplayer.com/product/170347)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $95.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/127007_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ultra Ball 135/149](https://www.tcgplayer.com/product/127007)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ultra Ball - 150/172 (North America Championships) [Staff]](https://www.tcgplayer.com/product/557101)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ultra Ball - 150/172 (North America Championships) [Staff]](https://www.tcgplayer.com/product/557101)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ultra Ball - 2023 (Vance Kelley) 150/172](https://www.tcgplayer.com/product/541826)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ultra Ball - 150/172 (North America Championships)](https://www.tcgplayer.com/product/531465)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,6 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ultra Ball 150/172](https://www.tcgplayer.com/product/263870)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
@@ -1534,7 +3005,104 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/534453_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ultra Ball 091/091](https://www.tcgplayer.com/product/534453)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263870_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ultra Ball 150/172](https://www.tcgplayer.com/product/263870)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/534453_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ultra Ball 091/091](https://www.tcgplayer.com/product/534453)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/527921_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ultra Ball (CLC) 030/034](https://www.tcgplayer.com/product/527970)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/478206_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ultra Ball - 146/159 (Cosmos Holo)](https://www.tcgplayer.com/product/515512)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $4.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/117886_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ultra Ball - 2016 (Jesper Eriksen) 113/124](https://www.tcgplayer.com/product/497147)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,7 +3550,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/117886_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ultra Ball - 2016 (Shunto Sadahiro) 113/124](https://www.tcgplayer.com/product/481810)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,7 +3678,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146727_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ultra Ball - 2018 (Magnus Pedersen) 68/73](https://www.tcgplayer.com/product/482030)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146727_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ultra Ball - 2018 (Naohito Inoue) 68/73](https://www.tcgplayer.com/product/482028)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,7 +3934,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/481920_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ultra Ball - 2017 (Kabu Fukase) 135/124](https://www.tcgplayer.com/product/481923)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2046,7 +4062,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/481920_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Ultra Ball - 2017 (Zachary Bokhari) 135/124](https://www.tcgplayer.com/product/481921)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,7 +4190,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98129_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ultra Ball - 2015 (Rowan Stavenow) 93/108](https://www.tcgplayer.com/product/481269)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98129_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ultra Ball - 2015 (Alejandro Ng-Guzman) 93/108](https://www.tcgplayer.com/product/481267)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,71 @@ Unique designs: **23**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98129_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ultra Ball 93/108](https://www.tcgplayer.com/product/98129)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98129_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ultra Ball 93/108](https://www.tcgplayer.com/product/98129)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2302,7 +4574,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/481008_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ultra Ball - 2014 (Haruto Kobayashi) 99/108](https://www.tcgplayer.com/product/481009)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2366,7 +4702,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/91236_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Ultra Ball - 2014 (Michikazu Tsuda) 99/106](https://www.tcgplayer.com/product/481007)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2430,7 +4830,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90134_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ultra Ball - 2013 (Yugo Sato) 102/108](https://www.tcgplayer.com/product/480761)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2494,7 +4958,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90134_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ultra Ball - 2013 (Clement Lamberton) 102/108](https://www.tcgplayer.com/product/480759)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2558,7 +5086,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90134_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ultra Ball - 2012 (Igor Costa) 102/108](https://www.tcgplayer.com/product/480644)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2622,6 +5214,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90134_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Ultra Ball 102/108](https://www.tcgplayer.com/product/90134)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.17 |
 
 
@@ -2654,7 +5278,71 @@ Unique designs: **23**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/263907_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Ultra Ball (Secret) 186/172](https://www.tcgplayer.com/product/263907)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/263907_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Ultra Ball (Secret) 186/172](https://www.tcgplayer.com/product/263907)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2718,6 +5406,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/185721_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Ultra Ball - 68a/73 (League Cup) 068a/073](https://www.tcgplayer.com/product/185721)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $17.61 |
 
 
@@ -2750,7 +5470,71 @@ Unique designs: **23**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/127200_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Ultra Ball (Secret) 161/149](https://www.tcgplayer.com/product/127200)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $30.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/127200_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Ultra Ball (Secret) 161/149](https://www.tcgplayer.com/product/127200)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2814,7 +5598,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90135_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Ultra Ball 122/116](https://www.tcgplayer.com/product/90135)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1199.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

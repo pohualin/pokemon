@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699877_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scorbunny - 053](https://www.tcgplayer.com/product/699877)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699877_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scorbunny - 053](https://www.tcgplayer.com/product/699877)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/200313_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scorbunny (031) 031/202](https://www.tcgplayer.com/product/208309)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/200313_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scorbunny (031) 031/202](https://www.tcgplayer.com/product/208309)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675848_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scorbunny - 036/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677022)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -478,8 +893,8 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675848_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scorbunny - 036/217 (Friend Ball)](https://www.tcgplayer.com/product/676882)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675848_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scorbunny - 036/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677022)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -510,7 +925,6 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675848_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scorbunny - 036/217](https://www.tcgplayer.com/product/675848)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -542,9 +956,9 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676037_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scorbunny - 225/217](https://www.tcgplayer.com/product/676037)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.34 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675848_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scorbunny - 036/217 (Friend Ball)](https://www.tcgplayer.com/product/676882)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -574,7 +988,6 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654365_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scorbunny 026/132](https://www.tcgplayer.com/product/654365)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -606,7 +1019,234 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567252_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scorbunny 026/142](https://www.tcgplayer.com/product/567252)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675848_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scorbunny - 036/217](https://www.tcgplayer.com/product/675848)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676037_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scorbunny - 225/217](https://www.tcgplayer.com/product/676037)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/654365_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scorbunny 026/132](https://www.tcgplayer.com/product/654365)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567252_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scorbunny 026/142](https://www.tcgplayer.com/product/567252)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,6 @@ Unique designs: **13**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241679_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Scorbunny 026/198](https://www.tcgplayer.com/product/241679)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -702,7 +1341,8 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232362_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Scorbunny SV015/SV122](https://www.tcgplayer.com/product/232362)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.64 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241679_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Scorbunny 026/198](https://www.tcgplayer.com/product/241679)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -734,7 +1374,135 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232330_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Scorbunny - 16/25 016/025](https://www.tcgplayer.com/product/232330)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232362_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Scorbunny SV015/SV122](https://www.tcgplayer.com/product/232362)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232330_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Scorbunny - 16/25 016/025](https://www.tcgplayer.com/product/232330)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/200301_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Scorbunny - SWSH002](https://www.tcgplayer.com/product/200301)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.44 |
 
 
@@ -830,7 +1630,6 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/227027_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Scorbunny - SWSH071](https://www.tcgplayer.com/product/227027)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.92 |
 
 
 
@@ -862,7 +1661,104 @@ Unique designs: **13**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/208308_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Scorbunny - 030/202 (Cosmos Holo)](https://www.tcgplayer.com/product/212995)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.58 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/227027_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Scorbunny - SWSH071](https://www.tcgplayer.com/product/227027)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/208308_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Scorbunny - 030/202 (Cosmos Holo)](https://www.tcgplayer.com/product/212995)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -895,6 +1791,38 @@ Unique designs: **13**
 
 
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/208308_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Scorbunny (030) 030/202](https://www.tcgplayer.com/product/208308)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

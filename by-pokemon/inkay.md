@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728051_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Inkay - 113/103](https://www.tcgplayer.com/product/728051)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.75 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728041_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Inkay - 068/103](https://www.tcgplayer.com/product/728041)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728051_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Inkay - 113/103](https://www.tcgplayer.com/product/728051)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.79 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704808_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Inkay 051/084](https://www.tcgplayer.com/product/704808)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728041_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Inkay - 068/103](https://www.tcgplayer.com/product/728041)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704808_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Inkay 051/084](https://www.tcgplayer.com/product/704808)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509901_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Inkay 137/197](https://www.tcgplayer.com/product/509901)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **20**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284029_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Inkay (121)](https://www.tcgplayer.com/product/284029)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284029_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Inkay (121)](https://www.tcgplayer.com/product/284029)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **20**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241730_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Inkay 069/198](https://www.tcgplayer.com/product/241730)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241730_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Inkay 069/198](https://www.tcgplayer.com/product/241730)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197772_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Inkay SV17/SV94](https://www.tcgplayer.com/product/197772)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.60 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **20**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189218_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Inkay 118/214](https://www.tcgplayer.com/product/189218)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **20**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/166464_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Inkay 50/131](https://www.tcgplayer.com/product/166464)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189218_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Inkay 118/214](https://www.tcgplayer.com/product/189218)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/166464_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Inkay 50/131](https://www.tcgplayer.com/product/166464)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/110411_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Inkay - 6/12 006/012](https://www.tcgplayer.com/product/110411)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $20.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **20**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/101465_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Inkay 45/98](https://www.tcgplayer.com/product/101465)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **20**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98077_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Inkay 41/108](https://www.tcgplayer.com/product/98077)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/101465_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Inkay 45/98](https://www.tcgplayer.com/product/101465)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98077_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Inkay 41/108](https://www.tcgplayer.com/product/98077)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86284_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Inkay (75)](https://www.tcgplayer.com/product/86284)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86283_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Inkay (74)](https://www.tcgplayer.com/product/86283)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

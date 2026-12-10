@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560352_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copperajah - 042/064 (Cosmos Holo)](https://www.tcgplayer.com/product/619071)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560352_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copperajah 042/064](https://www.tcgplayer.com/product/560352)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497655_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Copperajah ex - 245/193](https://www.tcgplayer.com/product/497655)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560352_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copperajah 042/064](https://www.tcgplayer.com/product/560352)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497655_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Copperajah ex - 245/193](https://www.tcgplayer.com/product/497655)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253347_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copperajah 192/264](https://www.tcgplayer.com/product/253347)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **13**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232476_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Copperajah SV091/SV122](https://www.tcgplayer.com/product/232476)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232476_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Copperajah SV091/SV122](https://www.tcgplayer.com/product/232476)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208448_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copperajah 137/202](https://www.tcgplayer.com/product/208448)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/214228_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Copperajah V - SWSH030](https://www.tcgplayer.com/product/214228)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/214228_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Copperajah V - SWSH030](https://www.tcgplayer.com/product/214228)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213234_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Copperajah VMAX 137/192](https://www.tcgplayer.com/product/213234)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.31 |
 
 
 
@@ -734,7 +1405,104 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/213233_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Copperajah V (Full Art) 187/192](https://www.tcgplayer.com/product/213233)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.90 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213234_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Copperajah VMAX 137/192](https://www.tcgplayer.com/product/213234)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/213233_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Copperajah V (Full Art) 187/192](https://www.tcgplayer.com/product/213233)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -767,6 +1535,38 @@ Unique designs: **13**
 
 
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213232_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Copperajah V 136/192](https://www.tcgplayer.com/product/213232)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

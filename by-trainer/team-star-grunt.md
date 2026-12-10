@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,6 +398,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488104_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Star Grunt - 195/198](https://www.tcgplayer.com/product/488104)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
@@ -222,7 +430,39 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487149_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Star Grunt - 242/198](https://www.tcgplayer.com/product/487149)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487149_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Star Grunt - 242/198](https://www.tcgplayer.com/product/487149)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

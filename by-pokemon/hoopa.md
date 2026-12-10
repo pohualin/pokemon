@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675953_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoopa (Poke Ball) 141/217](https://www.tcgplayer.com/product/676963)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675953_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoopa 141/217](https://www.tcgplayer.com/product/675953)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoopa ex - 226/182](https://www.tcgplayer.com/product/523907)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.16 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675953_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoopa 141/217](https://www.tcgplayer.com/product/675953)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoopa ex - 226/182](https://www.tcgplayer.com/product/523907)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/489917_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hoopa - 155/XY-P](https://www.tcgplayer.com/product/489917)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $204.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195119_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hoopa - 140/236 (SM Unified Minds)](https://www.tcgplayer.com/product/228624)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195119_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hoopa 140/236](https://www.tcgplayer.com/product/195119)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195119_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hoopa 140/236](https://www.tcgplayer.com/product/195119)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/100623_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hoopa EX - 2016 (Shunto Sadahiro) 36/98](https://www.tcgplayer.com/product/481766)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.02 |
 
 
@@ -670,7 +1310,6 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/100623_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hoopa EX 36/98](https://www.tcgplayer.com/product/100623)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.08 |
 
 
 
@@ -702,7 +1341,8 @@ Unique designs: **24**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478227_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hoopa 083/159](https://www.tcgplayer.com/product/478227)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.25 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/100623_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hoopa EX 36/98](https://www.tcgplayer.com/product/100623)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.02 |
 
 
 
@@ -734,7 +1374,135 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/477181_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hoopa V GG53/GG70](https://www.tcgplayer.com/product/477181)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478227_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hoopa 083/159](https://www.tcgplayer.com/product/478227)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/477181_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hoopa V GG53/GG70](https://www.tcgplayer.com/product/477181)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219424_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hoopa 111/189](https://www.tcgplayer.com/product/219424)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,6 @@ Unique designs: **24**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/253412_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hoopa V - SWSH176](https://www.tcgplayer.com/product/253412)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.95 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/253152_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hoopa V (Full Art) 253/264](https://www.tcgplayer.com/product/253152)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.21 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/253412_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hoopa V - SWSH176](https://www.tcgplayer.com/product/253412)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/253152_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hoopa V (Full Art) 253/264](https://www.tcgplayer.com/product/253152)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/183875_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hoopa GX (Full Art) 166/181](https://www.tcgplayer.com/product/183875)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.93 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **24**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183874_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hoopa GX 96/181](https://www.tcgplayer.com/product/183874)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183874_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hoopa GX 96/181](https://www.tcgplayer.com/product/183874)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/146718_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Hoopa 55/73](https://www.tcgplayer.com/product/146718)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/129380_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hoopa (XY Steam Siege Prerelease) XY147](https://www.tcgplayer.com/product/129380)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $28.17 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **24**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/123464_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Hoopa - 51/114 (XY Steam Siege) 051/114](https://www.tcgplayer.com/product/123464)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/123464_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Hoopa - 51/114 (XY Steam Siege) 051/114](https://www.tcgplayer.com/product/123464)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/108620_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Hoopa (Collector Chest) XY90](https://www.tcgplayer.com/product/108620)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $9.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/108601_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Hoopa EX XY71](https://www.tcgplayer.com/product/108601)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $7.77 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/101511_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hoopa EX (89 Full Art) 89/98](https://www.tcgplayer.com/product/101511)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/101511_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hoopa EX (89 Full Art) 89/98](https://www.tcgplayer.com/product/101511)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

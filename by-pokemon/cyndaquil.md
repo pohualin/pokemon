@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cyndaquil - 047](https://www.tcgplayer.com/product/699871)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cyndaquil - 047](https://www.tcgplayer.com/product/699871)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **21**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/268706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cyndaquil - SWSH221 (Cosmos Holo)](https://www.tcgplayer.com/product/489390)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.88 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **21**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/268706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cyndaquil - SWSH221](https://www.tcgplayer.com/product/268706)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.00 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/268706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cyndaquil - SWSH221 (Cosmos Holo)](https://www.tcgplayer.com/product/489390)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/268706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cyndaquil - SWSH221](https://www.tcgplayer.com/product/268706)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **21**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cyndaquil 61/123](https://www.tcgplayer.com/product/84552)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $2.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cyndaquil 61/123](https://www.tcgplayer.com/product/84552)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $2.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **21**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232325_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cyndaquil - 10/25 010/025](https://www.tcgplayer.com/product/232325)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232325_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cyndaquil - 10/25 010/025](https://www.tcgplayer.com/product/232325)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84544_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cyndaquil (57) 057/111](https://www.tcgplayer.com/product/84544)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $15.69 |
 
 
@@ -638,7 +1246,71 @@ Unique designs: **21**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178843_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cyndaquil (40)](https://www.tcgplayer.com/product/178843)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178843_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cyndaquil (40)](https://www.tcgplayer.com/product/178843)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125130_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cyndaquil 59](https://www.tcgplayer.com/product/125130)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $5.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84554_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cyndaquil (Delta Species) 45/101](https://www.tcgplayer.com/product/84554)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $2.45 |
 
 
@@ -798,7 +1566,6 @@ Unique designs: **21**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84553_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cyndaquil 55/95](https://www.tcgplayer.com/product/84553)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.82 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **21**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84551_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cyndaquil 79/123](https://www.tcgplayer.com/product/84551)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $3.88 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84553_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cyndaquil 55/95](https://www.tcgplayer.com/product/84553)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84551_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cyndaquil 79/123](https://www.tcgplayer.com/product/84551)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $3.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84549_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Cyndaquil 59/101](https://www.tcgplayer.com/product/84549)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84547_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Cyndaquil (104)](https://www.tcgplayer.com/product/84547)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $28.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,6 +2014,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84545_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Cyndaquil 59/100](https://www.tcgplayer.com/product/84545)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $3.27 |
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84543_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Cyndaquil (56) 056/111](https://www.tcgplayer.com/product/84543)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $18.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594410_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pachirisu - 158](https://www.tcgplayer.com/product/594410)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594410_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pachirisu - 158](https://www.tcgplayer.com/product/594410)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490068_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pachirisu - 208/198](https://www.tcgplayer.com/product/490068)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.96 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263758_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pachirisu - 052/172](https://www.tcgplayer.com/product/489326)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490068_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pachirisu - 208/198](https://www.tcgplayer.com/product/490068)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263758_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pachirisu - 052/172](https://www.tcgplayer.com/product/489326)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487922_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pachirisu - 068/198](https://www.tcgplayer.com/product/487922)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87904_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pachirisu 18/95](https://www.tcgplayer.com/product/87904)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $19.14 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234203_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pachirisu 049/163](https://www.tcgplayer.com/product/234203)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234203_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pachirisu 049/163](https://www.tcgplayer.com/product/234203)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **19**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/157666_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pachirisu 49/156](https://www.tcgplayer.com/product/157666)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/157666_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pachirisu 49/156](https://www.tcgplayer.com/product/157666)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87905_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pachirisu 37/116](https://www.tcgplayer.com/product/87905)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **19**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87903_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pachirisu 118](https://www.tcgplayer.com/product/87903)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87903_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pachirisu 118](https://www.tcgplayer.com/product/87903)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87901_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pachirisu - DP04](https://www.tcgplayer.com/product/87901)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $24.48 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **19**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87900_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pachirisu 43/100](https://www.tcgplayer.com/product/87900)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $8.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87900_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pachirisu 43/100](https://www.tcgplayer.com/product/87900)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $8.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87898_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pachirisu 004/017](https://www.tcgplayer.com/product/87898)<br>**Set:** POP Series 6<br>**Rarity:** Rare ★<br>**Market:** $11.82 |
 
 
@@ -958,7 +1886,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87897_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Pachirisu 35/130](https://www.tcgplayer.com/product/87897)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

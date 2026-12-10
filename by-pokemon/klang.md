@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642181_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klang (Master Ball Pattern) 062/086](https://www.tcgplayer.com/product/642350)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $11.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642181_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klang (Master Ball Pattern) 062/086](https://www.tcgplayer.com/product/642350)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $11.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642262_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klang - 140/086](https://www.tcgplayer.com/product/642262)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642262_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klang - 140/086](https://www.tcgplayer.com/product/642262)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567326_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klang 100/142](https://www.tcgplayer.com/product/567326)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263823_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Klang 103/172](https://www.tcgplayer.com/product/263823)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213005_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Klang - 75/114 (Cracked Ice Holo) 075/114](https://www.tcgplayer.com/product/213005)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.80 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **14**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/121201_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Klang 72/114](https://www.tcgplayer.com/product/121201)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **14**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86478_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Klang - 11/12 011/012](https://www.tcgplayer.com/product/86478)<br>**Set:** McDonald's Promos 2012<br>**Rarity:** Promo<br>**Market:** $4.53 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/121201_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Klang 72/114](https://www.tcgplayer.com/product/121201)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86478_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Klang - 11/12 011/012](https://www.tcgplayer.com/product/86478)<br>**Set:** McDonald's Promos 2012<br>**Rarity:** Promo<br>**Market:** $4.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86476_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Klang 76/108](https://www.tcgplayer.com/product/86476)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86474_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Klang 75/114](https://www.tcgplayer.com/product/86474)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

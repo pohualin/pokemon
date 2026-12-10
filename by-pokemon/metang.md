@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Metang - 094/086](https://www.tcgplayer.com/product/693524)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Metang - 094/086](https://www.tcgplayer.com/product/693524)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632951_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Metang 144/182](https://www.tcgplayer.com/product/632951)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **27**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623489_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Metang 062/159](https://www.tcgplayer.com/product/623489)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632951_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Steven's Metang 144/182](https://www.tcgplayer.com/product/632951)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623489_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Metang 062/159](https://www.tcgplayer.com/product/623489)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **27**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542858_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Metang 114/162](https://www.tcgplayer.com/product/542858)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542858_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Metang 114/162](https://www.tcgplayer.com/product/542858)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **27**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/543951_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Metang - 090 (Prerelease)](https://www.tcgplayer.com/product/543951)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/543951_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Metang - 090 (Prerelease)](https://www.tcgplayer.com/product/543951)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **27**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451772_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Metang 118/195](https://www.tcgplayer.com/product/451772)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451772_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Metang 118/195](https://www.tcgplayer.com/product/451772)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87384_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Metang (Delta Species) 49/113](https://www.tcgplayer.com/product/87384)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $4.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197794_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Metang SV31/SV94](https://www.tcgplayer.com/product/197794)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130996_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Metang 84/145](https://www.tcgplayer.com/product/130996)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87383_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Metang 51/116](https://www.tcgplayer.com/product/87383)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87381_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Metang 33/95](https://www.tcgplayer.com/product/87381)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87379_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Metang (65)](https://www.tcgplayer.com/product/87379)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87377_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Metang 35/108](https://www.tcgplayer.com/product/87377)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $4.34 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **27**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87376_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Metang 5/12](https://www.tcgplayer.com/product/87376)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87376_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Metang 5/12](https://www.tcgplayer.com/product/87376)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87374_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Metang - 023 (Stadium Challenge 2004)](https://www.tcgplayer.com/product/87374)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,6 +2398,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87372_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Metang - 43/101](https://www.tcgplayer.com/product/87372)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87371_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Metang - 21/101](https://www.tcgplayer.com/product/87371)<br>**Set:** EX Hidden Legends<br>**Rarity:** Rare ★<br>**Market:** $1.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

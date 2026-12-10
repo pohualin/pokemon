@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar - 013/086 (GYM)](https://www.tcgplayer.com/product/714876)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Promo<br>**Market:** — |
 
 
@@ -382,7 +734,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar - 013/086 (Cosmos Holo)](https://www.tcgplayer.com/product/703852)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar - 013/086](https://www.tcgplayer.com/product/671321)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar - 013/086 (Cosmos Holo)](https://www.tcgplayer.com/product/703852)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar - 013/086](https://www.tcgplayer.com/product/671321)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar (Master Ball Pattern) 013/086](https://www.tcgplayer.com/product/642301)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $14.71 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar 013/086](https://www.tcgplayer.com/product/642128)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Emboar 013/086](https://www.tcgplayer.com/product/642128)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676085_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Emboar ex - 273/217](https://www.tcgplayer.com/product/676085)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676085_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Emboar ex - 273/217](https://www.tcgplayer.com/product/676085)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642213_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Emboar - 098/086](https://www.tcgplayer.com/product/642213)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $33.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85182_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Emboar (20)](https://www.tcgplayer.com/product/85182)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $3.33 |
 
 
@@ -734,7 +1438,71 @@ Unique designs: **17**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234128_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Emboar 025/163](https://www.tcgplayer.com/product/234128)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234128_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Emboar 025/163](https://www.tcgplayer.com/product/234128)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201211_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Emboar 33/236](https://www.tcgplayer.com/product/201211)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/155560_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Emboar - 19/114 (Cracked Ice Holo) 019/114](https://www.tcgplayer.com/product/155561)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $4.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111517_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Emboar EX 14/122](https://www.tcgplayer.com/product/111517)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85185_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Emboar 26/149](https://www.tcgplayer.com/product/85185)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $5.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85183_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Emboar - BW21](https://www.tcgplayer.com/product/85183)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $7.00 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85181_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Emboar (19)](https://www.tcgplayer.com/product/85181)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

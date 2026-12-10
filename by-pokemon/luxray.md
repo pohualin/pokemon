@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **50** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684411_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxray - 028/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709696)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.97 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684411_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxray (Perfect Order Stamped) 028/088](https://www.tcgplayer.com/product/685560)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $14.25 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684411_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxray - 028/088 (Cosmos Holo)](https://www.tcgplayer.com/product/709696)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684411_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxray (Perfect Order Stamped) 028/088](https://www.tcgplayer.com/product/685560)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $15.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luxray ex - 195/167](https://www.tcgplayer.com/product/550239)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.44 |
 
 
 
@@ -446,8 +829,8 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550112_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxray ex - 068/167](https://www.tcgplayer.com/product/550112)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.72 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luxray ex - 195/167](https://www.tcgplayer.com/product/550239)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.40 |
 
 
 
@@ -478,7 +861,6 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497482_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luxray - 071/193 (Cosmos Holo)](https://www.tcgplayer.com/product/549291)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.50 |
 
 
 
@@ -510,7 +892,169 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497482_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luxray - 071/193](https://www.tcgplayer.com/product/542319)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550112_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxray ex - 068/167](https://www.tcgplayer.com/product/550112)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497482_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luxray - 071/193 (Cosmos Holo)](https://www.tcgplayer.com/product/549291)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497482_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luxray - 071/193](https://www.tcgplayer.com/product/542319)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534533_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luxray 137/091](https://www.tcgplayer.com/product/534533)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $11.20 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X - 2010 (Yuta Komatsuda) 109/111](https://www.tcgplayer.com/product/480078)<br>**Set:** World Championship Decks<br>**Rarity:** Classic Collection<br>**Market:** $4.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X - 2010 (Yuta Komatsuda) 109/111](https://www.tcgplayer.com/product/480078)<br>**Set:** World Championship Decks<br>**Rarity:** Classic Collection<br>**Market:** $4.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X - 2009 (Stephen Silvestro) 109/111](https://www.tcgplayer.com/product/479914)<br>**Set:** World Championship Decks<br>**Rarity:** Classic Collection<br>**Market:** $16.38 |
 
 
@@ -702,7 +1374,6 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X - 2009 (Tsubasa Nakamura) 109/111](https://www.tcgplayer.com/product/479913)<br>**Set:** World Championship Decks<br>**Rarity:** Classic Collection<br>**Market:** $4.01 |
 
 
 
@@ -734,7 +1405,8 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X 109/111](https://www.tcgplayer.com/product/250334)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $3.93 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X - 2009 (Tsubasa Nakamura) 109/111](https://www.tcgplayer.com/product/479913)<br>**Set:** World Championship Decks<br>**Rarity:** Classic Collection<br>**Market:** $4.41 |
 
 
 
@@ -766,7 +1438,135 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL Lv.X 109/111](https://www.tcgplayer.com/product/86952)<br>**Set:** Rising Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $126.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL LV.X 109/111](https://www.tcgplayer.com/product/250334)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $3.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86952_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxray GL Lv.X 109/111](https://www.tcgplayer.com/product/86952)<br>**Set:** Rising Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $128.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86951_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxray GL - 2010 (Mychael Bryan) 9/111](https://www.tcgplayer.com/product/480075)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $27.21 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **30**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86951_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxray GL - 2009 (Stephen Silvestro) 9/111](https://www.tcgplayer.com/product/479912)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $11.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86951_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxray GL - 2009 (Stephen Silvestro) 9/111](https://www.tcgplayer.com/product/479912)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $11.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86951_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxray GL 9/111](https://www.tcgplayer.com/product/86951)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $23.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/478147_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Luxray (43) 043/159](https://www.tcgplayer.com/product/478147)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/228815_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Luxray - 7/130 (National Championships) 007/130](https://www.tcgplayer.com/product/228815)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $62.69 |
 
 
@@ -1086,7 +2142,6 @@ Unique designs: **30**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272420_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Luxray V (Full Art) 168/189](https://www.tcgplayer.com/product/272420)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.52 |
 
 
 
@@ -1118,7 +2173,8 @@ Unique designs: **30**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/272250_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Luxray V 050/189](https://www.tcgplayer.com/product/272250)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272420_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Luxray V (Full Art) 168/189](https://www.tcgplayer.com/product/272420)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.45 |
 
 
 
@@ -1150,7 +2206,135 @@ Unique designs: **30**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253249_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luxray - 096/264 (#47 Pikachu Stamped) 093/264](https://www.tcgplayer.com/product/268211)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/272250_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Luxray V 050/189](https://www.tcgplayer.com/product/272250)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253249_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luxray - 096/264 (#47 Pikachu Stamped) 093/264](https://www.tcgplayer.com/product/268211)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253249_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luxray 093/264](https://www.tcgplayer.com/product/253249)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/234200_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Luxray 048/163](https://www.tcgplayer.com/product/234200)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86950_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Luxray - 46/99 (Cosmos Holo) 046/099](https://www.tcgplayer.com/product/220184)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,6 +2782,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86950_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Luxray - 46/99 (Non-Holo) 046/099](https://www.tcgplayer.com/product/86950)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.92 |
 
 
@@ -1438,7 +2846,6 @@ Unique designs: **30**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213143_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Luxray - 62/192 062/192](https://www.tcgplayer.com/product/213477)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
 
 
@@ -1470,7 +2877,8 @@ Unique designs: **30**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213143_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Luxray 062/192](https://www.tcgplayer.com/product/213143)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.42 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213143_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Luxray - 62/192 062/192](https://www.tcgplayer.com/product/213477)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -1502,7 +2910,135 @@ Unique designs: **30**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/213144_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Luxray - SWSH023 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213145)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $82.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/213143_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Luxray 062/192](https://www.tcgplayer.com/product/213143)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/213144_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Luxray - SWSH023 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213145)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $82.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/157665_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Luxray 48/156](https://www.tcgplayer.com/product/157665)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/123468_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Luxray - 46/122 (Cracked Ice Holo) 046/122](https://www.tcgplayer.com/product/123468)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $8.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,6 +3358,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/111553_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Luxray 46/122](https://www.tcgplayer.com/product/111553)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **30**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/91399_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Luxray 46/99](https://www.tcgplayer.com/product/91399)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/91399_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Luxray 46/99](https://www.tcgplayer.com/product/91399)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $3.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,7 +3550,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86949_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Luxray 5/99](https://www.tcgplayer.com/product/86949)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $12.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,7 +3678,71 @@ Unique designs: **30**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86947_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Luxray 8/146](https://www.tcgplayer.com/product/86947)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $51.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86947_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Luxray 8/146](https://www.tcgplayer.com/product/86947)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $51.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1887,6 +3775,38 @@ Unique designs: **30**
 
 
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86946_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Luxray 7/130](https://www.tcgplayer.com/product/86946)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $26.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frogadier - 089/086](https://www.tcgplayer.com/product/693491)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.39 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693490_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frogadier - 021/086](https://www.tcgplayer.com/product/693490)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frogadier - 089/086](https://www.tcgplayer.com/product/693491)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693490_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frogadier - 021/086](https://www.tcgplayer.com/product/693490)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier - 057/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562170)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.43 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier 057/197](https://www.tcgplayer.com/product/509805)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier - 057/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562170)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.44 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **14**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550101_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frogadier 057/167](https://www.tcgplayer.com/product/550101)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier 057/197](https://www.tcgplayer.com/product/509805)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550101_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frogadier 057/167](https://www.tcgplayer.com/product/550101)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111546_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Frogadier 39/122](https://www.tcgplayer.com/product/111546)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **14**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197766_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Frogadier SV12/SV94](https://www.tcgplayer.com/product/197766)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197766_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Frogadier SV12/SV94](https://www.tcgplayer.com/product/197766)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/165672_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Frogadier 23/131](https://www.tcgplayer.com/product/165672)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/118840_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Frogadier (6)](https://www.tcgplayer.com/product/118840)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85571_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Frogadier 13/39](https://www.tcgplayer.com/product/85571)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.61 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85570_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Frogadier 40/146](https://www.tcgplayer.com/product/85570)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

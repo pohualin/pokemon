@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **65** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **54**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **54**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642480_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kyurem ex 028/086](https://www.tcgplayer.com/product/642480)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.61 |
 
 
 
@@ -382,7 +701,104 @@ Unique designs: **54**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589874_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Black Kyurem ex (Surging Sparks Stamped) 048/191](https://www.tcgplayer.com/product/664141)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642480_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kyurem ex 028/086](https://www.tcgplayer.com/product/642480)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589874_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Black Kyurem ex (Surging Sparks Stamped) 048/191](https://www.tcgplayer.com/product/664141)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642617_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kyurem ex - 165/086](https://www.tcgplayer.com/product/642617)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $57.43 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **54**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642609_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kyurem ex - 157/086](https://www.tcgplayer.com/product/642609)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642609_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kyurem ex - 157/086](https://www.tcgplayer.com/product/642609)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **54**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560358_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kyurem 047/064](https://www.tcgplayer.com/product/560358)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **54**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589875_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Black Kyurem ex - 218/191](https://www.tcgplayer.com/product/589875)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.03 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560358_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kyurem 047/064](https://www.tcgplayer.com/product/560358)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589875_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Black Kyurem ex - 218/191](https://www.tcgplayer.com/product/589875)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **54**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283923_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kyurem VMAX 049/196](https://www.tcgplayer.com/product/283923)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283923_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kyurem VMAX 049/196](https://www.tcgplayer.com/product/283923)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **54**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283922_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kyurem V 048/196](https://www.tcgplayer.com/product/283922)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283922_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kyurem V 048/196](https://www.tcgplayer.com/product/283922)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86565_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kyurem - 2013 (Yugo Sato) 31/116](https://www.tcgplayer.com/product/480705)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $3.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246914_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kyurem - 116/203](https://www.tcgplayer.com/product/476072)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $3.36 |
 
 
@@ -862,7 +1694,6 @@ Unique designs: **54**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246914_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kyurem 116/203](https://www.tcgplayer.com/product/246914)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
 
 
 
@@ -894,7 +1725,8 @@ Unique designs: **54**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/284152_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kyurem VMAX (Secret) 197/196](https://www.tcgplayer.com/product/284152)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.05 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246914_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kyurem 116/203](https://www.tcgplayer.com/product/246914)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
 
 
 
@@ -926,7 +1758,135 @@ Unique designs: **54**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/284116_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kyurem V (Full Art) 174/196](https://www.tcgplayer.com/product/284116)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/284152_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kyurem VMAX (Secret) 197/196](https://www.tcgplayer.com/product/284152)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/284116_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kyurem V (Full Art) 174/196](https://www.tcgplayer.com/product/284116)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **54**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/224354_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kyurem - 31/116 031/116](https://www.tcgplayer.com/product/224354)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/224354_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kyurem - 31/116 031/116](https://www.tcgplayer.com/product/224354)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/189149_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Kyurem 50/214](https://www.tcgplayer.com/product/189149)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **54**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/180528_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Kyurem - SM142](https://www.tcgplayer.com/product/180528)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/180528_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Kyurem - SM142](https://www.tcgplayer.com/product/180528)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **54**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/175504_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [White Kyurem GX (Secret) 74/70](https://www.tcgplayer.com/product/175504)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/175504_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [White Kyurem GX (Secret) 74/70](https://www.tcgplayer.com/product/175504)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,6 @@ Unique designs: **54**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/175477_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Kyurem 47/70](https://www.tcgplayer.com/product/175477)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $0.61 |
 
 
 
@@ -1278,7 +2493,104 @@ Unique designs: **54**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/135043_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [White Kyurem - 21/124 (XY Fates Collide) 021/124](https://www.tcgplayer.com/product/135043)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.71 |
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/175477_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Kyurem 47/70](https://www.tcgplayer.com/product/175477)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/135043_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [White Kyurem - 21/124 (XY Fates Collide) 021/124](https://www.tcgplayer.com/product/135043)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **54**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/125159_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Black Kyurem - XY160](https://www.tcgplayer.com/product/125159)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $3.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/125159_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Black Kyurem - XY160](https://www.tcgplayer.com/product/125159)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $3.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/90586_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [White Kyurem 102/149](https://www.tcgplayer.com/product/90586)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare ★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83851_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Black Kyurem 100/149](https://www.tcgplayer.com/product/83851)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare ★<br>**Market:** $2.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/118865_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [White Kyurem (Prerelease) XY128](https://www.tcgplayer.com/product/118865)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $22.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/108611_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [White Kyurem (Full Art Promo) XY81](https://www.tcgplayer.com/product/108611)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $63.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,6 +3294,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/101508_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Kyurem EX (86 Full Art) 86/98](https://www.tcgplayer.com/product/101508)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.40 |
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **54**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/101446_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Kyurem EX 25/98](https://www.tcgplayer.com/product/101446)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/101446_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Kyurem EX 25/98](https://www.tcgplayer.com/product/101446)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/90591_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [White Kyurem EX 101/113](https://www.tcgplayer.com/product/90591)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,6 @@ Unique designs: **54**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90589_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [White Kyurem EX 96/135](https://www.tcgplayer.com/product/90589)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.25 |
 
 
 
@@ -1854,7 +3645,104 @@ Unique designs: **54**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/90588_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [White Kyurem EX 103/149](https://www.tcgplayer.com/product/90588)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.39 |
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90589_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [White Kyurem EX 96/135](https://www.tcgplayer.com/product/90589)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/90588_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [White Kyurem EX 103/149](https://www.tcgplayer.com/product/90588)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/86570_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Kyurem EX (96 Full Art) 96/99](https://www.tcgplayer.com/product/86570)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $234.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,7 +3934,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/86568_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Kyurem EX 30/101](https://www.tcgplayer.com/product/86568)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2046,7 +4062,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/86566_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Kyurem EX 38/99](https://www.tcgplayer.com/product/86566)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,7 +4190,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/86563_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Kyurem 21/20](https://www.tcgplayer.com/product/86563)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $93.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/86561_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Kyurem 34/101](https://www.tcgplayer.com/product/86561)<br>**Set:** Noble Victories<br>**Rarity:** Holo Rare ★<br>**Market:** $5.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/83856_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Black Kyurem EX 100/113](https://www.tcgplayer.com/product/83856)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2302,7 +4574,71 @@ Unique designs: **54**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/83854_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Black Kyurem EX 95/135](https://www.tcgplayer.com/product/83854)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/83854_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Black Kyurem EX 95/135](https://www.tcgplayer.com/product/83854)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2366,7 +4702,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83852_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Black Kyurem - BW58](https://www.tcgplayer.com/product/83852)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $23.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

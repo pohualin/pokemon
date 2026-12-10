@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **29**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Koffing 091/159](https://www.tcgplayer.com/product/623518)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Koffing 091/159](https://www.tcgplayer.com/product/623518)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **29**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478208_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Koffing 075/159](https://www.tcgplayer.com/product/478208)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478208_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Koffing 075/159](https://www.tcgplayer.com/product/478208)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232497_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Koffing 041/072](https://www.tcgplayer.com/product/232497)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213204_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Koffing 112/192](https://www.tcgplayer.com/product/213204)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -574,8 +1085,8 @@ Unique designs: **29**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201354_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Koffing (Secret) 243/236](https://www.tcgplayer.com/product/201354)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.32 |
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213204_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Koffing 112/192](https://www.tcgplayer.com/product/213204)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -606,7 +1117,6 @@ Unique designs: **29**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201251_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Koffing 76/236](https://www.tcgplayer.com/product/201251)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -638,7 +1148,169 @@ Unique designs: **29**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197672_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Koffing 28/68](https://www.tcgplayer.com/product/197672)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201354_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Koffing (Secret) 243/236](https://www.tcgplayer.com/product/201354)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $29.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201251_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Koffing 76/236](https://www.tcgplayer.com/product/201251)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/197672_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Koffing 28/68](https://www.tcgplayer.com/product/197672)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/124063_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Koffing 50/108](https://www.tcgplayer.com/product/124063)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42395_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Koffing 051/102](https://www.tcgplayer.com/product/107048)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $31.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86512_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Koga's Koffing (79) 079/132](https://www.tcgplayer.com/product/86512)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86501_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Koffing (57)](https://www.tcgplayer.com/product/86501)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86499_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Koffing 60/95](https://www.tcgplayer.com/product/86499)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 
 
@@ -990,7 +1950,6 @@ Unique designs: **29**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86498_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Koffing 70/123](https://www.tcgplayer.com/product/86498)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.60 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **29**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86497_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Koffing 68/111](https://www.tcgplayer.com/product/86497)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $1.22 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86498_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Koffing 70/123](https://www.tcgplayer.com/product/86498)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86497_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Koffing 68/111](https://www.tcgplayer.com/product/86497)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86495_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Koffing 72/113](https://www.tcgplayer.com/product/86495)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $2.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86493_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Koffing 61/109](https://www.tcgplayer.com/product/86493)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,6 +2398,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86491_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Koffing 58/82](https://www.tcgplayer.com/product/86491)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.96 |
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86490_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Koffing 54/109](https://www.tcgplayer.com/product/86490)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

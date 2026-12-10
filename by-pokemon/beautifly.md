@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217 (Love Ball)](https://www.tcgplayer.com/product/676862)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -382,7 +701,8 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217](https://www.tcgplayer.com/product/675825)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217 (Love Ball)](https://www.tcgplayer.com/product/676862)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -414,7 +734,135 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676031_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beautifly - 219/217](https://www.tcgplayer.com/product/676031)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217](https://www.tcgplayer.com/product/675825)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676031_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beautifly - 219/217](https://www.tcgplayer.com/product/676031)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178827_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beautifly 26/214](https://www.tcgplayer.com/product/178827)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83760_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Beautifly 8/124](https://www.tcgplayer.com/product/83760)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $1.09 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **11**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83759_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beautifly 21/127](https://www.tcgplayer.com/product/83759)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83759_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beautifly 21/127](https://www.tcgplayer.com/product/83759)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83757_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Beautifly 2/107](https://www.tcgplayer.com/product/83757)<br>**Set:** EX Deoxys<br>**Rarity:** Holo Rare ★<br>**Market:** $19.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83755_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Beautifly 2/109](https://www.tcgplayer.com/product/83755)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $26.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

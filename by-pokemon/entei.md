@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **34**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Entei (Energy Symbol Pattern) 025/217](https://www.tcgplayer.com/product/677013)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Entei (Quick Ball) 025/217](https://www.tcgplayer.com/product/676873)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Entei (Energy Symbol Pattern) 025/217](https://www.tcgplayer.com/product/677013)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Entei 025/217](https://www.tcgplayer.com/product/675837)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534493_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Entei 112/091](https://www.tcgplayer.com/product/534493)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $14.66 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Entei (Quick Ball) 025/217](https://www.tcgplayer.com/product/676873)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **34**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509725_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Entei 030/197](https://www.tcgplayer.com/product/509725)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263715_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Entei V - 022/172](https://www.tcgplayer.com/product/489293)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.03 |
 
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675837_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Entei 025/217](https://www.tcgplayer.com/product/675837)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 
 
 
@@ -510,7 +795,6 @@ Unique designs: **34**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263715_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Entei V 022/172](https://www.tcgplayer.com/product/263715)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
 
 
 
@@ -542,11 +826,11 @@ Unique designs: **34**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478105_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Entei 021/159](https://www.tcgplayer.com/product/478105)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
 
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534493_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Entei 112/091](https://www.tcgplayer.com/product/534493)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $14.50 |
 
 
 
@@ -574,7 +858,6 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478065_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Entei V GG36/GG70](https://www.tcgplayer.com/product/478065)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $50.28 |
 
 
 
@@ -606,7 +889,364 @@ Unique designs: **34**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246835_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Entei 019/203](https://www.tcgplayer.com/product/246835)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509725_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Entei 030/197](https://www.tcgplayer.com/product/509725)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263715_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Entei V - 022/172](https://www.tcgplayer.com/product/489293)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263715_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Entei V 022/172](https://www.tcgplayer.com/product/263715)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478105_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Entei 021/159](https://www.tcgplayer.com/product/478105)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478065_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Entei V GG36/GG70](https://www.tcgplayer.com/product/478065)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246835_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Entei 019/203](https://www.tcgplayer.com/product/246835)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201942_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Entei - SM219 (Prerelease)](https://www.tcgplayer.com/product/201943)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $28.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **34**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201201_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Entei 28/236](https://www.tcgplayer.com/product/201201)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201201_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Entei 28/236](https://www.tcgplayer.com/product/201201)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $1.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178852_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Entei 47/214](https://www.tcgplayer.com/product/178852)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/164234_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Entei GX - 10a/73 010a/073](https://www.tcgplayer.com/product/164234)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $7.14 |
 
 
@@ -894,7 +1758,71 @@ Unique designs: **34**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/153236_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Entei - 4/132 (Cracked Ice Holo) 004/132](https://www.tcgplayer.com/product/153236)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $35.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/153236_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Entei - 4/132 (Cracked Ice Holo) 004/132](https://www.tcgplayer.com/product/153236)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $36.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/146735_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Entei GX (Secret) 74/73](https://www.tcgplayer.com/product/146735)<br>**Set:** Shining Legends<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $33.36 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **34**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146663_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Entei GX 10/73](https://www.tcgplayer.com/product/146663)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146663_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Entei GX 10/73](https://www.tcgplayer.com/product/146663)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **34**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/100620_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Entei (14)](https://www.tcgplayer.com/product/100620)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/100620_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Entei (14)](https://www.tcgplayer.com/product/100620)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85280_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Entei EX (103 Full Art) 103/108](https://www.tcgplayer.com/product/85280)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $399.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85278_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Entei ex 91/95](https://www.tcgplayer.com/product/85278)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $499.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **34**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85274_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Entei (Shiny) SL3](https://www.tcgplayer.com/product/85274)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $399.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85274_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Entei (Shiny) SL3](https://www.tcgplayer.com/product/85274)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $152.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/85272_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Entei 4/132](https://www.tcgplayer.com/product/85272)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $60.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85270_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Entei 34/53](https://www.tcgplayer.com/product/85270)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $27.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85268_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Entei 010/147](https://www.tcgplayer.com/product/85268)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $59.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85266_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Entei (6) 06/64](https://www.tcgplayer.com/product/85266)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $611.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

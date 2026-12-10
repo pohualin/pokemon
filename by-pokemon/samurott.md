@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642135_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samurott (Poke Ball Pattern) 023/086](https://www.tcgplayer.com/product/642379)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.61 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642135_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samurott (Master Ball Pattern) 023/086](https://www.tcgplayer.com/product/642307)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $12.92 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642135_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samurott (Poke Ball Pattern) 023/086](https://www.tcgplayer.com/product/642379)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.63 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642135_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samurott 023/086](https://www.tcgplayer.com/product/642135)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -446,9 +764,9 @@ Unique designs: **20**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Samurott - 107/086](https://www.tcgplayer.com/product/642219)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $40.37 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642135_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samurott (Master Ball Pattern) 023/086](https://www.tcgplayer.com/product/642307)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $12.93 |
 
 
 
@@ -478,7 +796,6 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478079_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Samurott VSTAR GG52/GG70](https://www.tcgplayer.com/product/478079)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.93 |
 
 
 
@@ -510,7 +827,234 @@ Unique designs: **20**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478078_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hisuian Samurott V GG51/GG70](https://www.tcgplayer.com/product/478078)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.89 |
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642135_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Samurott 023/086](https://www.tcgplayer.com/product/642135)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642219_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Samurott - 107/086](https://www.tcgplayer.com/product/642219)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $40.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478079_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Samurott VSTAR GG52/GG70](https://www.tcgplayer.com/product/478079)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478078_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hisuian Samurott V GG51/GG70](https://www.tcgplayer.com/product/478078)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272301_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Samurott - 100/189](https://www.tcgplayer.com/product/274360)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **20**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/273156_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hisuian Samurott - SWSH207](https://www.tcgplayer.com/product/273156)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.91 |
 
 
 
@@ -670,7 +1277,8 @@ Unique designs: **20**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272464_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hisuian Samurott VSTAR (Secret) (209)](https://www.tcgplayer.com/product/272464)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.79 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/273156_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hisuian Samurott - SWSH207](https://www.tcgplayer.com/product/273156)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.92 |
 
 
 
@@ -702,7 +1310,135 @@ Unique designs: **20**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272451_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Samurott VSTAR (Secret) 197/189](https://www.tcgplayer.com/product/272451)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272464_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hisuian Samurott VSTAR (Secret) (209)](https://www.tcgplayer.com/product/272464)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272451_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hisuian Samurott VSTAR (Secret) 197/189](https://www.tcgplayer.com/product/272451)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,6 @@ Unique designs: **20**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272303_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hisuian Samurott VSTAR 102/189](https://www.tcgplayer.com/product/272303)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.48 |
 
 
 
@@ -798,7 +1533,104 @@ Unique designs: **20**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/272302_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hisuian Samurott V 101/189](https://www.tcgplayer.com/product/272302)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.96 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272303_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Hisuian Samurott VSTAR 102/189](https://www.tcgplayer.com/product/272303)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/272302_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hisuian Samurott V 101/189](https://www.tcgplayer.com/product/272302)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/123458_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Samurott - 41/149 (BW Boundaries Crossed) 041/149](https://www.tcgplayer.com/product/123458)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/204231_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Samurott - 31/114 031/114](https://www.tcgplayer.com/product/204232)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **20**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88908_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Samurott 32/114](https://www.tcgplayer.com/product/121019)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88908_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Samurott 32/114](https://www.tcgplayer.com/product/121019)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88911_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Samurott 39/113](https://www.tcgplayer.com/product/88911)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88909_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Samurott - BW22](https://www.tcgplayer.com/product/88909)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $5.95 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88907_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Samurott (31)](https://www.tcgplayer.com/product/88907)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88907_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Samurott (31)](https://www.tcgplayer.com/product/88907)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $3.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

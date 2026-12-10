@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727592_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Golisopod ex - 135/103](https://www.tcgplayer.com/product/727592)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727592_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Golisopod ex - 135/103](https://www.tcgplayer.com/product/727592)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $31.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Golisopod ex - 011/103](https://www.tcgplayer.com/product/726512)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.47 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/693494_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golisopod 026/086](https://www.tcgplayer.com/product/693494)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Golisopod ex - 011/103](https://www.tcgplayer.com/product/726512)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/693494_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golisopod 026/086](https://www.tcgplayer.com/product/693494)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523659_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Golisopod 049/182](https://www.tcgplayer.com/product/523659)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 
 
 
@@ -510,8 +957,8 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523927_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golisopod ex - 246/182](https://www.tcgplayer.com/product/523927)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.99 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523659_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Golisopod 049/182](https://www.tcgplayer.com/product/523659)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
 
@@ -542,7 +989,6 @@ Unique designs: **19**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523902_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Golisopod ex - 221/182](https://www.tcgplayer.com/product/523902)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.14 |
 
 
 
@@ -574,9 +1020,9 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523660_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Golisopod ex - 050/182](https://www.tcgplayer.com/product/523660)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.77 |
 
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523927_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golisopod ex - 246/182](https://www.tcgplayer.com/product/523927)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $24.01 |
 
 
 
@@ -606,7 +1052,6 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138294_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Golisopod GX - 2017 (Kabu Fukase) 17/147](https://www.tcgplayer.com/product/481873)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.31 |
 
 
 
@@ -638,10 +1083,10 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138294_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Golisopod GX - 2017 (Naoto Suzuki) 17/147](https://www.tcgplayer.com/product/481872)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.56 |
 
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523902_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Golisopod ex - 221/182](https://www.tcgplayer.com/product/523902)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
 
 
 
@@ -670,7 +1115,266 @@ Unique designs: **19**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138294_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Golisopod GX 17/147](https://www.tcgplayer.com/product/138294)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523660_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Golisopod ex - 050/182](https://www.tcgplayer.com/product/523660)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138294_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Golisopod GX - 2017 (Kabu Fukase) 17/147](https://www.tcgplayer.com/product/481873)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138294_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Golisopod GX - 2017 (Naoto Suzuki) 17/147](https://www.tcgplayer.com/product/481872)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138294_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Golisopod GX 17/147](https://www.tcgplayer.com/product/138294)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **19**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219231_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Golisopod 018/189](https://www.tcgplayer.com/product/219231)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219231_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Golisopod 018/189](https://www.tcgplayer.com/product/219231)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **19**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197776_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Golisopod GX SV48/SV94](https://www.tcgplayer.com/product/197776)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197776_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Golisopod GX SV48/SV94](https://www.tcgplayer.com/product/197776)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/162606_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Golisopod - SM52](https://www.tcgplayer.com/product/162606)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,6 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/138296_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golisopod GX (Secret) 148/147](https://www.tcgplayer.com/product/138296)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $22.68 |
 
 
 
@@ -958,7 +1853,104 @@ Unique designs: **19**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138295_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Golisopod GX (Full Art) 129/147](https://www.tcgplayer.com/product/138295)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.10 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/138296_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golisopod GX (Secret) 148/147](https://www.tcgplayer.com/product/138296)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $22.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/138295_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Golisopod GX (Full Art) 129/147](https://www.tcgplayer.com/product/138295)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -991,6 +1983,38 @@ Unique designs: **19**
 
 
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/130694_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Golisopod 9/145](https://www.tcgplayer.com/product/130694)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

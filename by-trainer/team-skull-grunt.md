@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/127021_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Skull Grunt (Full Art) 149/149](https://www.tcgplayer.com/product/127021)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.64 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/127021_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Skull Grunt (Full Art) 149/149](https://www.tcgplayer.com/product/127021)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.65 |
+
+
+
+
+
+
+
+
 
 
 
@@ -103,6 +207,14 @@ Unique designs: **2**
 
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/127005_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Skull Grunt 133/149](https://www.tcgplayer.com/product/127005)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
 
 
 

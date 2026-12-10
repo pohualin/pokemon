@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623561_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Corvisquire 134/159](https://www.tcgplayer.com/product/623561)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623561_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Corvisquire 134/159](https://www.tcgplayer.com/product/623561)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253320_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Corvisquire 220/264](https://www.tcgplayer.com/product/253320)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **6**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232491_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Corvisquire SV102/SV122](https://www.tcgplayer.com/product/232491)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232491_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Corvisquire SV102/SV122](https://www.tcgplayer.com/product/232491)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208472_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Corvisquire 151/202](https://www.tcgplayer.com/product/208472)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

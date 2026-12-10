@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516667_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krabby 098/165](https://www.tcgplayer.com/product/516667)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516667_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krabby 098/165](https://www.tcgplayer.com/product/516667)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208341_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Krabby (042) 042/202](https://www.tcgplayer.com/product/208341)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **11**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/113679_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Krabby 21/83](https://www.tcgplayer.com/product/113679)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/113679_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Krabby 21/83](https://www.tcgplayer.com/product/113679)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86526_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Krabby 75/106](https://www.tcgplayer.com/product/86526)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **11**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Krabby 54/100](https://www.tcgplayer.com/product/86525)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86525_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Krabby 54/100](https://www.tcgplayer.com/product/86525)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86523_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Krabby 115/165](https://www.tcgplayer.com/product/86523)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.52 |
 
 
@@ -638,7 +1246,71 @@ Unique designs: **11**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/44453_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Krabby 51/62](https://www.tcgplayer.com/product/44453)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/44453_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Krabby 51/62](https://www.tcgplayer.com/product/44453)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

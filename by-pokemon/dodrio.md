@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dodrio 085/165](https://www.tcgplayer.com/product/516654)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dodrio 085/165](https://www.tcgplayer.com/product/516654)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527901_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dodrio 014/034](https://www.tcgplayer.com/product/527901)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $2.11 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **20**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253295_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dodrio V 201/264](https://www.tcgplayer.com/product/253295)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253295_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dodrio V 201/264](https://www.tcgplayer.com/product/253295)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **20**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/113714_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dodrio 56/83](https://www.tcgplayer.com/product/113714)<br>**Set:** Generations<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/113714_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dodrio 56/83](https://www.tcgplayer.com/product/113714)<br>**Set:** Generations<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **20**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84856_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dodrio 99/146](https://www.tcgplayer.com/product/84856)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84856_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dodrio 99/146](https://www.tcgplayer.com/product/84856)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84854_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dodrio 11/90](https://www.tcgplayer.com/product/84854)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84852_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dodrio 46/123](https://www.tcgplayer.com/product/84852)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84850_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dodrio 21/112](https://www.tcgplayer.com/product/84850)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84848_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Dodrio 046/147](https://www.tcgplayer.com/product/84848)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $15.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83865_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Blaine's Dodrio 032/132](https://www.tcgplayer.com/product/83865)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $5.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **20**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42476_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dodrio 037/130](https://www.tcgplayer.com/product/42476)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42476_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dodrio 037/130](https://www.tcgplayer.com/product/42476)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

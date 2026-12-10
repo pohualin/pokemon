@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632931_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Grimer 123/182](https://www.tcgplayer.com/product/632931)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516657_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grimer 088/165](https://www.tcgplayer.com/product/516657)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632931_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Grimer 123/182](https://www.tcgplayer.com/product/632931)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **25**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487055_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grimer 126/198](https://www.tcgplayer.com/product/487055)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516657_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grimer 088/165](https://www.tcgplayer.com/product/516657)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487055_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grimer 126/198](https://www.tcgplayer.com/product/487055)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219401_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grimer 100/189](https://www.tcgplayer.com/product/219401)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195091_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Grimer 127/236](https://www.tcgplayer.com/product/195091)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/183840_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grimer 62/181](https://www.tcgplayer.com/product/183840)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126928_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Grimer 57/149](https://www.tcgplayer.com/product/126928)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **25**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/97053_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Team Aqua's Grimer 7/34](https://www.tcgplayer.com/product/97053)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $2.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/97053_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Team Aqua's Grimer 7/34](https://www.tcgplayer.com/product/97053)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **25**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85915_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Grimer 45/116](https://www.tcgplayer.com/product/85915)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85915_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Grimer 45/116](https://www.tcgplayer.com/product/85915)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85913_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Grimer 50/90](https://www.tcgplayer.com/product/85913)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85911_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Grimer 88/132](https://www.tcgplayer.com/product/85911)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
@@ -894,7 +1758,71 @@ Unique designs: **25**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85910_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Grimer 54/92](https://www.tcgplayer.com/product/85910)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85910_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Grimer 54/92](https://www.tcgplayer.com/product/85910)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85908_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Grimer 57/97](https://www.tcgplayer.com/product/85908)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $2.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85906_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Grimer 078/110](https://www.tcgplayer.com/product/85906)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/44450_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Grimer 48/62](https://www.tcgplayer.com/product/44450)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

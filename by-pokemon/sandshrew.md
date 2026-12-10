@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **30** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **27**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **27**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728026_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sandshrew 049/103](https://www.tcgplayer.com/product/728026)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **27**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654407_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sandshrew 068/132](https://www.tcgplayer.com/product/654407)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728026_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sandshrew 049/103](https://www.tcgplayer.com/product/728026)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **27**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550141_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sandshrew 097/167](https://www.tcgplayer.com/product/550141)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **27**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527893_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sandshrew 008/034](https://www.tcgplayer.com/product/527893)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.11 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654407_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sandshrew 068/132](https://www.tcgplayer.com/product/654407)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **27**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/515978_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sandshrew 027/165](https://www.tcgplayer.com/product/515978)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550141_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sandshrew 097/167](https://www.tcgplayer.com/product/550141)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527893_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sandshrew 008/034](https://www.tcgplayer.com/product/527893)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/515978_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sandshrew 027/165](https://www.tcgplayer.com/product/515978)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201181_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Sandshrew 137/236](https://www.tcgplayer.com/product/201181)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197853_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Sandshrew - 19a/145 019a/145](https://www.tcgplayer.com/product/197853)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $6.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/130767_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Sandshrew (29) 19/145](https://www.tcgplayer.com/product/168209)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/130767_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Sandshrew 19/145](https://www.tcgplayer.com/product/130767)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
@@ -734,7 +1438,6 @@ Unique designs: **27**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/157645_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Sandshrew 28/156](https://www.tcgplayer.com/product/157645)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -766,7 +1469,104 @@ Unique designs: **27**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/124067_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sandshrew 54/108](https://www.tcgplayer.com/product/124067)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/157645_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Sandshrew 28/156](https://www.tcgplayer.com/product/157645)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/124067_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sandshrew 54/108](https://www.tcgplayer.com/product/124067)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42407_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sandshrew 062/102](https://www.tcgplayer.com/product/107059)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $35.82 |
 
 
@@ -862,7 +1694,6 @@ Unique designs: **27**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42407_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sandshrew 062/102](https://www.tcgplayer.com/product/42407)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.05 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **27**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88927_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Sandshrew 78/149](https://www.tcgplayer.com/product/88927)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $1.03 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42407_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sandshrew 062/102](https://www.tcgplayer.com/product/42407)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88927_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Sandshrew 78/149](https://www.tcgplayer.com/product/88927)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88925_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Sandshrew 124](https://www.tcgplayer.com/product/88925)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88923_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Sandshrew 82/113](https://www.tcgplayer.com/product/88923)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $5.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88921_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Sandshrew 092/144](https://www.tcgplayer.com/product/88921)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $42.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88919_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Sandshrew 75/100](https://www.tcgplayer.com/product/88919)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,6 +2398,38 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/83981_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Brock's Sandshrew (71) 071/132](https://www.tcgplayer.com/product/83981)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $5.11 |
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **27**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42542_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Sandshrew 091/130](https://www.tcgplayer.com/product/42542)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

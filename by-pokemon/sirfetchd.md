@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Sirfetch'd - 095/192 (Cosmos Holo)](https://www.tcgplayer.com/product/268052)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 
 
@@ -382,7 +734,71 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Sirfetch'd 095/192](https://www.tcgplayer.com/product/213183)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Sirfetch'd 095/192](https://www.tcgplayer.com/product/213183)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232432_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Sirfetch'd SV064/SV122](https://www.tcgplayer.com/product/232432)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232432_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Sirfetch'd SV064/SV122](https://www.tcgplayer.com/product/232432)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **6**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/220273_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Sirfetch'd V - SWSH043](https://www.tcgplayer.com/product/220273)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/220273_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Sirfetch'd V - SWSH043](https://www.tcgplayer.com/product/220273)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **6**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219495_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Sirfetch'd 098/189](https://www.tcgplayer.com/product/219495)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219495_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Sirfetch'd 098/189](https://www.tcgplayer.com/product/219495)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

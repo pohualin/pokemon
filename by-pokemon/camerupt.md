@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675840_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Camerupt (Energy Symbol Pattern) 028/217](https://www.tcgplayer.com/product/677015)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675840_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Camerupt (Energy Symbol Pattern) 028/217](https://www.tcgplayer.com/product/677015)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675840_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Camerupt 028/217](https://www.tcgplayer.com/product/675840)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654361_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Camerupt ex - 022/132](https://www.tcgplayer.com/product/654361)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654495_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Camerupt ex - 156/132](https://www.tcgplayer.com/product/654495)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.44 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654361_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Camerupt ex - 022/132](https://www.tcgplayer.com/product/654361)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654495_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Camerupt ex - 156/132](https://www.tcgplayer.com/product/654495)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509728_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Camerupt 032/197](https://www.tcgplayer.com/product/509728)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89824_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Camerupt 19/95](https://www.tcgplayer.com/product/89824)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $3.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89824_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Camerupt 19/95](https://www.tcgplayer.com/product/89824)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $3.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/194940_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Camerupt 24/236](https://www.tcgplayer.com/product/194940)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/148345_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [M Camerupt EX - XY198a](https://www.tcgplayer.com/product/148345)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $25.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/125115_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Camerupt 24](https://www.tcgplayer.com/product/125115)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $1.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/97749_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Camerupt 4/107](https://www.tcgplayer.com/product/97749)<br>**Set:** EX Deoxys<br>**Rarity:** Holo Rare ★<br>**Market:** $35.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **28**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/96044_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Camerupt EX (146 Full Art) 146/160](https://www.tcgplayer.com/product/96044)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/96044_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Camerupt EX (146 Full Art) 146/160](https://www.tcgplayer.com/product/96044)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84097_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Camerupt G 19](https://www.tcgplayer.com/product/84097)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84095_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Camerupt 22/149](https://www.tcgplayer.com/product/84095)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84093_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Camerupt 47/146](https://www.tcgplayer.com/product/84093)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **28**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84092_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Camerupt 3/100](https://www.tcgplayer.com/product/84092)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Holo Rare ★<br>**Market:** $13.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84092_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Camerupt 3/100](https://www.tcgplayer.com/product/84092)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Holo Rare ★<br>**Market:** $13.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84090_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Camerupt 23/106](https://www.tcgplayer.com/product/84090)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84088_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Camerupt 24/97](https://www.tcgplayer.com/product/84088)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84087_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Camerupt 4/109](https://www.tcgplayer.com/product/84087)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $17.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

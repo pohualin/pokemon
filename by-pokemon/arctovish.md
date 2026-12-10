@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/246761_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arctovish V (Full Art) 176/203](https://www.tcgplayer.com/product/246761)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.74 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246759_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arctovish V 048/203](https://www.tcgplayer.com/product/246759)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/246761_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arctovish V (Full Art) 176/203](https://www.tcgplayer.com/product/246761)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.70 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232521_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arctovish SV037/SV122](https://www.tcgplayer.com/product/232521)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246759_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Arctovish V 048/203](https://www.tcgplayer.com/product/246759)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232521_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arctovish SV037/SV122](https://www.tcgplayer.com/product/232521)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -415,6 +831,38 @@ Unique designs: **4**
 
 
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219384_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arctovish 054/189](https://www.tcgplayer.com/product/219384)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

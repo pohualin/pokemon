@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/659231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Meloetta - 026](https://www.tcgplayer.com/product/659231)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.08 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642619_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Meloetta ex - 167/086](https://www.tcgplayer.com/product/642619)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.15 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/659231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Meloetta - 026](https://www.tcgplayer.com/product/659231)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.22 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642611_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Meloetta ex - 159/086](https://www.tcgplayer.com/product/642611)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.16 |
 
 
 
@@ -446,7 +764,169 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642496_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Meloetta ex 044/086](https://www.tcgplayer.com/product/642496)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642619_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Meloetta ex - 167/086](https://www.tcgplayer.com/product/642619)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642611_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Meloetta ex - 159/086](https://www.tcgplayer.com/product/642611)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642496_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Meloetta ex 044/086](https://www.tcgplayer.com/product/642496)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **19**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253308_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Meloetta - 124/264](https://www.tcgplayer.com/product/489323)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253308_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Meloetta - 124/264](https://www.tcgplayer.com/product/489323)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253308_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Meloetta 124/264](https://www.tcgplayer.com/product/253308)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **19**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195080_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Meloetta 123/236](https://www.tcgplayer.com/product/195080)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195080_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Meloetta 123/236](https://www.tcgplayer.com/product/195080)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/152950_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Meloetta - XY193](https://www.tcgplayer.com/product/152950)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $7.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107204_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Meloetta 85/162](https://www.tcgplayer.com/product/107204)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **19**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87304_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Meloetta EX RC11/RC25](https://www.tcgplayer.com/product/87304)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87304_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Meloetta EX RC11/RC25](https://www.tcgplayer.com/product/87304)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87302_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Meloetta (78)](https://www.tcgplayer.com/product/87302)<br>**Set:** Legendary Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $7.18 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **19**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87301_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Meloetta - BW69](https://www.tcgplayer.com/product/87301)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $4.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87301_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Meloetta - BW69](https://www.tcgplayer.com/product/87301)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $4.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87299_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Meloetta 77/149](https://www.tcgplayer.com/product/87299)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $15.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

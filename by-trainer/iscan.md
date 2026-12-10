@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284145_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iscan (Full Art) 192/196](https://www.tcgplayer.com/product/284145)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284145_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iscan (Full Art) 192/196](https://www.tcgplayer.com/product/284145)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
 
 
 
@@ -111,6 +223,14 @@ Unique designs: **3**
 
 
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284089_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iscan 158/196](https://www.tcgplayer.com/product/284089)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
 
 
 

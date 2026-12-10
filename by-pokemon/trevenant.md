@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693556_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trevenant 039/086](https://www.tcgplayer.com/product/693556)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675908_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Trevenant - 096/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677068)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693556_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trevenant 039/086](https://www.tcgplayer.com/product/693556)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675908_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Trevenant - 096/217 (Poke Ball)](https://www.tcgplayer.com/product/676928)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675908_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Trevenant - 096/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677068)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675908_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Trevenant - 096/217 (Poke Ball)](https://www.tcgplayer.com/product/676928)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **22**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676049_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hop's Trevenant - 237/217](https://www.tcgplayer.com/product/676049)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.61 |
 
 
 
@@ -478,8 +893,8 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550057_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trevenant 013/167](https://www.tcgplayer.com/product/570364)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676049_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hop's Trevenant - 237/217](https://www.tcgplayer.com/product/676049)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.57 |
 
 
 
@@ -510,7 +925,6 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550057_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trevenant 013/167](https://www.tcgplayer.com/product/550057)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -542,7 +956,169 @@ Unique designs: **22**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trevenant 017/196](https://www.tcgplayer.com/product/515648)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.16 |
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550057_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trevenant 013/167](https://www.tcgplayer.com/product/570364)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550057_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trevenant 013/167](https://www.tcgplayer.com/product/550057)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trevenant 017/196](https://www.tcgplayer.com/product/515648)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509672_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Trevenant 012/197](https://www.tcgplayer.com/product/509672)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90047_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Trevenant 55/146](https://www.tcgplayer.com/product/90047)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $5.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213085_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Trevenant 015/192](https://www.tcgplayer.com/product/213085)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **22**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246709_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Trevenant VMAX (Secret) 206/203](https://www.tcgplayer.com/product/246709)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.31 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **22**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246708_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Trevenant VMAX 014/203](https://www.tcgplayer.com/product/246708)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.49 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246709_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Trevenant VMAX (Secret) 206/203](https://www.tcgplayer.com/product/246709)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246708_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Trevenant VMAX 014/203](https://www.tcgplayer.com/product/246708)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **22**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246699_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Trevenant V 013/203](https://www.tcgplayer.com/product/246699)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246699_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Trevenant V 013/203](https://www.tcgplayer.com/product/246699)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/198534_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Trevenant & Dusknoir GX - SM217](https://www.tcgplayer.com/product/198534)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $43.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/114014_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Trevenant - XY94 (Prerelease) [Staff]](https://www.tcgplayer.com/product/114015)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $41.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/111560_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Trevenant BREAK 66/122](https://www.tcgplayer.com/product/111560)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/96376_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Trevenant - XY14](https://www.tcgplayer.com/product/96376)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $0.69 |
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **22**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/96043_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Trevenant EX (145 Full Art) 145/160](https://www.tcgplayer.com/product/96043)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/96043_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Trevenant EX (145 Full Art) 145/160](https://www.tcgplayer.com/product/96043)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1215,6 +2431,38 @@ Unique designs: **22**
 
 
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/95903_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Trevenant EX 19/160](https://www.tcgplayer.com/product/95903)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

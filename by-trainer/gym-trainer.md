@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,6 +198,14 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/232536_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gym Trainer 059/072](https://www.tcgplayer.com/product/232536)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
 
 
@@ -110,7 +214,23 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451839_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gym Trainer (Full Art) 191/195](https://www.tcgplayer.com/product/451839)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451839_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gym Trainer (Full Art) 191/195](https://www.tcgplayer.com/product/451839)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
 
 
 
@@ -126,7 +246,23 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232535_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gym Trainer (Full Art) 068/072](https://www.tcgplayer.com/product/232535)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
 
 
 

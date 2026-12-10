@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **24** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwrath 043/167](https://www.tcgplayer.com/product/550087)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwrath 043/167](https://www.tcgplayer.com/product/550087)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283970_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poliwrath 085/196](https://www.tcgplayer.com/product/283970)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/231418_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poliwrath - 21/95 (League Promo) 021/095](https://www.tcgplayer.com/product/231418)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $34.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **22**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/141261_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Poliwrath - 25/108 (XY Evolutions) 025/108](https://www.tcgplayer.com/product/141261)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/141261_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Poliwrath - 25/108 (XY Evolutions) 025/108](https://www.tcgplayer.com/product/141261)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **22**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124038_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwrath 25/108](https://www.tcgplayer.com/product/124038)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $4.28 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **22**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42353_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwrath 013/102](https://www.tcgplayer.com/product/107007)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Holo Rare ★<br>**Market:** $241.41 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124038_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwrath 25/108](https://www.tcgplayer.com/product/124038)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $4.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42353_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwrath 013/102](https://www.tcgplayer.com/product/107007)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Holo Rare ★<br>**Market:** $299.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92192_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Poliwrath 17/111](https://www.tcgplayer.com/product/92192)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88278_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Poliwrath 35/146](https://www.tcgplayer.com/product/88278)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $8.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88276_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Poliwrath 11/112](https://www.tcgplayer.com/product/88276)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Holo Rare ★<br>**Market:** $29.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88274_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Poliwrath (28)](https://www.tcgplayer.com/product/88274)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $21.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88272_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Poliwrath (H24)](https://www.tcgplayer.com/product/88272)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $132.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88269_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Poliwrath (9) 09/75](https://www.tcgplayer.com/product/88269)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $155.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **22**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42459_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Poliwrath 015/130](https://www.tcgplayer.com/product/42459)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $20.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42459_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Poliwrath 015/130](https://www.tcgplayer.com/product/42459)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $21.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

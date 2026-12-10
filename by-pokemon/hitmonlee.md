@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527898_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmonlee 011/034](https://www.tcgplayer.com/product/527898)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $11.52 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516675_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmonlee 106/165](https://www.tcgplayer.com/product/516675)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527898_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmonlee 011/034](https://www.tcgplayer.com/product/527898)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $11.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516675_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmonlee 106/165](https://www.tcgplayer.com/product/516675)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183851_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hitmonlee 73/181](https://www.tcgplayer.com/product/183851)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/106523_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hitmonlee (7) 07/62](https://www.tcgplayer.com/product/106523)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $153.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86109_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hitmonlee - HGSS25](https://www.tcgplayer.com/product/86109)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $25.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **16**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86107_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hitmonlee 52/90](https://www.tcgplayer.com/product/86107)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86107_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hitmonlee 52/90](https://www.tcgplayer.com/product/86107)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86105_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hitmonlee 25/115](https://www.tcgplayer.com/product/86105)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86103_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hitmonlee 042/105](https://www.tcgplayer.com/product/86103)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $18.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/44430_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hitmonlee (22)](https://www.tcgplayer.com/product/44430)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $15.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

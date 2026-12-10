@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Leaves ex 176/131](https://www.tcgplayer.com/product/610531)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Iron Leaves ex 176/131](https://www.tcgplayer.com/product/610531)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550063_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Leaves 019/167](https://www.tcgplayer.com/product/550063)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542924_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Leaves ex - 203/162](https://www.tcgplayer.com/product/542924)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.08 |
 
 
 
@@ -478,7 +893,8 @@ Unique designs: **7**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Iron Leaves ex - 186/162](https://www.tcgplayer.com/product/542907)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.97 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542924_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Leaves ex - 203/162](https://www.tcgplayer.com/product/542924)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.09 |
 
 
 
@@ -510,7 +926,135 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542769_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Iron Leaves ex - 025/162](https://www.tcgplayer.com/product/542769)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Iron Leaves ex - 186/162](https://www.tcgplayer.com/product/542907)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542769_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Iron Leaves ex - 025/162](https://www.tcgplayer.com/product/542769)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

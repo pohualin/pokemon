@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201341_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel & Guzzlord GX (Alternate Full Art) 224/236](https://www.tcgplayer.com/product/201341)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $104.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201208_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Naganadel & Guzzlord GX 158/236](https://www.tcgplayer.com/product/201208)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201208_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Naganadel & Guzzlord GX 158/236](https://www.tcgplayer.com/product/201208)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197825_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Guzzlord GX SV71/SV94](https://www.tcgplayer.com/product/197825)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.42 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197786_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Guzzlord SV26/SV94](https://www.tcgplayer.com/product/197786)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.83 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **13**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/169669_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Guzzlord - 80/131 (Pokemon League) 080/131](https://www.tcgplayer.com/product/169669)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.17 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197786_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Guzzlord SV26/SV94](https://www.tcgplayer.com/product/197786)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/169669_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Guzzlord - 80/131 (Pokemon League) 080/131](https://www.tcgplayer.com/product/169669)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/155599_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Guzzlord GX - 63a/111 063a/111](https://www.tcgplayer.com/product/155599)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $19.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149134_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Guzzlord GX (Full Art) 105/111](https://www.tcgplayer.com/product/149134)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.18 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **13**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149086_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Guzzlord GX 63/111](https://www.tcgplayer.com/product/149086)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149086_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Guzzlord GX 63/111](https://www.tcgplayer.com/product/149086)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clawitzer (Cosmos Holo) 038/132](https://www.tcgplayer.com/product/686357)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 
 
 
@@ -174,7 +317,8 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clawitzer - 038/132](https://www.tcgplayer.com/product/654377)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clawitzer (Cosmos Holo) 038/132](https://www.tcgplayer.com/product/686357)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
 
 
 
@@ -190,7 +334,6 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654480_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clawitzer - 141/132](https://www.tcgplayer.com/product/654480)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.48 |
 
 
 
@@ -206,7 +349,88 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487897_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Clawitzer 050/198](https://www.tcgplayer.com/product/487897)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Clawitzer - 038/132](https://www.tcgplayer.com/product/654377)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654480_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Clawitzer - 141/132](https://www.tcgplayer.com/product/654480)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487897_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Clawitzer 050/198](https://www.tcgplayer.com/product/487897)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165677_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Clawitzer 26/131](https://www.tcgplayer.com/product/165677)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/129378_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Clawitzer (XY Steam Siege Prerelease) XY146](https://www.tcgplayer.com/product/129378)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $23.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/121021_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Clawitzer 34/114](https://www.tcgplayer.com/product/121021)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/92199_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Clawitzer 24/111](https://www.tcgplayer.com/product/92199)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

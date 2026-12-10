@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478134_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luvdisc 035/159](https://www.tcgplayer.com/product/478134)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478134_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luvdisc 035/159](https://www.tcgplayer.com/product/478134)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246854_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luvdisc 039/203](https://www.tcgplayer.com/product/246854)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170861_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luvdisc 44/168](https://www.tcgplayer.com/product/170861)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $3.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170861_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luvdisc 44/168](https://www.tcgplayer.com/product/170861)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $4.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86938_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luvdisc 39/102](https://www.tcgplayer.com/product/86938)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86938_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luvdisc 39/102](https://www.tcgplayer.com/product/86938)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86936_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Luvdisc 77/106](https://www.tcgplayer.com/product/86936)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86936_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Luvdisc 77/106](https://www.tcgplayer.com/product/86936)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86934_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Luvdisc 014/017](https://www.tcgplayer.com/product/86934)<br>**Set:** POP Series 2<br>**Rarity:** Common ●<br>**Market:** $3.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86934_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Luvdisc 014/017](https://www.tcgplayer.com/product/86934)<br>**Set:** POP Series 2<br>**Rarity:** Common ●<br>**Market:** $3.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86932_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luvdisc 40/101](https://www.tcgplayer.com/product/86932)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

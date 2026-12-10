@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **105** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **97**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **97**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unown 072/128](https://www.tcgplayer.com/product/716468)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **97**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/505968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Unown V - SWSH300](https://www.tcgplayer.com/product/505968)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.33 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716468_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unown 072/128](https://www.tcgplayer.com/product/716468)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/505968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Unown V - SWSH300](https://www.tcgplayer.com/product/505968)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90231_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Unown (R) 77/146](https://www.tcgplayer.com/product/90231)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $11.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90230_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Unown [Q] - 2010 (Mychael Bryan) 49/100](https://www.tcgplayer.com/product/480120)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $20.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90210_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Unown [G] - 2010 (Michael Pramawat) 57/106](https://www.tcgplayer.com/product/480119)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90210_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Unown [G] - 2009 (Jason Martinez) 57/106](https://www.tcgplayer.com/product/479969)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $6.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90210_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Unown [G] - 2009 (Tsubasa Nakamura) 57/106](https://www.tcgplayer.com/product/479967)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **97**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451989_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Unown VSTAR (Secret) 199/195](https://www.tcgplayer.com/product/451989)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.55 |
 
 
 
@@ -766,8 +1469,8 @@ Unique designs: **97**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451825_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Unown V (Alternate Full Art) 177/195](https://www.tcgplayer.com/product/451825)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.30 |
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451989_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Unown VSTAR (Secret) 199/195](https://www.tcgplayer.com/product/451989)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.58 |
 
 
 
@@ -798,7 +1501,6 @@ Unique designs: **97**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451824_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Unown V (Full Art) 176/195](https://www.tcgplayer.com/product/451824)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.68 |
 
 
 
@@ -830,9 +1532,9 @@ Unique designs: **97**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451720_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Unown VSTAR 066/195](https://www.tcgplayer.com/product/451720)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.54 |
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451825_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Unown V (Alternate Full Art) 177/195](https://www.tcgplayer.com/product/451825)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.49 |
 
 
 
@@ -862,7 +1564,201 @@ Unique designs: **97**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451719_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Unown V 065/195](https://www.tcgplayer.com/product/451719)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451824_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Unown V (Full Art) 176/195](https://www.tcgplayer.com/product/451824)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451720_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Unown VSTAR 066/195](https://www.tcgplayer.com/product/451720)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451719_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Unown V 065/195](https://www.tcgplayer.com/product/451719)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178902_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Unown (91)](https://www.tcgplayer.com/product/178902)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.03 |
 
 
@@ -958,7 +1886,71 @@ Unique designs: **97**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178901_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Unown (90)](https://www.tcgplayer.com/product/178901)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178901_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Unown (90)](https://www.tcgplayer.com/product/178901)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,6 +2014,38 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90247_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Unown [Z] 72/132](https://www.tcgplayer.com/product/90247)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.97 |
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **97**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90246_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Unown [Z] 060/105](https://www.tcgplayer.com/product/90246)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $15.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90246_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Unown [Z] 060/105](https://www.tcgplayer.com/product/90246)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $15.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90244_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Unown [Y] 40/64](https://www.tcgplayer.com/product/90244)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $6.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90242_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Unown [X] 030/105](https://www.tcgplayer.com/product/90242)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $33.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90240_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Unown [W] 029/105](https://www.tcgplayer.com/product/90240)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $42.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **97**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90238_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Unown [V] 089/105](https://www.tcgplayer.com/product/90238)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $5.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90238_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Unown [V] 089/105](https://www.tcgplayer.com/product/90238)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $5.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/90236_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Unown [U] 51/75](https://www.tcgplayer.com/product/90236)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $6.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/90234_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Unown [T] 088/105](https://www.tcgplayer.com/product/90234)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $4.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/90232_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Unown [S] 087/105](https://www.tcgplayer.com/product/90232)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $9.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,6 +3102,38 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/90228_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Unown [P] 33/100](https://www.tcgplayer.com/product/90228)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $8.07 |
 
 
@@ -1598,7 +3166,6 @@ Unique designs: **97**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/90227_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Unown [P] 058/105](https://www.tcgplayer.com/product/90227)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $12.18 |
 
 
 
@@ -1630,7 +3197,104 @@ Unique designs: **97**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/90226_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Unown [O] 70/132](https://www.tcgplayer.com/product/90226)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.23 |
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/90227_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Unown [P] 058/105](https://www.tcgplayer.com/product/90227)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $12.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/90226_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Unown [O] 70/132](https://www.tcgplayer.com/product/90226)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90224_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Unown [N] 69/132](https://www.tcgplayer.com/product/90224)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/90222_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Unown [M] 66/123](https://www.tcgplayer.com/product/90222)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **97**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90220_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Unown [L] 91/106](https://www.tcgplayer.com/product/90220)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90220_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Unown [L] 91/106](https://www.tcgplayer.com/product/90220)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,7 +3742,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/90218_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Unown [K] 68/132](https://www.tcgplayer.com/product/90218)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1950,7 +3870,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/90216_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Unown (J) 76/146](https://www.tcgplayer.com/product/90216)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $4.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2014,7 +3998,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/90214_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Unown [I] 37/123](https://www.tcgplayer.com/product/90214)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $2.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2078,7 +4126,71 @@ Unique designs: **97**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90212_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Unown [H] 29/106](https://www.tcgplayer.com/product/90212)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $17.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90212_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Unown [H] 29/106](https://www.tcgplayer.com/product/90212)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $18.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2142,6 +4254,38 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/90209_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Unown [G] 027/105](https://www.tcgplayer.com/product/90209)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $26.15 |
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **97**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/90208_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Unown [F] 56/106](https://www.tcgplayer.com/product/90208)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/90208_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Unown [F] 56/106](https://www.tcgplayer.com/product/90208)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/90206_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Unown [E] 65/123](https://www.tcgplayer.com/product/90206)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2302,7 +4574,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/90204_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Unown [D] 68/130](https://www.tcgplayer.com/product/90204)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2366,7 +4702,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/90202_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Unown [C] 67/130](https://www.tcgplayer.com/product/90202)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2430,7 +4830,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/90200_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Unown [B] 66/130](https://www.tcgplayer.com/product/90200)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2494,7 +4958,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/90198_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Unown [A] 65/130](https://www.tcgplayer.com/product/90198)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2558,7 +5086,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90196_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Unown [A] (14)](https://www.tcgplayer.com/product/90196)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $117.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2622,7 +5214,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/90194_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Unown (!) 42/146](https://www.tcgplayer.com/product/90194)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $25.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2686,7 +5342,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/90192_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Unown (Y)](https://www.tcgplayer.com/product/90192)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $61.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2750,7 +5470,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90190_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Unown (W)](https://www.tcgplayer.com/product/90190)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $45.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2814,7 +5598,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/90188_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Unown (U)](https://www.tcgplayer.com/product/90188)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $38.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2878,7 +5726,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/90186_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Unown (S)](https://www.tcgplayer.com/product/90186)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $61.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2942,7 +5854,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/90184_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Unown (Q)](https://www.tcgplayer.com/product/90184)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $37.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3006,7 +5982,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BY\|300](https://tcgplayer-cdn.tcgplayer.com/product/90182_in_1000x1000.jpg) | **Design:** BY<br>**Card #:** [Unown (O)](https://www.tcgplayer.com/product/90182)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $36.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3070,7 +6110,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/90180_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Unown (M)](https://www.tcgplayer.com/product/90180)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $51.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3134,7 +6238,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/90178_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Unown (K)](https://www.tcgplayer.com/product/90178)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $55.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3198,7 +6366,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/90176_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Unown (I)](https://www.tcgplayer.com/product/90176)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $64.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3262,7 +6494,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/90174_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Unown (G)](https://www.tcgplayer.com/product/90174)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $52.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3326,7 +6622,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/90172_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Unown (E)](https://www.tcgplayer.com/product/90172)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $51.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3390,7 +6750,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90170_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Unown (C)](https://www.tcgplayer.com/product/90170)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $46.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3454,7 +6878,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/90168_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Unown (A)](https://www.tcgplayer.com/product/90168)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $58.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3518,7 +7006,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/90166_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Unown (!)](https://www.tcgplayer.com/product/90166)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $45.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3582,7 +7134,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90164_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Unown 40/90](https://www.tcgplayer.com/product/90164)<br>**Set:** Undaunted<br>**Rarity:** Uncommon ◆<br>**Market:** $2.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3646,7 +7262,71 @@ Unique designs: **97**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/90162_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Unown (54)](https://www.tcgplayer.com/product/90162)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

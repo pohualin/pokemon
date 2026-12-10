@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex - 136/182](https://www.tcgplayer.com/product/704429)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.37 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex 136/182](https://www.tcgplayer.com/product/630823)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex - 136/182](https://www.tcgplayer.com/product/704429)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marnie's Grimmsnarl ex 136/182](https://www.tcgplayer.com/product/630823)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567322_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grimmsnarl 096/142](https://www.tcgplayer.com/product/567322)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676099_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie's Grimmsnarl ex 287/217](https://www.tcgplayer.com/product/676099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676099_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie's Grimmsnarl ex 287/217](https://www.tcgplayer.com/product/676099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263812_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grimmsnarl 094/172](https://www.tcgplayer.com/product/263812)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232511_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grimmsnarl VMAX SV117/SV122](https://www.tcgplayer.com/product/232511)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.30 |
 
 
 
@@ -606,7 +1149,8 @@ Unique designs: **13**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grimmsnarl V SV116/SV122](https://www.tcgplayer.com/product/232510)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.45 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232511_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grimmsnarl VMAX SV117/SV122](https://www.tcgplayer.com/product/232511)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.33 |
 
 
 
@@ -638,7 +1182,135 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232466_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grimmsnarl SV085/SV122](https://www.tcgplayer.com/product/232466)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grimmsnarl V SV116/SV122](https://www.tcgplayer.com/product/232510)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232466_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grimmsnarl SV085/SV122](https://www.tcgplayer.com/product/232466)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **13**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219429_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grimmsnarl VMAX 115/189](https://www.tcgplayer.com/product/219429)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.98 |
 
 
 
@@ -734,7 +1405,104 @@ Unique designs: **13**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219428_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Grimmsnarl V 114/189](https://www.tcgplayer.com/product/219428)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.93 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219429_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grimmsnarl VMAX 115/189](https://www.tcgplayer.com/product/219429)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/219428_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Grimmsnarl V 114/189](https://www.tcgplayer.com/product/219428)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213221_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Grimmsnarl 125/192](https://www.tcgplayer.com/product/213221)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675962_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dratini (Energy Symbol Pattern) 150/217](https://www.tcgplayer.com/product/677109)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675962_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dratini (Love Ball) 150/217](https://www.tcgplayer.com/product/676969)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675962_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dratini 150/217](https://www.tcgplayer.com/product/675962)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675962_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dratini (Love Ball) 150/217](https://www.tcgplayer.com/product/676969)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675962_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dratini 150/217](https://www.tcgplayer.com/product/675962)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/175439_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dratini (35)](https://www.tcgplayer.com/product/175439)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509636_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dratini 157/197](https://www.tcgplayer.com/product/509636)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509636_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dratini 157/197](https://www.tcgplayer.com/product/509636)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/209529_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dratini - 91/146 (City Championships) [Staff] 091/146](https://www.tcgplayer.com/product/221172)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $199.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195143_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dratini (148)](https://www.tcgplayer.com/product/195143)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/183904_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dratini (117)](https://www.tcgplayer.com/product/183904)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183903_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dratini (116)](https://www.tcgplayer.com/product/183903)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183903_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dratini (116)](https://www.tcgplayer.com/product/183903)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/175438_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dratini (34)](https://www.tcgplayer.com/product/175438)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **32**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126966_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dratini 94/149](https://www.tcgplayer.com/product/126966)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126966_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dratini 94/149](https://www.tcgplayer.com/product/126966)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42367_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dratini 026/102](https://www.tcgplayer.com/product/42367)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85291_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Erika's Dratini 042/132](https://www.tcgplayer.com/product/85291)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $16.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84941_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dratini - 066/113 (Delta Species)](https://www.tcgplayer.com/product/84941)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $4.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **32**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84939_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dratini 81/116](https://www.tcgplayer.com/product/84939)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84939_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dratini 81/116](https://www.tcgplayer.com/product/84939)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **32**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84937_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dratini (1)](https://www.tcgplayer.com/product/84937)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $6.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84937_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dratini (1)](https://www.tcgplayer.com/product/84937)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $6.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **32**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84935_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dratini 91/146](https://www.tcgplayer.com/product/84935)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $11.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84935_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dratini 91/146](https://www.tcgplayer.com/product/84935)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $10.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84933_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dratini - 052/109](https://www.tcgplayer.com/product/84933)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $3.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,6 +2718,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84931_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dratini 107/165](https://www.tcgplayer.com/product/84931)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $14.78 |
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **32**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84930_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Dratini 072/110](https://www.tcgplayer.com/product/84930)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84930_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Dratini 072/110](https://www.tcgplayer.com/product/84930)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,6 +2910,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84928_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dratini 53/82](https://www.tcgplayer.com/product/84928)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $4.58 |
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/42477_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Dratini 038/130](https://www.tcgplayer.com/product/42477)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

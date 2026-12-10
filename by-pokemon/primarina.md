@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704777_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Primarina - 020/084 (What's Your Favorite Stamp)](https://www.tcgplayer.com/product/705526)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $54.63 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704777_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Primarina - 020/084](https://www.tcgplayer.com/product/704777)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704777_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Primarina - 020/084 (What's Your Favorite Stamp)](https://www.tcgplayer.com/product/705526)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $61.83 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704845_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Primarina - 088/084](https://www.tcgplayer.com/product/704845)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704777_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Primarina - 020/084](https://www.tcgplayer.com/product/704777)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704845_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Primarina - 088/084](https://www.tcgplayer.com/product/704845)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/130326_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Primarina - 041/149 (Cracked Ice Holo)](https://www.tcgplayer.com/product/131304)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.28 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/130326_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Primarina - 41/149 (Pokemon League) 041/149](https://www.tcgplayer.com/product/130326)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/130326_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Primarina - 41/149 (Pokemon League) 041/149](https://www.tcgplayer.com/product/130326)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/133820_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Primarina GX - SM39](https://www.tcgplayer.com/product/133820)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $24.93 |
 
 
 
@@ -574,7 +1085,8 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131056_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Primarina GX (Secret) 149/145](https://www.tcgplayer.com/product/131056)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $46.23 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/133820_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Primarina GX - SM39](https://www.tcgplayer.com/product/133820)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $25.72 |
 
 
 
@@ -606,7 +1118,135 @@ Unique designs: **8**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126913_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primarina GX 42/149](https://www.tcgplayer.com/product/126913)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131056_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Primarina GX (Secret) 149/145](https://www.tcgplayer.com/product/131056)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $45.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126913_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primarina GX 42/149](https://www.tcgplayer.com/product/126913)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -639,6 +1279,38 @@ Unique designs: **8**
 
 
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126912_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Primarina 41/149](https://www.tcgplayer.com/product/126912)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

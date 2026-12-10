@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **39** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684461_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bulbasaur - 037](https://www.tcgplayer.com/product/684461)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.20 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654340_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bulbasaur (Pokemon Day 2026) 001/132](https://www.tcgplayer.com/product/678169)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $41.48 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684461_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bulbasaur - 037](https://www.tcgplayer.com/product/684461)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.63 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654340_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bulbasaur - 001/132](https://www.tcgplayer.com/product/654340)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bulbasaur - 133/132 (Mega Evolution Stamped)](https://www.tcgplayer.com/product/654703)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.35 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654340_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bulbasaur (Pokemon Day 2026) 001/132](https://www.tcgplayer.com/product/678169)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $41.55 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bulbasaur - 133/132](https://www.tcgplayer.com/product/654472)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.69 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bulbasaur - 001/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587935)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $2.98 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654340_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bulbasaur - 001/132](https://www.tcgplayer.com/product/654340)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -510,7 +795,6 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bulbasaur - 001/165 (Best Buy Exclusive)](https://www.tcgplayer.com/product/517558)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $35.34 |
 
 
 
@@ -542,11 +826,11 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bulbasaur - 001/165](https://www.tcgplayer.com/product/502552)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bulbasaur - 133/132 (Mega Evolution Stamped)](https://www.tcgplayer.com/product/654703)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.31 |
 
 
 
@@ -574,7 +858,6 @@ Unique designs: **32**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567418_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bulbasaur 143/142](https://www.tcgplayer.com/product/567418)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $78.87 |
 
 
 
@@ -606,12 +889,12 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527883_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bulbasaur 001/034](https://www.tcgplayer.com/product/527883)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $18.44 |
 
 
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bulbasaur - 133/132](https://www.tcgplayer.com/product/654472)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.34 |
 
 
 
@@ -638,7 +921,6 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/517271_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bulbasaur - 046 (Cosmos Holo)](https://www.tcgplayer.com/product/517271)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.55 |
 
 
 
@@ -670,13 +952,13 @@ Unique designs: **32**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516997_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bulbasaur - 166/165](https://www.tcgplayer.com/product/516997)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $57.33 |
 
 
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bulbasaur - 001/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587935)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $3.06 |
 
 
 
@@ -702,7 +984,6 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/485843_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Bulbasaur (Illustration Contest 2022) SWSH303](https://www.tcgplayer.com/product/485843)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $74.83 |
 
 
 
@@ -734,7 +1015,494 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/275828_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bulbasaur - SWSH231](https://www.tcgplayer.com/product/275828)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.09 |
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bulbasaur - 001/165 (Best Buy Exclusive)](https://www.tcgplayer.com/product/517558)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $35.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502552_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bulbasaur - 001/165](https://www.tcgplayer.com/product/502552)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567418_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bulbasaur 143/142](https://www.tcgplayer.com/product/567418)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $78.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/527883_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bulbasaur 001/034](https://www.tcgplayer.com/product/527883)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $18.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/517271_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bulbasaur - 046 (Cosmos Holo)](https://www.tcgplayer.com/product/517271)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516997_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bulbasaur - 166/165](https://www.tcgplayer.com/product/516997)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $56.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/485843_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Bulbasaur (Illustration Contest 2022) SWSH303](https://www.tcgplayer.com/product/485843)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $75.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/275828_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bulbasaur - SWSH231](https://www.tcgplayer.com/product/275828)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **32**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232316_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bulbasaur - 1/25 001/025](https://www.tcgplayer.com/product/232316)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232316_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bulbasaur - 1/25 001/025](https://www.tcgplayer.com/product/232316)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/42387_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bulbasaur 044/102](https://www.tcgplayer.com/product/107041)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $287.57 |
 
 
@@ -894,7 +1758,6 @@ Unique designs: **32**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/42387_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bulbasaur 044/102](https://www.tcgplayer.com/product/42387)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $6.49 |
 
 
 
@@ -926,7 +1789,8 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/188320_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bulbasaur - SM198 (Detective Pikachu Stamped)](https://www.tcgplayer.com/product/206824)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $20.68 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/42387_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bulbasaur 044/102](https://www.tcgplayer.com/product/42387)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $6.46 |
 
 
 
@@ -958,7 +1822,135 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/188320_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bulbasaur - SM198 (In-Store Event Promo)](https://www.tcgplayer.com/product/188320)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $23.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/188320_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bulbasaur - SM198 (Detective Pikachu Stamped)](https://www.tcgplayer.com/product/206824)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $20.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/188320_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bulbasaur - SM198 (In-Store Event Promo)](https://www.tcgplayer.com/product/188320)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $23.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,6 +2014,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/186001_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bulbasaur (Holo Common) 1/18](https://www.tcgplayer.com/product/186001)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $1.10 |
 
 
@@ -1054,7 +2078,6 @@ Unique designs: **32**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/155082_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bulbasaur - 1/108 (Build-A-Bear Workshop Exclusive) 001/108](https://www.tcgplayer.com/product/155082)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $60.10 |
 
 
 
@@ -1086,7 +2109,104 @@ Unique designs: **32**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146653_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bulbasaur 1/73](https://www.tcgplayer.com/product/146653)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $1.00 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/155082_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bulbasaur - 1/108 (Build-A-Bear Workshop Exclusive) 001/108](https://www.tcgplayer.com/product/155082)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $64.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146653_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bulbasaur 1/73](https://www.tcgplayer.com/product/146653)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **32**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84036_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bulbasaur 1/108](https://www.tcgplayer.com/product/84036)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $8.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84036_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bulbasaur 1/108](https://www.tcgplayer.com/product/84036)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $8.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84034_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Bulbasaur 77/132](https://www.tcgplayer.com/product/84034)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $5.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84032_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Bulbasaur - 045/100](https://www.tcgplayer.com/product/84032)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $11.22 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **32**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84031_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Bulbasaur 012/17](https://www.tcgplayer.com/product/84031)<br>**Set:** POP Series 2<br>**Rarity:** Common ●<br>**Market:** $49.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84031_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Bulbasaur 012/17](https://www.tcgplayer.com/product/84031)<br>**Set:** POP Series 2<br>**Rarity:** Common ●<br>**Market:** $49.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,6 +2718,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84029_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Bulbasaur - 054/112](https://www.tcgplayer.com/product/84029)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $14.61 |
 
 
@@ -1406,7 +2782,6 @@ Unique designs: **32**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84028_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Bulbasaur 39/95](https://www.tcgplayer.com/product/84028)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $23.88 |
 
 
 
@@ -1438,7 +2813,104 @@ Unique designs: **32**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84027_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Bulbasaur (95) 095/165](https://www.tcgplayer.com/product/84027)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $81.59 |
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84028_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Bulbasaur 39/95](https://www.tcgplayer.com/product/84028)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $24.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84027_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Bulbasaur (95) 095/165](https://www.tcgplayer.com/product/84027)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $82.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,6 +2974,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84025_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Bulbasaur 068/110](https://www.tcgplayer.com/product/84025)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $9.07 |
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/42486_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Bulbasaur 067/130](https://www.tcgplayer.com/product/42486)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $5.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

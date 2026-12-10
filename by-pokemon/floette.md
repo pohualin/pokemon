@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.65 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693512_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Floette ex - 101/086](https://www.tcgplayer.com/product/693512)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.25 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693512_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Floette ex - 101/086](https://www.tcgplayer.com/product/693512)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **13**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550131_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Floette 087/167](https://www.tcgplayer.com/product/550131)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550131_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Floette 087/167](https://www.tcgplayer.com/product/550131)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Floette 072/203](https://www.tcgplayer.com/product/246852)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **13**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201196_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floette 151/236](https://www.tcgplayer.com/product/201196)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201196_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floette 151/236](https://www.tcgplayer.com/product/201196)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floette - 102/162 (Pokemon League)](https://www.tcgplayer.com/product/153306)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $13.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123479_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Floette XY139](https://www.tcgplayer.com/product/123479)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123479_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Floette XY139](https://www.tcgplayer.com/product/123479)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $2.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/91202_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Floette (65)](https://www.tcgplayer.com/product/91202)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 
 
@@ -734,7 +1438,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/91201_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Floette (64)](https://www.tcgplayer.com/product/91201)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

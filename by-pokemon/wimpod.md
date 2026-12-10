@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727570_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wimpod 010/103](https://www.tcgplayer.com/product/727570)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wimpod 025/086](https://www.tcgplayer.com/product/693562)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727570_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wimpod 010/103](https://www.tcgplayer.com/product/727570)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wimpod - 191/182](https://www.tcgplayer.com/product/523872)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wimpod 025/086](https://www.tcgplayer.com/product/693562)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wimpod - 191/182](https://www.tcgplayer.com/product/523872)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wimpod - 047/182](https://www.tcgplayer.com/product/523656)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138286_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wimpod - 2017 (Naoko Suzuki) 16/147](https://www.tcgplayer.com/product/481929)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/274457_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wimpod 025/078](https://www.tcgplayer.com/product/274457)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197741_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wimpod SV4/SV94](https://www.tcgplayer.com/product/197741)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.02 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194973_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wimpod 50/236](https://www.tcgplayer.com/product/194973)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197741_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wimpod SV4/SV94](https://www.tcgplayer.com/product/197741)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194973_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wimpod 50/236](https://www.tcgplayer.com/product/194973)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130693_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wimpod 8/145](https://www.tcgplayer.com/product/130693)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

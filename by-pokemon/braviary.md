@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **12** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675986_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Braviary (Poke Ball) 174/217](https://www.tcgplayer.com/product/676987)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -382,7 +701,8 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675986_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Braviary 174/217](https://www.tcgplayer.com/product/675986)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675986_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Braviary (Poke Ball) 174/217](https://www.tcgplayer.com/product/676987)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -414,7 +734,135 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary (Poke Ball Pattern) 078/086](https://www.tcgplayer.com/product/642432)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675986_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Braviary 174/217](https://www.tcgplayer.com/product/675986)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary (Poke Ball Pattern) 078/086](https://www.tcgplayer.com/product/642432)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **14**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary 078/086](https://www.tcgplayer.com/product/642192)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -510,7 +957,8 @@ Unique designs: **14**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642272_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Braviary - 155/086](https://www.tcgplayer.com/product/642272)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.19 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642192_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Braviary 078/086](https://www.tcgplayer.com/product/642192)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 
 
 
@@ -542,7 +990,135 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Braviary - 214/191](https://www.tcgplayer.com/product/589879)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642272_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Braviary - 155/086](https://www.tcgplayer.com/product/642272)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589879_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Braviary - 214/191](https://www.tcgplayer.com/product/589879)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451798_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hisuian Braviary 149/195](https://www.tcgplayer.com/product/451798)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246877_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Braviary 137/203](https://www.tcgplayer.com/product/246877)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **14**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/121219_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Braviary 93/114](https://www.tcgplayer.com/product/121219)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -766,7 +1469,104 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/107249_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Braviary 130/162](https://www.tcgplayer.com/product/107249)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/121219_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Braviary 93/114](https://www.tcgplayer.com/product/121219)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/107249_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Braviary 130/162](https://www.tcgplayer.com/product/107249)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83951_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Braviary 112/124](https://www.tcgplayer.com/product/83951)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83950_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Braviary 88/98](https://www.tcgplayer.com/product/83950)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $2.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

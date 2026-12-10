@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730422_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hawlucha 007/015](https://www.tcgplayer.com/product/730422)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $0.54 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684428_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hawlucha 046/088](https://www.tcgplayer.com/product/684428)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730422_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hawlucha 007/015](https://www.tcgplayer.com/product/730422)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $0.51 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676095_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Hawlucha ex - 283/217](https://www.tcgplayer.com/product/676095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $37.28 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **23**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676080_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Hawlucha ex - 268/217](https://www.tcgplayer.com/product/676080)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $3.34 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684428_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hawlucha 046/088](https://www.tcgplayer.com/product/684428)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675928_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Hawlucha ex - 116/217](https://www.tcgplayer.com/product/675928)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676095_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Hawlucha ex - 283/217](https://www.tcgplayer.com/product/676095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $37.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676080_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Hawlucha ex - 268/217](https://www.tcgplayer.com/product/676080)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/675928_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Hawlucha ex - 116/217](https://www.tcgplayer.com/product/675928)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/488007_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hawlucha - 118/198 (Non-Holo)](https://www.tcgplayer.com/product/583734)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/488007_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hawlucha 118/198](https://www.tcgplayer.com/product/488007)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
@@ -606,8 +1149,8 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610444_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hawlucha (Master Ball Pattern) 089/131](https://www.tcgplayer.com/product/610703)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $1.36 |
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/488007_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hawlucha 118/198](https://www.tcgplayer.com/product/488007)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -638,7 +1181,6 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610444_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hawlucha (Poke Ball Pattern) 089/131](https://www.tcgplayer.com/product/610602)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
 
 
 
@@ -670,9 +1212,9 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610444_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hawlucha 089/131](https://www.tcgplayer.com/product/610444)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610444_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hawlucha (Master Ball Pattern) 089/131](https://www.tcgplayer.com/product/610703)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
 
 
 
@@ -702,7 +1244,6 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550151_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hawlucha 107/167](https://www.tcgplayer.com/product/550151)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -734,7 +1275,234 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/534755_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hawlucha 175/091](https://www.tcgplayer.com/product/534755)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.10 |
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610444_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hawlucha (Poke Ball Pattern) 089/131](https://www.tcgplayer.com/product/610602)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610444_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hawlucha 089/131](https://www.tcgplayer.com/product/610444)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550151_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hawlucha 107/167](https://www.tcgplayer.com/product/550151)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/534755_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hawlucha 175/091](https://www.tcgplayer.com/product/534755)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **23**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/487755_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hawlucha - 007 (Prerelease)](https://www.tcgplayer.com/product/487755)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/487755_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hawlucha - 007 (Prerelease)](https://www.tcgplayer.com/product/487755)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **23**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272282_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Radiant Hawlucha 081/189](https://www.tcgplayer.com/product/272282)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272282_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Radiant Hawlucha 081/189](https://www.tcgplayer.com/product/272282)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/92240_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Hawlucha 63/111](https://www.tcgplayer.com/product/92240)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $0.73 |
 
 
@@ -958,7 +1886,6 @@ Unique designs: **23**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/451752_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hawlucha 098/195](https://www.tcgplayer.com/product/451752)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -990,8 +1917,8 @@ Unique designs: **23**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263850_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hawlucha 127/172](https://www.tcgplayer.com/product/263850)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/451752_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Hawlucha 098/195](https://www.tcgplayer.com/product/451752)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -1022,7 +1949,6 @@ Unique designs: **23**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253315_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hawlucha 216/264](https://www.tcgplayer.com/product/253315)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -1054,7 +1980,169 @@ Unique designs: **23**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/213248_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hawlucha 148/192](https://www.tcgplayer.com/product/213248)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263850_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Hawlucha 127/172](https://www.tcgplayer.com/product/263850)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/253315_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hawlucha 216/264](https://www.tcgplayer.com/product/253315)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/213248_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Hawlucha 148/192](https://www.tcgplayer.com/product/213248)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **23**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/141251_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hawlucha - 63/111 (Cosmos Holo) 063/111](https://www.tcgplayer.com/product/141251)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $7.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/141251_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Hawlucha - 63/111 (Cosmos Holo) 063/111](https://www.tcgplayer.com/product/141251)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $6.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/117808_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Hawlucha 48/124](https://www.tcgplayer.com/product/117808)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,6 +2462,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/98075_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Hawlucha 39/108](https://www.tcgplayer.com/product/98075)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/92241_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Hawlucha EX 64/111](https://www.tcgplayer.com/product/92241)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

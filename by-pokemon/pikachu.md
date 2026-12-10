@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **307** across **113** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **244**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **244**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730419_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pikachu 004/015](https://www.tcgplayer.com/product/730419)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730419_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pikachu 004/015](https://www.tcgplayer.com/product/730419)<br>**Set:** McDonald's Promos 2026<br>**Rarity:** Promo<br>**Market:** $3.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **244**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/712963_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikachu - 093](https://www.tcgplayer.com/product/712963)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.71 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **244**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716318_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pikachu - 052/128](https://www.tcgplayer.com/product/716318)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.50 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/712963_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikachu - 093](https://www.tcgplayer.com/product/712963)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.72 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **244**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/716317_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pikachu - 051/128](https://www.tcgplayer.com/product/716317)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.48 |
 
 
 
@@ -478,9 +828,9 @@ Unique designs: **244**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/716316_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pikachu - 048/128](https://www.tcgplayer.com/product/716316)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.41 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716318_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pikachu - 052/128](https://www.tcgplayer.com/product/716318)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.34 |
 
 
 
@@ -510,7 +860,6 @@ Unique designs: **244**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/716315_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pikachu - 046/128](https://www.tcgplayer.com/product/716315)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.45 |
 
 
 
@@ -542,10 +891,10 @@ Unique designs: **244**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/716314_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pikachu - 045/128](https://www.tcgplayer.com/product/716314)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.45 |
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/716317_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pikachu - 051/128](https://www.tcgplayer.com/product/716317)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.39 |
 
 
 
@@ -574,7 +923,6 @@ Unique designs: **244**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/716313_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pikachu - 035/128](https://www.tcgplayer.com/product/716313)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.44 |
 
 
 
@@ -606,11 +954,11 @@ Unique designs: **244**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/716312_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pikachu - 031/128](https://www.tcgplayer.com/product/716312)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.39 |
 
 
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/716316_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pikachu - 048/128](https://www.tcgplayer.com/product/716316)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.47 |
 
 
 
@@ -638,7 +986,331 @@ Unique designs: **244**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/716311_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pikachu - 029/128](https://www.tcgplayer.com/product/716311)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/716315_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pikachu - 046/128](https://www.tcgplayer.com/product/716315)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/716314_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pikachu - 045/128](https://www.tcgplayer.com/product/716314)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/716313_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pikachu - 035/128](https://www.tcgplayer.com/product/716313)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/716312_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pikachu - 031/128](https://www.tcgplayer.com/product/716312)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/716311_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pikachu - 029/128](https://www.tcgplayer.com/product/716311)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **244**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/716309_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pikachu - 024/128](https://www.tcgplayer.com/product/716309)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.45 |
 
 
 
@@ -734,7 +1405,8 @@ Unique designs: **244**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/716194_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pikachu 58/102](https://www.tcgplayer.com/product/716194)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $13.24 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/716309_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pikachu - 024/128](https://www.tcgplayer.com/product/716309)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.44 |
 
 
 
@@ -766,7 +1438,135 @@ Unique designs: **244**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/714373)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $20.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/716194_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pikachu 58/102](https://www.tcgplayer.com/product/716194)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $12.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/714373)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $20.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,6 @@ Unique designs: **244**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/183804)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.34 |
 
 
 
@@ -862,8 +1661,8 @@ Unique designs: **244**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/713257_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pikachu ex - 107 (30th Celebration)](https://www.tcgplayer.com/product/713257)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $17.75 |
 
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/183804)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.49 |
 
 
 
@@ -894,7 +1693,6 @@ Unique designs: **244**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/713256_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pikachu ex - 109 (30th Celebration)](https://www.tcgplayer.com/product/713256)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $18.34 |
 
 
 
@@ -926,9 +1724,9 @@ Unique designs: **244**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/712954_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pikachu ex - 150/128](https://www.tcgplayer.com/product/712954)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.78 |
 
 
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/713257_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pikachu ex - 107 (30th Celebration)](https://www.tcgplayer.com/product/713257)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $16.41 |
 
 
 
@@ -958,7 +1756,6 @@ Unique designs: **244**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pikachu ex - 149/128](https://www.tcgplayer.com/product/712953)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.50 |
 
 
 
@@ -990,10 +1787,10 @@ Unique designs: **244**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/712952_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Pikachu ex - 054/128](https://www.tcgplayer.com/product/712952)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.71 |
 
 
 
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/713256_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pikachu ex - 109 (30th Celebration)](https://www.tcgplayer.com/product/713256)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $16.38 |
 
 
 
@@ -1022,7 +1819,6 @@ Unique designs: **244**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/712951_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pikachu ex - 053/128](https://www.tcgplayer.com/product/712951)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.60 |
 
 
 
@@ -1054,11 +1850,11 @@ Unique designs: **244**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/712950_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pikachu - 050/128](https://www.tcgplayer.com/product/712950)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.53 |
 
 
 
 
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/712954_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pikachu ex - 150/128](https://www.tcgplayer.com/product/712954)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.52 |
 
 
 
@@ -1086,7 +1882,6 @@ Unique designs: **244**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/712949_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Pikachu - 049/128](https://www.tcgplayer.com/product/712949)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.41 |
 
 
 
@@ -1118,12 +1913,12 @@ Unique designs: **244**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/712948_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Pikachu - 044/128](https://www.tcgplayer.com/product/712948)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.42 |
 
 
 
 
 
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pikachu ex - 149/128](https://www.tcgplayer.com/product/712953)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.32 |
 
 
 
@@ -1150,7 +1945,6 @@ Unique designs: **244**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/712947_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Pikachu - 043/128](https://www.tcgplayer.com/product/712947)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.60 |
 
 
 
@@ -1182,13 +1976,13 @@ Unique designs: **244**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/712946_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Pikachu - 042/128](https://www.tcgplayer.com/product/712946)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.44 |
 
 
 
 
 
 
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/712952_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Pikachu ex - 054/128](https://www.tcgplayer.com/product/712952)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.81 |
 
 
 
@@ -1214,7 +2008,6 @@ Unique designs: **244**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/712945_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Pikachu - 041/128](https://www.tcgplayer.com/product/712945)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.41 |
 
 
 
@@ -1246,7 +2039,6 @@ Unique designs: **244**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/712944_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Pikachu - 040/128](https://www.tcgplayer.com/product/712944)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $2.24 |
 
 
 
@@ -1254,6 +2046,7 @@ Unique designs: **244**
 
 
 
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/712951_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pikachu ex - 053/128](https://www.tcgplayer.com/product/712951)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
 
 
 
@@ -1278,7 +2071,6 @@ Unique designs: **244**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/712943_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Pikachu - 039/128](https://www.tcgplayer.com/product/712943)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.57 |
 
 
 
@@ -1310,7 +2102,6 @@ Unique designs: **244**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/712942_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Pikachu - 038/128](https://www.tcgplayer.com/product/712942)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.44 |
 
 
 
@@ -1319,6 +2110,7 @@ Unique designs: **244**
 
 
 
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/712950_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pikachu - 050/128](https://www.tcgplayer.com/product/712950)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.41 |
 
 
 
@@ -1342,7 +2134,6 @@ Unique designs: **244**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/712941_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Pikachu - 034/128](https://www.tcgplayer.com/product/712941)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.47 |
 
 
 
@@ -1374,7 +2165,6 @@ Unique designs: **244**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/712940_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Pikachu - 033/128](https://www.tcgplayer.com/product/712940)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.48 |
 
 
 
@@ -1384,6 +2174,7 @@ Unique designs: **244**
 
 
 
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/712949_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Pikachu - 049/128](https://www.tcgplayer.com/product/712949)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.38 |
 
 
 
@@ -1406,7 +2197,6 @@ Unique designs: **244**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/712939_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Pikachu - 032/128](https://www.tcgplayer.com/product/712939)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.57 |
 
 
 
@@ -1438,7 +2228,6 @@ Unique designs: **244**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/712938_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Pikachu - 030/128](https://www.tcgplayer.com/product/712938)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.44 |
 
 
 
@@ -1449,6 +2238,7 @@ Unique designs: **244**
 
 
 
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/712948_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Pikachu - 044/128](https://www.tcgplayer.com/product/712948)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.39 |
 
 
 
@@ -1470,7 +2260,6 @@ Unique designs: **244**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/712937_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Pikachu - 028/128](https://www.tcgplayer.com/product/712937)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.53 |
 
 
 
@@ -1502,7 +2291,6 @@ Unique designs: **244**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/712936_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Pikachu - 026/128](https://www.tcgplayer.com/product/712936)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.42 |
 
 
 
@@ -1514,6 +2302,7 @@ Unique designs: **244**
 
 
 
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/712947_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Pikachu - 043/128](https://www.tcgplayer.com/product/712947)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.66 |
 
 
 
@@ -1534,7 +2323,6 @@ Unique designs: **244**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/712935_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Pikachu - 025/128](https://www.tcgplayer.com/product/712935)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.35 |
 
 
 
@@ -1566,7 +2354,819 @@ Unique designs: **244**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/712934_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Pikachu - 023/128](https://www.tcgplayer.com/product/712934)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/712946_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Pikachu - 042/128](https://www.tcgplayer.com/product/712946)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/712945_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Pikachu - 041/128](https://www.tcgplayer.com/product/712945)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/712944_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Pikachu - 040/128](https://www.tcgplayer.com/product/712944)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/712943_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Pikachu - 039/128](https://www.tcgplayer.com/product/712943)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/712942_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Pikachu - 038/128](https://www.tcgplayer.com/product/712942)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/712941_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Pikachu - 034/128](https://www.tcgplayer.com/product/712941)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/712940_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Pikachu - 033/128](https://www.tcgplayer.com/product/712940)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/712939_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Pikachu - 032/128](https://www.tcgplayer.com/product/712939)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/712938_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Pikachu - 030/128](https://www.tcgplayer.com/product/712938)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/712937_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Pikachu - 028/128](https://www.tcgplayer.com/product/712937)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/712936_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Pikachu - 026/128](https://www.tcgplayer.com/product/712936)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/712935_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Pikachu - 025/128](https://www.tcgplayer.com/product/712935)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/712934_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Pikachu - 023/128](https://www.tcgplayer.com/product/712934)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,6 @@ Unique designs: **244**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/88092_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Pikachu 015/017](https://www.tcgplayer.com/product/88092)<br>**Set:** POP Series 9<br>**Rarity:** Common ●<br>**Market:** $26.08 |
 
 
 
@@ -1662,8 +3261,8 @@ Unique designs: **244**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/696682_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Pikachu - 047/128](https://www.tcgplayer.com/product/696682)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.49 |
 
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/88092_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Pikachu 015/017](https://www.tcgplayer.com/product/88092)<br>**Set:** POP Series 9<br>**Rarity:** Common ●<br>**Market:** $26.59 |
 
 
 
@@ -1694,7 +3293,6 @@ Unique designs: **244**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/696681_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Pikachu - 037/128](https://www.tcgplayer.com/product/696681)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.43 |
 
 
 
@@ -1726,7 +3324,169 @@ Unique designs: **244**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/696680_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Pikachu - 036/128](https://www.tcgplayer.com/product/696680)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.72 |
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/696682_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Pikachu - 047/128](https://www.tcgplayer.com/product/696682)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/696681_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Pikachu - 037/128](https://www.tcgplayer.com/product/696681)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/696680_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Pikachu - 036/128](https://www.tcgplayer.com/product/696680)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Pikachu Rare Pikachu head<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,6 +3550,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/528365_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Pikachu (Asia Championship Series 23-24) 101](https://www.tcgplayer.com/product/681225)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** — |
 
 
@@ -1822,7 +3614,6 @@ Unique designs: **244**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/528365_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Pikachu - 101](https://www.tcgplayer.com/product/528365)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $35.08 |
 
 
 
@@ -1854,7 +3645,104 @@ Unique designs: **244**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/675867_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Pikachu (Energy Symbol Pattern) 055/217](https://www.tcgplayer.com/product/677037)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/528365_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Pikachu - 101](https://www.tcgplayer.com/product/528365)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $35.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/675867_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Pikachu (Energy Symbol Pattern) 055/217](https://www.tcgplayer.com/product/677037)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,6 @@ Unique designs: **244**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/675867_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Pikachu 055/217](https://www.tcgplayer.com/product/675867)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -1950,8 +3837,8 @@ Unique designs: **244**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/676089_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Pikachu ex - 277/217](https://www.tcgplayer.com/product/676089)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $194.89 |
 
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/675867_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Pikachu 055/217](https://www.tcgplayer.com/product/675867)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -1982,7 +3869,6 @@ Unique designs: **244**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/676088_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Pikachu ex - 276/217](https://www.tcgplayer.com/product/676088)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $532.93 |
 
 
 
@@ -2014,9 +3900,9 @@ Unique designs: **244**
 
 
 
-| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/675869_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Pikachu ex - 057/217](https://www.tcgplayer.com/product/675869)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.79 |
 
 
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/676089_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Pikachu ex - 277/217](https://www.tcgplayer.com/product/676089)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $194.97 |
 
 
 
@@ -2046,7 +3932,6 @@ Unique designs: **244**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/542795_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Pikachu (Pokemon Day 2026) 051/162](https://www.tcgplayer.com/product/673358)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $2.63 |
 
 
 
@@ -2078,10 +3963,10 @@ Unique designs: **244**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/542795_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Pikachu - 051/162 (Cosmos Holo)](https://www.tcgplayer.com/product/599656)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.03 |
 
 
 
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/676088_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Pikachu ex - 276/217](https://www.tcgplayer.com/product/676088)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $535.53 |
 
 
 
@@ -2110,7 +3995,266 @@ Unique designs: **244**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/542795_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Pikachu 051/162](https://www.tcgplayer.com/product/542795)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/675869_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Pikachu ex - 057/217](https://www.tcgplayer.com/product/675869)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/542795_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Pikachu (Pokemon Day 2026) 051/162](https://www.tcgplayer.com/product/673358)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $2.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/542795_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Pikachu - 051/162 (Cosmos Holo)](https://www.tcgplayer.com/product/599656)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/542795_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Pikachu 051/162](https://www.tcgplayer.com/product/542795)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4318,6 @@ Unique designs: **244**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517033_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Pikachu - 025/165 (Holiday Calendar)](https://www.tcgplayer.com/product/650942)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $3.85 |
 
 
 
@@ -2206,7 +4349,104 @@ Unique designs: **244**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517033_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Pikachu - 025/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587938)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $5.11 |
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517033_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Pikachu - 025/165 (Holiday Calendar)](https://www.tcgplayer.com/product/650942)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $3.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517033_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Pikachu - 025/165 (Reverse Cosmos Holo) (Costco Exclusive)](https://www.tcgplayer.com/product/587938)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $5.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2270,7 +4510,71 @@ Unique designs: **244**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517033_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Pikachu - 025/165](https://www.tcgplayer.com/product/517033)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517033_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Pikachu - 025/165](https://www.tcgplayer.com/product/517033)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2334,7 +4638,6 @@ Unique designs: **244**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/648631_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Pikachu - 225 (World Championship 2025)](https://www.tcgplayer.com/product/648631)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.46 |
 
 
 
@@ -2366,8 +4669,8 @@ Unique designs: **244**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/590025_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Pikachu ex - 057/191](https://www.tcgplayer.com/product/648703)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $25.20 |
 
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/648631_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Pikachu - 225 (World Championship 2025)](https://www.tcgplayer.com/product/648631)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.54 |
 
 
 
@@ -2398,7 +4701,6 @@ Unique designs: **244**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/590025_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Pikachu ex - 057/191](https://www.tcgplayer.com/product/590025)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.66 |
 
 
 
@@ -2430,7 +4732,169 @@ Unique designs: **244**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/620106_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Pikachu - 214 (Illustration Contest 2024)](https://www.tcgplayer.com/product/620106)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.68 |
+
+
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/590025_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Pikachu ex - 057/191](https://www.tcgplayer.com/product/648703)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $25.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/590025_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Pikachu ex - 057/191](https://www.tcgplayer.com/product/590025)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/620106_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Pikachu - 214 (Illustration Contest 2024)](https://www.tcgplayer.com/product/620106)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2494,7 +4958,6 @@ Unique designs: **244**
 
 
 
-| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/610534_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Pikachu ex - 179/131](https://www.tcgplayer.com/product/610534)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $40.82 |
 
 
 
@@ -2526,7 +4989,104 @@ Unique designs: **244**
 
 
 
-| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/610383_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Pikachu ex - 028/131](https://www.tcgplayer.com/product/610383)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.62 |
+
+| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/610534_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Pikachu ex - 179/131](https://www.tcgplayer.com/product/610534)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $40.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/610383_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Pikachu ex - 028/131](https://www.tcgplayer.com/product/610383)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2590,7 +5150,71 @@ Unique designs: **244**
 
 
 
-| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/534163_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Pikachu - 018/091 (Cosmos Holo)](https://www.tcgplayer.com/product/569132)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/534163_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Pikachu - 018/091 (Cosmos Holo)](https://www.tcgplayer.com/product/569132)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2654,6 +5278,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497473_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Pikachu (Rain City Showcase) 062/193](https://www.tcgplayer.com/product/593275)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $188.50 |
 
 
@@ -2686,7 +5342,6 @@ Unique designs: **244**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497473_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Pikachu 062/193](https://www.tcgplayer.com/product/515654)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 
 
 
@@ -2718,8 +5373,8 @@ Unique designs: **244**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497473_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Pikachu 062/193](https://www.tcgplayer.com/product/497473)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497473_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Pikachu 062/193](https://www.tcgplayer.com/product/515654)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
 
@@ -2750,7 +5405,6 @@ Unique designs: **244**
 
 
 
-| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/593169_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Pikachu ex - 247/191](https://www.tcgplayer.com/product/593169)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $60.57 |
 
 
 
@@ -2782,9 +5436,9 @@ Unique designs: **244**
 
 
 
-| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/590027_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Pikachu ex - 238/191](https://www.tcgplayer.com/product/590027)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $210.50 |
 
 
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/497473_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Pikachu 062/193](https://www.tcgplayer.com/product/497473)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -2814,7 +5468,6 @@ Unique designs: **244**
 
 
 
-| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/590026_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Pikachu ex - 219/191](https://www.tcgplayer.com/product/590026)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.66 |
 
 
 
@@ -2846,10 +5499,10 @@ Unique designs: **244**
 
 
 
-| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497474_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Pikachu ex (Holiday Calendar) 063/193](https://www.tcgplayer.com/product/565437)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $10.59 |
 
 
 
+| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/593169_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Pikachu ex - 247/191](https://www.tcgplayer.com/product/593169)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $60.54 |
 
 
 
@@ -2878,7 +5531,6 @@ Unique designs: **244**
 
 
 
-| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497474_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Pikachu ex 063/193](https://www.tcgplayer.com/product/497474)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.13 |
 
 
 
@@ -2910,7 +5562,299 @@ Unique designs: **244**
 
 
 
-| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/562088_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Pikachu - 190](https://www.tcgplayer.com/product/562088)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.01 |
+
+
+
+
+| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/590027_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Pikachu ex - 238/191](https://www.tcgplayer.com/product/590027)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $211.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/590026_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Pikachu ex - 219/191](https://www.tcgplayer.com/product/590026)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497474_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Pikachu ex (Holiday Calendar) 063/193](https://www.tcgplayer.com/product/565437)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $10.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497474_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Pikachu ex 063/193](https://www.tcgplayer.com/product/497474)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/562088_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Pikachu - 190](https://www.tcgplayer.com/product/562088)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2974,6 +5918,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246881_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Pikachu - 049/203 (Pokemon League)](https://www.tcgplayer.com/product/544181)<br>**Set:** League & Championship Cards<br>**Rarity:** Common ●<br>**Market:** $20.97 |
 
 
@@ -3006,7 +5982,6 @@ Unique designs: **244**
 
 
 
-| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246881_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Pikachu 049/203](https://www.tcgplayer.com/product/283805)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.43 |
 
 
 
@@ -3038,7 +6013,8 @@ Unique designs: **244**
 
 
 
-| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246881_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Pikachu 049/203](https://www.tcgplayer.com/product/246881)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246881_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Pikachu 049/203](https://www.tcgplayer.com/product/283805)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.44 |
 
 
 
@@ -3070,7 +6046,135 @@ Unique designs: **244**
 
 
 
-| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/542481_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Pikachu - 088](https://www.tcgplayer.com/product/542481)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $17.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246881_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Pikachu 049/203](https://www.tcgplayer.com/product/246881)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/542481_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Pikachu - 088](https://www.tcgplayer.com/product/542481)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $17.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3134,6 +6238,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/208362_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Pikachu - 065/202 (Reverse Cosmos Holo)](https://www.tcgplayer.com/product/253841)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $32.08 |
 
 
@@ -3166,7 +6302,71 @@ Unique designs: **244**
 
 
 
-| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/208362_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Pikachu 065/202](https://www.tcgplayer.com/product/208362)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/208362_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Pikachu 065/202](https://www.tcgplayer.com/product/208362)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3230,6 +6430,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/527943_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Pikachu 008/034](https://www.tcgplayer.com/product/527943)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $32.59 |
 
 
@@ -3262,7 +6494,71 @@ Unique designs: **244**
 
 
 
-| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/516517_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Pikachu 006/015](https://www.tcgplayer.com/product/516517)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $7.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/516517_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Pikachu 006/015](https://www.tcgplayer.com/product/516517)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $7.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3326,6 +6622,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/451703_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Pikachu 049/195](https://www.tcgplayer.com/product/451703)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 
 
@@ -3358,7 +6686,6 @@ Unique designs: **244**
 
 
 
-| ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/513721_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [Pikachu - 173/165](https://www.tcgplayer.com/product/513721)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $52.86 |
 
 
 
@@ -3390,8 +6717,8 @@ Unique designs: **244**
 
 
 
-| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/500263_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Pikachu - 027 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/500264)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $153.06 |
 
+| ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/513721_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [Pikachu - 173/165](https://www.tcgplayer.com/product/513721)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $52.38 |
 
 
 
@@ -3422,7 +6749,6 @@ Unique designs: **244**
 
 
 
-| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/500263_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Pikachu - 027](https://www.tcgplayer.com/product/500263)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $15.03 |
 
 
 
@@ -3454,9 +6780,9 @@ Unique designs: **244**
 
 
 
-| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226430_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Pikachu V - 043/185](https://www.tcgplayer.com/product/490543)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $299.03 |
 
 
+| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/500263_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Pikachu - 027 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/500264)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $152.79 |
 
 
 
@@ -3486,7 +6812,6 @@ Unique designs: **244**
 
 
 
-| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226430_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Pikachu V - 043/185 (#60 Pikachu Stamped)](https://www.tcgplayer.com/product/268213)<br>**Set:** Battle Academy 2022<br>**Rarity:** Holo Rare ★<br>**Market:** $4.57 |
 
 
 
@@ -3518,7 +6843,234 @@ Unique designs: **244**
 
 
 
-| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226430_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Pikachu V 043/185](https://www.tcgplayer.com/product/226430)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.30 |
+
+
+
+| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/500263_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Pikachu - 027](https://www.tcgplayer.com/product/500263)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $14.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226430_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Pikachu V - 043/185](https://www.tcgplayer.com/product/490543)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $315.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226430_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Pikachu V - 043/185 (#60 Pikachu Stamped)](https://www.tcgplayer.com/product/268213)<br>**Set:** Battle Academy 2022<br>**Rarity:** Holo Rare ★<br>**Market:** $4.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226430_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Pikachu V 043/185](https://www.tcgplayer.com/product/226430)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3582,7 +7134,71 @@ Unique designs: **244**
 
 
 
-| ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/250304_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Flying Pikachu V 006/025](https://www.tcgplayer.com/product/250304)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/250304_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Flying Pikachu V 006/025](https://www.tcgplayer.com/product/250304)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3646,7 +7262,71 @@ Unique designs: **244**
 
 
 
-| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/250305_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Flying Pikachu VMAX 007/025](https://www.tcgplayer.com/product/250305)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/250305_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Flying Pikachu VMAX 007/025](https://www.tcgplayer.com/product/250305)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3710,7 +7390,6 @@ Unique designs: **244**
 
 
 
-| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/478424_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Pikachu VMAX - SWSH286](https://www.tcgplayer.com/product/478424)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.00 |
 
 
 
@@ -3742,8 +7421,8 @@ Unique designs: **244**
 
 
 
-| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/478423_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Pikachu V - SWSH285](https://www.tcgplayer.com/product/478423)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.69 |
 
+| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/478424_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Pikachu VMAX - SWSH286](https://www.tcgplayer.com/product/478424)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.64 |
 
 
 
@@ -3774,7 +7453,6 @@ Unique designs: **244**
 
 
 
-| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/478103_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Pikachu (Secret) 160/159](https://www.tcgplayer.com/product/478103)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $35.97 |
 
 
 
@@ -3806,7 +7484,169 @@ Unique designs: **244**
 
 
 
-| ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/478058_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Pikachu GG30/GG70](https://www.tcgplayer.com/product/478058)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.60 |
+
+
+| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/478423_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Pikachu V - SWSH285](https://www.tcgplayer.com/product/478423)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/478103_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Pikachu (Secret) 160/159](https://www.tcgplayer.com/product/478103)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $36.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/478058_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Pikachu GG30/GG70](https://www.tcgplayer.com/product/478058)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3870,7 +7710,6 @@ Unique designs: **244**
 
 
 
-| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/226432_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Pikachu VMAX 044/185](https://www.tcgplayer.com/product/226432)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.47 |
 
 
 
@@ -3902,8 +7741,8 @@ Unique designs: **244**
 
 
 
-| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/284302_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Pikachu VMAX (Secret) TG29/TG30](https://www.tcgplayer.com/product/284302)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.09 |
 
+| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/226432_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Pikachu VMAX 044/185](https://www.tcgplayer.com/product/226432)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.37 |
 
 
 
@@ -3934,7 +7773,6 @@ Unique designs: **244**
 
 
 
-| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/284283_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Pikachu VMAX TG17/TG30](https://www.tcgplayer.com/product/284283)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $82.80 |
 
 
 
@@ -3966,9 +7804,9 @@ Unique designs: **244**
 
 
 
-| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/284278_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Pikachu V TG16/TG30](https://www.tcgplayer.com/product/284278)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $102.86 |
 
 
+| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/284302_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Pikachu VMAX (Secret) TG29/TG30](https://www.tcgplayer.com/product/284302)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.11 |
 
 
 
@@ -3998,7 +7836,6 @@ Unique designs: **244**
 
 
 
-| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/284258_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Pikachu TG05/TG30](https://www.tcgplayer.com/product/284258)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $38.70 |
 
 
 
@@ -4030,10 +7867,10 @@ Unique designs: **244**
 
 
 
-| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/283926_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Pikachu 052/196](https://www.tcgplayer.com/product/283926)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.64 |
 
 
 
+| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/284283_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Pikachu VMAX TG17/TG30](https://www.tcgplayer.com/product/284283)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $82.94 |
 
 
 
@@ -4062,7 +7899,6 @@ Unique designs: **244**
 
 
 
-| ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/283301_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Pikachu - SWSH153 (Holiday Calendar)](https://www.tcgplayer.com/product/283301)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $48.78 |
 
 
 
@@ -4094,11 +7930,11 @@ Unique designs: **244**
 
 
 
-| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/282523_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Pikachu - 7/15 007/015](https://www.tcgplayer.com/product/282523)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $6.20 |
 
 
 
 
+| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/284278_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Pikachu V TG16/TG30](https://www.tcgplayer.com/product/284278)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $102.96 |
 
 
 
@@ -4126,7 +7962,6 @@ Unique designs: **244**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/276946_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Pikachu - 027/078 (Cosmos Holo)](https://www.tcgplayer.com/product/279927)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $5.24 |
 
 
 
@@ -4158,12 +7993,12 @@ Unique designs: **244**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/276946_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Pikachu (27) 027/078](https://www.tcgplayer.com/product/276946)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
 
 
 
+| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/284258_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Pikachu TG05/TG30](https://www.tcgplayer.com/product/284258)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.70 |
 
 
 
@@ -4190,7 +8025,396 @@ Unique designs: **244**
 
 
 
-| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/277039_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Pikachu - SWSH234](https://www.tcgplayer.com/product/277039)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/283926_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Pikachu 052/196](https://www.tcgplayer.com/product/283926)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/283301_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Pikachu - SWSH153 (Holiday Calendar)](https://www.tcgplayer.com/product/283301)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $48.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/282523_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Pikachu - 7/15 007/015](https://www.tcgplayer.com/product/282523)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $6.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/276946_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Pikachu - 027/078 (Cosmos Holo)](https://www.tcgplayer.com/product/279927)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/276946_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Pikachu (27) 027/078](https://www.tcgplayer.com/product/276946)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/277039_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Pikachu - SWSH234](https://www.tcgplayer.com/product/277039)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4254,7 +8478,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88087_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Pikachu 009/017](https://www.tcgplayer.com/product/88087)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $119.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4318,7 +8606,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/110424_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Pikachu - 6/12 006/012](https://www.tcgplayer.com/product/200967)<br>**Set:** McDonald's Promos 2019<br>**Rarity:** Promo<br>**Market:** $39.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4382,7 +8734,71 @@ Unique designs: **244**
 
 
 
-| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/274461_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Pikachu (28) 028/078](https://www.tcgplayer.com/product/274461)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $1.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/274461_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Pikachu (28) 028/078](https://www.tcgplayer.com/product/274461)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4446,7 +8862,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/268262_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Mega Tokyo's Pikachu - 204/XY-P](https://www.tcgplayer.com/product/268262)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4510,7 +8990,6 @@ Unique designs: **244**
 
 
 
-| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/263876_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Pikachu V (Full Art) 157/172](https://www.tcgplayer.com/product/263876)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.98 |
 
 
 
@@ -4542,7 +9021,8 @@ Unique designs: **244**
 
 
 
-| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/260711_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [Pikachu V - SWSH198](https://www.tcgplayer.com/product/260711)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.23 |
+
+| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/263876_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Pikachu V (Full Art) 157/172](https://www.tcgplayer.com/product/263876)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.94 |
 
 
 
@@ -4574,7 +9054,135 @@ Unique designs: **244**
 
 
 
-| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/144670_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Pikachu - 26/83 (20th Anniversary) 026/083](https://www.tcgplayer.com/product/257770)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $149.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/260711_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [Pikachu V - SWSH198](https://www.tcgplayer.com/product/260711)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/144670_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Pikachu - 26/83 (20th Anniversary) 026/083](https://www.tcgplayer.com/product/257770)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $144.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4638,6 +9246,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/257103_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Pikachu - 227/S-P](https://www.tcgplayer.com/product/257103)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** — |
 
 
@@ -4670,7 +9310,6 @@ Unique designs: **244**
 
 
 
-| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/253397_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Pikachu & Zekrom GX - SM248](https://www.tcgplayer.com/product/253397)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $35.33 |
 
 
 
@@ -4702,7 +9341,104 @@ Unique designs: **244**
 
 
 
-| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/253241_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Pikachu V 086/264](https://www.tcgplayer.com/product/253241)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.47 |
+
+| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/253397_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Pikachu & Zekrom GX - SM248](https://www.tcgplayer.com/product/253397)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $35.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/253241_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Pikachu V 086/264](https://www.tcgplayer.com/product/253241)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4766,7 +9502,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42402_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Pikachu (Red Cheeks) 058/102](https://www.tcgplayer.com/product/147229)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $329.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4830,7 +9630,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42402_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Pikachu - 58/102 (E3 Stamped with Red Cheeks) 058/102](https://www.tcgplayer.com/product/123634)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $389.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4894,6 +9758,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42402_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Pikachu 058/102](https://www.tcgplayer.com/product/107055)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $208.90 |
 
 
@@ -4926,7 +9822,6 @@ Unique designs: **244**
 
 
 
-| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42402_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Pikachu 058/102](https://www.tcgplayer.com/product/42402)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $8.46 |
 
 
 
@@ -4958,8 +9853,8 @@ Unique designs: **244**
 
 
 
-| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/251102_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Pikachu V - SWSH145](https://www.tcgplayer.com/product/251102)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $85.40 |
 
+| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42402_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Pikachu 058/102](https://www.tcgplayer.com/product/42402)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $7.51 |
 
 
 
@@ -4990,7 +9885,6 @@ Unique designs: **244**
 
 
 
-| ![Design DB\|300](https://tcgplayer-cdn.tcgplayer.com/product/251101_in_1000x1000.jpg) | **Design:** DB<br>**Card #:** [Pikachu V - SWSH143](https://www.tcgplayer.com/product/251101)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.15 |
 
 
 
@@ -5022,9 +9916,9 @@ Unique designs: **244**
 
 
 
-| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/251086_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Pikachu VMAX - SWSH062](https://www.tcgplayer.com/product/251086)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $14.39 |
 
 
+| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/251102_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Pikachu V - SWSH145](https://www.tcgplayer.com/product/251102)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $85.21 |
 
 
 
@@ -5054,7 +9948,6 @@ Unique designs: **244**
 
 
 
-| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/250307_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Surfing Pikachu VMAX 009/025](https://www.tcgplayer.com/product/250307)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.84 |
 
 
 
@@ -5086,10 +9979,10 @@ Unique designs: **244**
 
 
 
-| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/250306_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Surfing Pikachu V 008/025](https://www.tcgplayer.com/product/250306)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.93 |
 
 
 
+| ![Design DB\|300](https://tcgplayer-cdn.tcgplayer.com/product/251101_in_1000x1000.jpg) | **Design:** DB<br>**Card #:** [Pikachu V - SWSH143](https://www.tcgplayer.com/product/251101)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.11 |
 
 
 
@@ -5118,7 +10011,266 @@ Unique designs: **244**
 
 
 
-| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/250303_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Pikachu 005/025](https://www.tcgplayer.com/product/250303)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $4.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/251086_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Pikachu VMAX - SWSH062](https://www.tcgplayer.com/product/251086)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $14.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/250307_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Surfing Pikachu VMAX 009/025](https://www.tcgplayer.com/product/250307)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/250306_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Surfing Pikachu V 008/025](https://www.tcgplayer.com/product/250306)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/250303_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Pikachu 005/025](https://www.tcgplayer.com/product/250303)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $4.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5182,7 +10334,71 @@ Unique designs: **244**
 
 
 
-| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/180720_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Pikachu - 28/73 (Cracked Ice Holo) 028/073](https://www.tcgplayer.com/product/189761)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $43.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/180720_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Pikachu - 28/73 (Cracked Ice Holo) 028/073](https://www.tcgplayer.com/product/189761)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $41.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5246,6 +10462,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/180720_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Pikachu - 28/73 (Water Web Holo) 028/073](https://www.tcgplayer.com/product/180720)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $8.73 |
 
 
@@ -5278,7 +10526,6 @@ Unique designs: **244**
 
 
 
-| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/220268_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Pikachu - SWSH039 (General Mills)](https://www.tcgplayer.com/product/232764)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $5.18 |
 
 
 
@@ -5310,8 +10557,8 @@ Unique designs: **244**
 
 
 
-| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/220268_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Pikachu - SWSH039](https://www.tcgplayer.com/product/220268)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.14 |
 
+| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/220268_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Pikachu - SWSH039 (General Mills)](https://www.tcgplayer.com/product/232764)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $5.17 |
 
 
 
@@ -5342,7 +10589,6 @@ Unique designs: **244**
 
 
 
-| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/232434_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Pikachu V - SWSH061](https://www.tcgplayer.com/product/232434)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.95 |
 
 
 
@@ -5374,7 +10620,169 @@ Unique designs: **244**
 
 
 
-| ![Design DJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232339_in_1000x1000.jpg) | **Design:** DJ<br>**Card #:** [Pikachu - 25/25 025/025](https://www.tcgplayer.com/product/232339)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $2.87 |
+
+
+| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/220268_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Pikachu - SWSH039](https://www.tcgplayer.com/product/220268)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/232434_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Pikachu V - SWSH061](https://www.tcgplayer.com/product/232434)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232339_in_1000x1000.jpg) | **Design:** DJ<br>**Card #:** [Pikachu - 25/25 025/025](https://www.tcgplayer.com/product/232339)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $2.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5438,6 +10846,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/152608_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Pikachu - SM86 (General Mills Promo)](https://www.tcgplayer.com/product/161464)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $47.85 |
 
 
@@ -5470,7 +10910,71 @@ Unique designs: **244**
 
 
 
-| ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/152608_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Pikachu - SM86](https://www.tcgplayer.com/product/152608)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $40.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/152608_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Pikachu - SM86](https://www.tcgplayer.com/product/152608)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $40.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5534,6 +11038,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DM\|300](https://tcgplayer-cdn.tcgplayer.com/product/226434_in_1000x1000.jpg) | **Design:** DM<br>**Card #:** [Pikachu VMAX (Secret) 188/185](https://www.tcgplayer.com/product/226434)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $144.39 |
 
 
@@ -5566,7 +11102,71 @@ Unique designs: **244**
 
 
 
-| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/226431_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Pikachu V (Full Art) 170/185](https://www.tcgplayer.com/product/226431)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/226431_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Pikachu V (Full Art) 170/185](https://www.tcgplayer.com/product/226431)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5630,7 +11230,71 @@ Unique designs: **244**
 
 
 
-| ![Design DP\|300](https://tcgplayer-cdn.tcgplayer.com/product/220315_in_1000x1000.jpg) | **Design:** DP<br>**Card #:** [Pikachu V - SWSH063](https://www.tcgplayer.com/product/220315)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DP\|300](https://tcgplayer-cdn.tcgplayer.com/product/220315_in_1000x1000.jpg) | **Design:** DP<br>**Card #:** [Pikachu V - SWSH063](https://www.tcgplayer.com/product/220315)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5694,7 +11358,6 @@ Unique designs: **244**
 
 
 
-| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219154_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Pikachu - 19/68 (#30 Pikachu Stamped) 019/068](https://www.tcgplayer.com/product/219157)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.45 |
 
 
 
@@ -5726,7 +11389,8 @@ Unique designs: **244**
 
 
 
-| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219154_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Pikachu - 19/68 (#15 Pikachu Stamped) 019/068](https://www.tcgplayer.com/product/219155)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.38 |
+
+| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219154_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Pikachu - 19/68 (#30 Pikachu Stamped) 019/068](https://www.tcgplayer.com/product/219157)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.53 |
 
 
 
@@ -5758,7 +11422,135 @@ Unique designs: **244**
 
 
 
-| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219154_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Pikachu - 19/68 (#2 Pikachu Stamped) 019/068](https://www.tcgplayer.com/product/219154)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219154_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Pikachu - 19/68 (#15 Pikachu Stamped) 019/068](https://www.tcgplayer.com/product/219155)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219154_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Pikachu - 19/68 (#2 Pikachu Stamped) 019/068](https://www.tcgplayer.com/product/219154)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $2.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5822,7 +11614,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/215157_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Pikachu (Japanese) PW 5](https://www.tcgplayer.com/product/215157)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $120.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5886,7 +11742,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DT\|300](https://tcgplayer-cdn.tcgplayer.com/product/215160_in_1000x1000.jpg) | **Design:** DT<br>**Card #:** [Pikachu (Polish) PW 8](https://www.tcgplayer.com/product/215160)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $100.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5950,7 +11870,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DV\|300](https://tcgplayer-cdn.tcgplayer.com/product/215158_in_1000x1000.jpg) | **Design:** DV<br>**Card #:** [Pikachu (German) PW 6](https://www.tcgplayer.com/product/215158)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $94.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6014,7 +11998,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DX\|300](https://tcgplayer-cdn.tcgplayer.com/product/215155_in_1000x1000.jpg) | **Design:** DX<br>**Card #:** [Pikachu (Korean) PW 3](https://www.tcgplayer.com/product/215155)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $74.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6078,7 +12126,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/215153_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Pikachu (English) PW 1](https://www.tcgplayer.com/product/215153)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $249.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6142,7 +12254,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EB\|300](https://tcgplayer-cdn.tcgplayer.com/product/190940_in_1000x1000.jpg) | **Design:** EB<br>**Card #:** [Detective Pikachu - SM170 (Stamped)](https://www.tcgplayer.com/product/206823)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $48.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6206,7 +12382,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EC\|300](https://tcgplayer-cdn.tcgplayer.com/product/205170_in_1000x1000.jpg) | **Design:** EC<br>**Card #:** [Pikachu - SM227](https://www.tcgplayer.com/product/205170)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $22.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6270,6 +12510,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/201352_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Pikachu (Secret) 241/236](https://www.tcgplayer.com/product/201352)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $193.50 |
 
 
@@ -6302,7 +12574,71 @@ Unique designs: **244**
 
 
 
-| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/201241_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Pikachu 66/236](https://www.tcgplayer.com/product/201241)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/201241_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Pikachu 66/236](https://www.tcgplayer.com/product/201241)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6366,7 +12702,71 @@ Unique designs: **244**
 
 
 
-| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/200273_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Pikachu GX - SM232](https://www.tcgplayer.com/product/200273)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $21.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/200273_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Pikachu GX - SM232](https://www.tcgplayer.com/product/200273)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $21.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6430,7 +12830,71 @@ Unique designs: **244**
 
 
 
-| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197663_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Pikachu 19/68](https://www.tcgplayer.com/product/197663)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197663_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Pikachu 19/68](https://www.tcgplayer.com/product/197663)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6494,7 +12958,71 @@ Unique designs: **244**
 
 
 
-| ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/189805_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Detective Pikachu - SM190](https://www.tcgplayer.com/product/189805)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $6.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/189805_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Detective Pikachu - SM190](https://www.tcgplayer.com/product/189805)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $6.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6558,7 +13086,71 @@ Unique designs: **244**
 
 
 
-| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/194981_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Pikachu (55)](https://www.tcgplayer.com/product/194981)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/194981_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Pikachu (55)](https://www.tcgplayer.com/product/194981)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6622,7 +13214,71 @@ Unique designs: **244**
 
 
 
-| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/189153_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Pikachu 54/214](https://www.tcgplayer.com/product/189153)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $1.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/189153_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Pikachu 54/214](https://www.tcgplayer.com/product/189153)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $1.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6686,7 +13342,71 @@ Unique designs: **244**
 
 
 
-| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/88067_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Pikachu - 012 (EX Series Collector's Tin)](https://www.tcgplayer.com/product/88067)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $188.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/88067_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Pikachu - 012 (EX Series Collector's Tin)](https://www.tcgplayer.com/product/88067)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $189.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6750,7 +13470,6 @@ Unique designs: **244**
 
 
 
-| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/186015_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Detective Pikachu 10/18](https://www.tcgplayer.com/product/186015)<br>**Set:** Detective Pikachu<br>**Rarity:** Rare ★<br>**Market:** $14.10 |
 
 
 
@@ -6782,7 +13501,8 @@ Unique designs: **244**
 
 
 
-| ![Design ES\|300](https://tcgplayer-cdn.tcgplayer.com/product/185985_in_1000x1000.jpg) | **Design:** ES<br>**Card #:** [Pikachu & Zekrom GX SM168](https://www.tcgplayer.com/product/185985)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $198.79 |
+
+| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/186015_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Detective Pikachu 10/18](https://www.tcgplayer.com/product/186015)<br>**Set:** Detective Pikachu<br>**Rarity:** Rare ★<br>**Market:** $14.67 |
 
 
 
@@ -6814,7 +13534,135 @@ Unique designs: **244**
 
 
 
-| ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/185254_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Detective Pikachu - SM194](https://www.tcgplayer.com/product/185254)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $11.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ES\|300](https://tcgplayer-cdn.tcgplayer.com/product/185985_in_1000x1000.jpg) | **Design:** ES<br>**Card #:** [Pikachu & Zekrom GX SM168](https://www.tcgplayer.com/product/185985)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $199.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/185254_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Detective Pikachu - SM194](https://www.tcgplayer.com/product/185254)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $11.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6878,7 +13726,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/183806_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Pikachu & Zekrom GX (Secret) 184/181](https://www.tcgplayer.com/product/183806)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $243.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6942,7 +13854,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EX\|300](https://tcgplayer-cdn.tcgplayer.com/product/180452_in_1000x1000.jpg) | **Design:** EX<br>**Card #:** [Pikachu - 4/12 004/012](https://www.tcgplayer.com/product/180452)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $42.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7006,7 +13982,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/166411_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Pikachu - SM98](https://www.tcgplayer.com/product/166411)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $76.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7070,7 +14110,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/161754_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Pikachu (Surfing) 28](https://www.tcgplayer.com/product/161754)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $82.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7134,7 +14238,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/161752_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Pikachu (Movie) 4](https://www.tcgplayer.com/product/161752)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $58.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7198,7 +14366,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/161750_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Pikachu (Ivy) 1](https://www.tcgplayer.com/product/161750)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $57.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7262,6 +14494,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/161748_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Pikachu (Base Set) 58](https://www.tcgplayer.com/product/161748)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $49.00 |
 
 
@@ -7294,7 +14558,71 @@ Unique designs: **244**
 
 
 
-| ![Design FH\|300](https://tcgplayer-cdn.tcgplayer.com/product/161747_in_1000x1000.jpg) | **Design:** FH<br>**Card #:** [Pikachu (Baby) 27](https://www.tcgplayer.com/product/161747)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $89.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FH\|300](https://tcgplayer-cdn.tcgplayer.com/product/161747_in_1000x1000.jpg) | **Design:** FH<br>**Card #:** [Pikachu (Baby) 27](https://www.tcgplayer.com/product/161747)<br>**Set:** Pikachu World Collection Promos<br>**Rarity:** Promo<br>**Market:** $82.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7358,7 +14686,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/153998_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Ash's Pikachu - SM114](https://www.tcgplayer.com/product/153998)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $46.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7422,7 +14814,71 @@ Unique designs: **244**
 
 
 
-| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/153996_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Ash's Pikachu - SM112](https://www.tcgplayer.com/product/153996)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $52.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/153996_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Ash's Pikachu - SM112](https://www.tcgplayer.com/product/153996)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $53.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7486,7 +14942,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88089_in_1000x1000.jpg) | **Design:** FN<br>**Card #:** [Pikachu - DP16](https://www.tcgplayer.com/product/153100)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $378.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7550,7 +15070,71 @@ Unique designs: **244**
 
 
 
-| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/152869_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Pikachu (#29) 29/30](https://www.tcgplayer.com/product/152869)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/152869_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Pikachu (#29) 29/30](https://www.tcgplayer.com/product/152869)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7614,6 +15198,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/110410_in_1000x1000.jpg) | **Design:** FQ<br>**Card #:** [Pikachu - 5/12 005/012](https://www.tcgplayer.com/product/152685)<br>**Set:** McDonald's Promos 2017<br>**Rarity:** Promo<br>**Market:** $35.66 |
 
 
@@ -7646,7 +15262,71 @@ Unique designs: **244**
 
 
 
-| ![Design FQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/110410_in_1000x1000.jpg) | **Design:** FQ<br>**Card #:** [Pikachu - 5/12 005/012](https://www.tcgplayer.com/product/110410)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $49.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/110410_in_1000x1000.jpg) | **Design:** FQ<br>**Card #:** [Pikachu - 5/12 005/012](https://www.tcgplayer.com/product/110410)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $48.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7710,7 +15390,71 @@ Unique designs: **244**
 
 
 
-| ![Design FS\|300](https://tcgplayer-cdn.tcgplayer.com/product/151974_in_1000x1000.jpg) | **Design:** FS<br>**Card #:** [Ash's Pikachu - SM109](https://www.tcgplayer.com/product/151974)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $112.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FS\|300](https://tcgplayer-cdn.tcgplayer.com/product/151974_in_1000x1000.jpg) | **Design:** FS<br>**Card #:** [Ash's Pikachu - SM109](https://www.tcgplayer.com/product/151974)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $111.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7774,7 +15518,71 @@ Unique designs: **244**
 
 
 
-| ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/149053_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Pikachu 30/111](https://www.tcgplayer.com/product/149053)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/149053_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Pikachu 30/111](https://www.tcgplayer.com/product/149053)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7838,7 +15646,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/126032_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Pikachu - SM04 (Target Non-Holo)](https://www.tcgplayer.com/product/147224)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $14.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7902,7 +15774,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/126032_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Pikachu - SM04](https://www.tcgplayer.com/product/126032)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $14.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7966,6 +15902,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/146682_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Pikachu 28/73](https://www.tcgplayer.com/product/146682)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $1.86 |
 
 
@@ -7998,7 +15966,71 @@ Unique designs: **244**
 
 
 
-| ![Design FZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/138522_in_1000x1000.jpg) | **Design:** FZ<br>**Card #:** [Pikachu 40/147](https://www.tcgplayer.com/product/138522)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/138522_in_1000x1000.jpg) | **Design:** FZ<br>**Card #:** [Pikachu 40/147](https://www.tcgplayer.com/product/138522)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8062,7 +16094,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/127434_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Pikachu - XY202 (Pokemon League)](https://www.tcgplayer.com/product/127434)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $64.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8126,7 +16222,71 @@ Unique designs: **244**
 
 
 
-| ![Design GC\|300](https://tcgplayer-cdn.tcgplayer.com/product/45163_in_1000x1000.jpg) | **Design:** GC<br>**Card #:** [Pikachu 60/64](https://www.tcgplayer.com/product/45163)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $33.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GC\|300](https://tcgplayer-cdn.tcgplayer.com/product/45163_in_1000x1000.jpg) | **Design:** GC<br>**Card #:** [Pikachu 60/64](https://www.tcgplayer.com/product/45163)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $33.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8190,7 +16350,6 @@ Unique designs: **244**
 
 
 
-| ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/124123_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Flying Pikachu 110/108](https://www.tcgplayer.com/product/124123)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.99 |
 
 
 
@@ -8222,7 +16381,104 @@ Unique designs: **244**
 
 
 
-| ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/124048_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Pikachu 35/108](https://www.tcgplayer.com/product/124048)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.13 |
+
+| ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/124123_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Flying Pikachu 110/108](https://www.tcgplayer.com/product/124123)<br>**Set:** XY - Evolutions<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/124048_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Pikachu 35/108](https://www.tcgplayer.com/product/124048)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8286,6 +16542,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/123436_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Pikachu EX - XY124](https://www.tcgplayer.com/product/123436)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $639.59 |
 
 
@@ -8318,7 +16606,71 @@ Unique designs: **244**
 
 
 
-| ![Design GI\|300](https://tcgplayer-cdn.tcgplayer.com/product/88065_in_1000x1000.jpg) | **Design:** GI<br>**Card #:** [Pikachu (1) 01/53](https://www.tcgplayer.com/product/121772)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $44.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GI\|300](https://tcgplayer-cdn.tcgplayer.com/product/88065_in_1000x1000.jpg) | **Design:** GI<br>**Card #:** [Pikachu (1) 01/53](https://www.tcgplayer.com/product/121772)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $43.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8382,7 +16734,71 @@ Unique designs: **244**
 
 
 
-| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/114004_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Pikachu XY95](https://www.tcgplayer.com/product/114004)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $197.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/114004_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Pikachu XY95](https://www.tcgplayer.com/product/114004)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $196.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8446,7 +16862,71 @@ Unique designs: **244**
 
 
 
-| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/113684_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Pikachu 26/83](https://www.tcgplayer.com/product/113684)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $2.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/113684_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Pikachu 26/83](https://www.tcgplayer.com/product/113684)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8510,6 +16990,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/108614_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Pikachu EX - XY84](https://www.tcgplayer.com/product/108614)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $115.69 |
 
 
@@ -8542,7 +17054,71 @@ Unique designs: **244**
 
 
 
-| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/107167_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Pikachu 48/162](https://www.tcgplayer.com/product/107167)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $1.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/107167_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Pikachu 48/162](https://www.tcgplayer.com/product/107167)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8606,7 +17182,71 @@ Unique designs: **244**
 
 
 
-| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/98056_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Pikachu 20/108](https://www.tcgplayer.com/product/98056)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/98056_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Pikachu 20/108](https://www.tcgplayer.com/product/98056)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8670,7 +17310,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/89644_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Surfing Pikachu 114/111](https://www.tcgplayer.com/product/89644)<br>**Set:** Rising Rivals<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $427.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8734,7 +17438,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/88111_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Pikachu Star 104/110](https://www.tcgplayer.com/product/88111)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8798,7 +17566,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/88083_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Pikachu 013/017](https://www.tcgplayer.com/product/88083)<br>**Set:** POP Series 4<br>**Rarity:** Common ●<br>**Market:** $47.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8862,7 +17694,71 @@ Unique designs: **244**
 
 
 
-| ![Design GX\|300](https://tcgplayer-cdn.tcgplayer.com/product/88108_in_1000x1000.jpg) | **Design:** GX<br>**Card #:** [Pikachu (Delta Species) 79/110](https://www.tcgplayer.com/product/88108)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $16.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GX\|300](https://tcgplayer-cdn.tcgplayer.com/product/88108_in_1000x1000.jpg) | **Design:** GX<br>**Card #:** [Pikachu (Delta Species) 79/110](https://www.tcgplayer.com/product/88108)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $16.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8926,7 +17822,71 @@ Unique designs: **244**
 
 
 
-| ![Design GZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88106_in_1000x1000.jpg) | **Design:** GZ<br>**Card #:** [Pikachu 42/146](https://www.tcgplayer.com/product/88106)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $2.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88106_in_1000x1000.jpg) | **Design:** GZ<br>**Card #:** [Pikachu 42/146](https://www.tcgplayer.com/product/88106)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8990,7 +17950,6 @@ Unique designs: **244**
 
 
 
-| ![Design HB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88103_in_1000x1000.jpg) | **Design:** HB<br>**Card #:** [Pikachu 50/149](https://www.tcgplayer.com/product/88103)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $3.59 |
 
 
 
@@ -9022,7 +17981,104 @@ Unique designs: **244**
 
 
 
-| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/88102_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Pikachu 39/99](https://www.tcgplayer.com/product/88102)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $4.75 |
+
+| ![Design HB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88103_in_1000x1000.jpg) | **Design:** HB<br>**Card #:** [Pikachu 50/149](https://www.tcgplayer.com/product/88103)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/88102_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Pikachu 39/99](https://www.tcgplayer.com/product/88102)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9086,7 +18142,6 @@ Unique designs: **244**
 
 
 
-| ![Design HE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88100_in_1000x1000.jpg) | **Design:** HE<br>**Card #:** [Pikachu (#16) 16/30](https://www.tcgplayer.com/product/88100)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $16.78 |
 
 
 
@@ -9118,7 +18173,104 @@ Unique designs: **244**
 
 
 
-| ![Design HF\|300](https://tcgplayer-cdn.tcgplayer.com/product/88099_in_1000x1000.jpg) | **Design:** HF<br>**Card #:** [Pikachu (#2) 2/30](https://www.tcgplayer.com/product/88099)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $13.23 |
+
+| ![Design HE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88100_in_1000x1000.jpg) | **Design:** HE<br>**Card #:** [Pikachu (#16) 16/30](https://www.tcgplayer.com/product/88100)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $16.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HF\|300](https://tcgplayer-cdn.tcgplayer.com/product/88099_in_1000x1000.jpg) | **Design:** HF<br>**Card #:** [Pikachu (#2) 2/30](https://www.tcgplayer.com/product/88099)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $13.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9182,7 +18334,71 @@ Unique designs: **244**
 
 
 
-| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/88097_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Pikachu 61/90](https://www.tcgplayer.com/product/88097)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $9.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/88097_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Pikachu 61/90](https://www.tcgplayer.com/product/88097)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $9.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9246,7 +18462,6 @@ Unique designs: **244**
 
 
 
-| ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88095_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Pikachu 78/123](https://www.tcgplayer.com/product/88095)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $12.51 |
 
 
 
@@ -9278,7 +18493,8 @@ Unique designs: **244**
 
 
 
-| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/88094_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Pikachu 71/99](https://www.tcgplayer.com/product/88094)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $8.40 |
+
+| ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88095_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Pikachu 78/123](https://www.tcgplayer.com/product/88095)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $12.46 |
 
 
 
@@ -9310,7 +18526,135 @@ Unique designs: **244**
 
 
 
-| ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/88093_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Pikachu 120](https://www.tcgplayer.com/product/88093)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $8.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/88094_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Pikachu 71/99](https://www.tcgplayer.com/product/88094)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $8.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/88093_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Pikachu 120](https://www.tcgplayer.com/product/88093)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $8.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9374,6 +18718,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88088_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Pikachu 70/100](https://www.tcgplayer.com/product/88090)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $10.26 |
 
 
@@ -9406,7 +18782,71 @@ Unique designs: **244**
 
 
 
-| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88088_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Pikachu 70/100](https://www.tcgplayer.com/product/88088)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $7.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88088_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Pikachu 70/100](https://www.tcgplayer.com/product/88088)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $7.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9470,7 +18910,71 @@ Unique designs: **244**
 
 
 
-| ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/88085_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Pikachu 012/017](https://www.tcgplayer.com/product/88085)<br>**Set:** POP Series 5<br>**Rarity:** Common ●<br>**Market:** $96.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/88085_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Pikachu 012/017](https://www.tcgplayer.com/product/88085)<br>**Set:** POP Series 5<br>**Rarity:** Common ●<br>**Market:** $98.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9534,7 +19038,71 @@ Unique designs: **244**
 
 
 
-| ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/88082_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Pikachu 78/110](https://www.tcgplayer.com/product/88082)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $13.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/88082_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Pikachu 78/110](https://www.tcgplayer.com/product/88082)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $12.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9598,7 +19166,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/88080_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Pikachu 60/106](https://www.tcgplayer.com/product/88080)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $16.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9662,7 +19294,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HV\|300](https://tcgplayer-cdn.tcgplayer.com/product/88078_in_1000x1000.jpg) | **Design:** HV<br>**Card #:** [Pikachu 74/112](https://www.tcgplayer.com/product/88078)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $13.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9726,7 +19422,71 @@ Unique designs: **244**
 
 
 
-| ![Design HX\|300](https://tcgplayer-cdn.tcgplayer.com/product/88076_in_1000x1000.jpg) | **Design:** HX<br>**Card #:** [Pikachu 124/165](https://www.tcgplayer.com/product/88076)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $32.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HX\|300](https://tcgplayer-cdn.tcgplayer.com/product/88076_in_1000x1000.jpg) | **Design:** HX<br>**Card #:** [Pikachu 124/165](https://www.tcgplayer.com/product/88076)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $33.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9790,7 +19550,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88074_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Pikachu 084/144](https://www.tcgplayer.com/product/88074)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $312.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9854,7 +19678,71 @@ Unique designs: **244**
 
 
 
-| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88072_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Pikachu 070/111](https://www.tcgplayer.com/product/88072)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $34.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88072_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Pikachu 070/111](https://www.tcgplayer.com/product/88072)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $35.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9918,6 +19806,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/88068_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Pikachu (SNAP Promo) 26/53](https://www.tcgplayer.com/product/88068)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $109.15 |
 
 
@@ -9950,7 +19870,71 @@ Unique designs: **244**
 
 
 
-| ![Design IE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88066_in_1000x1000.jpg) | **Design:** IE<br>**Card #:** [Pikachu (Movie Promo) 04/53](https://www.tcgplayer.com/product/88066)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $39.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88066_in_1000x1000.jpg) | **Design:** IE<br>**Card #:** [Pikachu (Movie Promo) 04/53](https://www.tcgplayer.com/product/88066)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $39.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10014,7 +19998,71 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design IG\|300](https://tcgplayer-cdn.tcgplayer.com/product/86859_in_1000x1000.jpg) | **Design:** IG<br>**Card #:** [Lt. Surge's Pikachu 081/132](https://www.tcgplayer.com/product/86859)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $32.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10078,6 +20126,38 @@ Unique designs: **244**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design II\|300](https://tcgplayer-cdn.tcgplayer.com/product/85534_in_1000x1000.jpg) | **Design:** II<br>**Card #:** [Flying Pikachu 25/53](https://www.tcgplayer.com/product/85534)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $94.04 |
 
 
@@ -10110,7 +20190,71 @@ Unique designs: **244**
 
 
 
-| ![Design IJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42538_in_1000x1000.jpg) | **Design:** IJ<br>**Card #:** [Pikachu 087/130](https://www.tcgplayer.com/product/42538)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $3.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/42538_in_1000x1000.jpg) | **Design:** IJ<br>**Card #:** [Pikachu 087/130](https://www.tcgplayer.com/product/42538)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $3.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675939_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Honchkrow (Energy Symbol Pattern) 127/217](https://www.tcgplayer.com/product/677092)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675939_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Honchkrow (Team Rocket) 127/217](https://www.tcgplayer.com/product/676952)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.65 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675939_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Honchkrow (Energy Symbol Pattern) 127/217](https://www.tcgplayer.com/product/677092)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675939_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Honchkrow (Team Rocket) 127/217](https://www.tcgplayer.com/product/676952)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662169_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Honchkrow 058/094](https://www.tcgplayer.com/product/662169)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662169_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Honchkrow 058/094](https://www.tcgplayer.com/product/662169)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263804_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Honchkrow V - 088/172](https://www.tcgplayer.com/product/489303)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86164_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Honchkrow G - 2009 (Tsubasa Nakamura) 77/127](https://www.tcgplayer.com/product/479905)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Honchkrow 107/195](https://www.tcgplayer.com/product/451761)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **23**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284013_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Honchkrow 115/196](https://www.tcgplayer.com/product/284013)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Honchkrow 107/195](https://www.tcgplayer.com/product/451761)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284013_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Honchkrow 115/196](https://www.tcgplayer.com/product/284013)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **23**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263880_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Honchkrow V (Full Art) 161/172](https://www.tcgplayer.com/product/263880)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
 
 
 
@@ -734,7 +1405,104 @@ Unique designs: **23**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234225_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Honchkrow 094/163](https://www.tcgplayer.com/product/234225)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263880_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Honchkrow V (Full Art) 161/172](https://www.tcgplayer.com/product/263880)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234225_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Honchkrow 094/163](https://www.tcgplayer.com/product/234225)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/189209_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Honchkrow GX (Secret) 223/214](https://www.tcgplayer.com/product/189209)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **23**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/189207_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Honchkrow GX 109/214](https://www.tcgplayer.com/product/189207)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/189207_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Honchkrow GX 109/214](https://www.tcgplayer.com/product/189207)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **23**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/130991_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Honchkrow 79/145](https://www.tcgplayer.com/product/130991)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/130991_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Honchkrow 79/145](https://www.tcgplayer.com/product/130991)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86165_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Honchkrow LV.X 132/132](https://www.tcgplayer.com/product/86165)<br>**Set:** Secret Wonders<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86162_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Honchkrow (16)](https://www.tcgplayer.com/product/86162)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86160_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Honchkrow 29](https://www.tcgplayer.com/product/86160)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.64 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86159_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Honchkrow 10/123](https://www.tcgplayer.com/product/86159)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $7.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

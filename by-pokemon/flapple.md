@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213095_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flapple - 022/192 (League Promo)](https://www.tcgplayer.com/product/557712)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213095_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flapple - 022/192 (Gamestop Exclusive)](https://www.tcgplayer.com/product/234699)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.78 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213095_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flapple 022/192](https://www.tcgplayer.com/product/213095)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.56 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589947_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Flapple - 210/191](https://www.tcgplayer.com/product/589947)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.94 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213095_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Flapple 022/192](https://www.tcgplayer.com/product/213095)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589947_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Flapple - 210/191](https://www.tcgplayer.com/product/589947)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272473_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Flapple TG02/TG30](https://www.tcgplayer.com/product/272473)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.13 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **12**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/264282_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Flapple - SWSH189](https://www.tcgplayer.com/product/264282)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.42 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272473_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Flapple TG02/TG30](https://www.tcgplayer.com/product/272473)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/264282_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Flapple - SWSH189](https://www.tcgplayer.com/product/264282)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **12**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234090_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flapple VMAX 019/163](https://www.tcgplayer.com/product/234090)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.93 |
 
 
 
@@ -670,8 +1277,8 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234087_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Flapple V 018/163](https://www.tcgplayer.com/product/234087)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234090_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Flapple VMAX 019/163](https://www.tcgplayer.com/product/234090)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.98 |
 
 
 
@@ -702,7 +1309,6 @@ Unique designs: **12**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/234079_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flapple VMAX (Secret) 164/163](https://www.tcgplayer.com/product/234079)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.93 |
 
 
 
@@ -734,9 +1340,9 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234036_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Flapple V (Full Art) 143/163](https://www.tcgplayer.com/product/234036)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.02 |
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234087_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Flapple V 018/163](https://www.tcgplayer.com/product/234087)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.82 |
 
 
 
@@ -766,7 +1372,201 @@ Unique designs: **12**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232360_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Flapple SV013/SV122](https://www.tcgplayer.com/product/232360)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/234079_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Flapple VMAX (Secret) 164/163](https://www.tcgplayer.com/product/234079)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234036_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Flapple V (Full Art) 143/163](https://www.tcgplayer.com/product/234036)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232360_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Flapple SV013/SV122](https://www.tcgplayer.com/product/232360)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/213096_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Flapple - SWSH022 (Prerelease)](https://www.tcgplayer.com/product/213096)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $10.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

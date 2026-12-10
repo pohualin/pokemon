@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Keldeo - 019/086 (Cosmos Holo)](https://www.tcgplayer.com/product/732001)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Keldeo - 019/086 (Cosmos Holo)](https://www.tcgplayer.com/product/732001)<br>**Set:** Blister Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Keldeo 019/086](https://www.tcgplayer.com/product/693503)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Keldeo 019/086](https://www.tcgplayer.com/product/693503)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **22**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642276_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Keldeo ex - 159/086](https://www.tcgplayer.com/product/642276)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.11 |
 
 
 
@@ -478,7 +893,8 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Keldeo ex 030/086](https://www.tcgplayer.com/product/642142)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642276_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Keldeo ex - 159/086](https://www.tcgplayer.com/product/642276)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
 
 
 
@@ -510,7 +926,135 @@ Unique designs: **22**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542788_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Keldeo 044/162](https://www.tcgplayer.com/product/542788)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Keldeo ex 030/086](https://www.tcgplayer.com/product/642142)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542788_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Keldeo 044/162](https://www.tcgplayer.com/product/542788)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86436_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Keldeo EX - 2013 (Jason Klaczynski) 49/149](https://www.tcgplayer.com/product/480704)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86436_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Keldeo EX - 2013 (Ian Whiton) 49/149](https://www.tcgplayer.com/product/480702)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.14 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **22**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86436_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Keldeo EX 49/149](https://www.tcgplayer.com/product/86436)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86436_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Keldeo EX 49/149](https://www.tcgplayer.com/product/86436)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **22**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86438_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Keldeo EX 45/113](https://www.tcgplayer.com/product/86438)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.83 |
 
 
 
@@ -766,7 +1469,8 @@ Unique designs: **22**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478024_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Keldeo GG07/GG70](https://www.tcgplayer.com/product/478024)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.71 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86438_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Keldeo EX 45/113](https://www.tcgplayer.com/product/86438)<br>**Set:** Legendary Treasures<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.81 |
 
 
 
@@ -798,7 +1502,135 @@ Unique designs: **22**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272245_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Keldeo - 045/189 (Cosmos Holo)](https://www.tcgplayer.com/product/455274)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478024_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Keldeo GG07/GG70](https://www.tcgplayer.com/product/478024)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272245_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Keldeo - 045/189 (Cosmos Holo)](https://www.tcgplayer.com/product/455274)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272245_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Keldeo 045/189](https://www.tcgplayer.com/product/272245)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/206046_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Keldeo V 053/202](https://www.tcgplayer.com/product/206046)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/194969_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Keldeo GX (Full Art) 219/236](https://www.tcgplayer.com/product/194969)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **22**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/146680_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Keldeo 26/73](https://www.tcgplayer.com/product/146680)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/146680_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Keldeo 26/73](https://www.tcgplayer.com/product/146680)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/126034_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Keldeo - XY118](https://www.tcgplayer.com/product/126034)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $30.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86435_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Keldeo - BW60 (Tinsel Holo)](https://www.tcgplayer.com/product/86435)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $8.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86437_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Keldeo EX - BW61](https://www.tcgplayer.com/product/86437)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $3.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86433_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Keldeo (47)](https://www.tcgplayer.com/product/86433)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle (Poke Ball Pattern) 001/086](https://www.tcgplayer.com/product/642362)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle (Master Ball Pattern) 001/086](https://www.tcgplayer.com/product/642290)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.22 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle (Poke Ball Pattern) 001/086](https://www.tcgplayer.com/product/642362)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle 001/086](https://www.tcgplayer.com/product/642116)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle (Master Ball Pattern) 001/086](https://www.tcgplayer.com/product/642290)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle 001/086](https://www.tcgplayer.com/product/642116)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253079_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sewaddle 009/264](https://www.tcgplayer.com/product/253079)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/194922_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sewaddle (6)](https://www.tcgplayer.com/product/194922)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89094_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sewaddle (10)](https://www.tcgplayer.com/product/89094)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89093_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sewaddle (9)](https://www.tcgplayer.com/product/89093)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89093_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sewaddle (9)](https://www.tcgplayer.com/product/89093)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $2.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89091_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sewaddle 1/101](https://www.tcgplayer.com/product/89091)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89089_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sewaddle (3)](https://www.tcgplayer.com/product/89089)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

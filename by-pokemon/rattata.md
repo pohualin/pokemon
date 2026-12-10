@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632953_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Rattata 147/182](https://www.tcgplayer.com/product/632953)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632953_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Rattata 147/182](https://www.tcgplayer.com/product/632953)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502568_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rattata 019/165](https://www.tcgplayer.com/product/502568)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **28**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277002_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Rattata 041/078](https://www.tcgplayer.com/product/277002)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502568_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rattata 019/165](https://www.tcgplayer.com/product/502568)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277002_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Rattata 041/078](https://www.tcgplayer.com/product/277002)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170906_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Rattata 84/168](https://www.tcgplayer.com/product/170906)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170906_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Rattata 84/168](https://www.tcgplayer.com/product/170906)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126948_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Rattata 76/149](https://www.tcgplayer.com/product/126948)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
@@ -606,7 +1182,6 @@ Unique designs: **28**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124079_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Rattata 66/108](https://www.tcgplayer.com/product/124079)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **28**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111622_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Rattata 87/122](https://www.tcgplayer.com/product/111622)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124079_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Rattata 66/108](https://www.tcgplayer.com/product/124079)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111622_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Rattata 87/122](https://www.tcgplayer.com/product/111622)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **28**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42406_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Rattata 061/102](https://www.tcgplayer.com/product/42406)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42406_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Rattata 061/102](https://www.tcgplayer.com/product/42406)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88622_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Rattata 104/149](https://www.tcgplayer.com/product/88622)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.57 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **28**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88621_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rattata 64/90](https://www.tcgplayer.com/product/88621)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88621_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rattata 64/90](https://www.tcgplayer.com/product/88621)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88619_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rattata 73/99](https://www.tcgplayer.com/product/88619)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,6 @@ Unique designs: **28**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88617_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rattata - 072/109](https://www.tcgplayer.com/product/88617)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $1.31 |
 
 
 
@@ -958,7 +1853,104 @@ Unique designs: **28**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88616_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Rattata - 071/109](https://www.tcgplayer.com/product/88616)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $1.49 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88617_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rattata - 072/109](https://www.tcgplayer.com/product/88617)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88616_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Rattata - 071/109](https://www.tcgplayer.com/product/88616)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88614_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Rattata 128/165](https://www.tcgplayer.com/product/88614)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $10.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88612_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Rattata 089/110](https://www.tcgplayer.com/product/88612)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86866_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lt. Surge's Rattata 085/132](https://www.tcgplayer.com/product/86866)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **28**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42540_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Rattata 089/130](https://www.tcgplayer.com/product/42540)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42540_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Rattata 089/130](https://www.tcgplayer.com/product/42540)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

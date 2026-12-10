@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **68** across **50** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **54**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **54**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vulpix 009/128](https://www.tcgplayer.com/product/716443)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vulpix 009/128](https://www.tcgplayer.com/product/716443)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **54**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654477_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vulpix - 138/132](https://www.tcgplayer.com/product/654477)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.35 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **54**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654358_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vulpix - 019/132](https://www.tcgplayer.com/product/654358)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654477_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vulpix - 138/132](https://www.tcgplayer.com/product/654477)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.85 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **54**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/590092_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vulpix 016/191](https://www.tcgplayer.com/product/590092)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -478,9 +828,9 @@ Unique designs: **54**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550070_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vulpix 026/167](https://www.tcgplayer.com/product/550070)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654358_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vulpix - 019/132](https://www.tcgplayer.com/product/654358)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -510,7 +860,201 @@ Unique designs: **54**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516060_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vulpix 037/165](https://www.tcgplayer.com/product/516060)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/590092_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vulpix 016/191](https://www.tcgplayer.com/product/590092)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550070_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vulpix 026/167](https://www.tcgplayer.com/product/550070)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516060_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vulpix 037/165](https://www.tcgplayer.com/product/516060)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451665_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Vulpix V - 033/195](https://www.tcgplayer.com/product/513767)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.95 |
 
 
@@ -606,7 +1182,6 @@ Unique designs: **54**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451665_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Vulpix V 033/195](https://www.tcgplayer.com/product/451665)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.87 |
 
 
 
@@ -638,8 +1213,8 @@ Unique designs: **54**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451667_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Vulpix VSTAR - 034/195](https://www.tcgplayer.com/product/513770)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.96 |
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451665_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Vulpix V 033/195](https://www.tcgplayer.com/product/451665)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.86 |
 
 
 
@@ -670,7 +1245,6 @@ Unique designs: **54**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451667_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Vulpix VSTAR 034/195](https://www.tcgplayer.com/product/451667)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.48 |
 
 
 
@@ -702,7 +1276,169 @@ Unique designs: **54**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509717_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Vulpix 028/197](https://www.tcgplayer.com/product/509717)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451667_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Vulpix VSTAR - 034/195](https://www.tcgplayer.com/product/513770)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451667_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Vulpix VSTAR 034/195](https://www.tcgplayer.com/product/451667)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/509717_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Vulpix 028/197](https://www.tcgplayer.com/product/509717)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/183786_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Vulpix 15/181](https://www.tcgplayer.com/product/183786)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130919_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Vulpix - 2017 (Zachary Bokhari) 21/145](https://www.tcgplayer.com/product/481832)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130919_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Vulpix (14) 21/145](https://www.tcgplayer.com/product/168242)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $3.66 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **54**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130919_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Vulpix 21/145](https://www.tcgplayer.com/product/130919)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/130919_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Vulpix 21/145](https://www.tcgplayer.com/product/130919)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,6 @@ Unique designs: **54**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451821_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Alolan Vulpix V (Full Art) 173/195](https://www.tcgplayer.com/product/451821)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.13 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **54**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/451646_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Vulpix 017/195](https://www.tcgplayer.com/product/451646)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451821_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Alolan Vulpix V (Full Art) 173/195](https://www.tcgplayer.com/product/451821)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/451646_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Vulpix 017/195](https://www.tcgplayer.com/product/451646)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253125_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vulpix - 029/264 (#31 Cinderace Stamped)](https://www.tcgplayer.com/product/268168)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,6 @@ Unique designs: **54**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253125_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vulpix - 029/264 (#13 Cinderace Stamped)](https://www.tcgplayer.com/product/268166)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.35 |
 
 
 
@@ -1182,7 +2301,8 @@ Unique designs: **54**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253125_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vulpix (29) 029/264](https://www.tcgplayer.com/product/253125)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253125_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vulpix - 029/264 (#13 Cinderace Stamped)](https://www.tcgplayer.com/product/268166)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.37 |
 
 
 
@@ -1214,7 +2334,135 @@ Unique designs: **54**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/253124_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Vulpix (28) 028/264](https://www.tcgplayer.com/product/253124)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/253125_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vulpix (29) 029/264](https://www.tcgplayer.com/product/253125)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/253124_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Vulpix (28) 028/264](https://www.tcgplayer.com/product/253124)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/213099_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Vulpix 024/192](https://www.tcgplayer.com/product/213099)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
@@ -1310,7 +2590,6 @@ Unique designs: **54**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/208301_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Vulpix 022/202](https://www.tcgplayer.com/product/208301)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
 
@@ -1342,7 +2621,8 @@ Unique designs: **54**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/201215_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Alolan Vulpix 39/236](https://www.tcgplayer.com/product/201215)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.49 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/208301_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Vulpix 022/202](https://www.tcgplayer.com/product/208301)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -1374,7 +2654,135 @@ Unique designs: **54**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/197762_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Alolan Vulpix SV8/SV94](https://www.tcgplayer.com/product/197762)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/201215_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Alolan Vulpix 39/236](https://www.tcgplayer.com/product/201215)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/197762_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Alolan Vulpix SV8/SV94](https://www.tcgplayer.com/product/197762)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,6 @@ Unique designs: **54**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/131861_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Alolan Vulpix - 21/145 (Toys R Us Promo) 021/145](https://www.tcgplayer.com/product/131861)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $32.42 |
 
 
 
@@ -1470,8 +2877,8 @@ Unique designs: **54**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/178860_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Alolan Vulpix 53/214](https://www.tcgplayer.com/product/178860)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.10 |
 
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/131861_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Alolan Vulpix - 21/145 (Toys R Us Promo) 021/145](https://www.tcgplayer.com/product/131861)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $32.89 |
 
 
 
@@ -1502,7 +2909,6 @@ Unique designs: **54**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/174488_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Alolan Vulpix - 21a/145 021a/145](https://www.tcgplayer.com/product/174488)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $14.52 |
 
 
 
@@ -1534,7 +2940,169 @@ Unique designs: **54**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/157647_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Alolan Vulpix 30/156](https://www.tcgplayer.com/product/157647)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $4.03 |
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/178860_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Alolan Vulpix 53/214](https://www.tcgplayer.com/product/178860)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/174488_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Alolan Vulpix - 21a/145 021a/145](https://www.tcgplayer.com/product/174488)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $15.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/157647_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Alolan Vulpix 30/156](https://www.tcgplayer.com/product/157647)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $3.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,6 +3166,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/138507_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Alolan Vulpix 27/147](https://www.tcgplayer.com/product/138507)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 
 
@@ -1630,7 +3230,6 @@ Unique designs: **54**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124027_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Vulpix 14/108](https://www.tcgplayer.com/product/124027)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -1662,7 +3261,104 @@ Unique designs: **54**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/83986_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Brock's Vulpix [W Stamped] 037/132](https://www.tcgplayer.com/product/123632)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $30.58 |
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124027_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Vulpix 14/108](https://www.tcgplayer.com/product/124027)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/83986_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Brock's Vulpix [W Stamped] 037/132](https://www.tcgplayer.com/product/123632)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $30.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,6 +3422,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/42413_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Vulpix 068/102](https://www.tcgplayer.com/product/107065)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $44.71 |
 
 
@@ -1758,7 +3486,6 @@ Unique designs: **54**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/42413_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Vulpix 068/102](https://www.tcgplayer.com/product/42413)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.81 |
 
 
 
@@ -1790,7 +3517,104 @@ Unique designs: **54**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/95904_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Vulpix 20/160](https://www.tcgplayer.com/product/95904)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/42413_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Vulpix 068/102](https://www.tcgplayer.com/product/42413)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/95904_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Vulpix 20/160](https://www.tcgplayer.com/product/95904)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,7 +3678,71 @@ Unique designs: **54**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/90448_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Vulpix 20/113](https://www.tcgplayer.com/product/90448)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/90448_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Vulpix 20/113](https://www.tcgplayer.com/product/90448)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **54**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90446_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Vulpix 75/95](https://www.tcgplayer.com/product/90446)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $3.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/90446_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Vulpix 75/95](https://www.tcgplayer.com/product/90446)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,6 +3934,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/90444_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Vulpix 87/123](https://www.tcgplayer.com/product/90444)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $3.11 |
 
 
@@ -2014,7 +3998,71 @@ Unique designs: **54**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90443_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Vulpix (Shiny) SH6](https://www.tcgplayer.com/product/90443)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $174.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90443_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Vulpix (Shiny) SH6](https://www.tcgplayer.com/product/90443)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $187.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2078,7 +4126,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/90441_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Vulpix 107/123](https://www.tcgplayer.com/product/90441)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2142,7 +4254,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/90439_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Vulpix 7/12](https://www.tcgplayer.com/product/90439)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2206,7 +4382,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/90437_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Vulpix 81/101](https://www.tcgplayer.com/product/90437)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $2.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2270,7 +4510,71 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90435_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Vulpix 116/147](https://www.tcgplayer.com/product/90435)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $13.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2334,6 +4638,38 @@ Unique designs: **54**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/90433_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Vulpix 091/105](https://www.tcgplayer.com/product/90433)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $24.87 |
 
 
@@ -2366,7 +4702,71 @@ Unique designs: **54**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/83987_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Brock's Vulpix 073/132](https://www.tcgplayer.com/product/83987)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $8.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/83987_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Brock's Vulpix 073/132](https://www.tcgplayer.com/product/83987)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $8.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2430,7 +4830,6 @@ Unique designs: **54**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83885_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Blaine's Vulpix 065/132](https://www.tcgplayer.com/product/83885)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $10.33 |
 
 
 
@@ -2462,7 +4861,104 @@ Unique designs: **54**
 
 
 
-| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42550_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Vulpix 099/130](https://www.tcgplayer.com/product/42550)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $1.29 |
+
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83885_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Blaine's Vulpix 065/132](https://www.tcgplayer.com/product/83885)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $10.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42550_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Vulpix 099/130](https://www.tcgplayer.com/product/42550)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

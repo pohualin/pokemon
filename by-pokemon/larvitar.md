@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **36** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86646_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvitar (Delta Species) 73/113](https://www.tcgplayer.com/product/86646)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $2.23 |
 
 
@@ -382,7 +734,71 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632903_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Larvitar 094/182](https://www.tcgplayer.com/product/632903)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632903_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Larvitar 094/182](https://www.tcgplayer.com/product/632903)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610402_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Larvitar (Master Ball Pattern) 047/131](https://www.tcgplayer.com/product/610670)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.72 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610402_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Larvitar (Poke Ball Pattern) 047/131](https://www.tcgplayer.com/product/610569)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610402_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Larvitar (Master Ball Pattern) 047/131](https://www.tcgplayer.com/product/610670)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610402_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Larvitar (Poke Ball Pattern) 047/131](https://www.tcgplayer.com/product/610569)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **30**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497525_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Larvitar - 110/193 (Cosmos Foil)](https://www.tcgplayer.com/product/610124)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497525_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Larvitar - 110/193 (Cosmos Foil)](https://www.tcgplayer.com/product/610124)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509792_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Larvitar - 105/197 (Cosmos Holo)](https://www.tcgplayer.com/product/602840)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509792_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Larvitar - 105/197 (Cosmos Holo)](https://www.tcgplayer.com/product/602840)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **30**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509950_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Larvitar - 203/197](https://www.tcgplayer.com/product/509950)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509950_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Larvitar - 203/197](https://www.tcgplayer.com/product/509950)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86638_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Larvitar - 063/109](https://www.tcgplayer.com/product/86638)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $3.07 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **30**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276984_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Larvitar 037/078](https://www.tcgplayer.com/product/276984)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276984_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Larvitar 037/078](https://www.tcgplayer.com/product/276984)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/183857_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Larvitar 79/181](https://www.tcgplayer.com/product/183857)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178927_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Larvitar (114)](https://www.tcgplayer.com/product/178927)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/117801_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Larvitar (41)](https://www.tcgplayer.com/product/117801)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
@@ -990,7 +1950,6 @@ Unique designs: **30**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/117800_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Larvitar (40)](https://www.tcgplayer.com/product/117800)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **30**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86647_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Larvitar (Delta Species) 52/101](https://www.tcgplayer.com/product/86647)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.83 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/117800_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Larvitar (40)](https://www.tcgplayer.com/product/117800)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86647_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Larvitar (Delta Species) 52/101](https://www.tcgplayer.com/product/86647)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $0.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2142,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86644_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Larvitar (50)](https://www.tcgplayer.com/product/86644)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.83 |
 
 
@@ -1118,7 +2206,6 @@ Unique designs: **30**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86643_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Larvitar 63/100](https://www.tcgplayer.com/product/86643)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $5.73 |
 
 
 
@@ -1150,7 +2237,104 @@ Unique designs: **30**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86642_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Larvitar 87/123](https://www.tcgplayer.com/product/86642)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86643_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Larvitar 63/100](https://www.tcgplayer.com/product/86643)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $5.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86642_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Larvitar 87/123](https://www.tcgplayer.com/product/86642)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86640_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Larvitar 61/115](https://www.tcgplayer.com/product/86640)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/86637_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Larvitar - 062/109](https://www.tcgplayer.com/product/86637)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.99 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **30**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86636_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Larvitar 011/017](https://www.tcgplayer.com/product/86636)<br>**Set:** POP Series 1<br>**Rarity:** Common ●<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86636_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Larvitar 011/017](https://www.tcgplayer.com/product/86636)<br>**Set:** POP Series 1<br>**Rarity:** Common ●<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,6 +2718,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86634_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Larvitar 089/147](https://www.tcgplayer.com/product/86634)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $10.13 |
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **30**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86633_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Larvitar 070/105](https://www.tcgplayer.com/product/86633)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $12.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/86633_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Larvitar 070/105](https://www.tcgplayer.com/product/86633)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $12.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1439,6 +2879,38 @@ Unique designs: **30**
 
 
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86632_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Larvitar 57/75](https://www.tcgplayer.com/product/86632)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $3.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

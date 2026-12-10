@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -254,7 +446,135 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -382,7 +734,71 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eri 136/131](https://www.tcgplayer.com/product/610491)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Eri 136/131](https://www.tcgplayer.com/product/610491)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542920_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eri - 199/162](https://www.tcgplayer.com/product/542920)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542920_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eri - 199/162](https://www.tcgplayer.com/product/542920)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -479,6 +959,38 @@ Unique designs: **4**
 
 
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542661_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Eri - 146/162](https://www.tcgplayer.com/product/542661)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

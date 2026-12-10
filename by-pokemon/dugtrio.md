@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **36** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **33**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **33**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675913_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dugtrio - 101/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677073)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **33**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675913_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dugtrio - 101/217 (Team Rocket)](https://www.tcgplayer.com/product/676933)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675913_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dugtrio - 101/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677073)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **33**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675913_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dugtrio - 101/217](https://www.tcgplayer.com/product/675913)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **33**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Dugtrio - 239/217](https://www.tcgplayer.com/product/676051)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.19 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675913_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dugtrio - 101/217 (Team Rocket)](https://www.tcgplayer.com/product/676933)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **33**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Alolan Dugtrio - 208/191](https://www.tcgplayer.com/product/589857)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.86 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **33**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589856_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Alolan Dugtrio - 123/191](https://www.tcgplayer.com/product/589856)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675913_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Dugtrio - 101/217](https://www.tcgplayer.com/product/675913)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -510,7 +795,266 @@ Unique designs: **33**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516216_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dugtrio 051/165](https://www.tcgplayer.com/product/516216)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Dugtrio - 239/217](https://www.tcgplayer.com/product/676051)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/589857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Alolan Dugtrio - 208/191](https://www.tcgplayer.com/product/589857)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589856_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Alolan Dugtrio - 123/191](https://www.tcgplayer.com/product/589856)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516216_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dugtrio 051/165](https://www.tcgplayer.com/product/516216)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **33**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241742_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dugtrio 077/198](https://www.tcgplayer.com/product/241742)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241742_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dugtrio 077/198](https://www.tcgplayer.com/product/241742)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208402_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dugtrio 093/202](https://www.tcgplayer.com/product/208402)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189221_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Dugtrio 122/214](https://www.tcgplayer.com/product/189221)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **33**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178938_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Dugtrio 123/214](https://www.tcgplayer.com/product/178938)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $5.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178938_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Dugtrio 123/214](https://www.tcgplayer.com/product/178938)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $5.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/173106_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Alolan Dugtrio - 87/149 (Cosmos Holo) 087/149](https://www.tcgplayer.com/product/173106)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $10.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/126959_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Alolan Dugtrio 87/149](https://www.tcgplayer.com/product/126959)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.45 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **33**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/124069_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dugtrio 56/108](https://www.tcgplayer.com/product/124069)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/124069_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dugtrio 56/108](https://www.tcgplayer.com/product/124069)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42359_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dugtrio 019/102](https://www.tcgplayer.com/product/107014)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Rare ★<br>**Market:** $121.12 |
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **33**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42359_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dugtrio 019/102](https://www.tcgplayer.com/product/42359)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $10.53 |
 
 
 
@@ -1054,7 +2045,104 @@ Unique designs: **33**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85005_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Dugtrio 59/146](https://www.tcgplayer.com/product/85005)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42359_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dugtrio 019/102](https://www.tcgplayer.com/product/42359)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $10.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85005_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Dugtrio 59/146](https://www.tcgplayer.com/product/85005)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85003_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dugtrio 24/127](https://www.tcgplayer.com/product/85003)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $0.76 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **33**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85002_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dugtrio 24/132](https://www.tcgplayer.com/product/85002)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85002_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dugtrio 24/132](https://www.tcgplayer.com/product/85002)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85000_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dugtrio 22/112](https://www.tcgplayer.com/product/85000)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $2.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **33**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84998_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dugtrio (44) 044/165](https://www.tcgplayer.com/product/84998)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $14.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84998_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dugtrio (44) 044/165](https://www.tcgplayer.com/product/84998)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $15.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,6 +2654,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84589_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dark Dugtrio (23)](https://www.tcgplayer.com/product/84589)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $13.21 |
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **33**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84588_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dark Dugtrio (6) 06/82](https://www.tcgplayer.com/product/84588)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $95.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84588_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dark Dugtrio (6) 06/82](https://www.tcgplayer.com/product/84588)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $95.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **33**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/42468_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Dugtrio 023/130](https://www.tcgplayer.com/product/42468)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $4.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/42468_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Dugtrio 023/130](https://www.tcgplayer.com/product/42468)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $4.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

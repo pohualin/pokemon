@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quagsire - 156](https://www.tcgplayer.com/product/594403)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **17**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197764_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quagsire SV10/SV94](https://www.tcgplayer.com/product/197764)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197764_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quagsire SV10/SV94](https://www.tcgplayer.com/product/197764)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **17**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/175392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quagsire 26/70](https://www.tcgplayer.com/product/175392)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.53 |
 
 
 
@@ -510,8 +957,8 @@ Unique designs: **17**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101461_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quagsire 39/98](https://www.tcgplayer.com/product/101461)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/175392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quagsire 26/70](https://www.tcgplayer.com/product/175392)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.50 |
 
 
 
@@ -542,7 +989,6 @@ Unique designs: **17**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88476_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Quagsire GL 76/111](https://www.tcgplayer.com/product/88476)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $1.75 |
 
 
 
@@ -574,9 +1020,9 @@ Unique designs: **17**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88475_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Quagsire (Delta Species) 21/101](https://www.tcgplayer.com/product/88475)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $15.33 |
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101461_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quagsire 39/98](https://www.tcgplayer.com/product/101461)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
 
@@ -606,7 +1052,201 @@ Unique designs: **17**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88474_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Quagsire 22/116](https://www.tcgplayer.com/product/88474)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $5.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88476_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Quagsire GL 76/111](https://www.tcgplayer.com/product/88476)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88475_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Quagsire (Delta Species) 21/101](https://www.tcgplayer.com/product/88475)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $14.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88474_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Quagsire 22/116](https://www.tcgplayer.com/product/88474)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $5.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88472_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Quagsire 60/132](https://www.tcgplayer.com/product/88472)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $4.63 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **17**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88471_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Quagsire 44/115](https://www.tcgplayer.com/product/88471)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $5.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88471_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Quagsire 44/115](https://www.tcgplayer.com/product/88471)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $5.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88469_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Quagsire 48/64](https://www.tcgplayer.com/product/88469)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $14.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88467_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Quagsire 030/147](https://www.tcgplayer.com/product/88467)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $123.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

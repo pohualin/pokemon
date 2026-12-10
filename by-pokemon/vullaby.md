@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704806_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vullaby 049/084](https://www.tcgplayer.com/product/704806)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby (Energy Symbol Pattern) 138/217](https://www.tcgplayer.com/product/677101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704806_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vullaby 049/084](https://www.tcgplayer.com/product/704806)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby (Energy Symbol Pattern) 138/217](https://www.tcgplayer.com/product/677101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby 138/217](https://www.tcgplayer.com/product/675950)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642754)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642681)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.25 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642754)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642681)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642593_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vullaby - 144/086](https://www.tcgplayer.com/product/642593)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642593_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vullaby - 144/086](https://www.tcgplayer.com/product/642593)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213213_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vullaby 119/192](https://www.tcgplayer.com/product/213213)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/117814_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Vullaby 57/124](https://www.tcgplayer.com/product/117814)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90430_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Vullaby 73/108](https://www.tcgplayer.com/product/90430)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90428_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Vullaby 72/114](https://www.tcgplayer.com/product/90428)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **21** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560333_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Croagunk 023/064](https://www.tcgplayer.com/product/560333)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **21**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Croagunk 114/193](https://www.tcgplayer.com/product/497529)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **21**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Croagunk 130/198](https://www.tcgplayer.com/product/487056)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Croagunk 114/193](https://www.tcgplayer.com/product/497529)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Croagunk 130/198](https://www.tcgplayer.com/product/487056)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84474_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Croagunk 60/100](https://www.tcgplayer.com/product/84474)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **21**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451763_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Croagunk 109/195](https://www.tcgplayer.com/product/451763)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451763_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Croagunk 109/195](https://www.tcgplayer.com/product/451763)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253379_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Croagunk 165/264](https://www.tcgplayer.com/product/253379)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -606,7 +1182,6 @@ Unique designs: **21**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208434_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Croagunk 123/202](https://www.tcgplayer.com/product/208434)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **21**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/165715_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Croagunk 63/131](https://www.tcgplayer.com/product/165715)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208434_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Croagunk 123/202](https://www.tcgplayer.com/product/208434)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/165715_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Croagunk 63/131](https://www.tcgplayer.com/product/165715)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **21**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/138536_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Croagunk 54/147](https://www.tcgplayer.com/product/138536)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/138536_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Croagunk 54/147](https://www.tcgplayer.com/product/138536)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84481_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Croagunk 62/113](https://www.tcgplayer.com/product/84481)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **21**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84479_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Croagunk (64)](https://www.tcgplayer.com/product/84479)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84479_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Croagunk (64)](https://www.tcgplayer.com/product/84479)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84477_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Croagunk 101](https://www.tcgplayer.com/product/84477)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84475_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Croagunk 13/17](https://www.tcgplayer.com/product/84475)<br>**Set:** POP Series 8<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/84473_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Croagunk 78/123](https://www.tcgplayer.com/product/84473)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

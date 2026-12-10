@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel (Energy Symbol Pattern) 006/217](https://www.tcgplayer.com/product/676996)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel (Energy Symbol Pattern) 006/217](https://www.tcgplayer.com/product/676996)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel 006/217](https://www.tcgplayer.com/product/675818)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234038_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victreebel 003/163](https://www.tcgplayer.com/product/234038)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170808_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Victreebel 3/168](https://www.tcgplayer.com/product/170808)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170808_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Victreebel 3/168](https://www.tcgplayer.com/product/170808)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/130688_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Victreebel 3/145](https://www.tcgplayer.com/product/130688)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/106992_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Victreebel (30)](https://www.tcgplayer.com/product/106992)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $16.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/106992_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Victreebel (30)](https://www.tcgplayer.com/product/106992)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $16.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90365_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Victreebel 12/102](https://www.tcgplayer.com/product/90365)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $6.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90363_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Victreebel 13/92](https://www.tcgplayer.com/product/90363)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $33.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90361_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Victreebel 042/147](https://www.tcgplayer.com/product/90361)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $17.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85308_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Erika's Victreebel 026/132](https://www.tcgplayer.com/product/85308)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $25.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **18**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42504_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Victreebel 032/130](https://www.tcgplayer.com/product/42504)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $6.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42504_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Victreebel 032/130](https://www.tcgplayer.com/product/42504)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $6.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

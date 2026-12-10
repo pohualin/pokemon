@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Froslass ex - 275/217](https://www.tcgplayer.com/product/676087)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.17 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676077_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Froslass ex - 265/217](https://www.tcgplayer.com/product/676077)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $5.95 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Froslass ex - 275/217](https://www.tcgplayer.com/product/676087)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.20 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675859_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Froslass ex - 047/217](https://www.tcgplayer.com/product/675859)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676077_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Froslass ex - 265/217](https://www.tcgplayer.com/product/676077)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Mega Attack Rare MA<br>**Market:** $5.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675859_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Froslass ex - 047/217](https://www.tcgplayer.com/product/675859)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550097_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Froslass - 053/167](https://www.tcgplayer.com/product/551685)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/551691_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froslass - 117 (Prerelease) [Staff]](https://www.tcgplayer.com/product/563317)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $45.40 |
 
 
 
@@ -542,8 +1021,8 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/551691_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froslass - 117](https://www.tcgplayer.com/product/551691)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.87 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/551691_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froslass - 117 (Prerelease) [Staff]](https://www.tcgplayer.com/product/563317)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $44.92 |
 
 
 
@@ -574,7 +1053,6 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550218_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Froslass - 174/167](https://www.tcgplayer.com/product/550218)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.78 |
 
 
 
@@ -606,9 +1084,9 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523898_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Froslass ex - 217/182](https://www.tcgplayer.com/product/523898)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.39 |
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/551691_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froslass - 117](https://www.tcgplayer.com/product/551691)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.88 |
 
 
 
@@ -638,7 +1116,201 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523587_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Froslass ex - 003/182](https://www.tcgplayer.com/product/523587)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550218_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Froslass - 174/167](https://www.tcgplayer.com/product/550218)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523898_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Froslass ex - 217/182](https://www.tcgplayer.com/product/523898)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/523587_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Froslass ex - 003/182](https://www.tcgplayer.com/product/523587)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241689_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Froslass 036/198](https://www.tcgplayer.com/product/241689)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246801_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Froslass (Secret) 226/203](https://www.tcgplayer.com/product/246801)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246801_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Froslass (Secret) 226/203](https://www.tcgplayer.com/product/246801)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/194959_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Froslass 38/236](https://www.tcgplayer.com/product/194959)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.75 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **18**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113750_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Froslass RC8/RC32](https://www.tcgplayer.com/product/113750)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $5.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113750_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Froslass RC8/RC32](https://www.tcgplayer.com/product/113750)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $5.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85574_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Froslass (Team Plasma) 23/101](https://www.tcgplayer.com/product/85574)<br>**Set:** Plasma Blast<br>**Rarity:** Rare ★<br>**Market:** $0.82 |
 
 
@@ -958,7 +1886,71 @@ Unique designs: **18**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85573_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Froslass 2/99](https://www.tcgplayer.com/product/85573)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $9.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85573_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Froslass 2/99](https://www.tcgplayer.com/product/85573)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $9.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -991,6 +1983,38 @@ Unique designs: **18**
 
 
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85572_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Froslass 3/146](https://www.tcgplayer.com/product/85572)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $15.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

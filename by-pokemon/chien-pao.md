@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684435_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chien-Pao 054/088](https://www.tcgplayer.com/product/684435)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523668_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chien-Pao - 057/182 (Cosmos Holo)](https://www.tcgplayer.com/product/623118)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684435_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chien-Pao 054/088](https://www.tcgplayer.com/product/684435)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523668_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chien-Pao - 057/182 (Cosmos Holo)](https://www.tcgplayer.com/product/623118)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/594383_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chien-Pao - 152 (Staff)](https://www.tcgplayer.com/product/607014)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $62.45 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/594383_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chien-Pao - 152](https://www.tcgplayer.com/product/594383)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.51 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589898_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chien-Pao 056/191](https://www.tcgplayer.com/product/589898)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/594383_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chien-Pao - 152](https://www.tcgplayer.com/product/594383)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $9.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589898_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chien-Pao 056/191](https://www.tcgplayer.com/product/589898)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497472_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chien-Pao ex - 061/193](https://www.tcgplayer.com/product/538710)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.74 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497472_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chien-Pao ex - 061/193](https://www.tcgplayer.com/product/497472)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497472_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chien-Pao ex - 061/193](https://www.tcgplayer.com/product/497472)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **10**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/505534_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chien-Pao ex - 030](https://www.tcgplayer.com/product/505534)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.01 |
 
 
 
@@ -670,8 +1277,8 @@ Unique designs: **10**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497695_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chien-Pao ex - 274/193](https://www.tcgplayer.com/product/497695)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.68 |
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/505534_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chien-Pao ex - 030](https://www.tcgplayer.com/product/505534)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.04 |
 
 
 
@@ -702,7 +1309,6 @@ Unique designs: **10**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497680_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chien-Pao ex - 261/193](https://www.tcgplayer.com/product/497680)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.78 |
 
 
 
@@ -734,7 +1340,169 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497642_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chien-Pao ex - 236/193](https://www.tcgplayer.com/product/497642)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.38 |
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497695_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chien-Pao ex - 274/193](https://www.tcgplayer.com/product/497695)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497680_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chien-Pao ex - 261/193](https://www.tcgplayer.com/product/497680)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/497642_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chien-Pao ex - 236/193](https://www.tcgplayer.com/product/497642)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

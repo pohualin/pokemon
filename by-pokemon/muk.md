@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **34** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **33**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **33**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632932_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Muk 124/182](https://www.tcgplayer.com/product/632932)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632932_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Muk 124/182](https://www.tcgplayer.com/product/632932)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488015_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Muk - 127/198](https://www.tcgplayer.com/product/515431)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **33**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263801_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Muk 085/172](https://www.tcgplayer.com/product/263801)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263801_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Muk 085/172](https://www.tcgplayer.com/product/263801)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201174_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Alolan Muk 131/236](https://www.tcgplayer.com/product/201174)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **33**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189306_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Muk & Alolan Muk GX (197) (Full Art)](https://www.tcgplayer.com/product/189306)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.15 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **33**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189305_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Muk & Alolan Muk GX (196) (Full Art)](https://www.tcgplayer.com/product/189305)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.20 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189306_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Muk & Alolan Muk GX (197) (Full Art)](https://www.tcgplayer.com/product/189306)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189305_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Muk & Alolan Muk GX (196) (Full Art)](https://www.tcgplayer.com/product/189305)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/183862_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Muk 84/181](https://www.tcgplayer.com/product/183862)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/173104_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Muk - 58/149 (Cosmos Holo) 058/149](https://www.tcgplayer.com/product/173104)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $7.46 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **33**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/138574_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Alolan Muk GX (Secret) 157/147](https://www.tcgplayer.com/product/138574)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $17.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/138574_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Alolan Muk GX (Secret) 157/147](https://www.tcgplayer.com/product/138574)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $17.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,6 @@ Unique designs: **33**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/138572_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Alolan Muk GX 84/147](https://www.tcgplayer.com/product/138572)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.82 |
 
 
 
@@ -862,7 +1661,104 @@ Unique designs: **33**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/126929_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Alolan Muk 58/149](https://www.tcgplayer.com/product/126929)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $1.03 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/138572_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Alolan Muk GX 84/147](https://www.tcgplayer.com/product/138572)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/126929_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Alolan Muk 58/149](https://www.tcgplayer.com/product/126929)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/97054_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Team Aqua's Muk 8/34](https://www.tcgplayer.com/product/97054)<br>**Set:** Double Crisis<br>**Rarity:** Holo Rare ★<br>**Market:** $2.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87627_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Muk (Team Plasma) 46/116](https://www.tcgplayer.com/product/87627)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.48 |
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **33**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87626_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Muk 53/99](https://www.tcgplayer.com/product/87626)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87626_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Muk 53/99](https://www.tcgplayer.com/product/87626)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87624_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Muk 57/127](https://www.tcgplayer.com/product/87624)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87622_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Muk 11/92](https://www.tcgplayer.com/product/87622)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $18.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/87619_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Muk (H17)](https://www.tcgplayer.com/product/87619)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $269.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86513_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Koga's Muk 026/132](https://www.tcgplayer.com/product/86513)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $16.13 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **33**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84631_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dark Muk 16/109](https://www.tcgplayer.com/product/84631)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $8.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84631_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Dark Muk 16/109](https://www.tcgplayer.com/product/84631)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $8.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **33**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/44422_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Muk (13)](https://www.tcgplayer.com/product/44422)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $69.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

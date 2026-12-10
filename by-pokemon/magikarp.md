@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **52** across **45** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **47**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **47**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497606_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magikarp 203/193](https://www.tcgplayer.com/product/716210)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $62.92 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **47**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497606_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magikarp - 203/193](https://www.tcgplayer.com/product/497606)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $294.39 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497606_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magikarp 203/193](https://www.tcgplayer.com/product/716210)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $62.66 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **47**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630815_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misty's Magikarp 048/182](https://www.tcgplayer.com/product/630815)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497606_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magikarp - 203/193](https://www.tcgplayer.com/product/497606)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $295.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630815_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misty's Magikarp 048/182](https://www.tcgplayer.com/product/630815)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **47**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516692_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magikarp 129/165](https://www.tcgplayer.com/product/516692)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **47**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497453_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magikarp - 042/193](https://www.tcgplayer.com/product/497453)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516692_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magikarp 129/165](https://www.tcgplayer.com/product/516692)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497453_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magikarp - 042/193](https://www.tcgplayer.com/product/497453)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87030_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magikarp - 2010 (Mychael Bryan) 65/100](https://www.tcgplayer.com/product/480085)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $13.20 |
 
 
@@ -574,7 +1118,6 @@ Unique designs: **47**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87030_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magikarp 65/100](https://www.tcgplayer.com/product/87030)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $6.73 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **47**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276951_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magikarp 021/078](https://www.tcgplayer.com/product/276951)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87030_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magikarp 65/100](https://www.tcgplayer.com/product/87030)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $6.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276951_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magikarp 021/078](https://www.tcgplayer.com/product/276951)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/213117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magikarp - 039/192 (Reverse Cosmos Holo)](https://www.tcgplayer.com/product/253843)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $131.50 |
 
 
@@ -702,7 +1374,6 @@ Unique designs: **47**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/213117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magikarp 039/192](https://www.tcgplayer.com/product/213117)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $2.33 |
 
 
 
@@ -734,7 +1405,104 @@ Unique designs: **47**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89166_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Shining Magikarp 66/64](https://www.tcgplayer.com/product/250327)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $27.08 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/213117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magikarp 039/192](https://www.tcgplayer.com/product/213117)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $2.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89166_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Shining Magikarp 66/64](https://www.tcgplayer.com/product/250327)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $27.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **47**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/197659_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magikarp 15/68](https://www.tcgplayer.com/product/197659)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **47**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/186012_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magikarp (Holo Common) 8/18](https://www.tcgplayer.com/product/186012)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $0.84 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/197659_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magikarp 15/68](https://www.tcgplayer.com/product/197659)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/186012_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magikarp (Holo Common) 8/18](https://www.tcgplayer.com/product/186012)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **47**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183964_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magikarp & Wailord GX (Alternate Full Art) 161/181](https://www.tcgplayer.com/product/183964)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $968.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/183964_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magikarp & Wailord GX (Alternate Full Art) 161/181](https://www.tcgplayer.com/product/183964)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $984.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **47**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/183800_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Magikarp 29/181](https://www.tcgplayer.com/product/183800)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/183800_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Magikarp 29/181](https://www.tcgplayer.com/product/183800)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **47**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/175381_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Magikarp 19/70](https://www.tcgplayer.com/product/175381)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.54 |
 
 
 
@@ -1054,7 +2045,104 @@ Unique designs: **47**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/149038_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magikarp 17/111](https://www.tcgplayer.com/product/149038)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/175381_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Magikarp 19/70](https://www.tcgplayer.com/product/175381)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/149038_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magikarp 17/111](https://www.tcgplayer.com/product/149038)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/138512_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Magikarp 32/147](https://www.tcgplayer.com/product/138512)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/116779_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Magikarp XY143](https://www.tcgplayer.com/product/116779)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $85.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,6 +2462,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42377_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Magikarp 035/102](https://www.tcgplayer.com/product/107032)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $164.99 |
 
 
@@ -1278,7 +2526,6 @@ Unique designs: **47**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42377_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Magikarp 035/102](https://www.tcgplayer.com/product/42377)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $3.25 |
 
 
 
@@ -1310,7 +2557,104 @@ Unique designs: **47**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/101440_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Magikarp 19/98](https://www.tcgplayer.com/product/101440)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42377_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Magikarp 035/102](https://www.tcgplayer.com/product/42377)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $3.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/101440_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Magikarp 19/98](https://www.tcgplayer.com/product/101440)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,6 +2718,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/87038_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Magikarp (Delta Species) 69/110](https://www.tcgplayer.com/product/87038)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $5.46 |
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **47**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87037_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Magikarp 30/113](https://www.tcgplayer.com/product/87037)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $6.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/87037_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Magikarp 30/113](https://www.tcgplayer.com/product/87037)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $6.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **47**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/87035_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Magikarp 61/95](https://www.tcgplayer.com/product/87035)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/87035_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Magikarp 61/95](https://www.tcgplayer.com/product/87035)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $3.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/87033_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Magikarp (#12) 12/30](https://www.tcgplayer.com/product/87033)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $6.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,6 +3166,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/87031_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Magikarp 110](https://www.tcgplayer.com/product/87031)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $2.67 |
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **47**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87029_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Magikarp 89/123](https://www.tcgplayer.com/product/87029)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87029_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Magikarp 89/123](https://www.tcgplayer.com/product/87029)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **47**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87027_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Magikarp 65/109](https://www.tcgplayer.com/product/87027)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $8.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87027_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Magikarp 65/109](https://www.tcgplayer.com/product/87027)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $8.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **47**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/87025_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Magikarp 60/97](https://www.tcgplayer.com/product/87025)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/87025_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Magikarp 60/97](https://www.tcgplayer.com/product/87025)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $5.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/87023_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Magikarp 075/144](https://www.tcgplayer.com/product/87023)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $107.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,6 +3742,38 @@ Unique designs: **47**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/87021_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Magikarp 47/82](https://www.tcgplayer.com/product/87021)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $9.70 |
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **47**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/85715_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Giovanni's Magikarp 073/132](https://www.tcgplayer.com/product/85715)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $18.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/85715_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Giovanni's Magikarp 073/132](https://www.tcgplayer.com/product/85715)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $18.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1951,6 +3903,38 @@ Unique designs: **47**
 
 
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/42513_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Magikarp 050/130](https://www.tcgplayer.com/product/42513)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

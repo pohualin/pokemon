@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590041_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scovillain ex - 216/191](https://www.tcgplayer.com/product/590041)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590041_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scovillain ex - 216/191](https://www.tcgplayer.com/product/590041)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509776_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scovillain - 025/197 (Cosmos Foil)](https://www.tcgplayer.com/product/555695)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.23 |
 
 
@@ -414,7 +798,71 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509776_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scovillain 025/197](https://www.tcgplayer.com/product/509776)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509776_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scovillain 025/197](https://www.tcgplayer.com/product/509776)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534481_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scovillain 107/091](https://www.tcgplayer.com/product/534481)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.26 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **7**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490062_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scovillain - 202/198](https://www.tcgplayer.com/product/490062)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.38 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534481_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scovillain 107/091](https://www.tcgplayer.com/product/534481)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490062_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scovillain - 202/198](https://www.tcgplayer.com/product/490062)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -543,6 +1087,38 @@ Unique designs: **7**
 
 
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487868_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Scovillain - 029/198](https://www.tcgplayer.com/product/487868)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

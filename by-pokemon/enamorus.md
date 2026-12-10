@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enamorus - 113 [Staff]](https://www.tcgplayer.com/product/730452)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Uncommon ◆<br>**Market:** $22.99 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enamorus - 113](https://www.tcgplayer.com/product/730451)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Uncommon ◆<br>**Market:** $8.21 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enamorus - 113 [Staff]](https://www.tcgplayer.com/product/730452)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Uncommon ◆<br>**Market:** $22.90 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728025_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Enamorus 048/103](https://www.tcgplayer.com/product/728025)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726562_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Enamorus - 110/103](https://www.tcgplayer.com/product/726562)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.66 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/730451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enamorus - 113](https://www.tcgplayer.com/product/730451)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Uncommon ◆<br>**Market:** $8.29 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550224_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Enamorus - 180/167](https://www.tcgplayer.com/product/550224)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728025_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Enamorus 048/103](https://www.tcgplayer.com/product/728025)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726562_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Enamorus - 110/103](https://www.tcgplayer.com/product/726562)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550224_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Enamorus - 180/167](https://www.tcgplayer.com/product/550224)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **9**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478189_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Enamorus 067/159](https://www.tcgplayer.com/product/478189)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284284_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Enamorus V TG18/TG30](https://www.tcgplayer.com/product/284284)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.20 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478189_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Enamorus 067/159](https://www.tcgplayer.com/product/478189)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/284284_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Enamorus V TG18/TG30](https://www.tcgplayer.com/product/284284)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/283964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Enamorus V 082/196](https://www.tcgplayer.com/product/283964)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/283964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Enamorus V 082/196](https://www.tcgplayer.com/product/283964)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

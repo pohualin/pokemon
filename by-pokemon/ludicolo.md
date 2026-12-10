@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ludicolo - 095/094](https://www.tcgplayer.com/product/662180)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.44 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662179_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ludicolo - 007/094](https://www.tcgplayer.com/product/662179)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ludicolo - 095/094](https://www.tcgplayer.com/product/662180)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.54 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623464_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ludicolo 037/159](https://www.tcgplayer.com/product/623464)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662179_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ludicolo - 007/094](https://www.tcgplayer.com/product/662179)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623464_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ludicolo 037/159](https://www.tcgplayer.com/product/623464)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246834_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ludicolo 034/203](https://www.tcgplayer.com/product/246834)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86897_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ludicolo - 010/107](https://www.tcgplayer.com/product/86897)<br>**Set:** EX Deoxys<br>**Rarity:** Holo Rare ★<br>**Market:** $26.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/186003_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ludicolo 2/18](https://www.tcgplayer.com/product/186003)<br>**Set:** Detective Pikachu<br>**Rarity:** Rare ★<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **17**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95929_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ludicolo (Alpha) 37/160](https://www.tcgplayer.com/product/95929)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95929_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ludicolo (Alpha) 37/160](https://www.tcgplayer.com/product/95929)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86902_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ludicolo (Delta Species) 6/100](https://www.tcgplayer.com/product/86902)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Holo Rare ★<br>**Market:** $36.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86900_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ludicolo 34/127](https://www.tcgplayer.com/product/86900)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $2.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86898_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Ludicolo - 019/107](https://www.tcgplayer.com/product/86898)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $1.28 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **17**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86896_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ludicolo - 020 (EX Series Value Pack)](https://www.tcgplayer.com/product/86896)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $21.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86896_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Ludicolo - 020 (EX Series Value Pack)](https://www.tcgplayer.com/product/86896)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $21.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -895,6 +1791,38 @@ Unique designs: **17**
 
 
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86895_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Ludicolo 7/100](https://www.tcgplayer.com/product/86895)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $62.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

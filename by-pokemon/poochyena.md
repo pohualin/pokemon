@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675940_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poochyena (Energy Symbol Pattern) 128/217](https://www.tcgplayer.com/product/677093)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675940_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poochyena (Energy Symbol Pattern) 128/217](https://www.tcgplayer.com/product/677093)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675940_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poochyena 128/217](https://www.tcgplayer.com/product/675940)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -414,7 +798,71 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550157_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poochyena 113/167](https://www.tcgplayer.com/product/550157)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550157_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poochyena 113/167](https://www.tcgplayer.com/product/550157)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478062_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poochyena GG33/GG70](https://www.tcgplayer.com/product/478062)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478062_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poochyena GG33/GG70](https://www.tcgplayer.com/product/478062)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226555_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Poochyena 103/185](https://www.tcgplayer.com/product/226555)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/97063_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Aqua's Poochyena 16/34](https://www.tcgplayer.com/product/97063)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $1.80 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **24**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/97062_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Magma's Poochyena 17/34](https://www.tcgplayer.com/product/97062)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $3.13 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/97063_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Aqua's Poochyena 16/34](https://www.tcgplayer.com/product/97063)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/97062_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Magma's Poochyena 17/34](https://www.tcgplayer.com/product/97062)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $3.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89839_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Team Magma's Poochyena - 66/95](https://www.tcgplayer.com/product/89839)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89795_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Aqua's Poochyena - 55/95](https://www.tcgplayer.com/product/89795)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.53 |
 
 
@@ -798,7 +1566,6 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89794_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Aqua's Poochyena - 54/95](https://www.tcgplayer.com/product/89794)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.99 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **24**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88302_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Poochyena 16/39](https://www.tcgplayer.com/product/88302)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.71 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89794_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Aqua's Poochyena - 54/95](https://www.tcgplayer.com/product/89794)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88302_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Poochyena 16/39](https://www.tcgplayer.com/product/88302)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,6 @@ Unique designs: **24**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88300_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Poochyena 116/146](https://www.tcgplayer.com/product/88300)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.73 |
 
 
 
@@ -926,7 +1789,104 @@ Unique designs: **24**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88299_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Poochyena 58/108](https://www.tcgplayer.com/product/88299)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.77 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88300_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Poochyena 116/146](https://www.tcgplayer.com/product/88300)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88299_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Poochyena 58/108](https://www.tcgplayer.com/product/88299)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88297_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Poochyena 79/113](https://www.tcgplayer.com/product/88297)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88295_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Poochyena - 65/109](https://www.tcgplayer.com/product/88295)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88293_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Poochyena - 63/109](https://www.tcgplayer.com/product/88293)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

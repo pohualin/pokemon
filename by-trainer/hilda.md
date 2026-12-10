@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -254,7 +446,135 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -382,7 +734,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda - 084/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729905)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda - 084/086 (Cosmos Holo)](https://www.tcgplayer.com/product/704425)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.56 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda - 084/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729905)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda - 084/086 (Cosmos Holo)](https://www.tcgplayer.com/product/704425)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $1.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda (Poke Ball Pattern) 084/086](https://www.tcgplayer.com/product/645189)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $2.35 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda 084/086](https://www.tcgplayer.com/product/642200)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda (Poke Ball Pattern) 084/086](https://www.tcgplayer.com/product/645189)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hilda 084/086](https://www.tcgplayer.com/product/642200)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **4**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642288_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hilda - 171/086](https://www.tcgplayer.com/product/642288)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.53 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642281_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hilda - 164/086](https://www.tcgplayer.com/product/642281)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.38 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642288_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hilda - 171/086](https://www.tcgplayer.com/product/642288)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642281_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hilda - 164/086](https://www.tcgplayer.com/product/642281)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

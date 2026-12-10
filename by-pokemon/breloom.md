@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **15** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632834_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Breloom 006/182](https://www.tcgplayer.com/product/632834)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542653_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Breloom 007/162](https://www.tcgplayer.com/product/542653)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632834_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Breloom 006/182](https://www.tcgplayer.com/product/632834)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Breloom 004/198](https://www.tcgplayer.com/product/487833)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263583_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Breloom 004/172](https://www.tcgplayer.com/product/263583)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542653_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Breloom 007/162](https://www.tcgplayer.com/product/542653)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Breloom V 006/264](https://www.tcgplayer.com/product/253076)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Breloom 004/198](https://www.tcgplayer.com/product/487833)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263583_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Breloom 004/172](https://www.tcgplayer.com/product/263583)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Breloom V 006/264](https://www.tcgplayer.com/product/253076)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195061_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Breloom 108/236](https://www.tcgplayer.com/product/195061)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95900_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Breloom 16/160](https://www.tcgplayer.com/product/95900)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83958_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Breloom 52](https://www.tcgplayer.com/product/83958)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83956_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Breloom 22/106](https://www.tcgplayer.com/product/83956)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83954_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Breloom 33/100](https://www.tcgplayer.com/product/83954)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.50 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83953_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Breloom 16/109](https://www.tcgplayer.com/product/83953)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Rare ★<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

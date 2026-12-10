@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **47** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693477_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deoxys - 034/086](https://www.tcgplayer.com/product/693477)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693477_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Deoxys - 034/086](https://www.tcgplayer.com/product/693477)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693475_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Deoxys - 032/086](https://www.tcgplayer.com/product/693475)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 
 
 
@@ -414,7 +765,8 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/693474_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Deoxys - 031/086](https://www.tcgplayer.com/product/693474)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693475_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Deoxys - 032/086](https://www.tcgplayer.com/product/693475)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
 
@@ -446,7 +798,135 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523734_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Deoxys 074/182](https://www.tcgplayer.com/product/523734)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/693474_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Deoxys - 031/086](https://www.tcgplayer.com/product/693474)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523734_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Deoxys 074/182](https://www.tcgplayer.com/product/523734)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195000_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Espeon & Deoxys GX 72/236](https://www.tcgplayer.com/product/195000)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84775_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Deoxys EX - 2013 (Yugo Sato) 53/116](https://www.tcgplayer.com/product/480680)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **40**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478029_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Deoxys GG12/GG70](https://www.tcgplayer.com/product/478029)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478029_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Deoxys GG12/GG70](https://www.tcgplayer.com/product/478029)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84773_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Deoxys ex (Speed Forme) 93/106](https://www.tcgplayer.com/product/84773)<br>**Set:** EX Emerald<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $365.00 |
 
 
@@ -734,7 +1438,6 @@ Unique designs: **40**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/477354_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Deoxys VMAX GG45/GG70](https://www.tcgplayer.com/product/477354)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.54 |
 
 
 
@@ -766,7 +1469,104 @@ Unique designs: **40**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/477059_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Deoxys VSTAR GG46/GG70](https://www.tcgplayer.com/product/477059)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.31 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/477354_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Deoxys VMAX GG45/GG70](https://www.tcgplayer.com/product/477354)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/477059_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Deoxys VSTAR GG46/GG70](https://www.tcgplayer.com/product/477059)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/253293_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Deoxys 120/264](https://www.tcgplayer.com/product/253293)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 
 
@@ -862,7 +1694,6 @@ Unique designs: **40**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/449523_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Deoxys VSTAR - SWSH268](https://www.tcgplayer.com/product/449523)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.53 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **40**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/449522_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Deoxys VMAX - SWSH267](https://www.tcgplayer.com/product/449522)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.88 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/449523_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Deoxys VSTAR - SWSH268](https://www.tcgplayer.com/product/449523)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $7.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/449522_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Deoxys VMAX - SWSH267](https://www.tcgplayer.com/product/449522)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/253406_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Deoxys - SWSH170 (Prerelease)](https://www.tcgplayer.com/product/253406)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.73 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **40**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/211455_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Espeon & Deoxys GX - SM240](https://www.tcgplayer.com/product/211455)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $114.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/211455_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Espeon & Deoxys GX - SM240](https://www.tcgplayer.com/product/211455)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $114.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/167223_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Deoxys - 16/107 (EX Deoxys) 016/107](https://www.tcgplayer.com/product/174493)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $84.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/167223_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Deoxys (Normal Forme) - 16/107 (Movie Promo) 016/107](https://www.tcgplayer.com/product/167223)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $88.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/170890_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Deoxys (68)](https://www.tcgplayer.com/product/170890)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **40**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/98069_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Deoxys 33/108](https://www.tcgplayer.com/product/98069)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $7.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/98069_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Deoxys 33/108](https://www.tcgplayer.com/product/98069)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $7.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84776_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Deoxys EX (Team Plasma) - BW82](https://www.tcgplayer.com/product/84776)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $42.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84772_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Deoxys ex (Normal Forme) 97/107](https://www.tcgplayer.com/product/84772)<br>**Set:** EX Deoxys<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $300.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84770_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Deoxys ex (Attack Forme) 98/107](https://www.tcgplayer.com/product/84770)<br>**Set:** EX Deoxys<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $400.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84766_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Deoxys (Speed Forme) 2/106](https://www.tcgplayer.com/product/84766)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $140.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84764_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Deoxys (Delta Species - Normal Forme) 5/110](https://www.tcgplayer.com/product/84764)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $140.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,6 +3230,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/84762_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Deoxys (Delta Species - Defense Forme) 4/110](https://www.tcgplayer.com/product/84762)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $69.24 |
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **40**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84761_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Deoxys (Defense Forme) 18/107](https://www.tcgplayer.com/product/84761)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $15.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84761_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Deoxys (Defense Forme) 18/107](https://www.tcgplayer.com/product/84761)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $15.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,6 +3422,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/84759_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Deoxys (Attack Forme) 17/107](https://www.tcgplayer.com/product/84759)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $17.26 |
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **40**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/84758_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Deoxys (Shiny) SL1](https://www.tcgplayer.com/product/84758)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $850.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/84758_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Deoxys (Shiny) SL1](https://www.tcgplayer.com/product/84758)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1,200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1791,6 +3583,38 @@ Unique designs: **40**
 
 
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/84757_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Deoxys 2/95](https://www.tcgplayer.com/product/84757)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $66.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cresselia 074/128](https://www.tcgplayer.com/product/716470)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cresselia 074/128](https://www.tcgplayer.com/product/716470)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560382_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cresselia - 071/064](https://www.tcgplayer.com/product/560382)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560382_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cresselia - 071/064](https://www.tcgplayer.com/product/560382)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283953_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cresselia - 074/196](https://www.tcgplayer.com/product/549392)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283953_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cresselia 074/196](https://www.tcgplayer.com/product/283953)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia - 064/198](https://www.tcgplayer.com/product/476023)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia - 064/198](https://www.tcgplayer.com/product/476023)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241725_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cresselia 064/198](https://www.tcgplayer.com/product/241725)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
 
 
@@ -638,7 +1246,71 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246803_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cresselia (Secret) 228/203](https://www.tcgplayer.com/product/246803)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246803_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cresselia (Secret) 228/203](https://www.tcgplayer.com/product/246803)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219180_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cresselia - 87/236 (Mewtwo Stamped) 087/236](https://www.tcgplayer.com/product/219180)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157676_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cresselia 59/156](https://www.tcgplayer.com/product/157676)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Holo Rare ★<br>**Market:** $1.18 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **18**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107189_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cresselia 70/162](https://www.tcgplayer.com/product/107189)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107189_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cresselia 70/162](https://www.tcgplayer.com/product/107189)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84471_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cresselia EX (143 Full Art) 143/149](https://www.tcgplayer.com/product/84471)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $141.01 |
 
 
@@ -894,7 +1758,71 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84470_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Cresselia EX 67/149](https://www.tcgplayer.com/product/84470)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84470_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Cresselia EX 67/149](https://www.tcgplayer.com/product/84470)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84468_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Cresselia 2/100](https://www.tcgplayer.com/product/84468)<br>**Set:** Majestic Dawn<br>**Rarity:** Holo Rare ★<br>**Market:** $29.65 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84467_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Cresselia 2/106](https://www.tcgplayer.com/product/84467)<br>**Set:** Great Encounters<br>**Rarity:** Holo Rare ★<br>**Market:** $20.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

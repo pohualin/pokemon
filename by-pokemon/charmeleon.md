@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **51** across **40** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmeleon - 012/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704405)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmeleon - 012/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704405)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmeleon 012/094](https://www.tcgplayer.com/product/662144)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **40**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/694693_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charmeleon - 079 (Cosmos Holo)](https://www.tcgplayer.com/product/694693)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.59 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charmeleon 012/094](https://www.tcgplayer.com/product/662144)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmeleon (Energy Symbol Pattern) 021/217](https://www.tcgplayer.com/product/677010)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 
 
 
@@ -478,9 +828,9 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmeleon (Friend Ball) 021/217](https://www.tcgplayer.com/product/676870)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/694693_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charmeleon - 079 (Cosmos Holo)](https://www.tcgplayer.com/product/694693)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.63 |
 
 
 
@@ -510,7 +860,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmeleon 021/217](https://www.tcgplayer.com/product/675833)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -542,7 +891,234 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534143_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Charmeleon - 008/091 (Cosmos Holo)](https://www.tcgplayer.com/product/641614)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmeleon (Energy Symbol Pattern) 021/217](https://www.tcgplayer.com/product/677010)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmeleon (Friend Ball) 021/217](https://www.tcgplayer.com/product/676870)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charmeleon 021/217](https://www.tcgplayer.com/product/675833)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534143_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Charmeleon - 008/091 (Cosmos Holo)](https://www.tcgplayer.com/product/641614)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502557_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmeleon - 005/165 (Cosmos Holo)](https://www.tcgplayer.com/product/586829)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.54 |
 
 
 
@@ -638,8 +1213,8 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502557_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmeleon - 005/165](https://www.tcgplayer.com/product/502557)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502557_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmeleon - 005/165 (Cosmos Holo)](https://www.tcgplayer.com/product/586829)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.51 |
 
 
 
@@ -670,7 +1245,6 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534484_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Charmeleon - 110/091](https://www.tcgplayer.com/product/534484)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $13.34 |
 
 
 
@@ -702,7 +1276,169 @@ Unique designs: **40**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/527937_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Charmeleon 002/034](https://www.tcgplayer.com/product/527937)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $13.40 |
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502557_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Charmeleon - 005/165](https://www.tcgplayer.com/product/502557)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534484_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Charmeleon - 110/091](https://www.tcgplayer.com/product/534484)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $13.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/527937_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Charmeleon 002/034](https://www.tcgplayer.com/product/527937)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $13.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509708_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Charmeleon 027/197](https://www.tcgplayer.com/product/509708)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **40**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/517018_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Charmeleon - 169/165](https://www.tcgplayer.com/product/517018)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $54.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/517018_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Charmeleon - 169/165](https://www.tcgplayer.com/product/517018)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $53.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/274438_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Charmeleon 009/078](https://www.tcgplayer.com/product/274438)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
@@ -894,7 +1758,71 @@ Unique designs: **40**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226394_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Charmeleon 024/185](https://www.tcgplayer.com/product/226394)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226394_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Charmeleon 024/185](https://www.tcgplayer.com/product/226394)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/219051_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Charmeleon - 8/68 (#30 Charizard Stamped) 008/068](https://www.tcgplayer.com/product/219052)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **40**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/197745_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Charmeleon SV7/SV94](https://www.tcgplayer.com/product/197745)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.47 |
 
 
 
@@ -1054,7 +2045,104 @@ Unique designs: **40**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197650_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Charmeleon 8/68](https://www.tcgplayer.com/product/197650)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/197745_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Charmeleon SV7/SV94](https://www.tcgplayer.com/product/197745)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197650_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Charmeleon 8/68](https://www.tcgplayer.com/product/197650)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84574_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dark Charmeleon [W Stamped] 32/82](https://www.tcgplayer.com/product/180834)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $154.11 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **40**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84574_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dark Charmeleon 32/82](https://www.tcgplayer.com/product/84574)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $28.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84574_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dark Charmeleon 32/82](https://www.tcgplayer.com/product/84574)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $28.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,6 +2398,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/138485_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Charmeleon 19/147](https://www.tcgplayer.com/product/138485)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 
 
@@ -1246,7 +2462,6 @@ Unique designs: **40**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/138484_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Charmeleon - 19/147 (Premium Collection Promo) 019/147](https://www.tcgplayer.com/product/138484)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.58 |
 
 
 
@@ -1278,7 +2493,104 @@ Unique designs: **40**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/124023_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Charmeleon 10/108](https://www.tcgplayer.com/product/124023)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/138484_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Charmeleon - 19/147 (Premium Collection Promo) 019/147](https://www.tcgplayer.com/product/138484)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/124023_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Charmeleon 10/108](https://www.tcgplayer.com/product/124023)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,6 +2654,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/42365_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Charmeleon 024/102](https://www.tcgplayer.com/product/107021)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $132.54 |
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **40**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/42365_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Charmeleon 024/102](https://www.tcgplayer.com/product/42365)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/42365_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Charmeleon 024/102](https://www.tcgplayer.com/product/42365)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84236_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Charmeleon (Delta Species) 30/100](https://www.tcgplayer.com/product/84236)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $7.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84234_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Charmeleon 19/149](https://www.tcgplayer.com/product/84234)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/84232_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Charmeleon 102/100](https://www.tcgplayer.com/product/84232)<br>**Set:** Stormfront<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $111.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/84230_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Charmeleon 28/108](https://www.tcgplayer.com/product/84230)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84228_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Charmeleon 3/12](https://www.tcgplayer.com/product/84228)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/84226_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Charmeleon 31/112](https://www.tcgplayer.com/product/84226)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $2.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84224_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Charmeleon 073/165](https://www.tcgplayer.com/product/84224)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $49.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,6 +3742,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/83864_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Blaine's Charmeleon 031/132](https://www.tcgplayer.com/product/83864)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $21.25 |
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/42474_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Charmeleon 035/130](https://www.tcgplayer.com/product/42474)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

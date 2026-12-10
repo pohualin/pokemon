@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **19**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **19**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Lopunny ex - 128/094](https://www.tcgplayer.com/product/662190)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.80 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **19**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662189_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Lopunny ex - 115/094](https://www.tcgplayer.com/product/662189)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.78 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Lopunny ex - 128/094](https://www.tcgplayer.com/product/662190)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.82 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **19**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662188_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Lopunny ex - 084/094](https://www.tcgplayer.com/product/662188)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **19**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654447_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lopunny 108/132](https://www.tcgplayer.com/product/654447)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662189_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Lopunny ex - 115/094](https://www.tcgplayer.com/product/662189)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662188_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Lopunny ex - 084/094](https://www.tcgplayer.com/product/662188)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654447_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lopunny 108/132](https://www.tcgplayer.com/product/654447)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **19**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny (Poke Ball Pattern) 084/131](https://www.tcgplayer.com/product/610597)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny (Poke Ball Pattern) 084/131](https://www.tcgplayer.com/product/610597)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451795_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lopunny 145/195](https://www.tcgplayer.com/product/451795)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201287_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mega Lopunny & Jigglypuff GX (Secret) 261/236](https://www.tcgplayer.com/product/201287)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $96.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201285_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mega Lopunny & Jigglypuff GX (Full Art) 225/236](https://www.tcgplayer.com/product/201285)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/157724_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lopunny 107/156](https://www.tcgplayer.com/product/157724)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86828_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lopunny 117/149](https://www.tcgplayer.com/product/86828)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **19**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86827_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lopunny 21/99](https://www.tcgplayer.com/product/86827)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $8.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86827_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lopunny 21/99](https://www.tcgplayer.com/product/86827)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $8.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **19**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86825_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lopunny 009/017](https://www.tcgplayer.com/product/86825)<br>**Set:** POP Series 9<br>**Rarity:** Uncommon ◆<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **19**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86823_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lopunny 30/130](https://www.tcgplayer.com/product/86823)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $4.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86823_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lopunny 30/130](https://www.tcgplayer.com/product/86823)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $4.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

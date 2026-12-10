@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **14**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **14**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kecleon - 117/103](https://www.tcgplayer.com/product/726567)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726567_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kecleon - 117/103](https://www.tcgplayer.com/product/726567)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623549_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kecleon 122/159](https://www.tcgplayer.com/product/623549)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
@@ -414,7 +798,6 @@ Unique designs: **14**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589975_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kecleon - 213/191](https://www.tcgplayer.com/product/589975)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.84 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **14**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589974_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kecleon - 150/191](https://www.tcgplayer.com/product/589974)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589975_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kecleon - 213/191](https://www.tcgplayer.com/product/589975)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589974_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kecleon - 150/191](https://www.tcgplayer.com/product/589974)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178985_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kecleon (162)](https://www.tcgplayer.com/product/178985)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **14**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178984_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kecleon (161)](https://www.tcgplayer.com/product/178984)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178984_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kecleon (161)](https://www.tcgplayer.com/product/178984)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86432_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kecleon 94/116](https://www.tcgplayer.com/product/86432)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $1.43 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **14**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86431_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kecleon 67/111](https://www.tcgplayer.com/product/86431)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.53 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **14**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86430_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kecleon 52/132](https://www.tcgplayer.com/product/86430)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.10 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86431_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kecleon 67/111](https://www.tcgplayer.com/product/86431)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86430_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kecleon 52/132](https://www.tcgplayer.com/product/86430)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **14**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86428_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kecleon 18/100](https://www.tcgplayer.com/product/86428)<br>**Set:** EX Sandstorm<br>**Rarity:** Rare ★<br>**Market:** $3.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

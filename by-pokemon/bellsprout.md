@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout (Energy Symbol Pattern) 004/217](https://www.tcgplayer.com/product/676994)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout (Poke Ball) 004/217](https://www.tcgplayer.com/product/676854)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout (Energy Symbol Pattern) 004/217](https://www.tcgplayer.com/product/676994)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout 004/217](https://www.tcgplayer.com/product/675816)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout (Poke Ball) 004/217](https://www.tcgplayer.com/product/676854)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Bellsprout 004/217](https://www.tcgplayer.com/product/675816)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234035_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bellsprout 001/163](https://www.tcgplayer.com/product/234035)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170806_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bellsprout 1/168](https://www.tcgplayer.com/product/170806)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/92170_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bellsprout 1/111](https://www.tcgplayer.com/product/92170)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85284_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Erika's Bellsprout (75) 075/132](https://www.tcgplayer.com/product/85284)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $2.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83810_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bellsprout 57/102](https://www.tcgplayer.com/product/83810)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
 
@@ -734,7 +1405,104 @@ Unique designs: **18**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83809_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bellsprout 85/146](https://www.tcgplayer.com/product/83809)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $1.79 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83810_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bellsprout 57/102](https://www.tcgplayer.com/product/83810)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83809_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bellsprout 85/146](https://www.tcgplayer.com/product/83809)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83807_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bellsprout 53/112](https://www.tcgplayer.com/product/83807)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $4.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,6 @@ Unique designs: **18**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83804_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bellsprout (45) 045/147](https://www.tcgplayer.com/product/83804)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $19.80 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **18**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/45152_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bellsprout 49/64](https://www.tcgplayer.com/product/45152)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.66 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83804_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bellsprout (45) 045/147](https://www.tcgplayer.com/product/83804)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $19.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/45152_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bellsprout 49/64](https://www.tcgplayer.com/product/45152)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -927,6 +1855,38 @@ Unique designs: **18**
 
 
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/42485_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bellsprout 066/130](https://www.tcgplayer.com/product/42485)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

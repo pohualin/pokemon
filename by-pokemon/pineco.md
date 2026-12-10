@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542647_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pineco 002/162](https://www.tcgplayer.com/product/542647)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534470_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pineco - 099/091](https://www.tcgplayer.com/product/534470)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.49 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **20**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pineco - 001/091](https://www.tcgplayer.com/product/534132)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.05 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534470_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pineco - 099/091](https://www.tcgplayer.com/product/534470)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pineco - 001/091](https://www.tcgplayer.com/product/534132)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497415_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pineco 004/193](https://www.tcgplayer.com/product/497415)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **20**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487828_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pineco 001/198](https://www.tcgplayer.com/product/487828)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/487828_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pineco 001/198](https://www.tcgplayer.com/product/487828)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **20**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178812_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pineco 15/214](https://www.tcgplayer.com/product/178812)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178812_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pineco 15/214](https://www.tcgplayer.com/product/178812)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88131_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pineco 68/95](https://www.tcgplayer.com/product/88131)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **20**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88130_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pineco (63)](https://www.tcgplayer.com/product/88130)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88130_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pineco (63)](https://www.tcgplayer.com/product/88130)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88128_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pineco 113/146](https://www.tcgplayer.com/product/88128)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **20**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88126_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pineco 71/97](https://www.tcgplayer.com/product/88126)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88126_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pineco 71/97](https://www.tcgplayer.com/product/88126)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88124_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pineco (85) 085/144](https://www.tcgplayer.com/product/88124)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $15.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88122_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pineco 61/75](https://www.tcgplayer.com/product/88122)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $3.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

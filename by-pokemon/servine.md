@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642451_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Servine (Poke Ball Pattern) 002/086](https://www.tcgplayer.com/product/642697)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 
 
@@ -382,7 +734,71 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642451_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Servine (Master Ball Pattern) 002/086](https://www.tcgplayer.com/product/642625)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642451_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Servine (Master Ball Pattern) 002/086](https://www.tcgplayer.com/product/642625)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $5.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642537_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Servine - 088/086](https://www.tcgplayer.com/product/642537)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642537_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Servine - 088/086](https://www.tcgplayer.com/product/642537)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **11**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117769_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Servine 6/124](https://www.tcgplayer.com/product/117769)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 
 
 
@@ -542,7 +1021,8 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89081_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Servine - 1/12 001/012](https://www.tcgplayer.com/product/89081)<br>**Set:** McDonald's Promos 2012<br>**Rarity:** Promo<br>**Market:** $11.54 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117769_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Servine 6/124](https://www.tcgplayer.com/product/117769)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 
 
 
@@ -574,7 +1054,135 @@ Unique designs: **11**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89080_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Servine RC2/RC25](https://www.tcgplayer.com/product/89080)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $2.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89081_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Servine - 1/12 001/012](https://www.tcgplayer.com/product/89081)<br>**Set:** McDonald's Promos 2012<br>**Rarity:** Promo<br>**Market:** $11.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89080_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Servine RC2/RC25](https://www.tcgplayer.com/product/89080)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $2.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89078_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Servine 12/149](https://www.tcgplayer.com/product/89078)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89076_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Servine (3)](https://www.tcgplayer.com/product/89076)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

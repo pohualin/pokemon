@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517031_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omanyte - 180/165](https://www.tcgplayer.com/product/517031)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.69 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omanyte - 138/165](https://www.tcgplayer.com/product/516701)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517031_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omanyte - 180/165](https://www.tcgplayer.com/product/517031)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.85 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/183853_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omanyte 75/181](https://www.tcgplayer.com/product/183853)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omanyte - 138/165](https://www.tcgplayer.com/product/516701)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/183853_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omanyte 75/181](https://www.tcgplayer.com/product/183853)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87862_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omanyte (Delta Species) 74/110](https://www.tcgplayer.com/product/87862)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87860_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Omanyte 69/100](https://www.tcgplayer.com/product/87860)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **15**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87858_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Omanyte 60/92](https://www.tcgplayer.com/product/87858)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $17.28 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **15**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87857_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Omanyte 70/100](https://www.tcgplayer.com/product/87857)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.39 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87858_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Omanyte 60/92](https://www.tcgplayer.com/product/87858)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $16.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87857_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Omanyte 70/100](https://www.tcgplayer.com/product/87857)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87855_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Omanyte 057/110](https://www.tcgplayer.com/product/87855)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,6 +1438,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84634_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dark Omanyte 037/105](https://www.tcgplayer.com/product/84634)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $18.84 |
 
 
@@ -766,7 +1502,71 @@ Unique designs: **15**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/44454_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Omanyte 52/62](https://www.tcgplayer.com/product/44454)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/44454_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Omanyte 52/62](https://www.tcgplayer.com/product/44454)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

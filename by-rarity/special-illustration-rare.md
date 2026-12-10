@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **238** across **24** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **238**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **238**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **238**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728061_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Rayquaza ex - 138/103](https://www.tcgplayer.com/product/728061)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $282.13 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **238**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728060_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Golurk ex - 137/103](https://www.tcgplayer.com/product/728060)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.48 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728061_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Rayquaza ex - 138/103](https://www.tcgplayer.com/product/728061)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $273.86 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **238**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/727592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Golisopod ex - 135/103](https://www.tcgplayer.com/product/727592)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.27 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **238**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/726576_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zinnia's Trust - 140/103](https://www.tcgplayer.com/product/726576)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.20 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728060_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Golurk ex - 137/103](https://www.tcgplayer.com/product/728060)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.24 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **238**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/726575_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aarune - 139/103](https://www.tcgplayer.com/product/726575)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.68 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **238**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/726574_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Raikou ex](https://www.tcgplayer.com/product/726574)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $100.44 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/727592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Golisopod ex - 135/103](https://www.tcgplayer.com/product/727592)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $31.11 |
 
 
 
@@ -510,7 +795,6 @@ Unique designs: **238**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gengar ex - 154/128](https://www.tcgplayer.com/product/717610)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $48.51 |
 
 
 
@@ -542,11 +826,11 @@ Unique designs: **238**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/717605_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mew ex - 152/128](https://www.tcgplayer.com/product/717605)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $67.51 |
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/726576_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zinnia's Trust - 140/103](https://www.tcgplayer.com/product/726576)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.53 |
 
 
 
@@ -574,7 +858,6 @@ Unique designs: **238**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/717603_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mewtwo ex - 151/128](https://www.tcgplayer.com/product/717603)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.61 |
 
 
 
@@ -606,12 +889,12 @@ Unique designs: **238**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Salamence ex - 156/128](https://www.tcgplayer.com/product/716233)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.46 |
 
 
 
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/726575_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aarune - 139/103](https://www.tcgplayer.com/product/726575)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.63 |
 
 
 
@@ -638,7 +921,6 @@ Unique designs: **238**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/716232_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Jirachi ex - 155/128](https://www.tcgplayer.com/product/716232)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.69 |
 
 
 
@@ -670,13 +952,13 @@ Unique designs: **238**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/716231_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sylveon ex - 153/128](https://www.tcgplayer.com/product/716231)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $33.87 |
 
 
 
 
 
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/726574_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Raikou ex](https://www.tcgplayer.com/product/726574)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $98.21 |
 
 
 
@@ -702,7 +984,6 @@ Unique designs: **238**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Greninja ex - 148/128](https://www.tcgplayer.com/product/716230)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.43 |
 
 
 
@@ -734,7 +1015,6 @@ Unique designs: **238**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Fuecoco ex - 147/128](https://www.tcgplayer.com/product/716229)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $8.79 |
 
 
 
@@ -742,6 +1022,7 @@ Unique designs: **238**
 
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/717610_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gengar ex - 154/128](https://www.tcgplayer.com/product/717610)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $50.37 |
 
 
 
@@ -766,7 +1047,6 @@ Unique designs: **238**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/712954_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pikachu ex - 150/128](https://www.tcgplayer.com/product/712954)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.78 |
 
 
 
@@ -798,7 +1078,6 @@ Unique designs: **238**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pikachu ex - 149/128](https://www.tcgplayer.com/product/712953)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.50 |
 
 
 
@@ -807,6 +1086,7 @@ Unique designs: **238**
 
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/717605_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mew ex - 152/128](https://www.tcgplayer.com/product/717605)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $67.94 |
 
 
 
@@ -830,7 +1110,6 @@ Unique designs: **238**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/704876_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gwynn - 119/084](https://www.tcgplayer.com/product/704876)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $24.83 |
 
 
 
@@ -862,7 +1141,6 @@ Unique designs: **238**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/704875_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gladion's Final Battle - 118/084](https://www.tcgplayer.com/product/704875)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.76 |
 
 
 
@@ -872,6 +1150,7 @@ Unique designs: **238**
 
 
 
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/717603_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Mewtwo ex - 151/128](https://www.tcgplayer.com/product/717603)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.00 |
 
 
 
@@ -894,7 +1173,6 @@ Unique designs: **238**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/704874_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Morpeko ex - 117/084](https://www.tcgplayer.com/product/704874)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $62.38 |
 
 
 
@@ -926,7 +1204,6 @@ Unique designs: **238**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/704873_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Mega Darkrai ex - 116/084](https://www.tcgplayer.com/product/704873)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $141.25 |
 
 
 
@@ -937,6 +1214,7 @@ Unique designs: **238**
 
 
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/716233_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Salamence ex - 156/128](https://www.tcgplayer.com/product/716233)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.09 |
 
 
 
@@ -958,7 +1236,6 @@ Unique designs: **238**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/704872_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Mega Chandelure ex - 115/084](https://www.tcgplayer.com/product/704872)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.37 |
 
 
 
@@ -990,7 +1267,6 @@ Unique designs: **238**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/704871_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Mega Zeraora ex - 114/084](https://www.tcgplayer.com/product/704871)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $33.92 |
 
 
 
@@ -1002,6 +1278,7 @@ Unique designs: **238**
 
 
 
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/716232_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Jirachi ex - 155/128](https://www.tcgplayer.com/product/716232)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.80 |
 
 
 
@@ -1022,7 +1299,6 @@ Unique designs: **238**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/693542_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Roxie's Performance - 121/086](https://www.tcgplayer.com/product/693542)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.26 |
 
 
 
@@ -1054,7 +1330,6 @@ Unique designs: **238**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/693517_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Mega Greninja ex - 116/086](https://www.tcgplayer.com/product/693517)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $127.98 |
 
 
 
@@ -1067,6 +1342,7 @@ Unique designs: **238**
 
 
 
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/716231_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sylveon ex - 153/128](https://www.tcgplayer.com/product/716231)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.14 |
 
 
 
@@ -1086,7 +1362,6 @@ Unique designs: **238**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.65 |
 
 
 
@@ -1118,7 +1393,6 @@ Unique designs: **238**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/693510_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Mega Dragalge ex - 118/086](https://www.tcgplayer.com/product/693510)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.93 |
 
 
 
@@ -1132,6 +1406,7 @@ Unique designs: **238**
 
 
 
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Greninja ex - 148/128](https://www.tcgplayer.com/product/716230)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.16 |
 
 
 
@@ -1150,7 +1425,6 @@ Unique designs: **238**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/693465_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Cinccino ex - 119/086](https://www.tcgplayer.com/product/693465)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.04 |
 
 
 
@@ -1182,7 +1456,6 @@ Unique designs: **238**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/693451_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [AZ's Tranquility - 120/086](https://www.tcgplayer.com/product/693451)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.68 |
 
 
 
@@ -1197,6 +1470,7 @@ Unique designs: **238**
 
 
 
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/716229_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Fuecoco ex - 147/128](https://www.tcgplayer.com/product/716229)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $9.14 |
 
 
 
@@ -1214,7 +1488,6 @@ Unique designs: **238**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/684395_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Jacinthe - 122/088](https://www.tcgplayer.com/product/684395)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.45 |
 
 
 
@@ -1246,7 +1519,6 @@ Unique designs: **238**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/684392_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Rosa's Encouragement - 123/088](https://www.tcgplayer.com/product/684392)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $33.26 |
 
 
 
@@ -1262,6 +1534,7 @@ Unique designs: **238**
 
 
 
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/712954_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pikachu ex - 150/128](https://www.tcgplayer.com/product/712954)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.52 |
 
 
 
@@ -1278,7 +1551,6 @@ Unique designs: **238**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/684385_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Mega Clefable ex - 119/088](https://www.tcgplayer.com/product/684385)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.88 |
 
 
 
@@ -1310,7 +1582,6 @@ Unique designs: **238**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/684362_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Mega Starmie ex - 118/088](https://www.tcgplayer.com/product/684362)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.29 |
 
 
 
@@ -1327,6 +1598,7 @@ Unique designs: **238**
 
 
 
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/712953_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pikachu ex - 149/128](https://www.tcgplayer.com/product/712953)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.32 |
 
 
 
@@ -1342,7 +1614,6 @@ Unique designs: **238**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/684342_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Meowth ex - 121/088](https://www.tcgplayer.com/product/684342)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $81.84 |
 
 
 
@@ -1374,7 +1645,6 @@ Unique designs: **238**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/684338_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Mega Zygarde ex - 120/088](https://www.tcgplayer.com/product/684338)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.77 |
 
 
 
@@ -1392,6 +1662,7 @@ Unique designs: **238**
 
 
 
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/704876_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gwynn - 119/084](https://www.tcgplayer.com/product/704876)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $24.06 |
 
 
 
@@ -1406,7 +1677,6 @@ Unique designs: **238**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/676105_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Surfer - 293/217](https://www.tcgplayer.com/product/676105)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.57 |
 
 
 
@@ -1438,7 +1708,1209 @@ Unique designs: **238**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/676104_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Iris's Fighting Spirit - 292/217](https://www.tcgplayer.com/product/676104)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/704875_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gladion's Final Battle - 118/084](https://www.tcgplayer.com/product/704875)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/704874_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Morpeko ex - 117/084](https://www.tcgplayer.com/product/704874)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $61.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/704873_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Mega Darkrai ex - 116/084](https://www.tcgplayer.com/product/704873)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $141.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/704872_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Mega Chandelure ex - 115/084](https://www.tcgplayer.com/product/704872)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/704871_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Mega Zeraora ex - 114/084](https://www.tcgplayer.com/product/704871)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/693542_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Roxie's Performance - 121/086](https://www.tcgplayer.com/product/693542)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/693517_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Mega Greninja ex - 116/086](https://www.tcgplayer.com/product/693517)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $124.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/693510_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Mega Dragalge ex - 118/086](https://www.tcgplayer.com/product/693510)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $22.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/693465_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Cinccino ex - 119/086](https://www.tcgplayer.com/product/693465)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/693451_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [AZ's Tranquility - 120/086](https://www.tcgplayer.com/product/693451)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/684395_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Jacinthe - 122/088](https://www.tcgplayer.com/product/684395)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/684392_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Rosa's Encouragement - 123/088](https://www.tcgplayer.com/product/684392)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/684385_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Mega Clefable ex - 119/088](https://www.tcgplayer.com/product/684385)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/684362_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Mega Starmie ex - 118/088](https://www.tcgplayer.com/product/684362)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/684342_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Meowth ex - 121/088](https://www.tcgplayer.com/product/684342)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $81.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/684338_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Mega Zygarde ex - 120/088](https://www.tcgplayer.com/product/684338)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/676105_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Surfer - 293/217](https://www.tcgplayer.com/product/676105)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/676104_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Iris's Fighting Spirit - 292/217](https://www.tcgplayer.com/product/676104)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,6 @@ Unique designs: **238**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/676102_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Mega Dragonite ex - 290/217](https://www.tcgplayer.com/product/676102)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $360.94 |
 
 
 
@@ -1534,8 +3005,8 @@ Unique designs: **238**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/676101_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Steven's Metagross ex](https://www.tcgplayer.com/product/676101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.19 |
 
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/676102_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Mega Dragonite ex - 290/217](https://www.tcgplayer.com/product/676102)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $360.77 |
 
 
 
@@ -1566,7 +3037,6 @@ Unique designs: **238**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/676100_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Fezandipiti ex - 288/217](https://www.tcgplayer.com/product/676100)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.67 |
 
 
 
@@ -1598,9 +3068,9 @@ Unique designs: **238**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/676099_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Marnie's Grimmsnarl ex](https://www.tcgplayer.com/product/676099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.70 |
 
 
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/676101_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Steven's Metagross ex](https://www.tcgplayer.com/product/676101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.16 |
 
 
 
@@ -1630,7 +3100,6 @@ Unique designs: **238**
 
 
 
-| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/676098_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [N's Zoroark ex - 286/217](https://www.tcgplayer.com/product/676098)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $92.27 |
 
 
 
@@ -1662,10 +3131,10 @@ Unique designs: **238**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/676097_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Mega Scrafty ex - 285/217](https://www.tcgplayer.com/product/676097)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.15 |
 
 
 
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/676100_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Fezandipiti ex - 288/217](https://www.tcgplayer.com/product/676100)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.64 |
 
 
 
@@ -1694,7 +3163,6 @@ Unique designs: **238**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/676096_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Mega Gengar ex - 284/217](https://www.tcgplayer.com/product/676096)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $568.48 |
 
 
 
@@ -1726,11 +3194,11 @@ Unique designs: **238**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/676095_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Mega Hawlucha ex - 283/217](https://www.tcgplayer.com/product/676095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $37.28 |
 
 
 
 
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/676099_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Marnie's Grimmsnarl ex](https://www.tcgplayer.com/product/676099)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.76 |
 
 
 
@@ -1758,7 +3226,6 @@ Unique designs: **238**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/676094_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Mega Diancie ex - 282/217](https://www.tcgplayer.com/product/676094)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.93 |
 
 
 
@@ -1790,12 +3257,12 @@ Unique designs: **238**
 
 
 
-| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/676093_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Team Rocket's Mewtwo ex - 281/217](https://www.tcgplayer.com/product/676093)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $175.77 |
 
 
 
 
 
+| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/676098_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [N's Zoroark ex - 286/217](https://www.tcgplayer.com/product/676098)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $92.34 |
 
 
 
@@ -1822,7 +3289,6 @@ Unique designs: **238**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/676092_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Lillie's Clefairy ex - 280/217](https://www.tcgplayer.com/product/676092)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $91.77 |
 
 
 
@@ -1854,13 +3320,13 @@ Unique designs: **238**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/676091_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Iono's Bellibolt ex - 279/217](https://www.tcgplayer.com/product/676091)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.71 |
 
 
 
 
 
 
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/676097_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Mega Scrafty ex - 285/217](https://www.tcgplayer.com/product/676097)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.48 |
 
 
 
@@ -1886,7 +3352,6 @@ Unique designs: **238**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/676090_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Mega Eelektross ex - 278/217](https://www.tcgplayer.com/product/676090)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.75 |
 
 
 
@@ -1918,7 +3383,6 @@ Unique designs: **238**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/676089_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Pikachu ex - 277/217](https://www.tcgplayer.com/product/676089)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $194.89 |
 
 
 
@@ -1926,6 +3390,7 @@ Unique designs: **238**
 
 
 
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/676096_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Mega Gengar ex - 284/217](https://www.tcgplayer.com/product/676096)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $575.42 |
 
 
 
@@ -1950,7 +3415,6 @@ Unique designs: **238**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/676088_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Pikachu ex - 276/217](https://www.tcgplayer.com/product/676088)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $532.93 |
 
 
 
@@ -1982,7 +3446,6 @@ Unique designs: **238**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/676087_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Mega Froslass ex - 275/217](https://www.tcgplayer.com/product/676087)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.17 |
 
 
 
@@ -1991,6 +3454,7 @@ Unique designs: **238**
 
 
 
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/676095_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Mega Hawlucha ex - 283/217](https://www.tcgplayer.com/product/676095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $37.38 |
 
 
 
@@ -2014,7 +3478,6 @@ Unique designs: **238**
 
 
 
-| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/676086_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Mega Feraligatr ex - 274/217](https://www.tcgplayer.com/product/676086)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $63.40 |
 
 
 
@@ -2046,7 +3509,6 @@ Unique designs: **238**
 
 
 
-| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/676085_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Mega Emboar ex - 273/217](https://www.tcgplayer.com/product/676085)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.81 |
 
 
 
@@ -2056,6 +3518,7 @@ Unique designs: **238**
 
 
 
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/676094_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Mega Diancie ex - 282/217](https://www.tcgplayer.com/product/676094)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.07 |
 
 
 
@@ -2078,7 +3541,6 @@ Unique designs: **238**
 
 
 
-| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/676084_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Mega Meganium ex - 272/217](https://www.tcgplayer.com/product/676084)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.46 |
 
 
 
@@ -2110,7 +3572,6 @@ Unique designs: **238**
 
 
 
-| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/662222_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Rotom ex - 126/094](https://www.tcgplayer.com/product/662222)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.13 |
 
 
 
@@ -2121,6 +3582,7 @@ Unique designs: **238**
 
 
 
+| ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/676093_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Team Rocket's Mewtwo ex - 281/217](https://www.tcgplayer.com/product/676093)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $175.26 |
 
 
 
@@ -2142,7 +3604,6 @@ Unique designs: **238**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/662193_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Mega Sharpedo ex - 127/094](https://www.tcgplayer.com/product/662193)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.29 |
 
 
 
@@ -2174,7 +3635,6 @@ Unique designs: **238**
 
 
 
-| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Mega Lopunny ex - 128/094](https://www.tcgplayer.com/product/662190)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.80 |
 
 
 
@@ -2186,6 +3646,7 @@ Unique designs: **238**
 
 
 
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/676092_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Lillie's Clefairy ex - 280/217](https://www.tcgplayer.com/product/676092)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $91.96 |
 
 
 
@@ -2206,7 +3667,6 @@ Unique designs: **238**
 
 
 
-| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/662184_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Mega Charizard X ex - 125/094](https://www.tcgplayer.com/product/662184)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $512.88 |
 
 
 
@@ -2238,7 +3698,6 @@ Unique designs: **238**
 
 
 
-| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/662150_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Dawn - 129/094](https://www.tcgplayer.com/product/662150)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.24 |
 
 
 
@@ -2251,6 +3710,7 @@ Unique designs: **238**
 
 
 
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/676091_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Iono's Bellibolt ex - 279/217](https://www.tcgplayer.com/product/676091)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.42 |
 
 
 
@@ -2270,7 +3730,6 @@ Unique designs: **238**
 
 
 
-| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/654525_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Wally's Compassion - 186/132](https://www.tcgplayer.com/product/654525)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.81 |
 
 
 
@@ -2302,7 +3761,6 @@ Unique designs: **238**
 
 
 
-| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/654524_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Lt. Surge's Bargain - 185/132](https://www.tcgplayer.com/product/654524)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.56 |
 
 
 
@@ -2316,6 +3774,7 @@ Unique designs: **238**
 
 
 
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/676090_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Mega Eelektross ex - 278/217](https://www.tcgplayer.com/product/676090)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.80 |
 
 
 
@@ -2334,7 +3793,6 @@ Unique designs: **238**
 
 
 
-| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/654523_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Lillie's Determination - 184/132](https://www.tcgplayer.com/product/654523)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $46.10 |
 
 
 
@@ -2366,7 +3824,6 @@ Unique designs: **238**
 
 
 
-| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/654522_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Acerola's Mischief - 183/132](https://www.tcgplayer.com/product/654522)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.35 |
 
 
 
@@ -2381,6 +3838,7 @@ Unique designs: **238**
 
 
 
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/676089_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Pikachu ex - 277/217](https://www.tcgplayer.com/product/676089)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $194.97 |
 
 
 
@@ -2398,7 +3856,6 @@ Unique designs: **238**
 
 
 
-| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/654521_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Mega Kangaskhan ex - 182/132](https://www.tcgplayer.com/product/654521)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $64.04 |
 
 
 
@@ -2430,7 +3887,6 @@ Unique designs: **238**
 
 
 
-| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/654520_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Mega Latias ex - 181/132](https://www.tcgplayer.com/product/654520)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $54.73 |
 
 
 
@@ -2446,6 +3902,7 @@ Unique designs: **238**
 
 
 
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/676088_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Pikachu ex - 276/217](https://www.tcgplayer.com/product/676088)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $535.53 |
 
 
 
@@ -2462,7 +3919,6 @@ Unique designs: **238**
 
 
 
-| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/654519_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Mega Absol ex - 180/132](https://www.tcgplayer.com/product/654519)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.42 |
 
 
 
@@ -2494,7 +3950,6 @@ Unique designs: **238**
 
 
 
-| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/654518_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Mega Lucario ex - 179/132](https://www.tcgplayer.com/product/654518)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $145.76 |
 
 
 
@@ -2511,6 +3966,7 @@ Unique designs: **238**
 
 
 
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/676087_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Mega Froslass ex - 275/217](https://www.tcgplayer.com/product/676087)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.20 |
 
 
 
@@ -2526,7 +3982,6 @@ Unique designs: **238**
 
 
 
-| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/654517_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Mega Gardevoir ex - 178/132](https://www.tcgplayer.com/product/654517)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $141.18 |
 
 
 
@@ -2558,7 +4013,6 @@ Unique designs: **238**
 
 
 
-| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/654516_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Mega Venusaur ex - 177/132](https://www.tcgplayer.com/product/654516)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $99.62 |
 
 
 
@@ -2576,6 +4030,7 @@ Unique designs: **238**
 
 
 
+| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/676086_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Mega Feraligatr ex - 274/217](https://www.tcgplayer.com/product/676086)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $63.52 |
 
 
 
@@ -2590,7 +4045,1176 @@ Unique designs: **238**
 
 
 
-| ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/642622_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [N's Plan - 170/086](https://www.tcgplayer.com/product/642622)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $48.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/676085_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Mega Emboar ex - 273/217](https://www.tcgplayer.com/product/676085)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/676084_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Mega Meganium ex - 272/217](https://www.tcgplayer.com/product/676084)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/662222_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Rotom ex - 126/094](https://www.tcgplayer.com/product/662222)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/662193_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Mega Sharpedo ex - 127/094](https://www.tcgplayer.com/product/662193)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Mega Lopunny ex - 128/094](https://www.tcgplayer.com/product/662190)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/662184_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Mega Charizard X ex - 125/094](https://www.tcgplayer.com/product/662184)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $509.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/662150_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Dawn - 129/094](https://www.tcgplayer.com/product/662150)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/654525_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Wally's Compassion - 186/132](https://www.tcgplayer.com/product/654525)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/654524_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Lt. Surge's Bargain - 185/132](https://www.tcgplayer.com/product/654524)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/654523_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Lillie's Determination - 184/132](https://www.tcgplayer.com/product/654523)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $46.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/654522_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Acerola's Mischief - 183/132](https://www.tcgplayer.com/product/654522)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/654521_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Mega Kangaskhan ex - 182/132](https://www.tcgplayer.com/product/654521)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $64.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/654520_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Mega Latias ex - 181/132](https://www.tcgplayer.com/product/654520)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $55.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/654519_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Mega Absol ex - 180/132](https://www.tcgplayer.com/product/654519)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/654518_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Mega Lucario ex - 179/132](https://www.tcgplayer.com/product/654518)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $144.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/654517_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Mega Gardevoir ex - 178/132](https://www.tcgplayer.com/product/654517)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $141.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/654516_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Mega Venusaur ex - 177/132](https://www.tcgplayer.com/product/654516)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $100.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/642622_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [N's Plan - 170/086](https://www.tcgplayer.com/product/642622)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $48.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2654,7 +5278,6 @@ Unique designs: **238**
 
 
 
-| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/642620_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Excadrill ex - 168/086](https://www.tcgplayer.com/product/642620)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.70 |
 
 
 
@@ -2686,7 +5309,8 @@ Unique designs: **238**
 
 
 
-| ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/642619_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Meloetta ex - 167/086](https://www.tcgplayer.com/product/642619)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.15 |
+
+| ![Design BV\|300](https://tcgplayer-cdn.tcgplayer.com/product/642620_in_1000x1000.jpg) | **Design:** BV<br>**Card #:** [Excadrill ex - 168/086](https://www.tcgplayer.com/product/642620)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.67 |
 
 
 
@@ -2718,7 +5342,135 @@ Unique designs: **238**
 
 
 
-| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/642618_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Zekrom ex - 166/086](https://www.tcgplayer.com/product/642618)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $187.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/642619_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Meloetta ex - 167/086](https://www.tcgplayer.com/product/642619)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/642618_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Zekrom ex - 166/086](https://www.tcgplayer.com/product/642618)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $187.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2782,7 +5534,6 @@ Unique designs: **238**
 
 
 
-| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/642616_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Serperior ex - 164/086](https://www.tcgplayer.com/product/642616)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.51 |
 
 
 
@@ -2814,8 +5565,8 @@ Unique designs: **238**
 
 
 
-| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/642288_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Hilda - 171/086](https://www.tcgplayer.com/product/642288)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.53 |
 
+| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/642616_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Serperior ex - 164/086](https://www.tcgplayer.com/product/642616)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.46 |
 
 
 
@@ -2846,7 +5597,6 @@ Unique designs: **238**
 
 
 
-| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/642287_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Bouffalant ex - 170/086](https://www.tcgplayer.com/product/642287)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.57 |
 
 
 
@@ -2878,9 +5628,9 @@ Unique designs: **238**
 
 
 
-| ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/642286_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Hydreigon ex - 169/086](https://www.tcgplayer.com/product/642286)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $61.40 |
 
 
+| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/642288_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Hilda - 171/086](https://www.tcgplayer.com/product/642288)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.45 |
 
 
 
@@ -2910,7 +5660,201 @@ Unique designs: **238**
 
 
 
-| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/642285_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Jellicent ex - 168/086](https://www.tcgplayer.com/product/642285)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/642287_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Bouffalant ex - 170/086](https://www.tcgplayer.com/product/642287)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/642286_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Hydreigon ex - 169/086](https://www.tcgplayer.com/product/642286)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $61.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/642285_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Jellicent ex - 168/086](https://www.tcgplayer.com/product/642285)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2974,7 +5918,6 @@ Unique designs: **238**
 
 
 
-| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/642283_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Reshiram ex - 166/086](https://www.tcgplayer.com/product/642283)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $142.61 |
 
 
 
@@ -3006,8 +5949,8 @@ Unique designs: **238**
 
 
 
-| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/642282_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Whimsicott ex - 165/086](https://www.tcgplayer.com/product/642282)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.23 |
 
+| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/642283_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Reshiram ex - 166/086](https://www.tcgplayer.com/product/642283)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $139.79 |
 
 
 
@@ -3038,7 +5981,6 @@ Unique designs: **238**
 
 
 
-| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/633038_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Team Rocket's Giovanni - 238/182](https://www.tcgplayer.com/product/633038)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.67 |
 
 
 
@@ -3070,9 +6012,9 @@ Unique designs: **238**
 
 
 
-| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/633037_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Team Rocket's Ariana - 237/182](https://www.tcgplayer.com/product/633037)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.49 |
 
 
+| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/642282_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Whimsicott ex - 165/086](https://www.tcgplayer.com/product/642282)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.30 |
 
 
 
@@ -3102,7 +6044,6 @@ Unique designs: **238**
 
 
 
-| ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/633036_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Ethan's Adventure - 236/182](https://www.tcgplayer.com/product/633036)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.74 |
 
 
 
@@ -3134,10 +6075,10 @@ Unique designs: **238**
 
 
 
-| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/633035_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Arven's Mabosstiff ex - 235/182](https://www.tcgplayer.com/product/633035)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.89 |
 
 
 
+| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/633038_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Team Rocket's Giovanni - 238/182](https://www.tcgplayer.com/product/633038)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.62 |
 
 
 
@@ -3166,7 +6107,6 @@ Unique designs: **238**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/633034_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Team Rocket's Crobat ex - 234/182](https://www.tcgplayer.com/product/633034)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $38.73 |
 
 
 
@@ -3198,11 +6138,11 @@ Unique designs: **238**
 
 
 
-| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/633033_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Team Rocket's Nidoking ex - 233/182](https://www.tcgplayer.com/product/633033)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $67.02 |
 
 
 
 
+| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/633037_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Team Rocket's Ariana - 237/182](https://www.tcgplayer.com/product/633037)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.40 |
 
 
 
@@ -3230,7 +6170,6 @@ Unique designs: **238**
 
 
 
-| ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/633032_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Cynthia's Garchomp ex - 232/182](https://www.tcgplayer.com/product/633032)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $147.02 |
 
 
 
@@ -3262,12 +6201,12 @@ Unique designs: **238**
 
 
 
-| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/633031_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Team Rocket's Mewtwo ex - 231/182](https://www.tcgplayer.com/product/633031)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $313.72 |
 
 
 
 
 
+| ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/633036_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Ethan's Adventure - 236/182](https://www.tcgplayer.com/product/633036)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.82 |
 
 
 
@@ -3294,7 +6233,6 @@ Unique designs: **238**
 
 
 
-| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/633030_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Ethan's Ho-Oh ex - 230/182](https://www.tcgplayer.com/product/633030)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $110.32 |
 
 
 
@@ -3326,13 +6264,13 @@ Unique designs: **238**
 
 
 
-| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/633029_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Team Rocket's Moltres ex - 229/182](https://www.tcgplayer.com/product/633029)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.93 |
 
 
 
 
 
 
+| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/633035_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Arven's Mabosstiff ex - 235/182](https://www.tcgplayer.com/product/633035)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.03 |
 
 
 
@@ -3358,7 +6296,6 @@ Unique designs: **238**
 
 
 
-| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/633028_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Yanmega ex - 228/182](https://www.tcgplayer.com/product/633028)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.14 |
 
 
 
@@ -3390,7 +6327,6 @@ Unique designs: **238**
 
 
 
-| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/623614_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Salamence ex - 187/159](https://www.tcgplayer.com/product/623614)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $40.74 |
 
 
 
@@ -3398,6 +6334,7 @@ Unique designs: **238**
 
 
 
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/633034_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Team Rocket's Crobat ex - 234/182](https://www.tcgplayer.com/product/633034)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $38.76 |
 
 
 
@@ -3422,7 +6359,6 @@ Unique designs: **238**
 
 
 
-| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/623613_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Hop's Zacian ex - 186/159](https://www.tcgplayer.com/product/623613)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.84 |
 
 
 
@@ -3454,7 +6390,6 @@ Unique designs: **238**
 
 
 
-| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/623612_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [N's Zoroark ex - 185/159](https://www.tcgplayer.com/product/623612)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.59 |
 
 
 
@@ -3463,6 +6398,7 @@ Unique designs: **238**
 
 
 
+| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/633033_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Team Rocket's Nidoking ex - 233/182](https://www.tcgplayer.com/product/633033)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $66.94 |
 
 
 
@@ -3486,7 +6422,6 @@ Unique designs: **238**
 
 
 
-| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/623611_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Lillie's Clefairy ex - 184/159](https://www.tcgplayer.com/product/623611)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $79.13 |
 
 
 
@@ -3518,7 +6453,6 @@ Unique designs: **238**
 
 
 
-| ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/623610_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Iono's Bellibolt ex - 183/159](https://www.tcgplayer.com/product/623610)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $22.66 |
 
 
 
@@ -3528,6 +6462,7 @@ Unique designs: **238**
 
 
 
+| ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/633032_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Cynthia's Garchomp ex - 232/182](https://www.tcgplayer.com/product/633032)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $147.29 |
 
 
 
@@ -3550,7 +6485,656 @@ Unique designs: **238**
 
 
 
-| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/623609_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Volcanion ex - 182/159](https://www.tcgplayer.com/product/623609)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/633031_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Team Rocket's Mewtwo ex - 231/182](https://www.tcgplayer.com/product/633031)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $313.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/633030_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Ethan's Ho-Oh ex - 230/182](https://www.tcgplayer.com/product/633030)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $109.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/633029_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Team Rocket's Moltres ex - 229/182](https://www.tcgplayer.com/product/633029)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $60.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/633028_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Yanmega ex - 228/182](https://www.tcgplayer.com/product/633028)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/623614_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Salamence ex - 187/159](https://www.tcgplayer.com/product/623614)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/623613_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Hop's Zacian ex - 186/159](https://www.tcgplayer.com/product/623613)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/623612_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [N's Zoroark ex - 185/159](https://www.tcgplayer.com/product/623612)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/623611_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Lillie's Clefairy ex - 184/159](https://www.tcgplayer.com/product/623611)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $79.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/623610_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Iono's Bellibolt ex - 183/159](https://www.tcgplayer.com/product/623610)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $22.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/623609_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Volcanion ex - 182/159](https://www.tcgplayer.com/product/623609)<br>**Set:** SV09: Journey Together<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3614,7 +7198,6 @@ Unique designs: **238**
 
 
 
-| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610529_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Kieran - 174/131](https://www.tcgplayer.com/product/610529)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.84 |
 
 
 
@@ -3646,8 +7229,8 @@ Unique designs: **238**
 
 
 
-| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/610528_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Janine's Secret Art - 173/131](https://www.tcgplayer.com/product/610528)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.40 |
 
+| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610529_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Kieran - 174/131](https://www.tcgplayer.com/product/610529)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.80 |
 
 
 
@@ -3678,7 +7261,6 @@ Unique designs: **238**
 
 
 
-| ![Design DB\|300](https://tcgplayer-cdn.tcgplayer.com/product/610527_in_1000x1000.jpg) | **Design:** DB<br>**Card #:** [Drayton](https://www.tcgplayer.com/product/610527)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.75 |
 
 
 
@@ -3710,9 +7292,9 @@ Unique designs: **238**
 
 
 
-| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/610526_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Crispin - 171/131](https://www.tcgplayer.com/product/610526)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.32 |
 
 
+| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/610528_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Janine's Secret Art - 173/131](https://www.tcgplayer.com/product/610528)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.34 |
 
 
 
@@ -3742,7 +7324,6 @@ Unique designs: **238**
 
 
 
-| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/610525_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Amarys - 170/131](https://www.tcgplayer.com/product/610525)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.84 |
 
 
 
@@ -3774,10 +7355,10 @@ Unique designs: **238**
 
 
 
-| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/610524_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Terapagos ex - 169/131](https://www.tcgplayer.com/product/610524)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.29 |
 
 
 
+| ![Design DB\|300](https://tcgplayer-cdn.tcgplayer.com/product/610527_in_1000x1000.jpg) | **Design:** DB<br>**Card #:** [Drayton](https://www.tcgplayer.com/product/610527)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.78 |
 
 
 
@@ -3806,7 +7387,6 @@ Unique designs: **238**
 
 
 
-| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/610523_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Bloodmoon Ursaluna ex](https://www.tcgplayer.com/product/610523)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $38.99 |
 
 
 
@@ -3838,11 +7418,11 @@ Unique designs: **238**
 
 
 
-| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/610522_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Eevee ex - 167/131](https://www.tcgplayer.com/product/610522)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $142.15 |
 
 
 
 
+| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/610526_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Crispin - 171/131](https://www.tcgplayer.com/product/610526)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.51 |
 
 
 
@@ -3870,7 +7450,6 @@ Unique designs: **238**
 
 
 
-| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/610521_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Raging Bolt ex](https://www.tcgplayer.com/product/610521)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $53.13 |
 
 
 
@@ -3902,12 +7481,12 @@ Unique designs: **238**
 
 
 
-| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/610520_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Dragapult ex - 165/131](https://www.tcgplayer.com/product/610520)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $68.59 |
 
 
 
 
 
+| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/610525_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Amarys - 170/131](https://www.tcgplayer.com/product/610525)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.87 |
 
 
 
@@ -3934,7 +7513,6 @@ Unique designs: **238**
 
 
 
-| ![Design DJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610519_in_1000x1000.jpg) | **Design:** DJ<br>**Card #:** [Gholdengo ex](https://www.tcgplayer.com/product/610519)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.51 |
 
 
 
@@ -3966,7 +7544,429 @@ Unique designs: **238**
 
 
 
-| ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/610518_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Pecharunt ex](https://www.tcgplayer.com/product/610518)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.21 |
+
+
+
+
+
+
+| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/610524_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Terapagos ex - 169/131](https://www.tcgplayer.com/product/610524)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/610523_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Bloodmoon Ursaluna ex](https://www.tcgplayer.com/product/610523)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/610522_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Eevee ex - 167/131](https://www.tcgplayer.com/product/610522)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $142.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/610521_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Raging Bolt ex](https://www.tcgplayer.com/product/610521)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $52.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/610520_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Dragapult ex - 165/131](https://www.tcgplayer.com/product/610520)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $68.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610519_in_1000x1000.jpg) | **Design:** DJ<br>**Card #:** [Gholdengo ex](https://www.tcgplayer.com/product/610519)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/610518_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Pecharunt ex](https://www.tcgplayer.com/product/610518)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4030,7 +8030,6 @@ Unique designs: **238**
 
 
 
-| ![Design DM\|300](https://tcgplayer-cdn.tcgplayer.com/product/610516_in_1000x1000.jpg) | **Design:** DM<br>**Card #:** [Umbreon ex - 161/131](https://www.tcgplayer.com/product/610516)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $1,033.00 |
 
 
 
@@ -4062,8 +8061,8 @@ Unique designs: **238**
 
 
 
-| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/610515_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Cornerstone Mask Ogerpon ex - 160/131](https://www.tcgplayer.com/product/610515)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.04 |
 
+| ![Design DM\|300](https://tcgplayer-cdn.tcgplayer.com/product/610516_in_1000x1000.jpg) | **Design:** DM<br>**Card #:** [Umbreon ex - 161/131](https://www.tcgplayer.com/product/610516)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $1,026.32 |
 
 
 
@@ -4094,7 +8093,6 @@ Unique designs: **238**
 
 
 
-| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/610514_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Sandy Shocks ex - 159/131](https://www.tcgplayer.com/product/610514)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.57 |
 
 
 
@@ -4126,9 +8124,9 @@ Unique designs: **238**
 
 
 
-| ![Design DP\|300](https://tcgplayer-cdn.tcgplayer.com/product/610513_in_1000x1000.jpg) | **Design:** DP<br>**Card #:** [Iron Crown ex](https://www.tcgplayer.com/product/610513)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.66 |
 
 
+| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/610515_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Cornerstone Mask Ogerpon ex - 160/131](https://www.tcgplayer.com/product/610515)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.08 |
 
 
 
@@ -4158,7 +8156,6 @@ Unique designs: **238**
 
 
 
-| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610512_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Iron Valiant ex](https://www.tcgplayer.com/product/610512)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $42.29 |
 
 
 
@@ -4190,10 +8187,10 @@ Unique designs: **238**
 
 
 
-| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/610511_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Sylveon ex - 156/131](https://www.tcgplayer.com/product/610511)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $337.40 |
 
 
 
+| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/610514_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Sandy Shocks ex - 159/131](https://www.tcgplayer.com/product/610514)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.41 |
 
 
 
@@ -4222,7 +8219,6 @@ Unique designs: **238**
 
 
 
-| ![Design DS\|300](https://tcgplayer-cdn.tcgplayer.com/product/610510_in_1000x1000.jpg) | **Design:** DS<br>**Card #:** [Espeon ex - 155/131](https://www.tcgplayer.com/product/610510)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $182.36 |
 
 
 
@@ -4254,11 +8250,11 @@ Unique designs: **238**
 
 
 
-| ![Design DT\|300](https://tcgplayer-cdn.tcgplayer.com/product/610509_in_1000x1000.jpg) | **Design:** DT<br>**Card #:** [Iron Hands ex - 154/131](https://www.tcgplayer.com/product/610509)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $22.74 |
 
 
 
 
+| ![Design DP\|300](https://tcgplayer-cdn.tcgplayer.com/product/610513_in_1000x1000.jpg) | **Design:** DP<br>**Card #:** [Iron Crown ex](https://www.tcgplayer.com/product/610513)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.82 |
 
 
 
@@ -4286,7 +8282,6 @@ Unique designs: **238**
 
 
 
-| ![Design DU\|300](https://tcgplayer-cdn.tcgplayer.com/product/610508_in_1000x1000.jpg) | **Design:** DU<br>**Card #:** [Jolteon ex - 153/131](https://www.tcgplayer.com/product/610508)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $137.47 |
 
 
 
@@ -4318,12 +8313,12 @@ Unique designs: **238**
 
 
 
-| ![Design DV\|300](https://tcgplayer-cdn.tcgplayer.com/product/610507_in_1000x1000.jpg) | **Design:** DV<br>**Card #:** [Wellspring Mask Ogerpon ex - 152/131](https://www.tcgplayer.com/product/610507)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.78 |
 
 
 
 
 
+| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610512_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Iron Valiant ex](https://www.tcgplayer.com/product/610512)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $42.36 |
 
 
 
@@ -4350,7 +8345,6 @@ Unique designs: **238**
 
 
 
-| ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/610506_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Palafin ex](https://www.tcgplayer.com/product/610506)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.04 |
 
 
 
@@ -4382,13 +8376,13 @@ Unique designs: **238**
 
 
 
-| ![Design DX\|300](https://tcgplayer-cdn.tcgplayer.com/product/610505_in_1000x1000.jpg) | **Design:** DX<br>**Card #:** [Glaceon ex - 150/131](https://www.tcgplayer.com/product/610505)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $200.59 |
 
 
 
 
 
 
+| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/610511_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Sylveon ex - 156/131](https://www.tcgplayer.com/product/610511)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $337.60 |
 
 
 
@@ -4414,7 +8408,6 @@ Unique designs: **238**
 
 
 
-| ![Design DY\|300](https://tcgplayer-cdn.tcgplayer.com/product/610504_in_1000x1000.jpg) | **Design:** DY<br>**Card #:** [Vaporeon ex - 149/131](https://www.tcgplayer.com/product/610504)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $184.40 |
 
 
 
@@ -4446,7 +8439,6 @@ Unique designs: **238**
 
 
 
-| ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610503_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Hearthflame Mask Ogerpon ex - 148/131](https://www.tcgplayer.com/product/610503)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.43 |
 
 
 
@@ -4454,6 +8446,7 @@ Unique designs: **238**
 
 
 
+| ![Design DS\|300](https://tcgplayer-cdn.tcgplayer.com/product/610510_in_1000x1000.jpg) | **Design:** DS<br>**Card #:** [Espeon ex - 155/131](https://www.tcgplayer.com/product/610510)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $181.10 |
 
 
 
@@ -4478,7 +8471,526 @@ Unique designs: **238**
 
 
 
-| ![Design EA\|300](https://tcgplayer-cdn.tcgplayer.com/product/610502_in_1000x1000.jpg) | **Design:** EA<br>**Card #:** [Ceruledge ex](https://www.tcgplayer.com/product/610502)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $78.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DT\|300](https://tcgplayer-cdn.tcgplayer.com/product/610509_in_1000x1000.jpg) | **Design:** DT<br>**Card #:** [Iron Hands ex - 154/131](https://www.tcgplayer.com/product/610509)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $22.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DU\|300](https://tcgplayer-cdn.tcgplayer.com/product/610508_in_1000x1000.jpg) | **Design:** DU<br>**Card #:** [Jolteon ex - 153/131](https://www.tcgplayer.com/product/610508)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $137.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DV\|300](https://tcgplayer-cdn.tcgplayer.com/product/610507_in_1000x1000.jpg) | **Design:** DV<br>**Card #:** [Wellspring Mask Ogerpon ex - 152/131](https://www.tcgplayer.com/product/610507)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/610506_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Palafin ex](https://www.tcgplayer.com/product/610506)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DX\|300](https://tcgplayer-cdn.tcgplayer.com/product/610505_in_1000x1000.jpg) | **Design:** DX<br>**Card #:** [Glaceon ex - 150/131](https://www.tcgplayer.com/product/610505)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $199.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DY\|300](https://tcgplayer-cdn.tcgplayer.com/product/610504_in_1000x1000.jpg) | **Design:** DY<br>**Card #:** [Vaporeon ex - 149/131](https://www.tcgplayer.com/product/610504)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $184.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/610503_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Hearthflame Mask Ogerpon ex - 148/131](https://www.tcgplayer.com/product/610503)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EA\|300](https://tcgplayer-cdn.tcgplayer.com/product/610502_in_1000x1000.jpg) | **Design:** EA<br>**Card #:** [Ceruledge ex](https://www.tcgplayer.com/product/610502)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $78.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4542,6 +9054,38 @@ Unique designs: **238**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EC\|300](https://tcgplayer-cdn.tcgplayer.com/product/610500_in_1000x1000.jpg) | **Design:** EC<br>**Card #:** [Teal Mask Ogerpon ex - 145/131](https://www.tcgplayer.com/product/610500)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.86 |
 
 
@@ -4574,7 +9118,6 @@ Unique designs: **238**
 
 
 
-| ![Design ED\|300](https://tcgplayer-cdn.tcgplayer.com/product/610499_in_1000x1000.jpg) | **Design:** ED<br>**Card #:** [Leafeon ex - 144/131](https://www.tcgplayer.com/product/610499)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $232.97 |
 
 
 
@@ -4606,8 +9149,8 @@ Unique designs: **238**
 
 
 
-| ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/590027_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Pikachu ex - 238/191](https://www.tcgplayer.com/product/590027)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $210.50 |
 
+| ![Design ED\|300](https://tcgplayer-cdn.tcgplayer.com/product/610499_in_1000x1000.jpg) | **Design:** ED<br>**Card #:** [Leafeon ex - 144/131](https://www.tcgplayer.com/product/610499)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $232.32 |
 
 
 
@@ -4638,7 +9181,6 @@ Unique designs: **238**
 
 
 
-| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/590006_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Milotic ex - 237/191](https://www.tcgplayer.com/product/590006)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $97.43 |
 
 
 
@@ -4670,9 +9212,9 @@ Unique designs: **238**
 
 
 
-| ![Design EG\|300](https://tcgplayer-cdn.tcgplayer.com/product/589990_in_1000x1000.jpg) | **Design:** EG<br>**Card #:** [Lisia's Appeal - 246/191](https://www.tcgplayer.com/product/589990)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.94 |
 
 
+| ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/590027_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Pikachu ex - 238/191](https://www.tcgplayer.com/product/590027)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $211.36 |
 
 
 
@@ -4702,7 +9244,6 @@ Unique designs: **238**
 
 
 
-| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/589985_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Latias ex - 239/191](https://www.tcgplayer.com/product/589985)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $151.38 |
 
 
 
@@ -4734,10 +9275,10 @@ Unique designs: **238**
 
 
 
-| ![Design EI\|300](https://tcgplayer-cdn.tcgplayer.com/product/589973_in_1000x1000.jpg) | **Design:** EI<br>**Card #:** [Jasmine's Gaze - 245/191](https://www.tcgplayer.com/product/589973)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.72 |
 
 
 
+| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/590006_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Milotic ex - 237/191](https://www.tcgplayer.com/product/590006)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $96.74 |
 
 
 
@@ -4766,7 +9307,6 @@ Unique designs: **238**
 
 
 
-| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/589967_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Hydreigon ex - 240/191](https://www.tcgplayer.com/product/589967)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.10 |
 
 
 
@@ -4798,7 +9338,299 @@ Unique designs: **238**
 
 
 
-| ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/589930_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Durant ex - 236/191](https://www.tcgplayer.com/product/589930)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.56 |
+
+
+
+
+| ![Design EG\|300](https://tcgplayer-cdn.tcgplayer.com/product/589990_in_1000x1000.jpg) | **Design:** EG<br>**Card #:** [Lisia's Appeal - 246/191](https://www.tcgplayer.com/product/589990)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/589985_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Latias ex - 239/191](https://www.tcgplayer.com/product/589985)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $151.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EI\|300](https://tcgplayer-cdn.tcgplayer.com/product/589973_in_1000x1000.jpg) | **Design:** EI<br>**Card #:** [Jasmine's Gaze - 245/191](https://www.tcgplayer.com/product/589973)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/589967_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Hydreigon ex - 240/191](https://www.tcgplayer.com/product/589967)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/589930_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Durant ex - 236/191](https://www.tcgplayer.com/product/589930)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4862,7 +9694,71 @@ Unique designs: **238**
 
 
 
-| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/589902_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Clemont's Quick Wit - 243/191](https://www.tcgplayer.com/product/589902)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/589902_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Clemont's Quick Wit - 243/191](https://www.tcgplayer.com/product/589902)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4926,7 +9822,6 @@ Unique designs: **238**
 
 
 
-| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/589860_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Alolan Exeggutor ex - 242/191](https://www.tcgplayer.com/product/589860)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.12 |
 
 
 
@@ -4958,8 +9853,8 @@ Unique designs: **238**
 
 
 
-| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/567484_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Lacey - 172/142](https://www.tcgplayer.com/product/567484)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.05 |
 
+| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/589860_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Alolan Exeggutor ex - 242/191](https://www.tcgplayer.com/product/589860)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.10 |
 
 
 
@@ -4990,7 +9885,6 @@ Unique designs: **238**
 
 
 
-| ![Design EQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/567482_in_1000x1000.jpg) | **Design:** EQ<br>**Card #:** [Briar - 171/142](https://www.tcgplayer.com/product/567482)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.66 |
 
 
 
@@ -5022,9 +9916,9 @@ Unique designs: **238**
 
 
 
-| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/567478_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Terapagos ex - 170/142](https://www.tcgplayer.com/product/567478)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.14 |
 
 
+| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/567484_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Lacey - 172/142](https://www.tcgplayer.com/product/567484)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.95 |
 
 
 
@@ -5054,7 +9948,6 @@ Unique designs: **238**
 
 
 
-| ![Design ES\|300](https://tcgplayer-cdn.tcgplayer.com/product/567476_in_1000x1000.jpg) | **Design:** ES<br>**Card #:** [Dachsbun ex - 169/142](https://www.tcgplayer.com/product/567476)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $72.96 |
 
 
 
@@ -5086,10 +9979,10 @@ Unique designs: **238**
 
 
 
-| ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/567474_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Galvantula ex - 168/142](https://www.tcgplayer.com/product/567474)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.12 |
 
 
 
+| ![Design EQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/567482_in_1000x1000.jpg) | **Design:** EQ<br>**Card #:** [Briar - 171/142](https://www.tcgplayer.com/product/567482)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.49 |
 
 
 
@@ -5118,7 +10011,6 @@ Unique designs: **238**
 
 
 
-| ![Design EU\|300](https://tcgplayer-cdn.tcgplayer.com/product/567472_in_1000x1000.jpg) | **Design:** EU<br>**Card #:** [Hydrapple ex - 167/142](https://www.tcgplayer.com/product/567472)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.76 |
 
 
 
@@ -5150,11 +10042,11 @@ Unique designs: **238**
 
 
 
-| ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/560405_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Cassiopeia - 094/064](https://www.tcgplayer.com/product/560405)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.37 |
 
 
 
 
+| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/567478_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Terapagos ex - 170/142](https://www.tcgplayer.com/product/567478)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.67 |
 
 
 
@@ -5182,7 +10074,331 @@ Unique designs: **238**
 
 
 
-| ![Design EW\|300](https://tcgplayer-cdn.tcgplayer.com/product/560404_in_1000x1000.jpg) | **Design:** EW<br>**Card #:** [Pecharunt ex - 093/064](https://www.tcgplayer.com/product/560404)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ES\|300](https://tcgplayer-cdn.tcgplayer.com/product/567476_in_1000x1000.jpg) | **Design:** ES<br>**Card #:** [Dachsbun ex - 169/142](https://www.tcgplayer.com/product/567476)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $72.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/567474_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Galvantula ex - 168/142](https://www.tcgplayer.com/product/567474)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EU\|300](https://tcgplayer-cdn.tcgplayer.com/product/567472_in_1000x1000.jpg) | **Design:** EU<br>**Card #:** [Hydrapple ex - 167/142](https://www.tcgplayer.com/product/567472)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $37.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/560405_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Cassiopeia - 094/064](https://www.tcgplayer.com/product/560405)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $35.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EW\|300](https://tcgplayer-cdn.tcgplayer.com/product/560404_in_1000x1000.jpg) | **Design:** EW<br>**Card #:** [Pecharunt ex - 093/064](https://www.tcgplayer.com/product/560404)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5246,7 +10462,6 @@ Unique designs: **238**
 
 
 
-| ![Design EY\|300](https://tcgplayer-cdn.tcgplayer.com/product/560402_in_1000x1000.jpg) | **Design:** EY<br>**Card #:** [Munkidori ex - 091/064](https://www.tcgplayer.com/product/560402)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.02 |
 
 
 
@@ -5278,7 +10493,104 @@ Unique designs: **238**
 
 
 
-| ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/560401_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Okidogi ex - 090/064](https://www.tcgplayer.com/product/560401)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.89 |
+
+| ![Design EY\|300](https://tcgplayer-cdn.tcgplayer.com/product/560402_in_1000x1000.jpg) | **Design:** EY<br>**Card #:** [Munkidori ex - 091/064](https://www.tcgplayer.com/product/560402)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/560401_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Okidogi ex - 090/064](https://www.tcgplayer.com/product/560401)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5342,7 +10654,6 @@ Unique designs: **238**
 
 
 
-| ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/550263_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Lana's Aid - 219/167](https://www.tcgplayer.com/product/550263)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.60 |
 
 
 
@@ -5374,7 +10685,104 @@ Unique designs: **238**
 
 
 
-| ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/550262_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Kieran - 218/167](https://www.tcgplayer.com/product/550262)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.27 |
+
+| ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/550263_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Lana's Aid - 219/167](https://www.tcgplayer.com/product/550263)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/550262_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Kieran - 218/167](https://www.tcgplayer.com/product/550262)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $21.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5438,7 +10846,6 @@ Unique designs: **238**
 
 
 
-| ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/550260_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Bloodmoon Ursaluna ex - 216/167](https://www.tcgplayer.com/product/550260)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $38.85 |
 
 
 
@@ -5470,8 +10877,8 @@ Unique designs: **238**
 
 
 
-| ![Design FF\|300](https://tcgplayer-cdn.tcgplayer.com/product/550259_in_1000x1000.jpg) | **Design:** FF<br>**Card #:** [Cornerstone Mask Ogerpon ex - 215/167](https://www.tcgplayer.com/product/550259)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.68 |
 
+| ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/550260_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Bloodmoon Ursaluna ex - 216/167](https://www.tcgplayer.com/product/550260)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $39.02 |
 
 
 
@@ -5502,7 +10909,6 @@ Unique designs: **238**
 
 
 
-| ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/550258_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Greninja ex - 214/167](https://www.tcgplayer.com/product/550258)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $236.49 |
 
 
 
@@ -5534,9 +10940,9 @@ Unique designs: **238**
 
 
 
-| ![Design FH\|300](https://tcgplayer-cdn.tcgplayer.com/product/550257_in_1000x1000.jpg) | **Design:** FH<br>**Card #:** [Wellspring Mask Ogerpon ex - 213/167](https://www.tcgplayer.com/product/550257)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.30 |
 
 
+| ![Design FF\|300](https://tcgplayer-cdn.tcgplayer.com/product/550259_in_1000x1000.jpg) | **Design:** FF<br>**Card #:** [Cornerstone Mask Ogerpon ex - 215/167](https://www.tcgplayer.com/product/550259)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.98 |
 
 
 
@@ -5566,7 +10972,6 @@ Unique designs: **238**
 
 
 
-| ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/550256_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Hearthflame Mask Ogerpon ex - 212/167](https://www.tcgplayer.com/product/550256)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.69 |
 
 
 
@@ -5598,10 +11003,10 @@ Unique designs: **238**
 
 
 
-| ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/550255_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Teal Mask Ogerpon ex - 211/167](https://www.tcgplayer.com/product/550255)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.71 |
 
 
 
+| ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/550258_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Greninja ex - 214/167](https://www.tcgplayer.com/product/550258)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $239.48 |
 
 
 
@@ -5630,7 +11035,6 @@ Unique designs: **238**
 
 
 
-| ![Design FK\|300](https://tcgplayer-cdn.tcgplayer.com/product/550254_in_1000x1000.jpg) | **Design:** FK<br>**Card #:** [Sinistcha ex - 210/167](https://www.tcgplayer.com/product/550254)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.10 |
 
 
 
@@ -5662,11 +11066,11 @@ Unique designs: **238**
 
 
 
-| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/542933_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Salvatore - 212/162](https://www.tcgplayer.com/product/542933)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.03 |
 
 
 
 
+| ![Design FH\|300](https://tcgplayer-cdn.tcgplayer.com/product/550257_in_1000x1000.jpg) | **Design:** FH<br>**Card #:** [Wellspring Mask Ogerpon ex - 213/167](https://www.tcgplayer.com/product/550257)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.32 |
 
 
 
@@ -5694,7 +11098,331 @@ Unique designs: **238**
 
 
 
-| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/542932_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Morty's Conviction - 211/162](https://www.tcgplayer.com/product/542932)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $50.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/550256_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Hearthflame Mask Ogerpon ex - 212/167](https://www.tcgplayer.com/product/550256)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/550255_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Teal Mask Ogerpon ex - 211/167](https://www.tcgplayer.com/product/550255)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FK\|300](https://tcgplayer-cdn.tcgplayer.com/product/550254_in_1000x1000.jpg) | **Design:** FK<br>**Card #:** [Sinistcha ex - 210/167](https://www.tcgplayer.com/product/550254)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/542933_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Salvatore - 212/162](https://www.tcgplayer.com/product/542933)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/542932_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Morty's Conviction - 211/162](https://www.tcgplayer.com/product/542932)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $50.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5758,7 +11486,6 @@ Unique designs: **238**
 
 
 
-| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/542930_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Bianca's Devotion - 209/162](https://www.tcgplayer.com/product/542930)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.07 |
 
 
 
@@ -5790,8 +11517,8 @@ Unique designs: **238**
 
 
 
-| ![Design FP\|300](https://tcgplayer-cdn.tcgplayer.com/product/542929_in_1000x1000.jpg) | **Design:** FP<br>**Card #:** [Raging Bolt ex - 208/162](https://www.tcgplayer.com/product/542929)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $54.33 |
 
+| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/542930_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Bianca's Devotion - 209/162](https://www.tcgplayer.com/product/542930)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.45 |
 
 
 
@@ -5822,7 +11549,6 @@ Unique designs: **238**
 
 
 
-| ![Design FQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/542928_in_1000x1000.jpg) | **Design:** FQ<br>**Card #:** [Iron Boulder ex - 207/162](https://www.tcgplayer.com/product/542928)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.76 |
 
 
 
@@ -5854,9 +11580,9 @@ Unique designs: **238**
 
 
 
-| ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/542927_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Iron Crown ex - 206/162](https://www.tcgplayer.com/product/542927)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.22 |
 
 
+| ![Design FP\|300](https://tcgplayer-cdn.tcgplayer.com/product/542929_in_1000x1000.jpg) | **Design:** FP<br>**Card #:** [Raging Bolt ex - 208/162](https://www.tcgplayer.com/product/542929)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $54.61 |
 
 
 
@@ -5886,7 +11612,6 @@ Unique designs: **238**
 
 
 
-| ![Design FS\|300](https://tcgplayer-cdn.tcgplayer.com/product/542926_in_1000x1000.jpg) | **Design:** FS<br>**Card #:** [Walking Wake ex - 205/162](https://www.tcgplayer.com/product/542926)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.77 |
 
 
 
@@ -5918,10 +11643,10 @@ Unique designs: **238**
 
 
 
-| ![Design FT\|300](https://tcgplayer-cdn.tcgplayer.com/product/542925_in_1000x1000.jpg) | **Design:** FT<br>**Card #:** [Gouging Fire ex - 204/162](https://www.tcgplayer.com/product/542925)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $45.46 |
 
 
 
+| ![Design FQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/542928_in_1000x1000.jpg) | **Design:** FQ<br>**Card #:** [Iron Boulder ex - 207/162](https://www.tcgplayer.com/product/542928)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.03 |
 
 
 
@@ -5950,7 +11675,6 @@ Unique designs: **238**
 
 
 
-| ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/542924_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Iron Leaves ex - 203/162](https://www.tcgplayer.com/product/542924)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.08 |
 
 
 
@@ -5982,11 +11706,11 @@ Unique designs: **238**
 
 
 
-| ![Design FV\|300](https://tcgplayer-cdn.tcgplayer.com/product/535108_in_1000x1000.jpg) | **Design:** FV<br>**Card #:** [Penny](https://www.tcgplayer.com/product/535108)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.66 |
 
 
 
 
+| ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/542927_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Iron Crown ex - 206/162](https://www.tcgplayer.com/product/542927)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.25 |
 
 
 
@@ -6014,7 +11738,6 @@ Unique designs: **238**
 
 
 
-| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/535104_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Nemona - 238/091](https://www.tcgplayer.com/product/535104)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $5.69 |
 
 
 
@@ -6046,12 +11769,12 @@ Unique designs: **238**
 
 
 
-| ![Design FX\|300](https://tcgplayer-cdn.tcgplayer.com/product/535101_in_1000x1000.jpg) | **Design:** FX<br>**Card #:** [Iono - 237/091](https://www.tcgplayer.com/product/535101)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.81 |
 
 
 
 
 
+| ![Design FS\|300](https://tcgplayer-cdn.tcgplayer.com/product/542926_in_1000x1000.jpg) | **Design:** FS<br>**Card #:** [Walking Wake ex - 205/162](https://www.tcgplayer.com/product/542926)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.63 |
 
 
 
@@ -6078,7 +11801,6 @@ Unique designs: **238**
 
 
 
-| ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/535098_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Clive - 236/091](https://www.tcgplayer.com/product/535098)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.06 |
 
 
 
@@ -6110,13 +11832,13 @@ Unique designs: **238**
 
 
 
-| ![Design FZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/535095_in_1000x1000.jpg) | **Design:** FZ<br>**Card #:** [Arven](https://www.tcgplayer.com/product/535095)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.84 |
 
 
 
 
 
 
+| ![Design FT\|300](https://tcgplayer-cdn.tcgplayer.com/product/542925_in_1000x1000.jpg) | **Design:** FT<br>**Card #:** [Gouging Fire ex - 204/162](https://www.tcgplayer.com/product/542925)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $45.31 |
 
 
 
@@ -6142,7 +11864,6 @@ Unique designs: **238**
 
 
 
-| ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/535090_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Charizard ex - 234/091](https://www.tcgplayer.com/product/535090)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $227.32 |
 
 
 
@@ -6174,7 +11895,494 @@ Unique designs: **238**
 
 
 
-| ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/535085_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Gardevoir ex - 233/091](https://www.tcgplayer.com/product/535085)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $134.81 |
+
+
+
+
+
+
+
+| ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/542924_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Iron Leaves ex - 203/162](https://www.tcgplayer.com/product/542924)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FV\|300](https://tcgplayer-cdn.tcgplayer.com/product/535108_in_1000x1000.jpg) | **Design:** FV<br>**Card #:** [Penny](https://www.tcgplayer.com/product/535108)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/535104_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Nemona - 238/091](https://www.tcgplayer.com/product/535104)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $5.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FX\|300](https://tcgplayer-cdn.tcgplayer.com/product/535101_in_1000x1000.jpg) | **Design:** FX<br>**Card #:** [Iono - 237/091](https://www.tcgplayer.com/product/535101)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/535098_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Clive - 236/091](https://www.tcgplayer.com/product/535098)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/535095_in_1000x1000.jpg) | **Design:** FZ<br>**Card #:** [Arven](https://www.tcgplayer.com/product/535095)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/535090_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Charizard ex - 234/091](https://www.tcgplayer.com/product/535090)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $227.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/535085_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Gardevoir ex - 233/091](https://www.tcgplayer.com/product/535085)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $134.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6238,7 +12446,6 @@ Unique designs: **238**
 
 
 
-| ![Design GD\|300](https://tcgplayer-cdn.tcgplayer.com/product/523940_in_1000x1000.jpg) | **Design:** GD<br>**Card #:** [Tulip - 259/182](https://www.tcgplayer.com/product/523940)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.67 |
 
 
 
@@ -6270,7 +12477,104 @@ Unique designs: **238**
 
 
 
-| ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/523939_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Rika - 258/182](https://www.tcgplayer.com/product/523939)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $8.19 |
+
+| ![Design GD\|300](https://tcgplayer-cdn.tcgplayer.com/product/523940_in_1000x1000.jpg) | **Design:** GD<br>**Card #:** [Tulip - 259/182](https://www.tcgplayer.com/product/523940)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/523939_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Rika - 258/182](https://www.tcgplayer.com/product/523939)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $8.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6334,7 +12638,6 @@ Unique designs: **238**
 
 
 
-| ![Design GG\|300](https://tcgplayer-cdn.tcgplayer.com/product/523937_in_1000x1000.jpg) | **Design:** GG<br>**Card #:** [Professor Sada's Vitality - 256/182](https://www.tcgplayer.com/product/523937)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.48 |
 
 
 
@@ -6366,7 +12669,104 @@ Unique designs: **238**
 
 
 
-| ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/523936_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Parasol Lady - 255/182](https://www.tcgplayer.com/product/523936)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.92 |
+
+| ![Design GG\|300](https://tcgplayer-cdn.tcgplayer.com/product/523937_in_1000x1000.jpg) | **Design:** GG<br>**Card #:** [Professor Sada's Vitality - 256/182](https://www.tcgplayer.com/product/523937)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/523936_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Parasol Lady - 255/182](https://www.tcgplayer.com/product/523936)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6430,7 +12830,6 @@ Unique designs: **238**
 
 
 
-| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/523934_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Altaria ex - 253/182](https://www.tcgplayer.com/product/523934)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.83 |
 
 
 
@@ -6462,8 +12861,8 @@ Unique designs: **238**
 
 
 
-| ![Design GK\|300](https://tcgplayer-cdn.tcgplayer.com/product/523933_in_1000x1000.jpg) | **Design:** GK<br>**Card #:** [Gholdengo ex - 252/182](https://www.tcgplayer.com/product/523933)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $28.47 |
 
+| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/523934_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Altaria ex - 253/182](https://www.tcgplayer.com/product/523934)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.97 |
 
 
 
@@ -6494,7 +12893,6 @@ Unique designs: **238**
 
 
 
-| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/523932_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Roaring Moon ex - 251/182](https://www.tcgplayer.com/product/523932)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.24 |
 
 
 
@@ -6526,9 +12924,9 @@ Unique designs: **238**
 
 
 
-| ![Design GM\|300](https://tcgplayer-cdn.tcgplayer.com/product/523931_in_1000x1000.jpg) | **Design:** GM<br>**Card #:** [Sandy Shocks ex - 250/182](https://www.tcgplayer.com/product/523931)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.82 |
 
 
+| ![Design GK\|300](https://tcgplayer-cdn.tcgplayer.com/product/523933_in_1000x1000.jpg) | **Design:** GK<br>**Card #:** [Gholdengo ex - 252/182](https://www.tcgplayer.com/product/523933)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.39 |
 
 
 
@@ -6558,7 +12956,6 @@ Unique designs: **238**
 
 
 
-| ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/523930_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Iron Valiant ex - 249/182](https://www.tcgplayer.com/product/523930)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.52 |
 
 
 
@@ -6590,10 +12987,10 @@ Unique designs: **238**
 
 
 
-| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/523929_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Iron Hands ex - 248/182](https://www.tcgplayer.com/product/523929)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.66 |
 
 
 
+| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/523932_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Roaring Moon ex - 251/182](https://www.tcgplayer.com/product/523932)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.38 |
 
 
 
@@ -6622,7 +13019,6 @@ Unique designs: **238**
 
 
 
-| ![Design GP\|300](https://tcgplayer-cdn.tcgplayer.com/product/523928_in_1000x1000.jpg) | **Design:** GP<br>**Card #:** [Tapu Koko ex - 247/182](https://www.tcgplayer.com/product/523928)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.49 |
 
 
 
@@ -6654,11 +13050,11 @@ Unique designs: **238**
 
 
 
-| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/523927_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Golisopod ex - 246/182](https://www.tcgplayer.com/product/523927)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.99 |
 
 
 
 
+| ![Design GM\|300](https://tcgplayer-cdn.tcgplayer.com/product/523931_in_1000x1000.jpg) | **Design:** GM<br>**Card #:** [Sandy Shocks ex - 250/182](https://www.tcgplayer.com/product/523931)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.91 |
 
 
 
@@ -6686,7 +13082,6 @@ Unique designs: **238**
 
 
 
-| ![Design GR\|300](https://tcgplayer-cdn.tcgplayer.com/product/523926_in_1000x1000.jpg) | **Design:** GR<br>**Card #:** [Garchomp ex - 245/182](https://www.tcgplayer.com/product/523926)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.84 |
 
 
 
@@ -6718,12 +13113,12 @@ Unique designs: **238**
 
 
 
-| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/517050_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Giovanni's Charisma - 204/165](https://www.tcgplayer.com/product/517050)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.47 |
 
 
 
 
 
+| ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/523930_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Iron Valiant ex - 249/182](https://www.tcgplayer.com/product/523930)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $19.89 |
 
 
 
@@ -6750,7 +13145,6 @@ Unique designs: **238**
 
 
 
-| ![Design GT\|300](https://tcgplayer-cdn.tcgplayer.com/product/517049_in_1000x1000.jpg) | **Design:** GT<br>**Card #:** [Erika's Invitation - 203/165](https://www.tcgplayer.com/product/517049)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.71 |
 
 
 
@@ -6782,13 +13176,13 @@ Unique designs: **238**
 
 
 
-| ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/517048_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Zapdos ex - 202/165](https://www.tcgplayer.com/product/517048)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $71.06 |
 
 
 
 
 
 
+| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/523929_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Iron Hands ex - 248/182](https://www.tcgplayer.com/product/523929)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.57 |
 
 
 
@@ -6814,7 +13208,6 @@ Unique designs: **238**
 
 
 
-| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/517047_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Alakazam ex - 201/165](https://www.tcgplayer.com/product/517047)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $50.57 |
 
 
 
@@ -6846,7 +13239,6 @@ Unique designs: **238**
 
 
 
-| ![Design GW\|300](https://tcgplayer-cdn.tcgplayer.com/product/517046_in_1000x1000.jpg) | **Design:** GW<br>**Card #:** [Blastoise ex - 200/165](https://www.tcgplayer.com/product/517046)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $106.92 |
 
 
 
@@ -6854,6 +13246,7 @@ Unique designs: **238**
 
 
 
+| ![Design GP\|300](https://tcgplayer-cdn.tcgplayer.com/product/523928_in_1000x1000.jpg) | **Design:** GP<br>**Card #:** [Tapu Koko ex - 247/182](https://www.tcgplayer.com/product/523928)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.64 |
 
 
 
@@ -6878,7 +13271,6 @@ Unique designs: **238**
 
 
 
-| ![Design GX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517045_in_1000x1000.jpg) | **Design:** GX<br>**Card #:** [Charizard ex - 199/165](https://www.tcgplayer.com/product/517045)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $299.38 |
 
 
 
@@ -6910,7 +13302,6 @@ Unique designs: **238**
 
 
 
-| ![Design GY\|300](https://tcgplayer-cdn.tcgplayer.com/product/517044_in_1000x1000.jpg) | **Design:** GY<br>**Card #:** [Venusaur ex - 198/165](https://www.tcgplayer.com/product/517044)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $84.98 |
 
 
 
@@ -6919,6 +13310,7 @@ Unique designs: **238**
 
 
 
+| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/523927_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Golisopod ex - 246/182](https://www.tcgplayer.com/product/523927)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $24.01 |
 
 
 
@@ -6942,7 +13334,6 @@ Unique designs: **238**
 
 
 
-| ![Design GZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/509987_in_1000x1000.jpg) | **Design:** GZ<br>**Card #:** [Poppy - 227/197](https://www.tcgplayer.com/product/509987)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $2.58 |
 
 
 
@@ -6974,7 +13365,6 @@ Unique designs: **238**
 
 
 
-| ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/509986_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Geeta - 226/197](https://www.tcgplayer.com/product/509986)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $2.74 |
 
 
 
@@ -6984,6 +13374,7 @@ Unique designs: **238**
 
 
 
+| ![Design GR\|300](https://tcgplayer-cdn.tcgplayer.com/product/523926_in_1000x1000.jpg) | **Design:** GR<br>**Card #:** [Garchomp ex - 245/182](https://www.tcgplayer.com/product/523926)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.88 |
 
 
 
@@ -7006,7 +13397,6 @@ Unique designs: **238**
 
 
 
-| ![Design HB\|300](https://tcgplayer-cdn.tcgplayer.com/product/509983_in_1000x1000.jpg) | **Design:** HB<br>**Card #:** [Pidgeot ex - 225/197](https://www.tcgplayer.com/product/509983)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.10 |
 
 
 
@@ -7038,7 +13428,6 @@ Unique designs: **238**
 
 
 
-| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/509982_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Revavroom ex - 224/197](https://www.tcgplayer.com/product/509982)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.23 |
 
 
 
@@ -7049,6 +13438,7 @@ Unique designs: **238**
 
 
 
+| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/517050_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Giovanni's Charisma - 204/165](https://www.tcgplayer.com/product/517050)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.19 |
 
 
 
@@ -7070,7 +13460,6 @@ Unique designs: **238**
 
 
 
-| ![Design HD\|300](https://tcgplayer-cdn.tcgplayer.com/product/509980_in_1000x1000.jpg) | **Design:** HD<br>**Card #:** [Charizard ex - 223/197](https://www.tcgplayer.com/product/509980)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $90.81 |
 
 
 
@@ -7102,7 +13491,754 @@ Unique designs: **238**
 
 
 
-| ![Design HE\|300](https://tcgplayer-cdn.tcgplayer.com/product/509979_in_1000x1000.jpg) | **Design:** HE<br>**Card #:** [Eiscue ex - 222/197](https://www.tcgplayer.com/product/509979)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.11 |
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GT\|300](https://tcgplayer-cdn.tcgplayer.com/product/517049_in_1000x1000.jpg) | **Design:** GT<br>**Card #:** [Erika's Invitation - 203/165](https://www.tcgplayer.com/product/517049)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/517048_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Zapdos ex - 202/165](https://www.tcgplayer.com/product/517048)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $71.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/517047_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Alakazam ex - 201/165](https://www.tcgplayer.com/product/517047)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $50.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GW\|300](https://tcgplayer-cdn.tcgplayer.com/product/517046_in_1000x1000.jpg) | **Design:** GW<br>**Card #:** [Blastoise ex - 200/165](https://www.tcgplayer.com/product/517046)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $104.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GX\|300](https://tcgplayer-cdn.tcgplayer.com/product/517045_in_1000x1000.jpg) | **Design:** GX<br>**Card #:** [Charizard ex - 199/165](https://www.tcgplayer.com/product/517045)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $299.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GY\|300](https://tcgplayer-cdn.tcgplayer.com/product/517044_in_1000x1000.jpg) | **Design:** GY<br>**Card #:** [Venusaur ex - 198/165](https://www.tcgplayer.com/product/517044)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $86.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/509987_in_1000x1000.jpg) | **Design:** GZ<br>**Card #:** [Poppy - 227/197](https://www.tcgplayer.com/product/509987)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $2.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/509986_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Geeta - 226/197](https://www.tcgplayer.com/product/509986)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HB\|300](https://tcgplayer-cdn.tcgplayer.com/product/509983_in_1000x1000.jpg) | **Design:** HB<br>**Card #:** [Pidgeot ex - 225/197](https://www.tcgplayer.com/product/509983)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $16.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/509982_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Revavroom ex - 224/197](https://www.tcgplayer.com/product/509982)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HD\|300](https://tcgplayer-cdn.tcgplayer.com/product/509980_in_1000x1000.jpg) | **Design:** HD<br>**Card #:** [Charizard ex - 223/197](https://www.tcgplayer.com/product/509980)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $91.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HE\|300](https://tcgplayer-cdn.tcgplayer.com/product/509979_in_1000x1000.jpg) | **Design:** HE<br>**Card #:** [Eiscue ex - 222/197](https://www.tcgplayer.com/product/509979)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $6.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7166,6 +14302,38 @@ Unique designs: **238**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HG\|300](https://tcgplayer-cdn.tcgplayer.com/product/497689_in_1000x1000.jpg) | **Design:** HG<br>**Card #:** [Iono - 269/193](https://www.tcgplayer.com/product/497689)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.88 |
 
 
@@ -7198,7 +14366,6 @@ Unique designs: **238**
 
 
 
-| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/497688_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Grusha - 268/193](https://www.tcgplayer.com/product/497688)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.75 |
 
 
 
@@ -7230,8 +14397,8 @@ Unique designs: **238**
 
 
 
-| ![Design HI\|300](https://tcgplayer-cdn.tcgplayer.com/product/497687_in_1000x1000.jpg) | **Design:** HI<br>**Card #:** [Giacomo - 267/193](https://www.tcgplayer.com/product/497687)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.27 |
 
+| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/497688_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Grusha - 268/193](https://www.tcgplayer.com/product/497688)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.74 |
 
 
 
@@ -7262,7 +14429,6 @@ Unique designs: **238**
 
 
 
-| ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497686_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Dendra - 266/193](https://www.tcgplayer.com/product/497686)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.75 |
 
 
 
@@ -7294,9 +14460,9 @@ Unique designs: **238**
 
 
 
-| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/497685_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Boss's Orders - 265/193](https://www.tcgplayer.com/product/497685)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.64 |
 
 
+| ![Design HI\|300](https://tcgplayer-cdn.tcgplayer.com/product/497687_in_1000x1000.jpg) | **Design:** HI<br>**Card #:** [Giacomo - 267/193](https://www.tcgplayer.com/product/497687)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.25 |
 
 
 
@@ -7326,7 +14492,201 @@ Unique designs: **238**
 
 
 
-| ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/497684_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Squawkabilly ex - 264/193](https://www.tcgplayer.com/product/497684)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497686_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Dendra - 266/193](https://www.tcgplayer.com/product/497686)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/497685_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Boss's Orders - 265/193](https://www.tcgplayer.com/product/497685)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/497684_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Squawkabilly ex - 264/193](https://www.tcgplayer.com/product/497684)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7390,7 +14750,6 @@ Unique designs: **238**
 
 
 
-| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/497681_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Tinkaton ex - 262/193](https://www.tcgplayer.com/product/497681)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.11 |
 
 
 
@@ -7422,8 +14781,8 @@ Unique designs: **238**
 
 
 
-| ![Design HO\|300](https://tcgplayer-cdn.tcgplayer.com/product/497680_in_1000x1000.jpg) | **Design:** HO<br>**Card #:** [Chien-Pao ex - 261/193](https://www.tcgplayer.com/product/497680)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.78 |
 
+| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/497681_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Tinkaton ex - 262/193](https://www.tcgplayer.com/product/497681)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $44.24 |
 
 
 
@@ -7454,7 +14813,6 @@ Unique designs: **238**
 
 
 
-| ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/497679_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Quaquaval ex - 260/193](https://www.tcgplayer.com/product/497679)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.40 |
 
 
 
@@ -7486,9 +14844,9 @@ Unique designs: **238**
 
 
 
-| ![Design HQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497678_in_1000x1000.jpg) | **Design:** HQ<br>**Card #:** [Chi-Yu ex - 259/193](https://www.tcgplayer.com/product/497678)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $41.90 |
 
 
+| ![Design HO\|300](https://tcgplayer-cdn.tcgplayer.com/product/497680_in_1000x1000.jpg) | **Design:** HO<br>**Card #:** [Chien-Pao ex - 261/193](https://www.tcgplayer.com/product/497680)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $23.82 |
 
 
 
@@ -7518,7 +14876,6 @@ Unique designs: **238**
 
 
 
-| ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/497677_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Skeledirge ex - 258/193](https://www.tcgplayer.com/product/497677)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.08 |
 
 
 
@@ -7550,10 +14907,10 @@ Unique designs: **238**
 
 
 
-| ![Design HS\|300](https://tcgplayer-cdn.tcgplayer.com/product/497676_in_1000x1000.jpg) | **Design:** HS<br>**Card #:** [Wo-Chien ex - 257/193](https://www.tcgplayer.com/product/497676)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.64 |
 
 
 
+| ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/497679_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Quaquaval ex - 260/193](https://www.tcgplayer.com/product/497679)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $13.45 |
 
 
 
@@ -7582,7 +14939,6 @@ Unique designs: **238**
 
 
 
-| ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/497675_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Meowscarada ex - 256/193](https://www.tcgplayer.com/product/497675)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.29 |
 
 
 
@@ -7614,11 +14970,11 @@ Unique designs: **238**
 
 
 
-| ![Design HU\|300](https://tcgplayer-cdn.tcgplayer.com/product/490292_in_1000x1000.jpg) | **Design:** HU<br>**Card #:** [Arven - 249/198](https://www.tcgplayer.com/product/490292)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.78 |
 
 
 
 
+| ![Design HQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/497678_in_1000x1000.jpg) | **Design:** HQ<br>**Card #:** [Chi-Yu ex - 259/193](https://www.tcgplayer.com/product/497678)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $42.76 |
 
 
 
@@ -7646,7 +15002,6 @@ Unique designs: **238**
 
 
 
-| ![Design HV\|300](https://tcgplayer-cdn.tcgplayer.com/product/490291_in_1000x1000.jpg) | **Design:** HV<br>**Card #:** [Iron Treads ex - 248/198](https://www.tcgplayer.com/product/490291)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $5.21 |
 
 
 
@@ -7678,12 +15033,12 @@ Unique designs: **238**
 
 
 
-| ![Design HW\|300](https://tcgplayer-cdn.tcgplayer.com/product/490290_in_1000x1000.jpg) | **Design:** HW<br>**Card #:** [Great Tusk ex - 246/198](https://www.tcgplayer.com/product/490290)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.94 |
 
 
 
 
 
+| ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/497677_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Skeledirge ex - 258/193](https://www.tcgplayer.com/product/497677)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.14 |
 
 
 
@@ -7710,7 +15065,396 @@ Unique designs: **238**
 
 
 
-| ![Design HX\|300](https://tcgplayer-cdn.tcgplayer.com/product/490289_in_1000x1000.jpg) | **Design:** HX<br>**Card #:** [Jacq - 250/198](https://www.tcgplayer.com/product/490289)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HS\|300](https://tcgplayer-cdn.tcgplayer.com/product/497676_in_1000x1000.jpg) | **Design:** HS<br>**Card #:** [Wo-Chien ex - 257/193](https://www.tcgplayer.com/product/497676)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/497675_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Meowscarada ex - 256/193](https://www.tcgplayer.com/product/497675)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HU\|300](https://tcgplayer-cdn.tcgplayer.com/product/490292_in_1000x1000.jpg) | **Design:** HU<br>**Card #:** [Arven - 249/198](https://www.tcgplayer.com/product/490292)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HV\|300](https://tcgplayer-cdn.tcgplayer.com/product/490291_in_1000x1000.jpg) | **Design:** HV<br>**Card #:** [Iron Treads ex - 248/198](https://www.tcgplayer.com/product/490291)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $5.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HW\|300](https://tcgplayer-cdn.tcgplayer.com/product/490290_in_1000x1000.jpg) | **Design:** HW<br>**Card #:** [Great Tusk ex - 246/198](https://www.tcgplayer.com/product/490290)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HX\|300](https://tcgplayer-cdn.tcgplayer.com/product/490289_in_1000x1000.jpg) | **Design:** HX<br>**Card #:** [Jacq - 250/198](https://www.tcgplayer.com/product/490289)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7774,7 +15518,6 @@ Unique designs: **238**
 
 
 
-| ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/490041_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Penny - 252/198](https://www.tcgplayer.com/product/490041)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $5.01 |
 
 
 
@@ -7806,8 +15549,8 @@ Unique designs: **238**
 
 
 
-| ![Design IA\|300](https://tcgplayer-cdn.tcgplayer.com/product/487147_in_1000x1000.jpg) | **Design:** IA<br>**Card #:** [Spidops ex - 243/198](https://www.tcgplayer.com/product/487147)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $8.41 |
 
+| ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/490041_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Penny - 252/198](https://www.tcgplayer.com/product/490041)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.97 |
 
 
 
@@ -7838,7 +15581,6 @@ Unique designs: **238**
 
 
 
-| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/487061_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Miriam - 251/198](https://www.tcgplayer.com/product/487061)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.75 |
 
 
 
@@ -7870,9 +15612,9 @@ Unique designs: **238**
 
 
 
-| ![Design IC\|300](https://tcgplayer-cdn.tcgplayer.com/product/486623_in_1000x1000.jpg) | **Design:** IC<br>**Card #:** [Gardevoir ex - 245/198](https://www.tcgplayer.com/product/486623)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $60.81 |
 
 
+| ![Design IA\|300](https://tcgplayer-cdn.tcgplayer.com/product/487147_in_1000x1000.jpg) | **Design:** IA<br>**Card #:** [Spidops ex - 243/198](https://www.tcgplayer.com/product/487147)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $8.47 |
 
 
 
@@ -7902,7 +15644,201 @@ Unique designs: **238**
 
 
 
-| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/485259_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Miraidon ex - 244/198](https://www.tcgplayer.com/product/485259)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/487061_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Miriam - 251/198](https://www.tcgplayer.com/product/487061)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $15.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IC\|300](https://tcgplayer-cdn.tcgplayer.com/product/486623_in_1000x1000.jpg) | **Design:** IC<br>**Card #:** [Gardevoir ex - 245/198](https://www.tcgplayer.com/product/486623)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/485259_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Miraidon ex - 244/198](https://www.tcgplayer.com/product/485259)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

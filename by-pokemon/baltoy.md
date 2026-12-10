@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693452_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Baltoy 046/086](https://www.tcgplayer.com/product/693452)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693452_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Baltoy 046/086](https://www.tcgplayer.com/product/693452)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509876_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Baltoy 094/197](https://www.tcgplayer.com/product/509876)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509876_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Baltoy 094/197](https://www.tcgplayer.com/product/509876)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83716_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Baltoy - 2010 (Yuka Furusawa) 60/106](https://www.tcgplayer.com/product/479996)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83716_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Baltoy - 2009 (Jason Martinez) 60/106](https://www.tcgplayer.com/product/479857)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83716_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Baltoy - 2008 (Jason Klaczynski) 60/106](https://www.tcgplayer.com/product/479748)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **28**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83716_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Baltoy 60/106](https://www.tcgplayer.com/product/83716)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83716_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Baltoy 60/106](https://www.tcgplayer.com/product/83716)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $3.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89822_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Magma's Baltoy - 2004 (Tsuguyoshi Yamato) 60/95](https://www.tcgplayer.com/product/477448)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451747_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Baltoy 093/195](https://www.tcgplayer.com/product/451747)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253356_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Baltoy 144/264](https://www.tcgplayer.com/product/253356)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208412_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Baltoy (102)](https://www.tcgplayer.com/product/208412)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/170900_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Baltoy 78/168](https://www.tcgplayer.com/product/170900)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
@@ -990,7 +1950,6 @@ Unique designs: **28**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/101453_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Baltoy (32)](https://www.tcgplayer.com/product/101453)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **28**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/101452_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Baltoy (31)](https://www.tcgplayer.com/product/101452)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/101453_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Baltoy (32)](https://www.tcgplayer.com/product/101453)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/101452_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Baltoy (31)](https://www.tcgplayer.com/product/101452)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2142,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89823_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Team Magma's Baltoy - 61/95](https://www.tcgplayer.com/product/89823)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.73 |
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **28**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89821_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Team Magma's Baltoy - 32/95](https://www.tcgplayer.com/product/89821)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89821_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Team Magma's Baltoy - 32/95](https://www.tcgplayer.com/product/89821)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83717_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Baltoy 89](https://www.tcgplayer.com/product/83717)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83714_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Baltoy 59/110](https://www.tcgplayer.com/product/83714)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83712_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Baltoy 53/107](https://www.tcgplayer.com/product/83712)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,6 +2718,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/83710_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Baltoy - 52/101](https://www.tcgplayer.com/product/83710)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/83709_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Baltoy 32/100](https://www.tcgplayer.com/product/83709)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **22**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516573_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rhydon 112/165](https://www.tcgplayer.com/product/516573)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516573_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rhydon 112/165](https://www.tcgplayer.com/product/516573)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88732_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rhydon 46/101](https://www.tcgplayer.com/product/88732)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208407_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rhydon 098/202](https://www.tcgplayer.com/product/208407)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/138552_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rhydon 66/147](https://www.tcgplayer.com/product/138552)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98349_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rhydon (#4) 4/30](https://www.tcgplayer.com/product/98349)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89841_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Team Magma's Rhydon - 22/95](https://www.tcgplayer.com/product/89841)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $3.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **22**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88736_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Rhydon 61/146](https://www.tcgplayer.com/product/88736)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88736_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Rhydon 61/146](https://www.tcgplayer.com/product/88736)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **22**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88734_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rhydon 60/130](https://www.tcgplayer.com/product/88734)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88734_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rhydon 60/130](https://www.tcgplayer.com/product/88734)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88730_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rhydon 035/110](https://www.tcgplayer.com/product/88730)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $7.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88728_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rhydon (H27)](https://www.tcgplayer.com/product/88728)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $300.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,6 @@ Unique designs: **22**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/45148_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Rhydon 45/64](https://www.tcgplayer.com/product/45148)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $9.73 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **22**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42522_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Rhydon 059/130](https://www.tcgplayer.com/product/42522)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.52 |
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/45148_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Rhydon 45/64](https://www.tcgplayer.com/product/45148)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $9.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42522_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Rhydon 059/130](https://www.tcgplayer.com/product/42522)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

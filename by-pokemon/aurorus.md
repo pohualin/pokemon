@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus (Perfect Order Stamped) 024/088](https://www.tcgplayer.com/product/685559)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $6.75 |
 
 
 
@@ -382,7 +701,8 @@ Unique designs: **6**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus - 024/088](https://www.tcgplayer.com/product/684356)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus (Perfect Order Stamped) 024/088](https://www.tcgplayer.com/product/685559)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $6.77 |
 
 
 
@@ -414,7 +734,135 @@ Unique designs: **6**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684357_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aurorus - 092/088](https://www.tcgplayer.com/product/684357)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684356_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aurorus - 024/088](https://www.tcgplayer.com/product/684356)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684357_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aurorus - 092/088](https://www.tcgplayer.com/product/684357)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165679_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aurorus 28/131](https://www.tcgplayer.com/product/165679)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $6.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/92201_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Aurorus 26/111](https://www.tcgplayer.com/product/92201)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $5.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

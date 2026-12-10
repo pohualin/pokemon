@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wailord ex - 097/084](https://www.tcgplayer.com/product/704854)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.77 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704773_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wailord ex - 016/084](https://www.tcgplayer.com/product/704773)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704854_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wailord ex - 097/084](https://www.tcgplayer.com/product/704854)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704773_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wailord ex - 016/084](https://www.tcgplayer.com/product/704773)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **25**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623468_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wailord - 041/159](https://www.tcgplayer.com/product/623468)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **25**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623589_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wailord - 162/159](https://www.tcgplayer.com/product/623589)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.00 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623468_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wailord - 041/159](https://www.tcgplayer.com/product/623468)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **25**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451673_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wailord - 038/195 (Cosmos Holo)](https://www.tcgplayer.com/product/515461)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $5.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623589_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wailord - 162/159](https://www.tcgplayer.com/product/623589)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451673_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wailord - 038/195 (Cosmos Holo)](https://www.tcgplayer.com/product/515461)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $5.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/95930_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wailord EX - 2015 (Jacob Van Wagner) 38/160](https://www.tcgplayer.com/product/481275)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478131_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wailord 032/159](https://www.tcgplayer.com/product/478131)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226411_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wailord 032/185](https://www.tcgplayer.com/product/226411)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201222_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wailord 46/236](https://www.tcgplayer.com/product/201222)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **25**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/183964_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magikarp & Wailord GX (Alternate Full Art) 161/181](https://www.tcgplayer.com/product/183964)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $968.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/183964_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magikarp & Wailord GX (Alternate Full Art) 161/181](https://www.tcgplayer.com/product/183964)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $984.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/181694_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magikarp & Wailord GX SM166](https://www.tcgplayer.com/product/181694)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $208.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/130930_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Wailord 30/145](https://www.tcgplayer.com/product/130930)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.84 |
 
 
@@ -958,7 +1886,71 @@ Unique designs: **25**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/96045_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Wailord EX (147 Full Art) 147/160](https://www.tcgplayer.com/product/96045)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $55.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/96045_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Wailord EX (147 Full Art) 147/160](https://www.tcgplayer.com/product/96045)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $56.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90462_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Wailord 26/124](https://www.tcgplayer.com/product/90462)<br>**Set:** Dragons Exalted<br>**Rarity:** Holo Rare ★<br>**Market:** $5.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **25**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90460_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Wailord 47](https://www.tcgplayer.com/product/90460)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $6.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90460_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Wailord 47](https://www.tcgplayer.com/product/90460)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $6.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90458_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Wailord 14/92](https://www.tcgplayer.com/product/90458)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $68.10 |
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/90457_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Wailord 14/109](https://www.tcgplayer.com/product/90457)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $51.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

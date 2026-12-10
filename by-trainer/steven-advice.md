@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **18** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-06 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,11 +98,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89568_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Steven's Advice - 2008 (Tristan Robinson) 83/108](https://www.tcgplayer.com/product/479827)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.99 |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89568_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Steven's Advice - 2008 (Dylan Lefavour) 83/108](https://www.tcgplayer.com/product/479826)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.60 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89568_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Steven's Advice - 2008 (Dylan Lefavour) 83/108](https://www.tcgplayer.com/product/479826)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.65 |
+
+
+
+
 
 
 
@@ -62,7 +122,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89568_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Steven's Advice - 2007 (Akira Miyazaki) 83/108](https://www.tcgplayer.com/product/479734)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
+
+
+
+
 
 
 
@@ -70,7 +138,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice - 2006 (Miska Saari) 92/101](https://www.tcgplayer.com/product/477968)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.01 |
+
+
+
+
 
 
 
@@ -78,7 +154,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice - 2006 (Hiroki Yano) 92/101](https://www.tcgplayer.com/product/477966)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.94 |
+
+
+
+
 
 
 
@@ -86,7 +170,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice - 2005 (Michael Gonzalez) 92/101](https://www.tcgplayer.com/product/477588)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
 
 
 
@@ -94,7 +186,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice - 2005 (Curran Hill) 92/101](https://www.tcgplayer.com/product/477586)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
 
 
 
@@ -102,7 +202,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice - 2004 (Reed Weichler) 92/101](https://www.tcgplayer.com/product/477435)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.04 |
+
+
+
+
 
 
 
@@ -110,11 +218,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice - 2004 (Chris Fulop) 92/101](https://www.tcgplayer.com/product/477433)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.42 |
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89569_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven's Advice 92/101](https://www.tcgplayer.com/product/89569)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.37 |
+
+
+
+
 
 
 

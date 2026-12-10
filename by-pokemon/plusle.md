@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **20**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **20**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523874_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Plusle - 193/182](https://www.tcgplayer.com/product/523874)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523874_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Plusle - 193/182](https://www.tcgplayer.com/product/523874)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $38.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle - 2006 (Hiroki Yano) 44/107](https://www.tcgplayer.com/product/477892)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $10.46 |
 
 
@@ -414,7 +798,71 @@ Unique designs: **20**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle 44/107](https://www.tcgplayer.com/product/88164)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $8.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle 44/107](https://www.tcgplayer.com/product/88164)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $8.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170872_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Plusle 53/168](https://www.tcgplayer.com/product/170872)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.30 |
 
 
@@ -510,7 +990,71 @@ Unique designs: **20**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/146685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Plusle 33/73](https://www.tcgplayer.com/product/146685)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/146685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Plusle 33/73](https://www.tcgplayer.com/product/146685)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88174_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Plusle 47/113](https://www.tcgplayer.com/product/88174)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $2.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88172_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Plusle - HGSS16](https://www.tcgplayer.com/product/88172)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $53.24 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **20**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88171_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Plusle 36/95](https://www.tcgplayer.com/product/88171)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $3.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88171_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Plusle 36/95](https://www.tcgplayer.com/product/88171)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $3.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88169_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Plusle 28/100](https://www.tcgplayer.com/product/88169)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $10.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88167_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Plusle 005/017](https://www.tcgplayer.com/product/88167)<br>**Set:** POP Series 3<br>**Rarity:** Rare ★<br>**Market:** $34.99 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **20**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88166_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Plusle 6/12](https://www.tcgplayer.com/product/88166)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $21.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88166_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Plusle 6/12](https://www.tcgplayer.com/product/88166)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $21.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88163_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Plusle 013/017](https://www.tcgplayer.com/product/88163)<br>**Set:** POP Series 1<br>**Rarity:** Common ●<br>**Market:** $5.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **20**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88161_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Plusle 8/97](https://www.tcgplayer.com/product/88161)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $111.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

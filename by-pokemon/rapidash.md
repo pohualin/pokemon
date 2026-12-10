@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **39** across **32** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632989_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rapidash - 189/182](https://www.tcgplayer.com/product/632989)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.30 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rapidash - 030/182](https://www.tcgplayer.com/product/632853)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632989_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rapidash - 189/182](https://www.tcgplayer.com/product/632989)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.59 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **35**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567246_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rapidash 020/142](https://www.tcgplayer.com/product/567246)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rapidash - 030/182](https://www.tcgplayer.com/product/632853)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567246_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rapidash 020/142](https://www.tcgplayer.com/product/567246)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **35**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/527940_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rapidash 005/034](https://www.tcgplayer.com/product/527940)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.66 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **35**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516607_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rapidash 078/165](https://www.tcgplayer.com/product/516607)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/527940_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rapidash 005/034](https://www.tcgplayer.com/product/527940)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516607_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rapidash 078/165](https://www.tcgplayer.com/product/516607)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/236054_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Galarian Rapidash V - SWSH111](https://www.tcgplayer.com/product/236054)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **35**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451653_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Rapidash 022/195](https://www.tcgplayer.com/product/451653)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451653_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Rapidash 022/195](https://www.tcgplayer.com/product/451653)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451845_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rapidash - SWSH270 (Prerelease)](https://www.tcgplayer.com/product/451845)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88575_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Rapidash [Pokemon Center NY] 51/53](https://www.tcgplayer.com/product/244347)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $147.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241872_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Galarian Rapidash V (Alternate Full Art) 168/198](https://www.tcgplayer.com/product/241872)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $84.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,6 @@ Unique designs: **35**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/232410_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Galarian Rapidash SV048/SV122](https://www.tcgplayer.com/product/232410)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.59 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **35**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/208387_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Galarian Rapidash 082/202](https://www.tcgplayer.com/product/208387)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $1.23 |
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/232410_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Galarian Rapidash SV048/SV122](https://www.tcgplayer.com/product/232410)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/208387_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Galarian Rapidash 082/202](https://www.tcgplayer.com/product/208387)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $1.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/183789_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rapidash 18/181](https://www.tcgplayer.com/product/183789)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **35**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/121006_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Rapidash 17/114](https://www.tcgplayer.com/product/121006)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/121006_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Rapidash 17/114](https://www.tcgplayer.com/product/121006)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/91148_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Rapidash 15/106](https://www.tcgplayer.com/product/91148)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88587_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Rapidash 8/102](https://www.tcgplayer.com/product/88587)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $28.20 |
 
 
@@ -1150,7 +2270,6 @@ Unique designs: **35**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88586_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Rapidash (47)](https://www.tcgplayer.com/product/88586)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |
 
 
 
@@ -1182,7 +2301,104 @@ Unique designs: **35**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88585_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Rapidash (28)](https://www.tcgplayer.com/product/88585)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $1.85 |
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88586_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Rapidash (47)](https://www.tcgplayer.com/product/88586)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88585_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Rapidash (28)](https://www.tcgplayer.com/product/88585)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $1.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **35**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/88583_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Rapidash 59/130](https://www.tcgplayer.com/product/88583)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/88583_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Rapidash 59/130](https://www.tcgplayer.com/product/88583)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88581_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Rapidash 13/112](https://www.tcgplayer.com/product/88581)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Holo Rare ★<br>**Market:** $31.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88579_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Rapidash 060/110](https://www.tcgplayer.com/product/88579)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,6 +2846,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/88576_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Rapidash (26) 026/165](https://www.tcgplayer.com/product/88576)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $133.14 |
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **35**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84648_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Dark Rapidash 44/82](https://www.tcgplayer.com/product/84648)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $9.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84648_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Dark Rapidash 44/82](https://www.tcgplayer.com/product/84648)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $9.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **35**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/45147_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Rapidash 44/64](https://www.tcgplayer.com/product/45147)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $9.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/45147_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Rapidash 44/64](https://www.tcgplayer.com/product/45147)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $9.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

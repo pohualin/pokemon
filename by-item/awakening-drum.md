@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -126,7 +222,71 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Awakening Drum - 141/162](https://www.tcgplayer.com/product/565280)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.96 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Awakening Drum 141/162](https://www.tcgplayer.com/product/542654)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.41 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Awakening Drum - 141/162](https://www.tcgplayer.com/product/565280)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Awakening Drum 141/162](https://www.tcgplayer.com/product/542654)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

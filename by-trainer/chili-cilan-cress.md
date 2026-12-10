@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,6 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253271_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chili & Cilan & Cress (Secret) 273/264](https://www.tcgplayer.com/product/253271)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.73 |
 
 
 
@@ -206,7 +381,56 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253159_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chili & Cilan & Cress (Full Art) 258/264](https://www.tcgplayer.com/product/253159)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.46 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253271_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chili & Cilan & Cress (Secret) 273/264](https://www.tcgplayer.com/product/253271)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253159_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chili & Cilan & Cress (Full Art) 258/264](https://www.tcgplayer.com/product/253159)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -223,6 +447,22 @@ Unique designs: **3**
 
 
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253097_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chili & Cilan & Cress 227/264](https://www.tcgplayer.com/product/253097)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

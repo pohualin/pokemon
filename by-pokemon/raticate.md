@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raticate - 099/088](https://www.tcgplayer.com/product/684439)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.67 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684438_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raticate - 061/088](https://www.tcgplayer.com/product/684438)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Raticate - 099/088](https://www.tcgplayer.com/product/684439)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.77 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633002_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Raticate - 202/182](https://www.tcgplayer.com/product/633002)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684438_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Raticate - 061/088](https://www.tcgplayer.com/product/684438)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633002_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Raticate - 202/182](https://www.tcgplayer.com/product/633002)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/528004_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lt. Surge's Raticate 016/034](https://www.tcgplayer.com/product/528004)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.92 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/502569_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Raticate 020/165](https://www.tcgplayer.com/product/502569)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/502569_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Raticate 020/165](https://www.tcgplayer.com/product/502569)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189244_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Raticate 144/214](https://www.tcgplayer.com/product/189244)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138570_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Raticate 82/147](https://www.tcgplayer.com/product/138570)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124080_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Raticate 67/108](https://www.tcgplayer.com/product/124080)<br>**Set:** XY - Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/111567_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Raticate BREAK 89/122](https://www.tcgplayer.com/product/111567)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **30**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42383_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Raticate 040/102](https://www.tcgplayer.com/product/42383)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.61 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **30**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88609_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Raticate G 78](https://www.tcgplayer.com/product/88609)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42383_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Raticate 040/102](https://www.tcgplayer.com/product/42383)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88609_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Raticate G 78](https://www.tcgplayer.com/product/88609)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88607_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Raticate 105/149](https://www.tcgplayer.com/product/88607)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88605_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Raticate 29/99](https://www.tcgplayer.com/product/88605)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88603_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Raticate 48/112](https://www.tcgplayer.com/product/88603)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $6.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88601_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Raticate 061/110](https://www.tcgplayer.com/product/88601)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86863_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lt. Surge's Raticate 051/132](https://www.tcgplayer.com/product/86863)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $5.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **30**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84649_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dark Raticate 51/82](https://www.tcgplayer.com/product/84649)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84649_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dark Raticate 51/82](https://www.tcgplayer.com/product/84649)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **30**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/42521_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Raticate 058/130](https://www.tcgplayer.com/product/42521)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/42521_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Raticate 058/130](https://www.tcgplayer.com/product/42521)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

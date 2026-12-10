@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727576_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torkoal 022/103](https://www.tcgplayer.com/product/727576)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623452_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Torkoal 025/159](https://www.tcgplayer.com/product/623452)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727576_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torkoal 022/103](https://www.tcgplayer.com/product/727576)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623452_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Torkoal 025/159](https://www.tcgplayer.com/product/623452)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torkoal - Armarouge 4 035/198](https://www.tcgplayer.com/product/557070)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **24**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torkoal 035/198](https://www.tcgplayer.com/product/487875)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550216_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Torkoal - 172/167](https://www.tcgplayer.com/product/550216)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.64 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487875_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torkoal 035/198](https://www.tcgplayer.com/product/487875)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550216_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Torkoal - 172/167](https://www.tcgplayer.com/product/550216)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283894_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Torkoal 023/196](https://www.tcgplayer.com/product/283894)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/208410_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Torkoal V (Full Art) 188/202](https://www.tcgplayer.com/product/208410)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.08 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **24**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208303_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Torkoal V 024/202](https://www.tcgplayer.com/product/208303)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.91 |
 
 
 
@@ -670,7 +1277,8 @@ Unique designs: **24**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Torkoal (Secret) 237/236](https://www.tcgplayer.com/product/201348)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.41 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208303_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Torkoal V 024/202](https://www.tcgplayer.com/product/208303)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.90 |
 
 
 
@@ -702,7 +1310,135 @@ Unique designs: **24**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201206_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Torkoal 29/236](https://www.tcgplayer.com/product/201206)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Torkoal (Secret) 237/236](https://www.tcgplayer.com/product/201348)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201206_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Torkoal 29/236](https://www.tcgplayer.com/product/201206)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,6 +1502,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/146664_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Torkoal 11/73](https://www.tcgplayer.com/product/146664)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
@@ -798,7 +1566,71 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126894_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Torkoal 23/149](https://www.tcgplayer.com/product/126894)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/126894_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Torkoal 23/149](https://www.tcgplayer.com/product/126894)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89973_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Torkoal 18/108](https://www.tcgplayer.com/product/89973)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89971_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Torkoal 100/127](https://www.tcgplayer.com/product/89971)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89969_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Torkoal 33/110](https://www.tcgplayer.com/product/89969)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $2.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89967_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Torkoal 010/017](https://www.tcgplayer.com/product/89967)<br>**Set:** POP Series 1<br>**Rarity:** Uncommon ◆<br>**Market:** $12.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89845_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Team Magma's Torkoal 12/95](https://www.tcgplayer.com/product/89845)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $59.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

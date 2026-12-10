@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slaking (Cosmos Holo) 162/193](https://www.tcgplayer.com/product/617569)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slaking (Cosmos Holo) 162/193](https://www.tcgplayer.com/product/617569)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slaking ex - 227/191](https://www.tcgplayer.com/product/590055)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.02 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590054_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slaking ex - 147/191](https://www.tcgplayer.com/product/590054)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slaking ex - 227/191](https://www.tcgplayer.com/product/590055)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590054_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slaking ex - 147/191](https://www.tcgplayer.com/product/590054)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276980_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slaking V 058/078](https://www.tcgplayer.com/product/276980)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slaking V (Full Art) 077/078](https://www.tcgplayer.com/product/277008)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276980_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slaking V 058/078](https://www.tcgplayer.com/product/276980)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slaking V (Full Art) 077/078](https://www.tcgplayer.com/product/277008)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **16**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195170_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slaking 170/236](https://www.tcgplayer.com/product/195170)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.75 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **16**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/186026_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slaking 18/18](https://www.tcgplayer.com/product/186026)<br>**Set:** Detective Pikachu<br>**Rarity:** Rare ★<br>**Market:** $1.42 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195170_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slaking 170/236](https://www.tcgplayer.com/product/195170)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/186026_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slaking 18/18](https://www.tcgplayer.com/product/186026)<br>**Set:** Detective Pikachu<br>**Rarity:** Rare ★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **16**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92263_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Slaking 83/111](https://www.tcgplayer.com/product/92263)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $0.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92263_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Slaking 83/111](https://www.tcgplayer.com/product/92263)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **16**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89292_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Slaking 16/127](https://www.tcgplayer.com/product/89292)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $5.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89292_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Slaking 16/127](https://www.tcgplayer.com/product/89292)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $5.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89290_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Slaking 13/108](https://www.tcgplayer.com/product/89290)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $9.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89288_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Slaking 12/109](https://www.tcgplayer.com/product/89288)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $24.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

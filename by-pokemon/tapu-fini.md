@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/194976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Fini 53/236](https://www.tcgplayer.com/product/194976)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.81 |
 
 
 
@@ -382,7 +701,104 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241693_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Fini 040/198](https://www.tcgplayer.com/product/241693)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.43 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/194976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Fini 53/236](https://www.tcgplayer.com/product/194976)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241693_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Fini 040/198](https://www.tcgplayer.com/product/241693)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/196718_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Fini - SM203 (Prerelease)](https://www.tcgplayer.com/product/196718)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/179371_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tapu Fini GX - 39a/147 039a/147](https://www.tcgplayer.com/product/179371)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $4.88 |
 
 
 
@@ -542,7 +1021,104 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178972_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tapu Fini 151/214](https://www.tcgplayer.com/product/178972)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $4.46 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/179371_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tapu Fini GX - 39a/147 039a/147](https://www.tcgplayer.com/product/179371)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $4.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178972_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tapu Fini 151/214](https://www.tcgplayer.com/product/178972)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $4.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **10**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138521_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tapu Fini GX (Secret) 152/147](https://www.tcgplayer.com/product/138521)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $15.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138521_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tapu Fini GX (Secret) 152/147](https://www.tcgplayer.com/product/138521)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $15.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138519_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tapu Fini GX 39/147](https://www.tcgplayer.com/product/138519)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

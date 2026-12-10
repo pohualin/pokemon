@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170817_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grovyle 9/168](https://www.tcgplayer.com/product/170817)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170817_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grovyle 9/168](https://www.tcgplayer.com/product/170817)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98337_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grovyle (#18) 18/30](https://www.tcgplayer.com/product/98337)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.54 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/95891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grovyle 7/160](https://www.tcgplayer.com/product/95891)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/95891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grovyle 7/160](https://www.tcgplayer.com/product/95891)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85945_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grovyle 7/116](https://www.tcgplayer.com/product/85945)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85943_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grovyle (38)](https://www.tcgplayer.com/product/85943)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
 
 
@@ -606,7 +1182,6 @@ Unique designs: **18**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85942_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grovyle 39/100](https://www.tcgplayer.com/product/85942)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **18**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85941_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grovyle 40/106](https://www.tcgplayer.com/product/85941)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85942_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grovyle 39/100](https://www.tcgplayer.com/product/85942)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85941_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grovyle 40/106](https://www.tcgplayer.com/product/85941)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85939_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Grovyle 32/100](https://www.tcgplayer.com/product/85939)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85937_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Grovyle 31/97](https://www.tcgplayer.com/product/85937)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $4.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85937_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Grovyle 31/97](https://www.tcgplayer.com/product/85937)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $4.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85935_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Grovyle - 31/109](https://www.tcgplayer.com/product/85935)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.09 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85934_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Grovyle - 004 (e-League) [Winner]](https://www.tcgplayer.com/product/85934)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $149.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642154_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothorita (Poke Ball Pattern) 042/086](https://www.tcgplayer.com/product/642397)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642154_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothorita (Master Ball Pattern) 042/086](https://www.tcgplayer.com/product/642325)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $12.18 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642154_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothorita (Poke Ball Pattern) 042/086](https://www.tcgplayer.com/product/642397)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642154_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothorita 042/086](https://www.tcgplayer.com/product/642154)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **12**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642237_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothorita - 125/086](https://www.tcgplayer.com/product/642237)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.41 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642154_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothorita (Master Ball Pattern) 042/086](https://www.tcgplayer.com/product/642325)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $12.02 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **12**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497616_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gothorita - 213/193](https://www.tcgplayer.com/product/497616)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642154_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothorita 042/086](https://www.tcgplayer.com/product/642154)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642237_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothorita - 125/086](https://www.tcgplayer.com/product/642237)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497616_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gothorita - 213/193](https://www.tcgplayer.com/product/497616)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85856_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gothorita - 2013 (Ian Whiton) 46/98](https://www.tcgplayer.com/product/480699)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219451_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gothorita 074/189](https://www.tcgplayer.com/product/219451)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **12**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92215_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gothorita 40/111](https://www.tcgplayer.com/product/92215)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92215_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gothorita 40/111](https://www.tcgplayer.com/product/92215)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **12**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85858_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gothorita 76/149](https://www.tcgplayer.com/product/85858)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85858_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gothorita 76/149](https://www.tcgplayer.com/product/85858)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **12**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85855_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gothorita (45)](https://www.tcgplayer.com/product/85855)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85855_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gothorita (45)](https://www.tcgplayer.com/product/85855)<br>**Set:** Emerging Powers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

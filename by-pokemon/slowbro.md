@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **31** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slowbro - 083 (Pitch Black Stamped)](https://www.tcgplayer.com/product/706129)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $18.87 |
 
 
 
@@ -382,7 +701,8 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704847_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slowbro - 090/084](https://www.tcgplayer.com/product/704847)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.54 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slowbro - 083 (Pitch Black Stamped)](https://www.tcgplayer.com/product/706129)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $18.88 |
 
 
 
@@ -414,7 +734,135 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704788_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Slowbro ex 031/084](https://www.tcgplayer.com/product/704788)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704847_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slowbro - 090/084](https://www.tcgplayer.com/product/704847)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704788_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Slowbro ex 031/084](https://www.tcgplayer.com/product/704788)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89305_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slowbro - 13/115](https://www.tcgplayer.com/product/557367)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $45.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534507_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slowbro 117/091](https://www.tcgplayer.com/product/534507)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $17.85 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **28**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516651_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slowbro 080/165](https://www.tcgplayer.com/product/516651)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/534507_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slowbro 117/091](https://www.tcgplayer.com/product/534507)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $17.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516651_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slowbro 080/165](https://www.tcgplayer.com/product/516651)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487887_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slowbro 043/198](https://www.tcgplayer.com/product/487887)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 
 
@@ -670,7 +1310,6 @@ Unique designs: **28**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276950_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slowbro 020/078](https://www.tcgplayer.com/product/276950)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -702,7 +1341,8 @@ Unique designs: **28**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234204_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Slowbro 092/163](https://www.tcgplayer.com/product/234204)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276950_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slowbro 020/078](https://www.tcgplayer.com/product/276950)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -734,7 +1374,135 @@ Unique designs: **28**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219399_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Galarian Slowbro V 099/189](https://www.tcgplayer.com/product/219399)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234204_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Slowbro 092/163](https://www.tcgplayer.com/product/234204)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219399_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Galarian Slowbro V 099/189](https://www.tcgplayer.com/product/219399)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **28**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130955_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Slowbro 49/145](https://www.tcgplayer.com/product/130955)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
 
 
 
@@ -830,7 +1597,8 @@ Unique designs: **28**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124040_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [M Slowbro EX 27/108](https://www.tcgplayer.com/product/124040)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.27 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130955_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Slowbro 49/145](https://www.tcgplayer.com/product/130955)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
 
 
 
@@ -862,7 +1630,135 @@ Unique designs: **28**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/124039_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Slowbro EX 26/108](https://www.tcgplayer.com/product/124039)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/124040_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [M Slowbro EX 27/108](https://www.tcgplayer.com/product/124040)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/124039_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Slowbro EX 26/108](https://www.tcgplayer.com/product/124039)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89309_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Slowbro 24/108](https://www.tcgplayer.com/product/89309)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89307_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Slowbro 52/123](https://www.tcgplayer.com/product/89307)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $5.55 |
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **28**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89306_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Slowbro 54/106](https://www.tcgplayer.com/product/89306)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $5.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89306_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Slowbro 54/106](https://www.tcgplayer.com/product/89306)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $5.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89302_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Slowbro 033/147](https://www.tcgplayer.com/product/89302)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $143.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86748_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Light Slowbro 051/105](https://www.tcgplayer.com/product/86748)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $76.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84654_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Slowbro (12)](https://www.tcgplayer.com/product/84654)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $115.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/44445_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Slowbro 43/62](https://www.tcgplayer.com/product/44445)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $9.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

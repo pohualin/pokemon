@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wyrdeer V - 2023 (Gabriel Fernandez) 134/189](https://www.tcgplayer.com/product/541775)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.78 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **5**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wyrdeer V 134/189](https://www.tcgplayer.com/product/272377)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wyrdeer V - 2023 (Gabriel Fernandez) 134/189](https://www.tcgplayer.com/product/541775)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272377_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wyrdeer V 134/189](https://www.tcgplayer.com/product/272377)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272270_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wyrdeer 069/189](https://www.tcgplayer.com/product/272270)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.51 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **5**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/273155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wyrdeer - SWSH206](https://www.tcgplayer.com/product/273155)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.03 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272270_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wyrdeer 069/189](https://www.tcgplayer.com/product/272270)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.53 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wyrdeer TG06/TG30](https://www.tcgplayer.com/product/272477)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/273155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wyrdeer - SWSH206](https://www.tcgplayer.com/product/273155)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272477_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wyrdeer TG06/TG30](https://www.tcgplayer.com/product/272477)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -511,6 +1023,38 @@ Unique designs: **5**
 
 
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272430_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wyrdeer V (Full Art) 180/189](https://www.tcgplayer.com/product/272430)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

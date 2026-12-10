@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **20** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **18**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642130_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisear (Poke Ball Pattern) 015/086](https://www.tcgplayer.com/product/642375)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **18**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642130_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisear (Master Ball Pattern) 015/086](https://www.tcgplayer.com/product/642303)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $13.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642130_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisear (Poke Ball Pattern) 015/086](https://www.tcgplayer.com/product/642375)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642130_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisear (Master Ball Pattern) 015/086](https://www.tcgplayer.com/product/642303)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $13.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **18**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642215_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Simisear - 100/086](https://www.tcgplayer.com/product/642215)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.11 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **18**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590049_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Simisear 023/191](https://www.tcgplayer.com/product/590049)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642215_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Simisear - 100/086](https://www.tcgplayer.com/product/642215)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590049_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Simisear 023/191](https://www.tcgplayer.com/product/590049)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **18**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478106_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Simisear VSTAR 023/159](https://www.tcgplayer.com/product/478106)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.08 |
 
 
 
@@ -542,8 +1021,8 @@ Unique designs: **18**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478102_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Simisear V 022/159](https://www.tcgplayer.com/product/478102)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478106_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Simisear VSTAR 023/159](https://www.tcgplayer.com/product/478106)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
 
 
 
@@ -574,7 +1053,6 @@ Unique designs: **18**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478066_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Simisear VSTAR GG37/GG70](https://www.tcgplayer.com/product/478066)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.95 |
 
 
 
@@ -606,9 +1084,9 @@ Unique designs: **18**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263726_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Simisear V 027/172](https://www.tcgplayer.com/product/263726)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.66 |
 
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478102_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Simisear V 022/159](https://www.tcgplayer.com/product/478102)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.63 |
 
 
 
@@ -638,7 +1116,201 @@ Unique designs: **18**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253140_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Simisear 038/264](https://www.tcgplayer.com/product/253140)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478066_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Simisear VSTAR GG37/GG70](https://www.tcgplayer.com/product/478066)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/263726_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Simisear V 027/172](https://www.tcgplayer.com/product/263726)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253140_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Simisear 038/264](https://www.tcgplayer.com/product/253140)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/138501_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Simisear 23/147](https://www.tcgplayer.com/product/138501)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89230_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Simisear 23/146](https://www.tcgplayer.com/product/89230)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **18**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89228_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Simisear 16/99](https://www.tcgplayer.com/product/89228)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89228_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Simisear 16/99](https://www.tcgplayer.com/product/89228)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89226_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Simisear 19/98](https://www.tcgplayer.com/product/89226)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **18**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89225_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Simisear 22/114](https://www.tcgplayer.com/product/89225)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

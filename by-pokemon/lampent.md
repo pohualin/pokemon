@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **21** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Poke Ball Pattern) 017/086](https://www.tcgplayer.com/product/642710)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 
 
@@ -382,7 +734,71 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Master Ball Pattern) 017/086](https://www.tcgplayer.com/product/642638)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $15.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Master Ball Pattern) 017/086](https://www.tcgplayer.com/product/642638)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $15.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lampent - 102/086](https://www.tcgplayer.com/product/642550)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lampent - 102/086](https://www.tcgplayer.com/product/642550)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lampent 037/167](https://www.tcgplayer.com/product/550081)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -542,8 +1021,8 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283896_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lampent 025/196](https://www.tcgplayer.com/product/515652)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lampent 037/167](https://www.tcgplayer.com/product/550081)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
 
@@ -574,7 +1053,6 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283896_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lampent 025/196](https://www.tcgplayer.com/product/283896)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -606,7 +1084,169 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509739_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lampent 037/197](https://www.tcgplayer.com/product/509739)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283896_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lampent 025/196](https://www.tcgplayer.com/product/515652)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283896_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lampent 025/196](https://www.tcgplayer.com/product/283896)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509739_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lampent 037/197](https://www.tcgplayer.com/product/509739)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **16**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213108_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lampent 032/192](https://www.tcgplayer.com/product/213108)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213108_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lampent 032/192](https://www.tcgplayer.com/product/213108)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178915_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lampent 102/214](https://www.tcgplayer.com/product/178915)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **16**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121138_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lampent 49/114](https://www.tcgplayer.com/product/121138)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121138_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lampent 49/114](https://www.tcgplayer.com/product/121138)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86590_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lampent 15/116](https://www.tcgplayer.com/product/86590)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **16**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86588_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lampent 19/99](https://www.tcgplayer.com/product/86588)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86588_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lampent 19/99](https://www.tcgplayer.com/product/86588)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -959,6 +1919,38 @@ Unique designs: **16**
 
 
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86587_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lampent 59/101](https://www.tcgplayer.com/product/86587)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

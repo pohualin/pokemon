@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **78** across **48** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **66**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Gyarados (Prerelease) [Staff] 049/182](https://www.tcgplayer.com/product/634335)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $138.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **66**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Gyarados 049/182](https://www.tcgplayer.com/product/630816)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630816_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misty's Gyarados 049/182](https://www.tcgplayer.com/product/630816)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **66**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497454_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gyarados 043/193](https://www.tcgplayer.com/product/497454)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497454_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gyarados 043/193](https://www.tcgplayer.com/product/497454)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516693_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gyarados 130/165](https://www.tcgplayer.com/product/516693)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487889_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gyarados ex - 045/198](https://www.tcgplayer.com/product/487889)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85994_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gyarados 19/100](https://www.tcgplayer.com/product/85994)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $15.62 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **66**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276955_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gyarados 022/078](https://www.tcgplayer.com/product/276955)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276955_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gyarados 022/078](https://www.tcgplayer.com/product/276955)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,6 @@ Unique designs: **66**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250294_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dark Gyarados 8/82](https://www.tcgplayer.com/product/250294)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.95 |
 
 
 
@@ -798,7 +1533,8 @@ Unique designs: **66**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246732_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gyarados V (Full Art) 171/203](https://www.tcgplayer.com/product/246732)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.85 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250294_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dark Gyarados 8/82](https://www.tcgplayer.com/product/250294)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $5.24 |
 
 
 
@@ -830,7 +1566,135 @@ Unique designs: **66**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246729_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gyarados V 028/203](https://www.tcgplayer.com/product/246729)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/246732_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gyarados V (Full Art) 171/203](https://www.tcgplayer.com/product/246732)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246729_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gyarados V 028/203](https://www.tcgplayer.com/product/246729)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **66**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/246724_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gyarados VMAX 029/203](https://www.tcgplayer.com/product/246724)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/246724_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gyarados VMAX 029/203](https://www.tcgplayer.com/product/246724)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85990_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gyarados 32/97](https://www.tcgplayer.com/product/85990)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $22.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **66**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/213118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gyarados 040/192](https://www.tcgplayer.com/product/213118)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $1.48 |
 
 
 
@@ -1054,7 +2045,8 @@ Unique designs: **66**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/197875_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gyarados GX - SM212](https://www.tcgplayer.com/product/197875)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.19 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/213118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gyarados 040/192](https://www.tcgplayer.com/product/213118)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $1.53 |
 
 
 
@@ -1086,7 +2078,135 @@ Unique designs: **66**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/197660_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gyarados GX 16/68](https://www.tcgplayer.com/product/197660)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/197875_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gyarados GX - SM212](https://www.tcgplayer.com/product/197875)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/197660_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Gyarados GX 16/68](https://www.tcgplayer.com/product/197660)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/180722_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Gyarados - 24/124 (Cosmos Holo) 024/124](https://www.tcgplayer.com/product/180722)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $51.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **66**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/175382_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Gyarados 20/70](https://www.tcgplayer.com/product/175382)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/175382_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Gyarados 20/70](https://www.tcgplayer.com/product/175382)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $3.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,6 +2526,38 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/149126_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Gyarados GX (Full Art) 101/111](https://www.tcgplayer.com/product/149126)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.62 |
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **66**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/149039_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Gyarados GX 18/111](https://www.tcgplayer.com/product/149039)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/149039_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Gyarados GX 18/111](https://www.tcgplayer.com/product/149039)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,6 @@ Unique designs: **66**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/131314_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Gyarados 21/98 021/098](https://www.tcgplayer.com/product/131314)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $42.22 |
 
 
 
@@ -1406,7 +2749,8 @@ Unique designs: **66**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/141249_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Gyarados - 20/98 (Cosmos Holo) 020/098](https://www.tcgplayer.com/product/141249)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $23.28 |
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/131314_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Gyarados 21/98 021/098](https://www.tcgplayer.com/product/131314)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $41.85 |
 
 
 
@@ -1438,7 +2782,135 @@ Unique designs: **66**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/138513_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Gyarados 33/147](https://www.tcgplayer.com/product/138513)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $3.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/141249_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Gyarados - 20/98 (Cosmos Holo) 020/098](https://www.tcgplayer.com/product/141249)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $23.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/138513_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Gyarados 33/147](https://www.tcgplayer.com/product/138513)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $3.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,6 +2974,38 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124047_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gyarados (XY Evolutions Prerelease) 34/108](https://www.tcgplayer.com/product/126024)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $225.69 |
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **66**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124047_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gyarados 34/108](https://www.tcgplayer.com/product/124047)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $10.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/124047_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Gyarados 34/108](https://www.tcgplayer.com/product/124047)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $10.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **66**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/84606_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Dark Gyarados (Prerelease) 08/82](https://www.tcgplayer.com/product/118775)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $39.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/84606_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Dark Gyarados (Prerelease) 08/82](https://www.tcgplayer.com/product/118775)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $39.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **66**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/117701_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Gyarados EX XY106](https://www.tcgplayer.com/product/117701)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $31.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/117701_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Gyarados EX XY106](https://www.tcgplayer.com/product/117701)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $30.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **66**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/111533_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [M Gyarados EX (Full Art) 115/122](https://www.tcgplayer.com/product/111533)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $130.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/111533_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [M Gyarados EX (Full Art) 115/122](https://www.tcgplayer.com/product/111533)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $129.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,7 +3550,71 @@ Unique designs: **66**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/111531_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Gyarados EX (Secret) 123/122](https://www.tcgplayer.com/product/111531)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $214.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/111531_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Gyarados EX (Secret) 123/122](https://www.tcgplayer.com/product/111531)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $215.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,7 +3678,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/111529_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Gyarados EX 26/122](https://www.tcgplayer.com/product/111529)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **66**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/42404_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Gyarados 006/102](https://www.tcgplayer.com/product/42404)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $60.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/42404_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Gyarados 006/102](https://www.tcgplayer.com/product/42404)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $53.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,7 +3934,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/102802_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Gyarados - XY60 (Prerelease)](https://www.tcgplayer.com/product/102802)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $515.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2046,7 +4062,71 @@ Unique designs: **66**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/101441_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Gyarados (20)](https://www.tcgplayer.com/product/101441)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $1.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/101441_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Gyarados (20)](https://www.tcgplayer.com/product/101441)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,7 +4190,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/87531_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Misty's Gyarados 013/132](https://www.tcgplayer.com/product/87531)<br>**Set:** Gym Challenge<br>**Rarity:** Holo Rare ★<br>**Market:** $189.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/86004_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Gyarados ex 109/112](https://www.tcgplayer.com/product/86004)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $250.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/86002_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Gyarados (Delta Species) 8/110](https://www.tcgplayer.com/product/86002)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $407.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2302,6 +4574,38 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/86000_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Gyarados 24/124](https://www.tcgplayer.com/product/86000)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $3.32 |
 
 
@@ -2334,7 +4638,71 @@ Unique designs: **66**
 
 
 
-| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85999_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Gyarados 7/95](https://www.tcgplayer.com/product/85999)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $148.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85999_in_1000x1000.jpg) | **Design:** AZ<br>**Card #:** [Gyarados 7/95](https://www.tcgplayer.com/product/85999)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $152.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2398,7 +4766,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/85997_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Gyarados (#20 Non-Holo) 20/30](https://www.tcgplayer.com/product/85997)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $9.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2462,7 +4894,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85995_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Gyarados (Red) 123/123](https://www.tcgplayer.com/product/85995)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Holo Rare ★<br>**Market:** $369.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2526,7 +5022,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85992_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Gyarados 4/123](https://www.tcgplayer.com/product/85992)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Holo Rare ★<br>**Market:** $182.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2590,7 +5150,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85989_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Gyarados 012/110](https://www.tcgplayer.com/product/85989)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $51.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2654,7 +5278,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85987_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Gyarados (H10)](https://www.tcgplayer.com/product/85987)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2718,7 +5406,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/84608_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Dark Gyarados 36/109](https://www.tcgplayer.com/product/84608)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $54.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2782,7 +5534,71 @@ Unique designs: **66**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/42489_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Gyarados 007/130](https://www.tcgplayer.com/product/42489)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $64.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **7** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -30,7 +54,23 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2018 (Magnus Pedersen) 145/162](https://www.tcgplayer.com/product/482001)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.49 |
+
+
+
+
 
 
 
@@ -58,7 +114,15 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2016 (Shunto Sadahiro) 145/162](https://www.tcgplayer.com/product/481783)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |
+
+
+
+
 
 
 
@@ -66,11 +130,23 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 145/162 (City Championships)](https://www.tcgplayer.com/product/162454)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.98 |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City 145/162](https://www.tcgplayer.com/product/107264)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $5.92 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City 145/162](https://www.tcgplayer.com/product/107264)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $5.97 |
+
+
+
+
 
 
 

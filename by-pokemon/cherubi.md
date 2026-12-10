@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **13**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **13**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherubi 006/128](https://www.tcgplayer.com/product/716440)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **13**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478060_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherubi 011/159](https://www.tcgplayer.com/product/478060)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherubi 006/128](https://www.tcgplayer.com/product/716440)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **13**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263606_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cherubi 012/172](https://www.tcgplayer.com/product/263606)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478060_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherubi 011/159](https://www.tcgplayer.com/product/478060)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263606_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cherubi 012/172](https://www.tcgplayer.com/product/263606)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **13**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157627_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cherubi 10/156](https://www.tcgplayer.com/product/157627)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $2.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157627_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cherubi 10/156](https://www.tcgplayer.com/product/157627)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $3.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84265_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cherubi 6/135](https://www.tcgplayer.com/product/84265)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **13**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84263_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cherubi 60/99](https://www.tcgplayer.com/product/84263)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $2.55 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **13**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84262_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cherubi 96](https://www.tcgplayer.com/product/84262)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $1.93 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84263_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cherubi 60/99](https://www.tcgplayer.com/product/84263)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $2.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84262_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cherubi 96](https://www.tcgplayer.com/product/84262)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $1.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **13**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84260_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cherubi 013/017](https://www.tcgplayer.com/product/84260)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $15.88 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **13**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84259_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cherubi 75/130](https://www.tcgplayer.com/product/84259)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84259_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cherubi 75/130](https://www.tcgplayer.com/product/84259)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

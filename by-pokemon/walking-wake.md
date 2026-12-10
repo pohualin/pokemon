@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610533_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Walking Wake ex 178/131](https://www.tcgplayer.com/product/610533)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.56 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **7**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/554298_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Walking Wake ex - 127](https://www.tcgplayer.com/product/554298)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.62 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610533_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Walking Wake ex 178/131](https://www.tcgplayer.com/product/610533)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $8.91 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550107_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Walking Wake 063/167](https://www.tcgplayer.com/product/550107)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/554298_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Walking Wake ex - 127](https://www.tcgplayer.com/product/554298)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550107_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Walking Wake 063/167](https://www.tcgplayer.com/product/550107)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542926_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Walking Wake ex - 205/162](https://www.tcgplayer.com/product/542926)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.77 |
 
 
 
@@ -478,7 +893,8 @@ Unique designs: **7**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542910_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Walking Wake ex - 189/162](https://www.tcgplayer.com/product/542910)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.93 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542926_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Walking Wake ex - 205/162](https://www.tcgplayer.com/product/542926)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $36.63 |
 
 
 
@@ -510,7 +926,135 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542794_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Walking Wake ex - 050/162](https://www.tcgplayer.com/product/542794)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542910_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Walking Wake ex - 189/162](https://www.tcgplayer.com/product/542910)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542794_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Walking Wake ex - 050/162](https://www.tcgplayer.com/product/542794)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

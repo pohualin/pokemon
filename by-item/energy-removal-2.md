@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **7** across **6** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-06 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85223_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Removal 2 82/115](https://www.tcgplayer.com/product/85223)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
 
 
 
@@ -58,7 +114,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/85222_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Removal 2 89/112](https://www.tcgplayer.com/product/85222)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $0.63 |
+
+
+
+
 
 
 
@@ -66,11 +130,23 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85221_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Energy Removal 2 140/165](https://www.tcgplayer.com/product/85221)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.82 |
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85220_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Removal 2 80/109](https://www.tcgplayer.com/product/85220)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85221_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Energy Removal 2 140/165](https://www.tcgplayer.com/product/85221)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85220_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Removal 2 80/109](https://www.tcgplayer.com/product/85220)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
+
+
+
+
 
 
 

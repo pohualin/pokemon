@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **12**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Poke Ball Pattern) 026/086](https://www.tcgplayer.com/product/642723)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Master Ball Pattern) 026/086](https://www.tcgplayer.com/product/642651)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.62 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Poke Ball Pattern) 026/086](https://www.tcgplayer.com/product/642723)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **12**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic 026/086](https://www.tcgplayer.com/product/642478)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Master Ball Pattern) 026/086](https://www.tcgplayer.com/product/642651)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic 026/086](https://www.tcgplayer.com/product/642478)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509800_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beartic 054/197](https://www.tcgplayer.com/product/509800)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **12**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic - 049/189 (Holiday Calendar)](https://www.tcgplayer.com/product/283292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic - 049/189 (Holiday Calendar)](https://www.tcgplayer.com/product/283292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263743_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beartic 043/172](https://www.tcgplayer.com/product/263743)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/173090_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beartic - 30/98 (Cracked Ice Holo) 030/098](https://www.tcgplayer.com/product/173091)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92197_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Beartic 22/111](https://www.tcgplayer.com/product/92197)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83753_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Beartic 37/99](https://www.tcgplayer.com/product/83753)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **12**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83751_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Beartic (30)](https://www.tcgplayer.com/product/83751)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

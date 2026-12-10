@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699872_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Totodile - 048](https://www.tcgplayer.com/product/699872)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.94 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Cosmos Holo) 041/217](https://www.tcgplayer.com/product/680710)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699872_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Totodile - 048](https://www.tcgplayer.com/product/699872)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Cosmos Holo) 041/217](https://www.tcgplayer.com/product/680710)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Friend Ball) 041/217](https://www.tcgplayer.com/product/676886)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile 041/217](https://www.tcgplayer.com/product/675853)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Friend Ball) 041/217](https://www.tcgplayer.com/product/676886)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542783_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Totodile 039/162](https://www.tcgplayer.com/product/542783)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile 041/217](https://www.tcgplayer.com/product/675853)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542783_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Totodile 039/162](https://www.tcgplayer.com/product/542783)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253186_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Totodile 055/264](https://www.tcgplayer.com/product/253186)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **23**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232332_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Totodile - 18/25 018/025](https://www.tcgplayer.com/product/232332)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232332_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Totodile - 18/25 018/025](https://www.tcgplayer.com/product/232332)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89992_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Totodile (81) 081/111](https://www.tcgplayer.com/product/89992)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $9.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/146671_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Totodile 18/73](https://www.tcgplayer.com/product/146671)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,6 @@ Unique designs: **23**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90004_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Totodile (Delta Species) 67/101](https://www.tcgplayer.com/product/90004)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $3.89 |
 
 
 
@@ -798,7 +1533,104 @@ Unique designs: **23**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90003_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Totodile 74/95](https://www.tcgplayer.com/product/90003)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $2.02 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90004_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Totodile (Delta Species) 67/101](https://www.tcgplayer.com/product/90004)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $3.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90003_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Totodile 74/95](https://www.tcgplayer.com/product/90003)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $2.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90001_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Totodile (#1) 1/30](https://www.tcgplayer.com/product/90001)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $9.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89999_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Totodile 8/12](https://www.tcgplayer.com/product/89999)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $2.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89997_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Totodile 78/115](https://www.tcgplayer.com/product/89997)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $2.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89995_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Totodile (135)](https://www.tcgplayer.com/product/89995)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $28.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89993_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Totodile 085/105](https://www.tcgplayer.com/product/89993)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $37.26 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **23**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89991_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Totodile (80) 080/111](https://www.tcgplayer.com/product/89991)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $12.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89991_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Totodile (80) 080/111](https://www.tcgplayer.com/product/89991)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $13.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

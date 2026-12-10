@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **37** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -382,7 +701,104 @@ Unique designs: **35**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.67 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 2006 (Jason Klaczynski) 60/107](https://www.tcgplayer.com/product/477612)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89785_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Aqua's Electrike - 2004 (Chris Fulop) 27/95](https://www.tcgplayer.com/product/477444)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283928_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Electrike 054/196](https://www.tcgplayer.com/product/283928)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **35**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219407_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Electrike 058/189](https://www.tcgplayer.com/product/219407)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219407_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Electrike 058/189](https://www.tcgplayer.com/product/219407)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/118814_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Electrike (28)](https://www.tcgplayer.com/product/118814)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/110428_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Electrike - 7/12 007/012](https://www.tcgplayer.com/product/110428)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $4.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **35**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/95958_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Electrike (Omega) 60/160](https://www.tcgplayer.com/product/95958)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/95958_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Electrike (Omega) 60/160](https://www.tcgplayer.com/product/95958)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89787_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Team Aqua's Electrike - 53/95](https://www.tcgplayer.com/product/89787)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85145_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electrike (42)](https://www.tcgplayer.com/product/85145)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **35**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85143_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Electrike (63)](https://www.tcgplayer.com/product/85143)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85143_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Electrike (63)](https://www.tcgplayer.com/product/85143)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85141_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Electrike 74/127](https://www.tcgplayer.com/product/85141)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85139_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Electrike 81/123](https://www.tcgplayer.com/product/85139)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85137_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Electrike 64/110](https://www.tcgplayer.com/product/85137)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85135_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Electrike - 048/106](https://www.tcgplayer.com/product/85135)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,6 +2654,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85132_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electrike - 059/107](https://www.tcgplayer.com/product/85132)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.75 |
 
 
@@ -1374,7 +2718,6 @@ Unique designs: **35**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85131_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Electrike 1/10](https://www.tcgplayer.com/product/85131)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
 
@@ -1406,7 +2749,8 @@ Unique designs: **35**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85130_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electrike - 53/109](https://www.tcgplayer.com/product/85130)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.70 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85131_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Electrike 1/10](https://www.tcgplayer.com/product/85131)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
 
@@ -1438,7 +2782,135 @@ Unique designs: **35**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85129_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Electrike - 52/109](https://www.tcgplayer.com/product/85129)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85130_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electrike - 53/109](https://www.tcgplayer.com/product/85130)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85129_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Electrike - 52/109](https://www.tcgplayer.com/product/85129)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1471,6 +2943,38 @@ Unique designs: **35**
 
 
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85128_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Electrike - 30/109](https://www.tcgplayer.com/product/85128)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

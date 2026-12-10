@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **45** across **31** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **42**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **42**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728052_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Altaria - 116/103](https://www.tcgplayer.com/product/728052)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.45 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **42**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728047_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Altaria - 082/103](https://www.tcgplayer.com/product/728047)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.11 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728052_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Altaria - 116/103](https://www.tcgplayer.com/product/728052)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728047_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Altaria - 082/103](https://www.tcgplayer.com/product/728047)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **42**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523934_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Altaria ex - 253/182](https://www.tcgplayer.com/product/523934)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.83 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **42**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523913_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Altaria ex - 232/182](https://www.tcgplayer.com/product/523913)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.50 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523934_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Altaria ex - 253/182](https://www.tcgplayer.com/product/523934)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $43.97 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **42**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523821_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Altaria ex 140/182](https://www.tcgplayer.com/product/523821)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523913_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Altaria ex - 232/182](https://www.tcgplayer.com/product/523913)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523821_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Altaria ex 140/182](https://www.tcgplayer.com/product/523821)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/498191_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Altaria - 049/073](https://www.tcgplayer.com/product/498191)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246906_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Altaria 106/203](https://www.tcgplayer.com/product/246906)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **42**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/475444_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Altaria GG19/GG70](https://www.tcgplayer.com/product/475444)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.55 |
 
 
 
@@ -670,8 +1277,8 @@ Unique designs: **42**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/452027_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Altaria TG11/TG30](https://www.tcgplayer.com/product/452027)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.60 |
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/475444_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Altaria GG19/GG70](https://www.tcgplayer.com/product/475444)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.10 |
 
 
 
@@ -702,7 +1309,6 @@ Unique designs: **42**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451793_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Altaria 143/195](https://www.tcgplayer.com/product/451793)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 
 
 
@@ -734,7 +1340,169 @@ Unique designs: **42**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/223049_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Altaria 49/73](https://www.tcgplayer.com/product/223049)<br>**Set:** Champion's Path<br>**Rarity:** Holo Rare ★<br>**Market:** $0.24 |
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/452027_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Altaria TG11/TG30](https://www.tcgplayer.com/product/452027)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451793_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Altaria 143/195](https://www.tcgplayer.com/product/451793)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/223049_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Altaria 49/73](https://www.tcgplayer.com/product/223049)<br>**Set:** Champion's Path<br>**Rarity:** Holo Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **42**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197804_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Altaria SV37/SV94](https://www.tcgplayer.com/product/197804)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/197804_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Altaria SV37/SV94](https://www.tcgplayer.com/product/197804)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/175502_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Altaria GX (Secret) 72/70](https://www.tcgplayer.com/product/175502)<br>**Set:** Dragon Majesty<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $40.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,6 @@ Unique designs: **42**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/175467_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Altaria GX 41/70](https://www.tcgplayer.com/product/175467)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.81 |
 
 
 
@@ -958,7 +1853,8 @@ Unique designs: **42**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/175459_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Altaria 40/70](https://www.tcgplayer.com/product/175459)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $3.47 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/175467_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Altaria GX 41/70](https://www.tcgplayer.com/product/175467)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.83 |
 
 
 
@@ -990,7 +1886,135 @@ Unique designs: **42**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/149106_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Altaria 80/111](https://www.tcgplayer.com/product/149106)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/175459_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Altaria 40/70](https://www.tcgplayer.com/product/175459)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $3.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/149106_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Altaria 80/111](https://www.tcgplayer.com/product/149106)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/117893_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [M Altaria EX (Full Art) 121/124](https://www.tcgplayer.com/product/117893)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/117844_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [M Altaria EX 69/124](https://www.tcgplayer.com/product/117844)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/100503_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Altaria - XY46 (Prerelease) [Staff]](https://www.tcgplayer.com/product/100504)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $91.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/98110_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Altaria (74 Delta) 74/108](https://www.tcgplayer.com/product/98110)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/83520_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Altaria - BW48 (Prerelease) [Staff]](https://www.tcgplayer.com/product/96566)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $324.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/83525_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Altaria ex (Delta Species) 90/101](https://www.tcgplayer.com/product/83525)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $121.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/83523_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Altaria C 49](https://www.tcgplayer.com/product/83523)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $5.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/83521_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Altaria 152/149](https://www.tcgplayer.com/product/83521)<br>**Set:** Boundaries Crossed<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $299.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,6 +3102,38 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/83518_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Altaria 2/102](https://www.tcgplayer.com/product/83518)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $13.53 |
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **42**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/83517_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Altaria 18/127](https://www.tcgplayer.com/product/83517)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $6.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/83517_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Altaria 18/127](https://www.tcgplayer.com/product/83517)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $6.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/83515_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Altaria 2/108](https://www.tcgplayer.com/product/83515)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $25.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **42**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/83513_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Altaria 2/97](https://www.tcgplayer.com/product/83513)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $70.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

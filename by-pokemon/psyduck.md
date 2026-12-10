@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **46** across **33** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **40**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217 (Cosmos Holo)](https://www.tcgplayer.com/product/704452)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $9.12 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217](https://www.tcgplayer.com/product/704451)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217 (Cosmos Holo)](https://www.tcgplayer.com/product/704452)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $9.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217](https://www.tcgplayer.com/product/704451)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217 (Love Ball)](https://www.tcgplayer.com/product/676884)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **40**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217](https://www.tcgplayer.com/product/675851)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -478,8 +893,8 @@ Unique designs: **40**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676038_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Psyduck - 226/217](https://www.tcgplayer.com/product/676038)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $43.80 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Psyduck - 039/217](https://www.tcgplayer.com/product/675851)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -510,7 +925,6 @@ Unique designs: **40**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/656257_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Psyduck - 007](https://www.tcgplayer.com/product/656257)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $9.19 |
 
 
 
@@ -542,9 +956,9 @@ Unique designs: **40**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632993_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misty's Psyduck - 193/182](https://www.tcgplayer.com/product/632993)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $42.93 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676038_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Psyduck - 226/217](https://www.tcgplayer.com/product/676038)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $43.59 |
 
 
 
@@ -574,7 +988,6 @@ Unique designs: **40**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/630812_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Misty's Psyduck 045/182](https://www.tcgplayer.com/product/630812)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
 
@@ -606,10 +1019,10 @@ Unique designs: **40**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/517035_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Psyduck - 175/165](https://www.tcgplayer.com/product/517035)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $51.15 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/656257_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Psyduck - 007](https://www.tcgplayer.com/product/656257)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $9.24 |
 
 
 
@@ -638,7 +1051,266 @@ Unique designs: **40**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516231_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Psyduck - 054/165](https://www.tcgplayer.com/product/516231)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632993_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misty's Psyduck - 193/182](https://www.tcgplayer.com/product/632993)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $42.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/630812_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Misty's Psyduck 045/182](https://www.tcgplayer.com/product/630812)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/517035_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Psyduck - 175/165](https://www.tcgplayer.com/product/517035)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $50.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516231_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Psyduck - 054/165](https://www.tcgplayer.com/product/516231)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **40**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246816_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Psyduck 024/203](https://www.tcgplayer.com/product/246816)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246816_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Psyduck 024/203](https://www.tcgplayer.com/product/246816)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/188321_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Psyduck - SM199 (Detective Pikachu Stamped)](https://www.tcgplayer.com/product/206825)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $40.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201216_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Psyduck 40/236](https://www.tcgplayer.com/product/201216)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $2.45 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **40**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197653_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Psyduck 11/68](https://www.tcgplayer.com/product/197653)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197653_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Psyduck 11/68](https://www.tcgplayer.com/product/197653)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/194955_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Slowpoke & Psyduck GX (Alternate Full Art) 218/236](https://www.tcgplayer.com/product/194955)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $408.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **40**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/194953_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Slowpoke & Psyduck GX 35/236](https://www.tcgplayer.com/product/194953)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $144.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/194953_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Slowpoke & Psyduck GX 35/236](https://www.tcgplayer.com/product/194953)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $144.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **40**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/183797_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Psyduck 26/181](https://www.tcgplayer.com/product/183797)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/183797_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Psyduck 26/181](https://www.tcgplayer.com/product/183797)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $1.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87539_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Misty's Psyduck [W Stamped] 054/132](https://www.tcgplayer.com/product/166296)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $158.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,6 @@ Unique designs: **40**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/126899_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Psyduck 28/149](https://www.tcgplayer.com/product/126899)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.88 |
 
 
 
@@ -1214,7 +2365,8 @@ Unique designs: **40**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/111519_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Psyduck 16/122](https://www.tcgplayer.com/product/111519)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $1.19 |
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/126899_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Psyduck 28/149](https://www.tcgplayer.com/product/126899)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.87 |
 
 
 
@@ -1246,7 +2398,135 @@ Unique designs: **40**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88887_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Sabrina's Psyduck 099/132](https://www.tcgplayer.com/product/88887)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $23.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/111519_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Psyduck 16/122](https://www.tcgplayer.com/product/111519)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88887_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Sabrina's Psyduck 099/132](https://www.tcgplayer.com/product/88887)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $23.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/88442_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Psyduck (33)](https://www.tcgplayer.com/product/88442)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $7.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88440_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Psyduck 74/102](https://www.tcgplayer.com/product/88440)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $14.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,6 +2846,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88438_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Psyduck 100/132](https://www.tcgplayer.com/product/88438)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $13.81 |
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **40**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88437_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Psyduck 70/109](https://www.tcgplayer.com/product/88437)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $28.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/88437_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Psyduck 70/109](https://www.tcgplayer.com/product/88437)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $28.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **40**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/88435_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Psyduck 104/147](https://www.tcgplayer.com/product/88435)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $216.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/88435_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Psyduck 104/147](https://www.tcgplayer.com/product/88435)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $223.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,6 +3166,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/88433_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Psyduck 079/105](https://www.tcgplayer.com/product/88433)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $84.09 |
 
 
@@ -1630,7 +3230,6 @@ Unique designs: **40**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88432_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Psyduck 73/100](https://www.tcgplayer.com/product/88432)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $20.16 |
 
 
 
@@ -1662,7 +3261,104 @@ Unique designs: **40**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/88431_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Psyduck 65/82](https://www.tcgplayer.com/product/88431)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $7.69 |
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88432_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Psyduck 73/100](https://www.tcgplayer.com/product/88432)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $20.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/88431_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Psyduck 65/82](https://www.tcgplayer.com/product/88431)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $7.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,6 +3422,38 @@ Unique designs: **40**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87540_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Misty's Psyduck 090/132](https://www.tcgplayer.com/product/87540)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $32.32 |
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **40**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/44455_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Psyduck 53/62](https://www.tcgplayer.com/product/44455)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $13.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/44455_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Psyduck 53/62](https://www.tcgplayer.com/product/44455)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $14.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

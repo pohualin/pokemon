@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **728** across **57** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **728**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **728**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/489692_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klara (Full Art)](https://www.tcgplayer.com/product/489692)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.53 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **728**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478123_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volo (Full Art)](https://www.tcgplayer.com/product/478123)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/489692_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klara (Full Art)](https://www.tcgplayer.com/product/489692)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.61 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **728**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478121_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor's Research \[Professor Rowan\] (Full Art)](https://www.tcgplayer.com/product/478121)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.64 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **728**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Friends in Sinnoh (Full Art)](https://www.tcgplayer.com/product/478119)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.63 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478123_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volo (Full Art)](https://www.tcgplayer.com/product/478123)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.25 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **728**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478118_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Friends in Hisui (Full Art)](https://www.tcgplayer.com/product/478118)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.67 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **728**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/477241_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Elesa's Sparkle (Full Art)](https://www.tcgplayer.com/product/477241)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.56 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478121_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor's Research \[Professor Rowan\] (Full Art)](https://www.tcgplayer.com/product/478121)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.73 |
 
 
 
@@ -510,7 +795,266 @@ Unique designs: **728**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451843_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Worker (Full Art)](https://www.tcgplayer.com/product/451843)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Friends in Sinnoh (Full Art)](https://www.tcgplayer.com/product/478119)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478118_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Friends in Hisui (Full Art)](https://www.tcgplayer.com/product/478118)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/477241_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Elesa's Sparkle (Full Art)](https://www.tcgplayer.com/product/477241)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451843_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Worker (Full Art)](https://www.tcgplayer.com/product/451843)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451841_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Serena (Full Art)](https://www.tcgplayer.com/product/451841)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.91 |
 
 
@@ -606,7 +1182,6 @@ Unique designs: **728**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451840_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lance (Full Art)](https://www.tcgplayer.com/product/451840)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.34 |
 
 
 
@@ -638,7 +1213,8 @@ Unique designs: **728**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451839_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gym Trainer (Full Art)](https://www.tcgplayer.com/product/451839)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/451840_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lance (Full Art)](https://www.tcgplayer.com/product/451840)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.32 |
 
 
 
@@ -670,7 +1246,135 @@ Unique designs: **728**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451838_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Furisode Girl (Full Art)](https://www.tcgplayer.com/product/451838)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/451839_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gym Trainer (Full Art)](https://www.tcgplayer.com/product/451839)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451838_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Furisode Girl (Full Art)](https://www.tcgplayer.com/product/451838)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **728**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451836_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Brandon (Full Art)](https://www.tcgplayer.com/product/451836)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451836_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Brandon (Full Art)](https://www.tcgplayer.com/product/451836)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,6 @@ Unique designs: **728**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/451834_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lugia V (Alternate Full Art)](https://www.tcgplayer.com/product/451834)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $418.91 |
 
 
 
@@ -830,7 +1597,104 @@ Unique designs: **728**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/451833_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lugia V (Full Art)](https://www.tcgplayer.com/product/451833)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.93 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/451834_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lugia V (Alternate Full Art)](https://www.tcgplayer.com/product/451834)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $419.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/451833_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lugia V (Full Art)](https://www.tcgplayer.com/product/451833)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,6 @@ Unique designs: **728**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/451831_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Regidrago V (Full Art)](https://www.tcgplayer.com/product/451831)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.25 |
 
 
 
@@ -926,7 +1789,8 @@ Unique designs: **728**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/451830_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magearna V (Full Art)](https://www.tcgplayer.com/product/451830)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.55 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/451831_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Regidrago V (Full Art)](https://www.tcgplayer.com/product/451831)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.26 |
 
 
 
@@ -958,7 +1822,135 @@ Unique designs: **728**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/451829_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Skuntank V (Alternate Full Art)](https://www.tcgplayer.com/product/451829)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/451830_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magearna V (Full Art)](https://www.tcgplayer.com/product/451830)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/451829_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Skuntank V (Alternate Full Art)](https://www.tcgplayer.com/product/451829)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **728**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/451827_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Hisuian Arcanine V (Full Art)](https://www.tcgplayer.com/product/451827)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.15 |
 
 
 
@@ -1054,8 +2045,8 @@ Unique designs: **728**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/451826_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Mawile V (Full Art)](https://www.tcgplayer.com/product/451826)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.37 |
 
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/451827_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Hisuian Arcanine V (Full Art)](https://www.tcgplayer.com/product/451827)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.04 |
 
 
 
@@ -1086,7 +2077,6 @@ Unique designs: **728**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/451825_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Unown V (Alternate Full Art)](https://www.tcgplayer.com/product/451825)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.30 |
 
 
 
@@ -1118,9 +2108,9 @@ Unique designs: **728**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/451824_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Unown V (Full Art)](https://www.tcgplayer.com/product/451824)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.68 |
 
 
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/451826_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Mawile V (Full Art)](https://www.tcgplayer.com/product/451826)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.30 |
 
 
 
@@ -1150,7 +2140,6 @@ Unique designs: **728**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/451823_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Regieleki V (Full Art)](https://www.tcgplayer.com/product/451823)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
 
 
 
@@ -1182,10 +2171,10 @@ Unique designs: **728**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Omastar V (Full Art)](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.02 |
 
 
 
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/451825_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Unown V (Alternate Full Art)](https://www.tcgplayer.com/product/451825)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.49 |
 
 
 
@@ -1214,7 +2203,266 @@ Unique designs: **728**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/451821_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Alolan Vulpix V (Full Art)](https://www.tcgplayer.com/product/451821)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/451824_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Unown V (Full Art)](https://www.tcgplayer.com/product/451824)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/451823_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Regieleki V (Full Art)](https://www.tcgplayer.com/product/451823)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Omastar V (Full Art)](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/451821_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Alolan Vulpix V (Full Art)](https://www.tcgplayer.com/product/451821)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,6 @@ Unique designs: **728**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/451819_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Chesnaught V (Full Art)](https://www.tcgplayer.com/product/451819)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.14 |
 
 
 
@@ -1310,8 +2557,8 @@ Unique designs: **728**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/451818_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Serperior V (Full Art)](https://www.tcgplayer.com/product/451818)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.14 |
 
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/451819_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Chesnaught V (Full Art)](https://www.tcgplayer.com/product/451819)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.17 |
 
 
 
@@ -1342,7 +2589,6 @@ Unique designs: **728**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/284150_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Volo (Full Art)](https://www.tcgplayer.com/product/284150)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
 
 
 
@@ -1374,9 +2620,9 @@ Unique designs: **728**
 
 
 
-| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/284148_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Thorton (Full Art)](https://www.tcgplayer.com/product/284148)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
 
 
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/451818_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Serperior V (Full Art)](https://www.tcgplayer.com/product/451818)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.07 |
 
 
 
@@ -1406,7 +2652,6 @@ Unique designs: **728**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/284147_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Miss Fortune Sisters (Full Art)](https://www.tcgplayer.com/product/284147)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.92 |
 
 
 
@@ -1438,10 +2683,10 @@ Unique designs: **728**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/284146_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Lady (Full Art)](https://www.tcgplayer.com/product/284146)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.51 |
 
 
 
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/284150_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Volo (Full Art)](https://www.tcgplayer.com/product/284150)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.00 |
 
 
 
@@ -1470,7 +2715,6 @@ Unique designs: **728**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/284145_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Iscan (Full Art)](https://www.tcgplayer.com/product/284145)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.98 |
 
 
 
@@ -1502,11 +2746,11 @@ Unique designs: **728**
 
 
 
-| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/284144_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Fantina (Full Art)](https://www.tcgplayer.com/product/284144)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.30 |
 
 
 
 
+| ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/284148_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Thorton (Full Art)](https://www.tcgplayer.com/product/284148)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.03 |
 
 
 
@@ -1534,7 +2778,331 @@ Unique designs: **728**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/284142_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Colress's Experiment (Full Art)](https://www.tcgplayer.com/product/284142)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/284147_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Miss Fortune Sisters (Full Art)](https://www.tcgplayer.com/product/284147)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/284146_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Lady (Full Art)](https://www.tcgplayer.com/product/284146)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/284145_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Iscan (Full Art)](https://www.tcgplayer.com/product/284145)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/284144_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Fantina (Full Art)](https://www.tcgplayer.com/product/284144)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/284142_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Colress's Experiment (Full Art)](https://www.tcgplayer.com/product/284142)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **728**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/284139_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Pidgeot V (Full Art)](https://www.tcgplayer.com/product/284139)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/284139_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Pidgeot V (Full Art)](https://www.tcgplayer.com/product/284139)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **728**
 
 
 
-| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/284137_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Giratina V (Alternate Full Art)](https://www.tcgplayer.com/product/284137)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $744.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/284137_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Giratina V (Alternate Full Art)](https://www.tcgplayer.com/product/284137)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $740.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,6 @@ Unique designs: **728**
 
 
 
-| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/284135_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Galarian Perrserker V (Alternate Full Art)](https://www.tcgplayer.com/product/284135)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.19 |
 
 
 
@@ -1758,7 +3453,104 @@ Unique designs: **728**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/284134_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Galarian Perrserker V (Full Art)](https://www.tcgplayer.com/product/284134)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+
+| ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/284135_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Galarian Perrserker V (Alternate Full Art)](https://www.tcgplayer.com/product/284135)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/284134_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Galarian Perrserker V (Full Art)](https://www.tcgplayer.com/product/284134)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,6 @@ Unique designs: **728**
 
 
 
-| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/284127_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Drapion V (Full Art)](https://www.tcgplayer.com/product/284127)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.55 |
 
 
 
@@ -1854,7 +3645,104 @@ Unique designs: **728**
 
 
 
-| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/284124_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Gallade V (Full Art)](https://www.tcgplayer.com/product/284124)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.74 |
+
+| ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/284127_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Drapion V (Full Art)](https://www.tcgplayer.com/product/284127)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/284124_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Gallade V (Full Art)](https://www.tcgplayer.com/product/284124)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **728**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/284122_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Aerodactyl V (Alternate Full Art)](https://www.tcgplayer.com/product/284122)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $193.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/284122_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Aerodactyl V (Alternate Full Art)](https://www.tcgplayer.com/product/284122)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $193.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1982,7 +3934,6 @@ Unique designs: **728**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/284119_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Rotom V (Alternate Full Art)](https://www.tcgplayer.com/product/284119)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.91 |
 
 
 
@@ -2014,7 +3965,8 @@ Unique designs: **728**
 
 
 
-| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/284117_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Magnezone V (Full Art)](https://www.tcgplayer.com/product/284117)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.47 |
+
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/284119_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Rotom V (Alternate Full Art)](https://www.tcgplayer.com/product/284119)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.83 |
 
 
 
@@ -2046,7 +3998,135 @@ Unique designs: **728**
 
 
 
-| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/284116_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Kyurem V (Full Art)](https://www.tcgplayer.com/product/284116)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/284117_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Magnezone V (Full Art)](https://www.tcgplayer.com/product/284117)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BC\|300](https://tcgplayer-cdn.tcgplayer.com/product/284116_in_1000x1000.jpg) | **Design:** BC<br>**Card #:** [Kyurem V (Full Art)](https://www.tcgplayer.com/product/284116)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,7 +4190,6 @@ Unique designs: **728**
 
 
 
-| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/284110_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Hisuian Electrode V (Full Art)](https://www.tcgplayer.com/product/284110)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.39 |
 
 
 
@@ -2142,7 +4221,8 @@ Unique designs: **728**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/277009_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Professor's Research \[Professor Willow\] (Full Art)](https://www.tcgplayer.com/product/277009)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
+
+| ![Design BE\|300](https://tcgplayer-cdn.tcgplayer.com/product/284110_in_1000x1000.jpg) | **Design:** BE<br>**Card #:** [Hisuian Electrode V (Full Art)](https://www.tcgplayer.com/product/284110)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.23 |
 
 
 
@@ -2174,7 +4254,135 @@ Unique designs: **728**
 
 
 
-| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/277008_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Slaking V (Full Art)](https://www.tcgplayer.com/product/277008)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/277009_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Professor's Research \[Professor Willow\] (Full Art)](https://www.tcgplayer.com/product/277009)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BG\|300](https://tcgplayer-cdn.tcgplayer.com/product/277008_in_1000x1000.jpg) | **Design:** BG<br>**Card #:** [Slaking V (Full Art)](https://www.tcgplayer.com/product/277008)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/277005_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Melmetal V (Full Art)](https://www.tcgplayer.com/product/277005)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2302,7 +4574,6 @@ Unique designs: **728**
 
 
 
-| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/277001_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Conkeldurr V (Full Art)](https://www.tcgplayer.com/product/277001)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
 
 
 
@@ -2334,8 +4605,8 @@ Unique designs: **728**
 
 
 
-| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/277000_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Alolan Exeggutor V (Full Art)](https://www.tcgplayer.com/product/277000)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.69 |
 
+| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/277001_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Conkeldurr V (Full Art)](https://www.tcgplayer.com/product/277001)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
 
 
 
@@ -2366,7 +4637,6 @@ Unique designs: **728**
 
 
 
-| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/274470_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Mewtwo V (Alternate Full Art)](https://www.tcgplayer.com/product/274470)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $46.98 |
 
 
 
@@ -2398,9 +4668,9 @@ Unique designs: **728**
 
 
 
-| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/272710_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Jirachi V (Full Art)](https://www.tcgplayer.com/product/272710)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.27 |
 
 
+| ![Design BL\|300](https://tcgplayer-cdn.tcgplayer.com/product/277000_in_1000x1000.jpg) | **Design:** BL<br>**Card #:** [Alolan Exeggutor V (Full Art)](https://www.tcgplayer.com/product/277000)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.57 |
 
 
 
@@ -2430,7 +4700,6 @@ Unique designs: **728**
 
 
 
-| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/272709_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Hisuian Typhlosion V (Full Art)](https://www.tcgplayer.com/product/272709)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.29 |
 
 
 
@@ -2462,10 +4731,10 @@ Unique designs: **728**
 
 
 
-| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/272439_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Zisu (Full Art)](https://www.tcgplayer.com/product/272439)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.66 |
 
 
 
+| ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/274470_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Mewtwo V (Alternate Full Art)](https://www.tcgplayer.com/product/274470)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $47.03 |
 
 
 
@@ -2494,7 +4763,266 @@ Unique designs: **728**
 
 
 
-| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272438_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Roxanne (Full Art)](https://www.tcgplayer.com/product/272438)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/272710_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Jirachi V (Full Art)](https://www.tcgplayer.com/product/272710)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BO\|300](https://tcgplayer-cdn.tcgplayer.com/product/272709_in_1000x1000.jpg) | **Design:** BO<br>**Card #:** [Hisuian Typhlosion V (Full Art)](https://www.tcgplayer.com/product/272709)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/272439_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Zisu (Full Art)](https://www.tcgplayer.com/product/272439)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272438_in_1000x1000.jpg) | **Design:** BQ<br>**Card #:** [Roxanne (Full Art)](https://www.tcgplayer.com/product/272438)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2558,7 +5086,6 @@ Unique designs: **728**
 
 
 
-| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/272436_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Irida (Full Art)](https://www.tcgplayer.com/product/272436)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.61 |
 
 
 
@@ -2590,7 +5117,8 @@ Unique designs: **728**
 
 
 
-| ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/272435_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [Grant (Full Art)](https://www.tcgplayer.com/product/272435)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.64 |
+
+| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/272436_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Irida (Full Art)](https://www.tcgplayer.com/product/272436)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.69 |
 
 
 
@@ -2622,7 +5150,135 @@ Unique designs: **728**
 
 
 
-| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/272434_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Gardenia's Vigor (Full Art)](https://www.tcgplayer.com/product/272434)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BT\|300](https://tcgplayer-cdn.tcgplayer.com/product/272435_in_1000x1000.jpg) | **Design:** BT<br>**Card #:** [Grant (Full Art)](https://www.tcgplayer.com/product/272435)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/272434_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Gardenia's Vigor (Full Art)](https://www.tcgplayer.com/product/272434)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2686,6 +5342,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/272432_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Choy (Full Art)](https://www.tcgplayer.com/product/272432)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.31 |
 
 
@@ -2718,7 +5406,71 @@ Unique designs: **728**
 
 
 
-| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/272431_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Adaman (Full Art)](https://www.tcgplayer.com/product/272431)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/272431_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Adaman (Full Art)](https://www.tcgplayer.com/product/272431)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2782,7 +5534,71 @@ Unique designs: **728**
 
 
 
-| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272429_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Oranguru V (Full Art)](https://www.tcgplayer.com/product/272429)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272429_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Oranguru V (Full Art)](https://www.tcgplayer.com/product/272429)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2846,7 +5662,71 @@ Unique designs: **728**
 
 
 
-| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/272427_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Origin Forme Dialga V (Alternate Full Art)](https://www.tcgplayer.com/product/272427)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CB\|300](https://tcgplayer-cdn.tcgplayer.com/product/272427_in_1000x1000.jpg) | **Design:** CB<br>**Card #:** [Origin Forme Dialga V (Alternate Full Art)](https://www.tcgplayer.com/product/272427)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2910,7 +5790,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/272425_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Hisuian Sneasler V (Alternate Full Art)](https://www.tcgplayer.com/product/272425)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2974,7 +5918,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/272423_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Hisuian Decidueye V (Full Art)](https://www.tcgplayer.com/product/272423)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3038,7 +6046,6 @@ Unique designs: **728**
 
 
 
-| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/272421_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Machamp V (Full Art)](https://www.tcgplayer.com/product/272421)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.57 |
 
 
 
@@ -3070,7 +6077,104 @@ Unique designs: **728**
 
 
 
-| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/272420_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Luxray V (Full Art)](https://www.tcgplayer.com/product/272420)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.52 |
+
+| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/272421_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Machamp V (Full Art)](https://www.tcgplayer.com/product/272421)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CI\|300](https://tcgplayer-cdn.tcgplayer.com/product/272420_in_1000x1000.jpg) | **Design:** CI<br>**Card #:** [Luxray V (Full Art)](https://www.tcgplayer.com/product/272420)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3134,6 +6238,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/272418_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Starmie V (Full Art)](https://www.tcgplayer.com/product/272418)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.27 |
 
 
@@ -3166,7 +6302,6 @@ Unique designs: **728**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/272417_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Heatran V (Full Art)](https://www.tcgplayer.com/product/272417)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.99 |
 
 
 
@@ -3198,8 +6333,8 @@ Unique designs: **728**
 
 
 
-| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/272416_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Virizion V (Full Art)](https://www.tcgplayer.com/product/272416)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.03 |
 
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/272417_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Heatran V (Full Art)](https://www.tcgplayer.com/product/272417)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.00 |
 
 
 
@@ -3230,7 +6365,6 @@ Unique designs: **728**
 
 
 
-| ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/272415_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Hisuian Lilligant V (Alternate Full Art)](https://www.tcgplayer.com/product/272415)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.63 |
 
 
 
@@ -3262,9 +6396,9 @@ Unique designs: **728**
 
 
 
-| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/272414_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Hisuian Lilligant V (Full Art)](https://www.tcgplayer.com/product/272414)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.20 |
 
 
+| ![Design CM\|300](https://tcgplayer-cdn.tcgplayer.com/product/272416_in_1000x1000.jpg) | **Design:** CM<br>**Card #:** [Virizion V (Full Art)](https://www.tcgplayer.com/product/272416)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.04 |
 
 
 
@@ -3294,7 +6428,6 @@ Unique designs: **728**
 
 
 
-| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/272413_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Beedrill V (Alternate Full Art)](https://www.tcgplayer.com/product/272413)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $68.02 |
 
 
 
@@ -3326,10 +6459,10 @@ Unique designs: **728**
 
 
 
-| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272412_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Beedrill V (Full Art)](https://www.tcgplayer.com/product/272412)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.54 |
 
 
 
+| ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/272415_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Hisuian Lilligant V (Alternate Full Art)](https://www.tcgplayer.com/product/272415)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.50 |
 
 
 
@@ -3358,7 +6491,6 @@ Unique designs: **728**
 
 
 
-| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/263891_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Roseanne's Backup (Full Art)](https://www.tcgplayer.com/product/263891)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.84 |
 
 
 
@@ -3390,11 +6522,11 @@ Unique designs: **728**
 
 
 
-| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/263890_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Marnie's Pride (Full Art)](https://www.tcgplayer.com/product/263890)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.91 |
 
 
 
 
+| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/272414_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Hisuian Lilligant V (Full Art)](https://www.tcgplayer.com/product/272414)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.19 |
 
 
 
@@ -3422,7 +6554,6 @@ Unique designs: **728**
 
 
 
-| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/263889_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Kindler (Full Art)](https://www.tcgplayer.com/product/263889)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.93 |
 
 
 
@@ -3454,12 +6585,12 @@ Unique designs: **728**
 
 
 
-| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/263888_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [Cynthia's Ambition (Full Art)](https://www.tcgplayer.com/product/263888)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.51 |
 
 
 
 
 
+| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/272413_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Beedrill V (Alternate Full Art)](https://www.tcgplayer.com/product/272413)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.83 |
 
 
 
@@ -3486,7 +6617,6 @@ Unique designs: **728**
 
 
 
-| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/263887_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Cheren's Care (Full Art)](https://www.tcgplayer.com/product/263887)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.26 |
 
 
 
@@ -3518,13 +6648,13 @@ Unique designs: **728**
 
 
 
-| ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/263886_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Barry (Full Art)](https://www.tcgplayer.com/product/263886)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.39 |
 
 
 
 
 
 
+| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/272412_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Beedrill V (Full Art)](https://www.tcgplayer.com/product/272412)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.52 |
 
 
 
@@ -3550,7 +6680,6 @@ Unique designs: **728**
 
 
 
-| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/263885_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Arceus V (Alternate Full Art)](https://www.tcgplayer.com/product/263885)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.41 |
 
 
 
@@ -3582,7 +6711,6 @@ Unique designs: **728**
 
 
 
-| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/263884_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Arceus V (Full Art)](https://www.tcgplayer.com/product/263884)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.53 |
 
 
 
@@ -3590,6 +6718,7 @@ Unique designs: **728**
 
 
 
+| ![Design CR\|300](https://tcgplayer-cdn.tcgplayer.com/product/263891_in_1000x1000.jpg) | **Design:** CR<br>**Card #:** [Roseanne's Backup (Full Art)](https://www.tcgplayer.com/product/263891)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.94 |
 
 
 
@@ -3614,7 +6743,6 @@ Unique designs: **728**
 
 
 
-| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/263883_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Flygon V (Full Art)](https://www.tcgplayer.com/product/263883)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
 
 
 
@@ -3646,7 +6774,559 @@ Unique designs: **728**
 
 
 
-| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/263882_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Zamazenta V (Full Art)](https://www.tcgplayer.com/product/263882)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.01 |
+
+
+
+
+
+
+
+
+| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/263890_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Marnie's Pride (Full Art)](https://www.tcgplayer.com/product/263890)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/263889_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Kindler (Full Art)](https://www.tcgplayer.com/product/263889)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CU\|300](https://tcgplayer-cdn.tcgplayer.com/product/263888_in_1000x1000.jpg) | **Design:** CU<br>**Card #:** [Cynthia's Ambition (Full Art)](https://www.tcgplayer.com/product/263888)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/263887_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Cheren's Care (Full Art)](https://www.tcgplayer.com/product/263887)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CW\|300](https://tcgplayer-cdn.tcgplayer.com/product/263886_in_1000x1000.jpg) | **Design:** CW<br>**Card #:** [Barry (Full Art)](https://www.tcgplayer.com/product/263886)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/263885_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Arceus V (Alternate Full Art)](https://www.tcgplayer.com/product/263885)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/263884_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Arceus V (Full Art)](https://www.tcgplayer.com/product/263884)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/263883_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Flygon V (Full Art)](https://www.tcgplayer.com/product/263883)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DA\|300](https://tcgplayer-cdn.tcgplayer.com/product/263882_in_1000x1000.jpg) | **Design:** DA<br>**Card #:** [Zamazenta V (Full Art)](https://www.tcgplayer.com/product/263882)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3710,7 +7390,6 @@ Unique designs: **728**
 
 
 
-| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/263880_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Honchkrow V (Full Art)](https://www.tcgplayer.com/product/263880)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
 
 
 
@@ -3742,8 +7421,8 @@ Unique designs: **728**
 
 
 
-| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/263879_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Whimsicott V (Full Art)](https://www.tcgplayer.com/product/263879)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.50 |
 
+| ![Design DC\|300](https://tcgplayer-cdn.tcgplayer.com/product/263880_in_1000x1000.jpg) | **Design:** DC<br>**Card #:** [Honchkrow V (Full Art)](https://www.tcgplayer.com/product/263880)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.29 |
 
 
 
@@ -3774,7 +7453,6 @@ Unique designs: **728**
 
 
 
-| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/263878_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Granbull V (Full Art)](https://www.tcgplayer.com/product/263878)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
 
 
 
@@ -3806,9 +7484,9 @@ Unique designs: **728**
 
 
 
-| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/263877_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Raichu V (Full Art)](https://www.tcgplayer.com/product/263877)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.06 |
 
 
+| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/263879_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Whimsicott V (Full Art)](https://www.tcgplayer.com/product/263879)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.58 |
 
 
 
@@ -3838,7 +7516,201 @@ Unique designs: **728**
 
 
 
-| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/263876_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Pikachu V (Full Art)](https://www.tcgplayer.com/product/263876)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/263878_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Granbull V (Full Art)](https://www.tcgplayer.com/product/263878)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/263877_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Raichu V (Full Art)](https://www.tcgplayer.com/product/263877)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/263876_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Pikachu V (Full Art)](https://www.tcgplayer.com/product/263876)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3902,7 +7774,71 @@ Unique designs: **728**
 
 
 
-| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/263874_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Lumineon V (Full Art)](https://www.tcgplayer.com/product/263874)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DI\|300](https://tcgplayer-cdn.tcgplayer.com/product/263874_in_1000x1000.jpg) | **Design:** DI<br>**Card #:** [Lumineon V (Full Art)](https://www.tcgplayer.com/product/263874)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3966,6 +7902,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/263872_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Charizard V (Full Art)](https://www.tcgplayer.com/product/263872)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.67 |
 
 
@@ -3998,7 +7966,71 @@ Unique designs: **728**
 
 
 
-| ![Design DL\|300](https://tcgplayer-cdn.tcgplayer.com/product/263871_in_1000x1000.jpg) | **Design:** DL<br>**Card #:** [Shaymin V (Full Art)](https://www.tcgplayer.com/product/263871)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DL\|300](https://tcgplayer-cdn.tcgplayer.com/product/263871_in_1000x1000.jpg) | **Design:** DL<br>**Card #:** [Shaymin V (Full Art)](https://www.tcgplayer.com/product/263871)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4062,7 +8094,71 @@ Unique designs: **728**
 
 
 
-| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/253165_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Shauna (Full Art)](https://www.tcgplayer.com/product/253165)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DN\|300](https://tcgplayer-cdn.tcgplayer.com/product/253165_in_1000x1000.jpg) | **Design:** DN<br>**Card #:** [Shauna (Full Art)](https://www.tcgplayer.com/product/253165)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4126,6 +8222,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DP\|300](https://tcgplayer-cdn.tcgplayer.com/product/253162_in_1000x1000.jpg) | **Design:** DP<br>**Card #:** [Schoolboy (Full Art)](https://www.tcgplayer.com/product/253162)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.11 |
 
 
@@ -4158,7 +8286,6 @@ Unique designs: **728**
 
 
 
-| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/253161_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Elesa's Sparkle (Full Art)](https://www.tcgplayer.com/product/253161)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.53 |
 
 
 
@@ -4190,8 +8317,8 @@ Unique designs: **728**
 
 
 
-| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/253160_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Dancer (Full Art)](https://www.tcgplayer.com/product/253160)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.21 |
 
+| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/253161_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Elesa's Sparkle (Full Art)](https://www.tcgplayer.com/product/253161)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.61 |
 
 
 
@@ -4222,7 +8349,6 @@ Unique designs: **728**
 
 
 
-| ![Design DS\|300](https://tcgplayer-cdn.tcgplayer.com/product/253159_in_1000x1000.jpg) | **Design:** DS<br>**Card #:** [Chili & Cilan & Cress (Full Art)](https://www.tcgplayer.com/product/253159)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.46 |
 
 
 
@@ -4254,9 +8380,9 @@ Unique designs: **728**
 
 
 
-| ![Design DT\|300](https://tcgplayer-cdn.tcgplayer.com/product/253157_in_1000x1000.jpg) | **Design:** DT<br>**Card #:** [Greedent V (Alternate Full Art)](https://www.tcgplayer.com/product/253157)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.69 |
 
 
+| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/253160_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Dancer (Full Art)](https://www.tcgplayer.com/product/253160)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
 
 
 
@@ -4286,7 +8412,6 @@ Unique designs: **728**
 
 
 
-| ![Design DU\|300](https://tcgplayer-cdn.tcgplayer.com/product/253156_in_1000x1000.jpg) | **Design:** DU<br>**Card #:** [Greedent V (Full Art)](https://www.tcgplayer.com/product/253156)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
 
 
 
@@ -4318,10 +8443,10 @@ Unique designs: **728**
 
 
 
-| ![Design DV\|300](https://tcgplayer-cdn.tcgplayer.com/product/253155_in_1000x1000.jpg) | **Design:** DV<br>**Card #:** [Genesect V (Alternate Full Art)](https://www.tcgplayer.com/product/253155)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.17 |
 
 
 
+| ![Design DS\|300](https://tcgplayer-cdn.tcgplayer.com/product/253159_in_1000x1000.jpg) | **Design:** DS<br>**Card #:** [Chili & Cilan & Cress (Full Art)](https://www.tcgplayer.com/product/253159)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.45 |
 
 
 
@@ -4350,7 +8475,6 @@ Unique designs: **728**
 
 
 
-| ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/253154_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Genesect V (Full Art)](https://www.tcgplayer.com/product/253154)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.18 |
 
 
 
@@ -4382,11 +8506,11 @@ Unique designs: **728**
 
 
 
-| ![Design DX\|300](https://tcgplayer-cdn.tcgplayer.com/product/253152_in_1000x1000.jpg) | **Design:** DX<br>**Card #:** [Hoopa V (Full Art)](https://www.tcgplayer.com/product/253152)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.21 |
 
 
 
 
+| ![Design DT\|300](https://tcgplayer-cdn.tcgplayer.com/product/253157_in_1000x1000.jpg) | **Design:** DT<br>**Card #:** [Greedent V (Alternate Full Art)](https://www.tcgplayer.com/product/253157)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.86 |
 
 
 
@@ -4414,7 +8538,6 @@ Unique designs: **728**
 
 
 
-| ![Design DY\|300](https://tcgplayer-cdn.tcgplayer.com/product/253149_in_1000x1000.jpg) | **Design:** DY<br>**Card #:** [Sandaconda V (Alternate Full Art)](https://www.tcgplayer.com/product/253149)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.96 |
 
 
 
@@ -4446,7 +8569,364 @@ Unique designs: **728**
 
 
 
-| ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/253147_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Mew V (Alternate Full Art)](https://www.tcgplayer.com/product/253147)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $93.52 |
+
+
+
+
+
+| ![Design DU\|300](https://tcgplayer-cdn.tcgplayer.com/product/253156_in_1000x1000.jpg) | **Design:** DU<br>**Card #:** [Greedent V (Full Art)](https://www.tcgplayer.com/product/253156)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DV\|300](https://tcgplayer-cdn.tcgplayer.com/product/253155_in_1000x1000.jpg) | **Design:** DV<br>**Card #:** [Genesect V (Alternate Full Art)](https://www.tcgplayer.com/product/253155)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/253154_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Genesect V (Full Art)](https://www.tcgplayer.com/product/253154)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DX\|300](https://tcgplayer-cdn.tcgplayer.com/product/253152_in_1000x1000.jpg) | **Design:** DX<br>**Card #:** [Hoopa V (Full Art)](https://www.tcgplayer.com/product/253152)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DY\|300](https://tcgplayer-cdn.tcgplayer.com/product/253149_in_1000x1000.jpg) | **Design:** DY<br>**Card #:** [Sandaconda V (Alternate Full Art)](https://www.tcgplayer.com/product/253149)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/253147_in_1000x1000.jpg) | **Design:** DZ<br>**Card #:** [Mew V (Alternate Full Art)](https://www.tcgplayer.com/product/253147)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $94.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4510,7 +8990,71 @@ Unique designs: **728**
 
 
 
-| ![Design EB\|300](https://tcgplayer-cdn.tcgplayer.com/product/253144_in_1000x1000.jpg) | **Design:** EB<br>**Card #:** [Boltund V (Full Art)](https://www.tcgplayer.com/product/253144)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EB\|300](https://tcgplayer-cdn.tcgplayer.com/product/253144_in_1000x1000.jpg) | **Design:** EB<br>**Card #:** [Boltund V (Full Art)](https://www.tcgplayer.com/product/253144)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4574,7 +9118,6 @@ Unique designs: **728**
 
 
 
-| ![Design ED\|300](https://tcgplayer-cdn.tcgplayer.com/product/253141_in_1000x1000.jpg) | **Design:** ED<br>**Card #:** [Chandelure V (Full Art)](https://www.tcgplayer.com/product/253141)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.17 |
 
 
 
@@ -4606,8 +9149,8 @@ Unique designs: **728**
 
 
 
-| ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/253139_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Tsareena V (Full Art)](https://www.tcgplayer.com/product/253139)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.49 |
 
+| ![Design ED\|300](https://tcgplayer-cdn.tcgplayer.com/product/253141_in_1000x1000.jpg) | **Design:** ED<br>**Card #:** [Chandelure V (Full Art)](https://www.tcgplayer.com/product/253141)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.15 |
 
 
 
@@ -4638,7 +9181,6 @@ Unique designs: **728**
 
 
 
-| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/253138_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Celebi V (Alternate Full Art)](https://www.tcgplayer.com/product/253138)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $73.91 |
 
 
 
@@ -4670,9 +9212,9 @@ Unique designs: **728**
 
 
 
-| ![Design EG\|300](https://tcgplayer-cdn.tcgplayer.com/product/250293_in_1000x1000.jpg) | **Design:** EG<br>**Card #:** [Professor's Research \[Professor Oak\] (Full Art)](https://www.tcgplayer.com/product/250293)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
 
 
+| ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/253139_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Tsareena V (Full Art)](https://www.tcgplayer.com/product/253139)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.48 |
 
 
 
@@ -4702,7 +9244,201 @@ Unique designs: **728**
 
 
 
-| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/246799_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Zinnia's Resolve (Full Art)](https://www.tcgplayer.com/product/246799)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/253138_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Celebi V (Alternate Full Art)](https://www.tcgplayer.com/product/253138)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $74.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EG\|300](https://tcgplayer-cdn.tcgplayer.com/product/250293_in_1000x1000.jpg) | **Design:** EG<br>**Card #:** [Professor's Research \[Professor Oak\] (Full Art)](https://www.tcgplayer.com/product/250293)<br>**Set:** Celebrations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/246799_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Zinnia's Resolve (Full Art)](https://www.tcgplayer.com/product/246799)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4766,7 +9502,6 @@ Unique designs: **728**
 
 
 
-| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246795_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Gordie (Full Art)](https://www.tcgplayer.com/product/246795)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.97 |
 
 
 
@@ -4798,7 +9533,104 @@ Unique designs: **728**
 
 
 
-| ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/246793_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Copycat (Full Art)](https://www.tcgplayer.com/product/246793)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.57 |
+
+| ![Design EJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246795_in_1000x1000.jpg) | **Design:** EJ<br>**Card #:** [Gordie (Full Art)](https://www.tcgplayer.com/product/246795)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/246793_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Copycat (Full Art)](https://www.tcgplayer.com/product/246793)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4862,7 +9694,6 @@ Unique designs: **728**
 
 
 
-| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246764_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Dracozolt V (Full Art)](https://www.tcgplayer.com/product/246764)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.82 |
 
 
 
@@ -4894,8 +9725,8 @@ Unique designs: **728**
 
 
 
-| ![Design EN\|300](https://tcgplayer-cdn.tcgplayer.com/product/246763_in_1000x1000.jpg) | **Design:** EN<br>**Card #:** [Jolteon V (Full Art)](https://www.tcgplayer.com/product/246763)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.26 |
 
+| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246764_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Dracozolt V (Full Art)](https://www.tcgplayer.com/product/246764)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.88 |
 
 
 
@@ -4926,7 +9757,6 @@ Unique designs: **728**
 
 
 
-| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/246761_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Arctovish V (Full Art)](https://www.tcgplayer.com/product/246761)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.74 |
 
 
 
@@ -4958,7 +9788,169 @@ Unique designs: **728**
 
 
 
-| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/246758_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Dragonite V (Alternate Full Art)](https://www.tcgplayer.com/product/246758)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $431.67 |
+
+
+| ![Design EN\|300](https://tcgplayer-cdn.tcgplayer.com/product/246763_in_1000x1000.jpg) | **Design:** EN<br>**Card #:** [Jolteon V (Full Art)](https://www.tcgplayer.com/product/246763)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EO\|300](https://tcgplayer-cdn.tcgplayer.com/product/246761_in_1000x1000.jpg) | **Design:** EO<br>**Card #:** [Arctovish V (Full Art)](https://www.tcgplayer.com/product/246761)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/246758_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Dragonite V (Alternate Full Art)](https://www.tcgplayer.com/product/246758)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $430.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5022,7 +10014,6 @@ Unique designs: **728**
 
 
 
-| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/246750_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Duraludon V (Alternate Full Art)](https://www.tcgplayer.com/product/246750)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.25 |
 
 
 
@@ -5054,7 +10045,104 @@ Unique designs: **728**
 
 
 
-| ![Design ES\|300](https://tcgplayer-cdn.tcgplayer.com/product/246749_in_1000x1000.jpg) | **Design:** ES<br>**Card #:** [Duraludon V (Full Art)](https://www.tcgplayer.com/product/246749)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.49 |
+
+| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/246750_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Duraludon V (Alternate Full Art)](https://www.tcgplayer.com/product/246750)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ES\|300](https://tcgplayer-cdn.tcgplayer.com/product/246749_in_1000x1000.jpg) | **Design:** ES<br>**Card #:** [Duraludon V (Full Art)](https://www.tcgplayer.com/product/246749)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5118,7 +10206,6 @@ Unique designs: **728**
 
 
 
-| ![Design EU\|300](https://tcgplayer-cdn.tcgplayer.com/product/246746_in_1000x1000.jpg) | **Design:** EU<br>**Card #:** [Glaceon V (Full Art)](https://www.tcgplayer.com/product/246746)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.02 |
 
 
 
@@ -5150,8 +10237,8 @@ Unique designs: **728**
 
 
 
-| ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/246745_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Noivern V (Alternate Full Art)](https://www.tcgplayer.com/product/246745)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $74.04 |
 
+| ![Design EU\|300](https://tcgplayer-cdn.tcgplayer.com/product/246746_in_1000x1000.jpg) | **Design:** EU<br>**Card #:** [Glaceon V (Full Art)](https://www.tcgplayer.com/product/246746)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.64 |
 
 
 
@@ -5182,7 +10269,6 @@ Unique designs: **728**
 
 
 
-| ![Design EW\|300](https://tcgplayer-cdn.tcgplayer.com/product/246743_in_1000x1000.jpg) | **Design:** EW<br>**Card #:** [Noivern V (Full Art)](https://www.tcgplayer.com/product/246743)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.25 |
 
 
 
@@ -5214,7 +10300,169 @@ Unique designs: **728**
 
 
 
-| ![Design EX\|300](https://tcgplayer-cdn.tcgplayer.com/product/246741_in_1000x1000.jpg) | **Design:** EX<br>**Card #:** [Suicune V (Full Art)](https://www.tcgplayer.com/product/246741)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.56 |
+
+
+| ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/246745_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Noivern V (Alternate Full Art)](https://www.tcgplayer.com/product/246745)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $73.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EW\|300](https://tcgplayer-cdn.tcgplayer.com/product/246743_in_1000x1000.jpg) | **Design:** EW<br>**Card #:** [Noivern V (Full Art)](https://www.tcgplayer.com/product/246743)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EX\|300](https://tcgplayer-cdn.tcgplayer.com/product/246741_in_1000x1000.jpg) | **Design:** EX<br>**Card #:** [Suicune V (Full Art)](https://www.tcgplayer.com/product/246741)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5278,6 +10526,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246734_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Vaporeon V (Full Art)](https://www.tcgplayer.com/product/246734)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.46 |
 
 
@@ -5310,7 +10590,6 @@ Unique designs: **728**
 
 
 
-| ![Design FA\|300](https://tcgplayer-cdn.tcgplayer.com/product/246732_in_1000x1000.jpg) | **Design:** FA<br>**Card #:** [Gyarados V (Full Art)](https://www.tcgplayer.com/product/246732)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.85 |
 
 
 
@@ -5342,8 +10621,8 @@ Unique designs: **728**
 
 
 
-| ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/246728_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Rayquaza V (Alternate Full Art)](https://www.tcgplayer.com/product/246728)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $435.01 |
 
+| ![Design FA\|300](https://tcgplayer-cdn.tcgplayer.com/product/246732_in_1000x1000.jpg) | **Design:** FA<br>**Card #:** [Gyarados V (Full Art)](https://www.tcgplayer.com/product/246732)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.77 |
 
 
 
@@ -5374,7 +10653,6 @@ Unique designs: **728**
 
 
 
-| ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/246727_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Rayquaza V (Full Art)](https://www.tcgplayer.com/product/246727)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $54.28 |
 
 
 
@@ -5406,7 +10684,169 @@ Unique designs: **728**
 
 
 
-| ![Design FD\|300](https://tcgplayer-cdn.tcgplayer.com/product/246721_in_1000x1000.jpg) | **Design:** FD<br>**Card #:** [Flareon V (Full Art)](https://www.tcgplayer.com/product/246721)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.52 |
+
+
+| ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/246728_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Rayquaza V (Alternate Full Art)](https://www.tcgplayer.com/product/246728)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $432.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/246727_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Rayquaza V (Full Art)](https://www.tcgplayer.com/product/246727)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $54.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FD\|300](https://tcgplayer-cdn.tcgplayer.com/product/246721_in_1000x1000.jpg) | **Design:** FD<br>**Card #:** [Flareon V (Full Art)](https://www.tcgplayer.com/product/246721)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5470,7 +10910,6 @@ Unique designs: **728**
 
 
 
-| ![Design FF\|300](https://tcgplayer-cdn.tcgplayer.com/product/246718_in_1000x1000.jpg) | **Design:** FF<br>**Card #:** [Volcarona V (Full Art)](https://www.tcgplayer.com/product/246718)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.49 |
 
 
 
@@ -5502,7 +10941,104 @@ Unique designs: **728**
 
 
 
-| ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/246717_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Umbreon V (Full Art)](https://www.tcgplayer.com/product/246717)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $61.78 |
+
+| ![Design FF\|300](https://tcgplayer-cdn.tcgplayer.com/product/246718_in_1000x1000.jpg) | **Design:** FF<br>**Card #:** [Volcarona V (Full Art)](https://www.tcgplayer.com/product/246718)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/246717_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Umbreon V (Full Art)](https://www.tcgplayer.com/product/246717)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $62.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5566,7 +11102,6 @@ Unique designs: **728**
 
 
 
-| ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/246707_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Medicham V (Alternate Full Art)](https://www.tcgplayer.com/product/246707)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.59 |
 
 
 
@@ -5598,7 +11133,104 @@ Unique designs: **728**
 
 
 
-| ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246706_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Medicham V (Full Art)](https://www.tcgplayer.com/product/246706)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.15 |
+
+| ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/246707_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Medicham V (Alternate Full Art)](https://www.tcgplayer.com/product/246707)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/246706_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Medicham V (Full Art)](https://www.tcgplayer.com/product/246706)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5662,6 +11294,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/246700_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Sylveon V (Alternate Full Art)](https://www.tcgplayer.com/product/246700)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $165.73 |
 
 
@@ -5694,7 +11358,6 @@ Unique designs: **728**
 
 
 
-| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246698_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Sylveon V (Full Art)](https://www.tcgplayer.com/product/246698)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $41.47 |
 
 
 
@@ -5726,8 +11389,8 @@ Unique designs: **728**
 
 
 
-| ![Design FN\|300](https://tcgplayer-cdn.tcgplayer.com/product/246695_in_1000x1000.jpg) | **Design:** FN<br>**Card #:** [Golurk V (Alternate Full Art)](https://www.tcgplayer.com/product/246695)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.37 |
 
+| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/246698_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Sylveon V (Full Art)](https://www.tcgplayer.com/product/246698)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $41.15 |
 
 
 
@@ -5758,7 +11421,6 @@ Unique designs: **728**
 
 
 
-| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/246694_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Golurk V (Full Art)](https://www.tcgplayer.com/product/246694)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.27 |
 
 
 
@@ -5790,7 +11452,169 @@ Unique designs: **728**
 
 
 
-| ![Design FP\|300](https://tcgplayer-cdn.tcgplayer.com/product/246689_in_1000x1000.jpg) | **Design:** FP<br>**Card #:** [Espeon V (Alternate Full Art)](https://www.tcgplayer.com/product/246689)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $203.28 |
+
+
+| ![Design FN\|300](https://tcgplayer-cdn.tcgplayer.com/product/246695_in_1000x1000.jpg) | **Design:** FN<br>**Card #:** [Golurk V (Alternate Full Art)](https://www.tcgplayer.com/product/246695)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/246694_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Golurk V (Full Art)](https://www.tcgplayer.com/product/246694)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FP\|300](https://tcgplayer-cdn.tcgplayer.com/product/246689_in_1000x1000.jpg) | **Design:** FP<br>**Card #:** [Espeon V (Alternate Full Art)](https://www.tcgplayer.com/product/246689)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $201.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5854,7 +11678,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/246687_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Espeon V (Full Art)](https://www.tcgplayer.com/product/246687)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5918,7 +11806,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FT\|300](https://tcgplayer-cdn.tcgplayer.com/product/241872_in_1000x1000.jpg) | **Design:** FT<br>**Card #:** [Galarian Rapidash V (Alternate Full Art)](https://www.tcgplayer.com/product/241872)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $84.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5982,7 +11934,6 @@ Unique designs: **728**
 
 
 
-| ![Design FV\|300](https://tcgplayer-cdn.tcgplayer.com/product/241862_in_1000x1000.jpg) | **Design:** FV<br>**Card #:** [Siebold (Full Art)](https://www.tcgplayer.com/product/241862)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.86 |
 
 
 
@@ -6014,7 +11965,104 @@ Unique designs: **728**
 
 
 
-| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/241856_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Peony (Full Art)](https://www.tcgplayer.com/product/241856)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.43 |
+
+| ![Design FV\|300](https://tcgplayer-cdn.tcgplayer.com/product/241862_in_1000x1000.jpg) | **Design:** FV<br>**Card #:** [Siebold (Full Art)](https://www.tcgplayer.com/product/241862)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/241856_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Peony (Full Art)](https://www.tcgplayer.com/product/241856)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6078,7 +12126,71 @@ Unique designs: **728**
 
 
 
-| ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/241848_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Melony (Full Art)](https://www.tcgplayer.com/product/241848)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/241848_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Melony (Full Art)](https://www.tcgplayer.com/product/241848)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6142,7 +12254,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/241842_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Karen's Conviction (Full Art)](https://www.tcgplayer.com/product/241842)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6206,7 +12382,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GC\|300](https://tcgplayer-cdn.tcgplayer.com/product/241833_in_1000x1000.jpg) | **Design:** GC<br>**Card #:** [Flannery (Full Art)](https://www.tcgplayer.com/product/241833)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6270,6 +12510,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GE\|300](https://tcgplayer-cdn.tcgplayer.com/product/241821_in_1000x1000.jpg) | **Design:** GE<br>**Card #:** [Caitlin (Full Art)](https://www.tcgplayer.com/product/241821)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.90 |
 
 
@@ -6302,7 +12574,71 @@ Unique designs: **728**
 
 
 
-| ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241818_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Brawly (Full Art)](https://www.tcgplayer.com/product/241818)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241818_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Brawly (Full Art)](https://www.tcgplayer.com/product/241818)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6366,7 +12702,6 @@ Unique designs: **728**
 
 
 
-| ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/241812_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Agatha (Full Art)](https://www.tcgplayer.com/product/241812)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.38 |
 
 
 
@@ -6398,7 +12733,8 @@ Unique designs: **728**
 
 
 
-| ![Design GI\|300](https://tcgplayer-cdn.tcgplayer.com/product/241805_in_1000x1000.jpg) | **Design:** GI<br>**Card #:** [Tornadus V (Alternate Full Art)](https://www.tcgplayer.com/product/241805)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.27 |
+
+| ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/241812_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Agatha (Full Art)](https://www.tcgplayer.com/product/241812)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.27 |
 
 
 
@@ -6430,7 +12766,135 @@ Unique designs: **728**
 
 
 
-| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241804_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Tornadus V (Full Art)](https://www.tcgplayer.com/product/241804)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GI\|300](https://tcgplayer-cdn.tcgplayer.com/product/241805_in_1000x1000.jpg) | **Design:** GI<br>**Card #:** [Tornadus V (Alternate Full Art)](https://www.tcgplayer.com/product/241805)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241804_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Tornadus V (Full Art)](https://www.tcgplayer.com/product/241804)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6494,7 +12958,71 @@ Unique designs: **728**
 
 
 
-| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/241797_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Blissey V (Full Art)](https://www.tcgplayer.com/product/241797)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/241797_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Blissey V (Full Art)](https://www.tcgplayer.com/product/241797)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6558,6 +13086,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/241779_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Liepard V (Full Art)](https://www.tcgplayer.com/product/241779)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.61 |
 
 
@@ -6590,7 +13150,71 @@ Unique designs: **728**
 
 
 
-| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/241772_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Galarian Slowking V (Alternate Full Art)](https://www.tcgplayer.com/product/241772)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $114.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/241772_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Galarian Slowking V (Alternate Full Art)](https://www.tcgplayer.com/product/241772)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $114.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6654,7 +13278,6 @@ Unique designs: **728**
 
 
 
-| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241768_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Galarian Moltres V (Alternate Full Art)](https://www.tcgplayer.com/product/241768)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $210.13 |
 
 
 
@@ -6686,7 +13309,8 @@ Unique designs: **728**
 
 
 
-| ![Design GR\|300](https://tcgplayer-cdn.tcgplayer.com/product/241767_in_1000x1000.jpg) | **Design:** GR<br>**Card #:** [Galarian Moltres V (Full Art)](https://www.tcgplayer.com/product/241767)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.00 |
+
+| ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/241768_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Galarian Moltres V (Alternate Full Art)](https://www.tcgplayer.com/product/241768)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $210.18 |
 
 
 
@@ -6718,7 +13342,135 @@ Unique designs: **728**
 
 
 
-| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/241757_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Sandaconda V (Full Art)](https://www.tcgplayer.com/product/241757)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GR\|300](https://tcgplayer-cdn.tcgplayer.com/product/241767_in_1000x1000.jpg) | **Design:** GR<br>**Card #:** [Galarian Moltres V (Full Art)](https://www.tcgplayer.com/product/241767)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/241757_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Sandaconda V (Full Art)](https://www.tcgplayer.com/product/241757)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6782,7 +13534,6 @@ Unique designs: **728**
 
 
 
-| ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/241746_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Galarian Zapdos V (Full Art)](https://www.tcgplayer.com/product/241746)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.17 |
 
 
 
@@ -6814,7 +13565,8 @@ Unique designs: **728**
 
 
 
-| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/241737_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Shadow Rider Calyrex V (Alternate Full Art)](https://www.tcgplayer.com/product/241737)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.04 |
+
+| ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/241746_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Galarian Zapdos V (Full Art)](https://www.tcgplayer.com/product/241746)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.13 |
 
 
 
@@ -6846,7 +13598,135 @@ Unique designs: **728**
 
 
 
-| ![Design GW\|300](https://tcgplayer-cdn.tcgplayer.com/product/241736_in_1000x1000.jpg) | **Design:** GW<br>**Card #:** [Shadow Rider Calyrex V (Full Art)](https://www.tcgplayer.com/product/241736)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/241737_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Shadow Rider Calyrex V (Alternate Full Art)](https://www.tcgplayer.com/product/241737)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GW\|300](https://tcgplayer-cdn.tcgplayer.com/product/241736_in_1000x1000.jpg) | **Design:** GW<br>**Card #:** [Shadow Rider Calyrex V (Full Art)](https://www.tcgplayer.com/product/241736)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6910,7 +13790,71 @@ Unique designs: **728**
 
 
 
-| ![Design GY\|300](https://tcgplayer-cdn.tcgplayer.com/product/241718_in_1000x1000.jpg) | **Design:** GY<br>**Card #:** [Galarian Articuno V (Full Art)](https://www.tcgplayer.com/product/241718)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GY\|300](https://tcgplayer-cdn.tcgplayer.com/product/241718_in_1000x1000.jpg) | **Design:** GY<br>**Card #:** [Galarian Articuno V (Full Art)](https://www.tcgplayer.com/product/241718)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6974,6 +13918,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/241711_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Zeraora V (Full Art)](https://www.tcgplayer.com/product/241711)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.87 |
 
 
@@ -7006,7 +13982,71 @@ Unique designs: **728**
 
 
 
-| ![Design HB\|300](https://tcgplayer-cdn.tcgplayer.com/product/241700_in_1000x1000.jpg) | **Design:** HB<br>**Card #:** [Ice Rider Calyrex V (Alternate Full Art)](https://www.tcgplayer.com/product/241700)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HB\|300](https://tcgplayer-cdn.tcgplayer.com/product/241700_in_1000x1000.jpg) | **Design:** HB<br>**Card #:** [Ice Rider Calyrex V (Alternate Full Art)](https://www.tcgplayer.com/product/241700)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7070,7 +14110,71 @@ Unique designs: **728**
 
 
 
-| ![Design HD\|300](https://tcgplayer-cdn.tcgplayer.com/product/241678_in_1000x1000.jpg) | **Design:** HD<br>**Card #:** [Volcanion V (Full Art)](https://www.tcgplayer.com/product/241678)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HD\|300](https://tcgplayer-cdn.tcgplayer.com/product/241678_in_1000x1000.jpg) | **Design:** HD<br>**Card #:** [Volcanion V (Full Art)](https://www.tcgplayer.com/product/241678)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7134,6 +14238,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HF\|300](https://tcgplayer-cdn.tcgplayer.com/product/241655_in_1000x1000.jpg) | **Design:** HF<br>**Card #:** [Celebi V (Full Art)](https://www.tcgplayer.com/product/241655)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.93 |
 
 
@@ -7166,7 +14302,6 @@ Unique designs: **728**
 
 
 
-| ![Design HG\|300](https://tcgplayer-cdn.tcgplayer.com/product/234076_in_1000x1000.jpg) | **Design:** HG<br>**Card #:** [Single Strike Style Mustard (Full Art)](https://www.tcgplayer.com/product/234076)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.23 |
 
 
 
@@ -7198,8 +14333,8 @@ Unique designs: **728**
 
 
 
-| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/234074_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Rapid Strike Style Mustard (Full Art)](https://www.tcgplayer.com/product/234074)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
 
+| ![Design HG\|300](https://tcgplayer-cdn.tcgplayer.com/product/234076_in_1000x1000.jpg) | **Design:** HG<br>**Card #:** [Single Strike Style Mustard (Full Art)](https://www.tcgplayer.com/product/234076)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.26 |
 
 
 
@@ -7230,7 +14365,6 @@ Unique designs: **728**
 
 
 
-| ![Design HI\|300](https://tcgplayer-cdn.tcgplayer.com/product/234073_in_1000x1000.jpg) | **Design:** HI<br>**Card #:** [Phoebe (Full Art)](https://www.tcgplayer.com/product/234073)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.93 |
 
 
 
@@ -7262,9 +14396,9 @@ Unique designs: **728**
 
 
 
-| ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/234071_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Korrina's Focus (Full Art)](https://www.tcgplayer.com/product/234071)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.58 |
 
 
+| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/234074_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Rapid Strike Style Mustard (Full Art)](https://www.tcgplayer.com/product/234074)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
 
 
 
@@ -7294,7 +14428,6 @@ Unique designs: **728**
 
 
 
-| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/234069_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Cheryl (Full Art)](https://www.tcgplayer.com/product/234069)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.50 |
 
 
 
@@ -7326,7 +14459,234 @@ Unique designs: **728**
 
 
 
-| ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/234067_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Bruno (Full Art)](https://www.tcgplayer.com/product/234067)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.28 |
+
+
+
+| ![Design HI\|300](https://tcgplayer-cdn.tcgplayer.com/product/234073_in_1000x1000.jpg) | **Design:** HI<br>**Card #:** [Phoebe (Full Art)](https://www.tcgplayer.com/product/234073)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/234071_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Korrina's Focus (Full Art)](https://www.tcgplayer.com/product/234071)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HK\|300](https://tcgplayer-cdn.tcgplayer.com/product/234069_in_1000x1000.jpg) | **Design:** HK<br>**Card #:** [Cheryl (Full Art)](https://www.tcgplayer.com/product/234069)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/234067_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Bruno (Full Art)](https://www.tcgplayer.com/product/234067)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7390,7 +14750,6 @@ Unique designs: **728**
 
 
 
-| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/234062_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Corviknight V (Full Art)](https://www.tcgplayer.com/product/234062)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.29 |
 
 
 
@@ -7422,7 +14781,8 @@ Unique designs: **728**
 
 
 
-| ![Design HO\|300](https://tcgplayer-cdn.tcgplayer.com/product/234060_in_1000x1000.jpg) | **Design:** HO<br>**Card #:** [Tyranitar V (Alternate Full Art)](https://www.tcgplayer.com/product/234060)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $222.69 |
+
+| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/234062_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Corviknight V (Full Art)](https://www.tcgplayer.com/product/234062)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.42 |
 
 
 
@@ -7454,7 +14814,135 @@ Unique designs: **728**
 
 
 
-| ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/234059_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Tyranitar V (Full Art)](https://www.tcgplayer.com/product/234059)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HO\|300](https://tcgplayer-cdn.tcgplayer.com/product/234060_in_1000x1000.jpg) | **Design:** HO<br>**Card #:** [Tyranitar V (Alternate Full Art)](https://www.tcgplayer.com/product/234060)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $223.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/234059_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Tyranitar V (Full Art)](https://www.tcgplayer.com/product/234059)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7518,7 +15006,6 @@ Unique designs: **728**
 
 
 
-| ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/234055_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Rapid Strike Urshifu V (Full Art)](https://www.tcgplayer.com/product/234055)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.76 |
 
 
 
@@ -7550,8 +15037,8 @@ Unique designs: **728**
 
 
 
-| ![Design HS\|300](https://tcgplayer-cdn.tcgplayer.com/product/234052_in_1000x1000.jpg) | **Design:** HS<br>**Card #:** [Single Strike Urshifu V (Alternate Full Art)](https://www.tcgplayer.com/product/234052)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.53 |
 
+| ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/234055_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Rapid Strike Urshifu V (Full Art)](https://www.tcgplayer.com/product/234055)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.75 |
 
 
 
@@ -7582,7 +15069,6 @@ Unique designs: **728**
 
 
 
-| ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/234051_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Single Strike Urshifu V (Full Art)](https://www.tcgplayer.com/product/234051)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.61 |
 
 
 
@@ -7614,9 +15100,9 @@ Unique designs: **728**
 
 
 
-| ![Design HU\|300](https://tcgplayer-cdn.tcgplayer.com/product/234048_in_1000x1000.jpg) | **Design:** HU<br>**Card #:** [Necrozma V (Full Art)](https://www.tcgplayer.com/product/234048)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.54 |
 
 
+| ![Design HS\|300](https://tcgplayer-cdn.tcgplayer.com/product/234052_in_1000x1000.jpg) | **Design:** HS<br>**Card #:** [Single Strike Urshifu V (Alternate Full Art)](https://www.tcgplayer.com/product/234052)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.37 |
 
 
 
@@ -7646,7 +15132,6 @@ Unique designs: **728**
 
 
 
-| ![Design HV\|300](https://tcgplayer-cdn.tcgplayer.com/product/234045_in_1000x1000.jpg) | **Design:** HV<br>**Card #:** [Mimikyu V (Full Art)](https://www.tcgplayer.com/product/234045)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.13 |
 
 
 
@@ -7678,7 +15163,234 @@ Unique designs: **728**
 
 
 
-| ![Design HW\|300](https://tcgplayer-cdn.tcgplayer.com/product/234044_in_1000x1000.jpg) | **Design:** HW<br>**Card #:** [Tapu Koko V (Full Art)](https://www.tcgplayer.com/product/234044)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.82 |
+
+
+
+| ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/234051_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Single Strike Urshifu V (Full Art)](https://www.tcgplayer.com/product/234051)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HU\|300](https://tcgplayer-cdn.tcgplayer.com/product/234048_in_1000x1000.jpg) | **Design:** HU<br>**Card #:** [Necrozma V (Full Art)](https://www.tcgplayer.com/product/234048)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HV\|300](https://tcgplayer-cdn.tcgplayer.com/product/234045_in_1000x1000.jpg) | **Design:** HV<br>**Card #:** [Mimikyu V (Full Art)](https://www.tcgplayer.com/product/234045)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HW\|300](https://tcgplayer-cdn.tcgplayer.com/product/234044_in_1000x1000.jpg) | **Design:** HW<br>**Card #:** [Tapu Koko V (Full Art)](https://www.tcgplayer.com/product/234044)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7742,7 +15454,6 @@ Unique designs: **728**
 
 
 
-| ![Design HY\|300](https://tcgplayer-cdn.tcgplayer.com/product/234042_in_1000x1000.jpg) | **Design:** HY<br>**Card #:** [Empoleon V (Full Art)](https://www.tcgplayer.com/product/234042)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.07 |
 
 
 
@@ -7774,8 +15485,8 @@ Unique designs: **728**
 
 
 
-| ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/234039_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Victini V (Full Art)](https://www.tcgplayer.com/product/234039)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.85 |
 
+| ![Design HY\|300](https://tcgplayer-cdn.tcgplayer.com/product/234042_in_1000x1000.jpg) | **Design:** HY<br>**Card #:** [Empoleon V (Full Art)](https://www.tcgplayer.com/product/234042)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.95 |
 
 
 
@@ -7806,7 +15517,6 @@ Unique designs: **728**
 
 
 
-| ![Design IA\|300](https://tcgplayer-cdn.tcgplayer.com/product/234036_in_1000x1000.jpg) | **Design:** IA<br>**Card #:** [Flapple V (Full Art)](https://www.tcgplayer.com/product/234036)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.02 |
 
 
 
@@ -7838,9 +15548,9 @@ Unique designs: **728**
 
 
 
-| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/234034_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Kricketune V (Full Art)](https://www.tcgplayer.com/product/234034)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.94 |
 
 
+| ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/234039_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Victini V (Full Art)](https://www.tcgplayer.com/product/234039)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.90 |
 
 
 
@@ -7870,7 +15580,6 @@ Unique designs: **728**
 
 
 
-| ![Design IC\|300](https://tcgplayer-cdn.tcgplayer.com/product/232541_in_1000x1000.jpg) | **Design:** IC<br>**Card #:** [Alcremie V (Full Art)](https://www.tcgplayer.com/product/232541)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.96 |
 
 
 
@@ -7902,10 +15611,10 @@ Unique designs: **728**
 
 
 
-| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/232539_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Ball Guy (Full Art)](https://www.tcgplayer.com/product/232539)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.46 |
 
 
 
+| ![Design IA\|300](https://tcgplayer-cdn.tcgplayer.com/product/234036_in_1000x1000.jpg) | **Design:** IA<br>**Card #:** [Flapple V (Full Art)](https://www.tcgplayer.com/product/234036)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.03 |
 
 
 
@@ -7934,7 +15643,6 @@ Unique designs: **728**
 
 
 
-| ![Design IE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232538_in_1000x1000.jpg) | **Design:** IE<br>**Card #:** [Bird Keeper (Full Art)](https://www.tcgplayer.com/product/232538)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.09 |
 
 
 
@@ -7966,7 +15674,299 @@ Unique designs: **728**
 
 
 
-| ![Design IF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232537_in_1000x1000.jpg) | **Design:** IF<br>**Card #:** [Cara Liss (Full Art)](https://www.tcgplayer.com/product/232537)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.35 |
+
+
+
+
+| ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/234034_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Kricketune V (Full Art)](https://www.tcgplayer.com/product/234034)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IC\|300](https://tcgplayer-cdn.tcgplayer.com/product/232541_in_1000x1000.jpg) | **Design:** IC<br>**Card #:** [Alcremie V (Full Art)](https://www.tcgplayer.com/product/232541)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/232539_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Ball Guy (Full Art)](https://www.tcgplayer.com/product/232539)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232538_in_1000x1000.jpg) | **Design:** IE<br>**Card #:** [Bird Keeper (Full Art)](https://www.tcgplayer.com/product/232538)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232537_in_1000x1000.jpg) | **Design:** IF<br>**Card #:** [Cara Liss (Full Art)](https://www.tcgplayer.com/product/232537)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8030,7 +16030,6 @@ Unique designs: **728**
 
 
 
-| ![Design IH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232533_in_1000x1000.jpg) | **Design:** IH<br>**Card #:** [Piers (Full Art)](https://www.tcgplayer.com/product/232533)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.51 |
 
 
 
@@ -8062,7 +16061,104 @@ Unique designs: **728**
 
 
 
-| ![Design II\|300](https://tcgplayer-cdn.tcgplayer.com/product/232531_in_1000x1000.jpg) | **Design:** II<br>**Card #:** [Poke Kid (Full Art)](https://www.tcgplayer.com/product/232531)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.50 |
+
+| ![Design IH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232533_in_1000x1000.jpg) | **Design:** IH<br>**Card #:** [Piers (Full Art)](https://www.tcgplayer.com/product/232533)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design II\|300](https://tcgplayer-cdn.tcgplayer.com/product/232531_in_1000x1000.jpg) | **Design:** II<br>**Card #:** [Poke Kid (Full Art)](https://www.tcgplayer.com/product/232531)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8126,7 +16222,71 @@ Unique designs: **728**
 
 
 
-| ![Design IK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232527_in_1000x1000.jpg) | **Design:** IK<br>**Card #:** [Skyla (Full Art)](https://www.tcgplayer.com/product/232527)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232527_in_1000x1000.jpg) | **Design:** IK<br>**Card #:** [Skyla (Full Art)](https://www.tcgplayer.com/product/232527)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8190,7 +16350,6 @@ Unique designs: **728**
 
 
 
-| ![Design IM\|300](https://tcgplayer-cdn.tcgplayer.com/product/226606_in_1000x1000.jpg) | **Design:** IM<br>**Card #:** [Alakazam V (Full Art)](https://www.tcgplayer.com/product/226606)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.95 |
 
 
 
@@ -8222,8 +16381,8 @@ Unique designs: **728**
 
 
 
-| ![Design IN\|300](https://tcgplayer-cdn.tcgplayer.com/product/226597_in_1000x1000.jpg) | **Design:** IN<br>**Card #:** [Togekiss V (Full Art)](https://www.tcgplayer.com/product/226597)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.80 |
 
+| ![Design IM\|300](https://tcgplayer-cdn.tcgplayer.com/product/226606_in_1000x1000.jpg) | **Design:** IM<br>**Card #:** [Alakazam V (Full Art)](https://www.tcgplayer.com/product/226606)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.68 |
 
 
 
@@ -8254,7 +16413,6 @@ Unique designs: **728**
 
 
 
-| ![Design IO\|300](https://tcgplayer-cdn.tcgplayer.com/product/226581_in_1000x1000.jpg) | **Design:** IO<br>**Card #:** [Aegislash V (Full Art)](https://www.tcgplayer.com/product/226581)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.11 |
 
 
 
@@ -8286,9 +16444,9 @@ Unique designs: **728**
 
 
 
-| ![Design IP\|300](https://tcgplayer-cdn.tcgplayer.com/product/226569_in_1000x1000.jpg) | **Design:** IP<br>**Card #:** [Steelix V (Full Art)](https://www.tcgplayer.com/product/226569)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.05 |
 
 
+| ![Design IN\|300](https://tcgplayer-cdn.tcgplayer.com/product/226597_in_1000x1000.jpg) | **Design:** IN<br>**Card #:** [Togekiss V (Full Art)](https://www.tcgplayer.com/product/226597)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.82 |
 
 
 
@@ -8318,7 +16476,6 @@ Unique designs: **728**
 
 
 
-| ![Design IQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/226559_in_1000x1000.jpg) | **Design:** IQ<br>**Card #:** [Drapion V (Full Art)](https://www.tcgplayer.com/product/226559)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.74 |
 
 
 
@@ -8350,7 +16507,234 @@ Unique designs: **728**
 
 
 
-| ![Design IR\|300](https://tcgplayer-cdn.tcgplayer.com/product/226549_in_1000x1000.jpg) | **Design:** IR<br>**Card #:** [Coalossal V (Full Art)](https://www.tcgplayer.com/product/226549)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.43 |
+
+
+
+| ![Design IO\|300](https://tcgplayer-cdn.tcgplayer.com/product/226581_in_1000x1000.jpg) | **Design:** IO<br>**Card #:** [Aegislash V (Full Art)](https://www.tcgplayer.com/product/226581)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IP\|300](https://tcgplayer-cdn.tcgplayer.com/product/226569_in_1000x1000.jpg) | **Design:** IP<br>**Card #:** [Steelix V (Full Art)](https://www.tcgplayer.com/product/226569)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/226559_in_1000x1000.jpg) | **Design:** IQ<br>**Card #:** [Drapion V (Full Art)](https://www.tcgplayer.com/product/226559)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IR\|300](https://tcgplayer-cdn.tcgplayer.com/product/226549_in_1000x1000.jpg) | **Design:** IR<br>**Card #:** [Coalossal V (Full Art)](https://www.tcgplayer.com/product/226549)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8414,7 +16798,6 @@ Unique designs: **728**
 
 
 
-| ![Design IT\|300](https://tcgplayer-cdn.tcgplayer.com/product/226529_in_1000x1000.jpg) | **Design:** IT<br>**Card #:** [Opal (Full Art)](https://www.tcgplayer.com/product/226529)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.41 |
 
 
 
@@ -8446,8 +16829,8 @@ Unique designs: **728**
 
 
 
-| ![Design IU\|300](https://tcgplayer-cdn.tcgplayer.com/product/226524_in_1000x1000.jpg) | **Design:** IU<br>**Card #:** [Nessa (Full Art)](https://www.tcgplayer.com/product/226524)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.85 |
 
+| ![Design IT\|300](https://tcgplayer-cdn.tcgplayer.com/product/226529_in_1000x1000.jpg) | **Design:** IT<br>**Card #:** [Opal (Full Art)](https://www.tcgplayer.com/product/226529)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.40 |
 
 
 
@@ -8478,7 +16861,6 @@ Unique designs: **728**
 
 
 
-| ![Design IV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226509_in_1000x1000.jpg) | **Design:** IV<br>**Card #:** [Leon (Full Art)](https://www.tcgplayer.com/product/226509)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.81 |
 
 
 
@@ -8510,7 +16892,169 @@ Unique designs: **728**
 
 
 
-| ![Design IW\|300](https://tcgplayer-cdn.tcgplayer.com/product/226500_in_1000x1000.jpg) | **Design:** IW<br>**Card #:** [Beauty (Full Art)](https://www.tcgplayer.com/product/226500)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.17 |
+
+
+| ![Design IU\|300](https://tcgplayer-cdn.tcgplayer.com/product/226524_in_1000x1000.jpg) | **Design:** IU<br>**Card #:** [Nessa (Full Art)](https://www.tcgplayer.com/product/226524)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IV\|300](https://tcgplayer-cdn.tcgplayer.com/product/226509_in_1000x1000.jpg) | **Design:** IV<br>**Card #:** [Leon (Full Art)](https://www.tcgplayer.com/product/226509)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IW\|300](https://tcgplayer-cdn.tcgplayer.com/product/226500_in_1000x1000.jpg) | **Design:** IW<br>**Card #:** [Beauty (Full Art)](https://www.tcgplayer.com/product/226500)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8574,7 +17118,6 @@ Unique designs: **728**
 
 
 
-| ![Design IY\|300](https://tcgplayer-cdn.tcgplayer.com/product/226494_in_1000x1000.jpg) | **Design:** IY<br>**Card #:** [Allister (Full Art)](https://www.tcgplayer.com/product/226494)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.23 |
 
 
 
@@ -8606,8 +17149,8 @@ Unique designs: **728**
 
 
 
-| ![Design IZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/226443_in_1000x1000.jpg) | **Design:** IZ<br>**Card #:** [Ampharos V (Full Art)](https://www.tcgplayer.com/product/226443)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.53 |
 
+| ![Design IY\|300](https://tcgplayer-cdn.tcgplayer.com/product/226494_in_1000x1000.jpg) | **Design:** IY<br>**Card #:** [Allister (Full Art)](https://www.tcgplayer.com/product/226494)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.24 |
 
 
 
@@ -8638,7 +17181,6 @@ Unique designs: **728**
 
 
 
-| ![Design JA\|300](https://tcgplayer-cdn.tcgplayer.com/product/226431_in_1000x1000.jpg) | **Design:** JA<br>**Card #:** [Pikachu V (Full Art)](https://www.tcgplayer.com/product/226431)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.73 |
 
 
 
@@ -8670,9 +17212,9 @@ Unique designs: **728**
 
 
 
-| ![Design JB\|300](https://tcgplayer-cdn.tcgplayer.com/product/226418_in_1000x1000.jpg) | **Design:** JB<br>**Card #:** [Galarian Darmanitan V (Full Art)](https://www.tcgplayer.com/product/226418)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.70 |
 
 
+| ![Design IZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/226443_in_1000x1000.jpg) | **Design:** IZ<br>**Card #:** [Ampharos V (Full Art)](https://www.tcgplayer.com/product/226443)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.54 |
 
 
 
@@ -8702,7 +17244,201 @@ Unique designs: **728**
 
 
 
-| ![Design JC\|300](https://tcgplayer-cdn.tcgplayer.com/product/226403_in_1000x1000.jpg) | **Design:** JC<br>**Card #:** [Talonflame V (Full Art)](https://www.tcgplayer.com/product/226403)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JA\|300](https://tcgplayer-cdn.tcgplayer.com/product/226431_in_1000x1000.jpg) | **Design:** JA<br>**Card #:** [Pikachu V (Full Art)](https://www.tcgplayer.com/product/226431)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JB\|300](https://tcgplayer-cdn.tcgplayer.com/product/226418_in_1000x1000.jpg) | **Design:** JB<br>**Card #:** [Galarian Darmanitan V (Full Art)](https://www.tcgplayer.com/product/226418)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JC\|300](https://tcgplayer-cdn.tcgplayer.com/product/226403_in_1000x1000.jpg) | **Design:** JC<br>**Card #:** [Talonflame V (Full Art)](https://www.tcgplayer.com/product/226403)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8766,7 +17502,6 @@ Unique designs: **728**
 
 
 
-| ![Design JE\|300](https://tcgplayer-cdn.tcgplayer.com/product/226385_in_1000x1000.jpg) | **Design:** JE<br>**Card #:** [Orbeetle V (Full Art)](https://www.tcgplayer.com/product/226385)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.87 |
 
 
 
@@ -8798,7 +17533,104 @@ Unique designs: **728**
 
 
 
-| ![Design JF\|300](https://tcgplayer-cdn.tcgplayer.com/product/223072_in_1000x1000.jpg) | **Design:** JF<br>**Card #:** [Hop (Full Art)](https://www.tcgplayer.com/product/223072)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.26 |
+
+| ![Design JE\|300](https://tcgplayer-cdn.tcgplayer.com/product/226385_in_1000x1000.jpg) | **Design:** JE<br>**Card #:** [Orbeetle V (Full Art)](https://www.tcgplayer.com/product/226385)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JF\|300](https://tcgplayer-cdn.tcgplayer.com/product/223072_in_1000x1000.jpg) | **Design:** JF<br>**Card #:** [Hop (Full Art)](https://www.tcgplayer.com/product/223072)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8862,7 +17694,6 @@ Unique designs: **728**
 
 
 
-| ![Design JH\|300](https://tcgplayer-cdn.tcgplayer.com/product/223070_in_1000x1000.jpg) | **Design:** JH<br>**Card #:** [Galarian Cursola V (Full Art)](https://www.tcgplayer.com/product/223070)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.74 |
 
 
 
@@ -8894,8 +17725,8 @@ Unique designs: **728**
 
 
 
-| ![Design JI\|300](https://tcgplayer-cdn.tcgplayer.com/product/223069_in_1000x1000.jpg) | **Design:** JI<br>**Card #:** [Gardevoir V (Full Art)](https://www.tcgplayer.com/product/223069)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.81 |
 
+| ![Design JH\|300](https://tcgplayer-cdn.tcgplayer.com/product/223070_in_1000x1000.jpg) | **Design:** JH<br>**Card #:** [Galarian Cursola V (Full Art)](https://www.tcgplayer.com/product/223070)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.75 |
 
 
 
@@ -8926,7 +17757,6 @@ Unique designs: **728**
 
 
 
-| ![Design JJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/223068_in_1000x1000.jpg) | **Design:** JJ<br>**Card #:** [Drednaw V (Full Art)](https://www.tcgplayer.com/product/223068)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.24 |
 
 
 
@@ -8958,9 +17788,9 @@ Unique designs: **728**
 
 
 
-| ![Design JK\|300](https://tcgplayer-cdn.tcgplayer.com/product/219311_in_1000x1000.jpg) | **Design:** JK<br>**Card #:** [Pokemon Breeder's Nurturing (Full Art)](https://www.tcgplayer.com/product/219311)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.48 |
 
 
+| ![Design JI\|300](https://tcgplayer-cdn.tcgplayer.com/product/223069_in_1000x1000.jpg) | **Design:** JI<br>**Card #:** [Gardevoir V (Full Art)](https://www.tcgplayer.com/product/223069)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.83 |
 
 
 
@@ -8990,7 +17820,6 @@ Unique designs: **728**
 
 
 
-| ![Design JL\|300](https://tcgplayer-cdn.tcgplayer.com/product/219310_in_1000x1000.jpg) | **Design:** JL<br>**Card #:** [Rose (Full Art)](https://www.tcgplayer.com/product/219310)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
 
 
 
@@ -9022,7 +17851,234 @@ Unique designs: **728**
 
 
 
-| ![Design JM\|300](https://tcgplayer-cdn.tcgplayer.com/product/219309_in_1000x1000.jpg) | **Design:** JM<br>**Card #:** [Piers (Full Art)](https://www.tcgplayer.com/product/219309)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.66 |
+
+
+
+| ![Design JJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/223068_in_1000x1000.jpg) | **Design:** JJ<br>**Card #:** [Drednaw V (Full Art)](https://www.tcgplayer.com/product/223068)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JK\|300](https://tcgplayer-cdn.tcgplayer.com/product/219311_in_1000x1000.jpg) | **Design:** JK<br>**Card #:** [Pokemon Breeder's Nurturing (Full Art)](https://www.tcgplayer.com/product/219311)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JL\|300](https://tcgplayer-cdn.tcgplayer.com/product/219310_in_1000x1000.jpg) | **Design:** JL<br>**Card #:** [Rose (Full Art)](https://www.tcgplayer.com/product/219310)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JM\|300](https://tcgplayer-cdn.tcgplayer.com/product/219309_in_1000x1000.jpg) | **Design:** JM<br>**Card #:** [Piers (Full Art)](https://www.tcgplayer.com/product/219309)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9086,7 +18142,71 @@ Unique designs: **728**
 
 
 
-| ![Design JO\|300](https://tcgplayer-cdn.tcgplayer.com/product/219307_in_1000x1000.jpg) | **Design:** JO<br>**Card #:** [Salamence V (Full Art)](https://www.tcgplayer.com/product/219307)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JO\|300](https://tcgplayer-cdn.tcgplayer.com/product/219307_in_1000x1000.jpg) | **Design:** JO<br>**Card #:** [Salamence V (Full Art)](https://www.tcgplayer.com/product/219307)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9150,7 +18270,6 @@ Unique designs: **728**
 
 
 
-| ![Design JQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219305_in_1000x1000.jpg) | **Design:** JQ<br>**Card #:** [Scizor V (Full Art)](https://www.tcgplayer.com/product/219305)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.58 |
 
 
 
@@ -9182,8 +18301,8 @@ Unique designs: **728**
 
 
 
-| ![Design JR\|300](https://tcgplayer-cdn.tcgplayer.com/product/219304_in_1000x1000.jpg) | **Design:** JR<br>**Card #:** [Crobat V (Full Art)](https://www.tcgplayer.com/product/219304)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
 
+| ![Design JQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/219305_in_1000x1000.jpg) | **Design:** JQ<br>**Card #:** [Scizor V (Full Art)](https://www.tcgplayer.com/product/219305)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.57 |
 
 
 
@@ -9214,7 +18333,6 @@ Unique designs: **728**
 
 
 
-| ![Design JS\|300](https://tcgplayer-cdn.tcgplayer.com/product/219302_in_1000x1000.jpg) | **Design:** JS<br>**Card #:** [Rhyperior V (Full Art)](https://www.tcgplayer.com/product/219302)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.81 |
 
 
 
@@ -9246,9 +18364,9 @@ Unique designs: **728**
 
 
 
-| ![Design JT\|300](https://tcgplayer-cdn.tcgplayer.com/product/219301_in_1000x1000.jpg) | **Design:** JT<br>**Card #:** [Vikavolt V (Full Art)](https://www.tcgplayer.com/product/219301)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.69 |
 
 
+| ![Design JR\|300](https://tcgplayer-cdn.tcgplayer.com/product/219304_in_1000x1000.jpg) | **Design:** JR<br>**Card #:** [Crobat V (Full Art)](https://www.tcgplayer.com/product/219304)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.94 |
 
 
 
@@ -9278,7 +18396,6 @@ Unique designs: **728**
 
 
 
-| ![Design JU\|300](https://tcgplayer-cdn.tcgplayer.com/product/219299_in_1000x1000.jpg) | **Design:** JU<br>**Card #:** [Centiskorch V (Full Art)](https://www.tcgplayer.com/product/219299)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.52 |
 
 
 
@@ -9310,10 +18427,10 @@ Unique designs: **728**
 
 
 
-| ![Design JV\|300](https://tcgplayer-cdn.tcgplayer.com/product/219298_in_1000x1000.jpg) | **Design:** JV<br>**Card #:** [Houndoom V (Full Art)](https://www.tcgplayer.com/product/219298)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.33 |
 
 
 
+| ![Design JS\|300](https://tcgplayer-cdn.tcgplayer.com/product/219302_in_1000x1000.jpg) | **Design:** JS<br>**Card #:** [Rhyperior V (Full Art)](https://www.tcgplayer.com/product/219302)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.84 |
 
 
 
@@ -9342,7 +18459,6 @@ Unique designs: **728**
 
 
 
-| ![Design JW\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** JW<br>**Card #:** [Butterfree V (Full Art)](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.37 |
 
 
 
@@ -9374,7 +18490,299 @@ Unique designs: **728**
 
 
 
-| ![Design JX\|300](https://tcgplayer-cdn.tcgplayer.com/product/213276_in_1000x1000.jpg) | **Design:** JX<br>**Card #:** [Sonia (Full Art)](https://www.tcgplayer.com/product/213276)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.63 |
+
+
+
+
+| ![Design JT\|300](https://tcgplayer-cdn.tcgplayer.com/product/219301_in_1000x1000.jpg) | **Design:** JT<br>**Card #:** [Vikavolt V (Full Art)](https://www.tcgplayer.com/product/219301)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JU\|300](https://tcgplayer-cdn.tcgplayer.com/product/219299_in_1000x1000.jpg) | **Design:** JU<br>**Card #:** [Centiskorch V (Full Art)](https://www.tcgplayer.com/product/219299)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JV\|300](https://tcgplayer-cdn.tcgplayer.com/product/219298_in_1000x1000.jpg) | **Design:** JV<br>**Card #:** [Houndoom V (Full Art)](https://www.tcgplayer.com/product/219298)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JW\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** JW<br>**Card #:** [Butterfree V (Full Art)](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JX\|300](https://tcgplayer-cdn.tcgplayer.com/product/213276_in_1000x1000.jpg) | **Design:** JX<br>**Card #:** [Sonia (Full Art)](https://www.tcgplayer.com/product/213276)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9438,7 +18846,71 @@ Unique designs: **728**
 
 
 
-| ![Design JZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/213265_in_1000x1000.jpg) | **Design:** JZ<br>**Card #:** [Milo (Full Art)](https://www.tcgplayer.com/product/213265)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design JZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/213265_in_1000x1000.jpg) | **Design:** JZ<br>**Card #:** [Milo (Full Art)](https://www.tcgplayer.com/product/213265)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9502,7 +18974,6 @@ Unique designs: **728**
 
 
 
-| ![Design KB\|300](https://tcgplayer-cdn.tcgplayer.com/product/213254_in_1000x1000.jpg) | **Design:** KB<br>**Card #:** [Dubwool V (Full Art)](https://www.tcgplayer.com/product/213254)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.45 |
 
 
 
@@ -9534,7 +19005,8 @@ Unique designs: **728**
 
 
 
-| ![Design KC\|300](https://tcgplayer-cdn.tcgplayer.com/product/213233_in_1000x1000.jpg) | **Design:** KC<br>**Card #:** [Copperajah V (Full Art)](https://www.tcgplayer.com/product/213233)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.90 |
+
+| ![Design KB\|300](https://tcgplayer-cdn.tcgplayer.com/product/213254_in_1000x1000.jpg) | **Design:** KB<br>**Card #:** [Dubwool V (Full Art)](https://www.tcgplayer.com/product/213254)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.88 |
 
 
 
@@ -9566,7 +19038,135 @@ Unique designs: **728**
 
 
 
-| ![Design KD\|300](https://tcgplayer-cdn.tcgplayer.com/product/213216_in_1000x1000.jpg) | **Design:** KD<br>**Card #:** [Malamar V (Full Art)](https://www.tcgplayer.com/product/213216)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KC\|300](https://tcgplayer-cdn.tcgplayer.com/product/213233_in_1000x1000.jpg) | **Design:** KC<br>**Card #:** [Copperajah V (Full Art)](https://www.tcgplayer.com/product/213233)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KD\|300](https://tcgplayer-cdn.tcgplayer.com/product/213216_in_1000x1000.jpg) | **Design:** KD<br>**Card #:** [Malamar V (Full Art)](https://www.tcgplayer.com/product/213216)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9630,7 +19230,71 @@ Unique designs: **728**
 
 
 
-| ![Design KF\|300](https://tcgplayer-cdn.tcgplayer.com/product/213199_in_1000x1000.jpg) | **Design:** KF<br>**Card #:** [Sandaconda V (Full Art)](https://www.tcgplayer.com/product/213199)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KF\|300](https://tcgplayer-cdn.tcgplayer.com/product/213199_in_1000x1000.jpg) | **Design:** KF<br>**Card #:** [Sandaconda V (Full Art)](https://www.tcgplayer.com/product/213199)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9694,7 +19358,6 @@ Unique designs: **728**
 
 
 
-| ![Design KH\|300](https://tcgplayer-cdn.tcgplayer.com/product/213155_in_1000x1000.jpg) | **Design:** KH<br>**Card #:** [Toxtricity V (Full Art)](https://www.tcgplayer.com/product/213155)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.47 |
 
 
 
@@ -9726,7 +19389,8 @@ Unique designs: **728**
 
 
 
-| ![Design KI\|300](https://tcgplayer-cdn.tcgplayer.com/product/213151_in_1000x1000.jpg) | **Design:** KI<br>**Card #:** [Boltund V (Full Art)](https://www.tcgplayer.com/product/213151)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.10 |
+
+| ![Design KH\|300](https://tcgplayer-cdn.tcgplayer.com/product/213155_in_1000x1000.jpg) | **Design:** KH<br>**Card #:** [Toxtricity V (Full Art)](https://www.tcgplayer.com/product/213155)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.55 |
 
 
 
@@ -9758,7 +19422,135 @@ Unique designs: **728**
 
 
 
-| ![Design KJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/213129_in_1000x1000.jpg) | **Design:** KJ<br>**Card #:** [Inteleon V (Full Art)](https://www.tcgplayer.com/product/213129)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KI\|300](https://tcgplayer-cdn.tcgplayer.com/product/213151_in_1000x1000.jpg) | **Design:** KI<br>**Card #:** [Boltund V (Full Art)](https://www.tcgplayer.com/product/213151)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/213129_in_1000x1000.jpg) | **Design:** KJ<br>**Card #:** [Inteleon V (Full Art)](https://www.tcgplayer.com/product/213129)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9822,7 +19614,71 @@ Unique designs: **728**
 
 
 
-| ![Design KL\|300](https://tcgplayer-cdn.tcgplayer.com/product/213112_in_1000x1000.jpg) | **Design:** KL<br>**Card #:** [Cinderace V (Full Art)](https://www.tcgplayer.com/product/213112)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KL\|300](https://tcgplayer-cdn.tcgplayer.com/product/213112_in_1000x1000.jpg) | **Design:** KL<br>**Card #:** [Cinderace V (Full Art)](https://www.tcgplayer.com/product/213112)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9886,7 +19742,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KN\|300](https://tcgplayer-cdn.tcgplayer.com/product/213092_in_1000x1000.jpg) | **Design:** KN<br>**Card #:** [Eldegoss V (Full Art)](https://www.tcgplayer.com/product/213092)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -9950,6 +19870,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design KP\|300](https://tcgplayer-cdn.tcgplayer.com/product/208518_in_1000x1000.jpg) | **Design:** KP<br>**Card #:** [Team Yell Grunt (Full Art)](https://www.tcgplayer.com/product/208518)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
 
 
@@ -9982,7 +19934,6 @@ Unique designs: **728**
 
 
 
-| ![Design KQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/208509_in_1000x1000.jpg) | **Design:** KQ<br>**Card #:** [Professor's Research \[Professor Magnolia\] (Full Art)](https://www.tcgplayer.com/product/208509)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.95 |
 
 
 
@@ -10014,8 +19965,8 @@ Unique designs: **728**
 
 
 
-| ![Design KR\|300](https://tcgplayer-cdn.tcgplayer.com/product/208496_in_1000x1000.jpg) | **Design:** KR<br>**Card #:** [Marnie (Full Art)](https://www.tcgplayer.com/product/208496)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.44 |
 
+| ![Design KQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/208509_in_1000x1000.jpg) | **Design:** KQ<br>**Card #:** [Professor's Research \[Professor Magnolia\] (Full Art)](https://www.tcgplayer.com/product/208509)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.99 |
 
 
 
@@ -10046,7 +19997,6 @@ Unique designs: **728**
 
 
 
-| ![Design KS\|300](https://tcgplayer-cdn.tcgplayer.com/product/208482_in_1000x1000.jpg) | **Design:** KS<br>**Card #:** [Bede (Full Art)](https://www.tcgplayer.com/product/208482)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.88 |
 
 
 
@@ -10078,7 +20028,169 @@ Unique designs: **728**
 
 
 
-| ![Design KT\|300](https://tcgplayer-cdn.tcgplayer.com/product/208478_in_1000x1000.jpg) | **Design:** KT<br>**Card #:** [Cramorant V (Full Art)](https://www.tcgplayer.com/product/208478)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.21 |
+
+
+| ![Design KR\|300](https://tcgplayer-cdn.tcgplayer.com/product/208496_in_1000x1000.jpg) | **Design:** KR<br>**Card #:** [Marnie (Full Art)](https://www.tcgplayer.com/product/208496)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KS\|300](https://tcgplayer-cdn.tcgplayer.com/product/208482_in_1000x1000.jpg) | **Design:** KS<br>**Card #:** [Bede (Full Art)](https://www.tcgplayer.com/product/208482)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KT\|300](https://tcgplayer-cdn.tcgplayer.com/product/208478_in_1000x1000.jpg) | **Design:** KT<br>**Card #:** [Cramorant V (Full Art)](https://www.tcgplayer.com/product/208478)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10142,7 +20254,6 @@ Unique designs: **728**
 
 
 
-| ![Design KV\|300](https://tcgplayer-cdn.tcgplayer.com/product/208451_in_1000x1000.jpg) | **Design:** KV<br>**Card #:** [Zamazenta V (Full Art)](https://www.tcgplayer.com/product/208451)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.84 |
 
 
 
@@ -10174,7 +20285,104 @@ Unique designs: **728**
 
 
 
-| ![Design KW\|300](https://tcgplayer-cdn.tcgplayer.com/product/208449_in_1000x1000.jpg) | **Design:** KW<br>**Card #:** [Zacian V (Full Art)](https://www.tcgplayer.com/product/208449)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.51 |
+
+| ![Design KV\|300](https://tcgplayer-cdn.tcgplayer.com/product/208451_in_1000x1000.jpg) | **Design:** KV<br>**Card #:** [Zamazenta V (Full Art)](https://www.tcgplayer.com/product/208451)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KW\|300](https://tcgplayer-cdn.tcgplayer.com/product/208449_in_1000x1000.jpg) | **Design:** KW<br>**Card #:** [Zacian V (Full Art)](https://www.tcgplayer.com/product/208449)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10238,7 +20446,71 @@ Unique designs: **728**
 
 
 
-| ![Design KY\|300](https://tcgplayer-cdn.tcgplayer.com/product/208424_in_1000x1000.jpg) | **Design:** KY<br>**Card #:** [Stonjourner V (Full Art)](https://www.tcgplayer.com/product/208424)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design KY\|300](https://tcgplayer-cdn.tcgplayer.com/product/208424_in_1000x1000.jpg) | **Design:** KY<br>**Card #:** [Stonjourner V (Full Art)](https://www.tcgplayer.com/product/208424)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10302,6 +20574,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LA\|300](https://tcgplayer-cdn.tcgplayer.com/product/208400_in_1000x1000.jpg) | **Design:** LA<br>**Card #:** [Indeedee V (Full Art)](https://www.tcgplayer.com/product/208400)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.05 |
 
 
@@ -10334,7 +20638,6 @@ Unique designs: **728**
 
 
 
-| ![Design LB\|300](https://tcgplayer-cdn.tcgplayer.com/product/208395_in_1000x1000.jpg) | **Design:** LB<br>**Card #:** [Wobbuffet V (Full Art)](https://www.tcgplayer.com/product/208395)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.99 |
 
 
 
@@ -10366,7 +20669,104 @@ Unique designs: **728**
 
 
 
-| ![Design LC\|300](https://tcgplayer-cdn.tcgplayer.com/product/208385_in_1000x1000.jpg) | **Design:** LC<br>**Card #:** [Dhelmise V (Full Art)](https://www.tcgplayer.com/product/208385)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.06 |
+
+| ![Design LB\|300](https://tcgplayer-cdn.tcgplayer.com/product/208395_in_1000x1000.jpg) | **Design:** LB<br>**Card #:** [Wobbuffet V (Full Art)](https://www.tcgplayer.com/product/208395)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LC\|300](https://tcgplayer-cdn.tcgplayer.com/product/208385_in_1000x1000.jpg) | **Design:** LC<br>**Card #:** [Dhelmise V (Full Art)](https://www.tcgplayer.com/product/208385)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10430,7 +20830,71 @@ Unique designs: **728**
 
 
 
-| ![Design LE\|300](https://tcgplayer-cdn.tcgplayer.com/product/208364_in_1000x1000.jpg) | **Design:** LE<br>**Card #:** [Lapras V (Full Art)](https://www.tcgplayer.com/product/208364)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LE\|300](https://tcgplayer-cdn.tcgplayer.com/product/208364_in_1000x1000.jpg) | **Design:** LE<br>**Card #:** [Lapras V (Full Art)](https://www.tcgplayer.com/product/208364)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10494,7 +20958,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LG\|300](https://tcgplayer-cdn.tcgplayer.com/product/201979_in_1000x1000.jpg) | **Design:** LG<br>**Card #:** [N's Resolve (Full Art)](https://www.tcgplayer.com/product/201979)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $122.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10558,7 +21086,6 @@ Unique designs: **728**
 
 
 
-| ![Design LI\|300](https://tcgplayer-cdn.tcgplayer.com/product/201640_in_1000x1000.jpg) | **Design:** LI<br>**Card #:** [Volcarona GX (Full Art)](https://www.tcgplayer.com/product/201640)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.45 |
 
 
 
@@ -10590,7 +21117,8 @@ Unique designs: **728**
 
 
 
-| ![Design LJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201347_in_1000x1000.jpg) | **Design:** LJ<br>**Card #:** [Roller Skater (Full Art)](https://www.tcgplayer.com/product/201347)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.09 |
+
+| ![Design LI\|300](https://tcgplayer-cdn.tcgplayer.com/product/201640_in_1000x1000.jpg) | **Design:** LI<br>**Card #:** [Volcarona GX (Full Art)](https://www.tcgplayer.com/product/201640)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.35 |
 
 
 
@@ -10622,7 +21150,135 @@ Unique designs: **728**
 
 
 
-| ![Design LK\|300](https://tcgplayer-cdn.tcgplayer.com/product/201346_in_1000x1000.jpg) | **Design:** LK<br>**Card #:** [Red & Blue (Full Art)](https://www.tcgplayer.com/product/201346)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $212.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201347_in_1000x1000.jpg) | **Design:** LJ<br>**Card #:** [Roller Skater (Full Art)](https://www.tcgplayer.com/product/201347)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LK\|300](https://tcgplayer-cdn.tcgplayer.com/product/201346_in_1000x1000.jpg) | **Design:** LK<br>**Card #:** [Red & Blue (Full Art)](https://www.tcgplayer.com/product/201346)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $213.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10686,7 +21342,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LM\|300](https://tcgplayer-cdn.tcgplayer.com/product/201344_in_1000x1000.jpg) | **Design:** LM<br>**Card #:** [Lillie's Full Force (Full Art)](https://www.tcgplayer.com/product/201344)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $187.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10750,7 +21470,71 @@ Unique designs: **728**
 
 
 
-| ![Design LO\|300](https://tcgplayer-cdn.tcgplayer.com/product/201342_in_1000x1000.jpg) | **Design:** LO<br>**Card #:** [Cynthia & Caitlin (Full Art)](https://www.tcgplayer.com/product/201342)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $213.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LO\|300](https://tcgplayer-cdn.tcgplayer.com/product/201342_in_1000x1000.jpg) | **Design:** LO<br>**Card #:** [Cynthia & Caitlin (Full Art)](https://www.tcgplayer.com/product/201342)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $213.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10814,7 +21598,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201340_in_1000x1000.jpg) | **Design:** LQ<br>**Card #:** [Naganadel & Guzzlord GX (Full Art)](https://www.tcgplayer.com/product/201340)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10878,7 +21726,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LS\|300](https://tcgplayer-cdn.tcgplayer.com/product/201338_in_1000x1000.jpg) | **Design:** LS<br>**Card #:** [Arceus & Dialga & Palkia GX (Alternate Full Art)](https://www.tcgplayer.com/product/201338)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $584.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -10942,7 +21854,71 @@ Unique designs: **728**
 
 
 
-| ![Design LU\|300](https://tcgplayer-cdn.tcgplayer.com/product/201336_in_1000x1000.jpg) | **Design:** LU<br>**Card #:** [Alolan Persian GX (Full Art)](https://www.tcgplayer.com/product/201336)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LU\|300](https://tcgplayer-cdn.tcgplayer.com/product/201336_in_1000x1000.jpg) | **Design:** LU<br>**Card #:** [Alolan Persian GX (Full Art)](https://www.tcgplayer.com/product/201336)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11006,7 +21982,71 @@ Unique designs: **728**
 
 
 
-| ![Design LW\|300](https://tcgplayer-cdn.tcgplayer.com/product/201334_in_1000x1000.jpg) | **Design:** LW<br>**Card #:** [Blastoise & Piplup GX (Alternate Full Art)](https://www.tcgplayer.com/product/201334)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $511.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LW\|300](https://tcgplayer-cdn.tcgplayer.com/product/201334_in_1000x1000.jpg) | **Design:** LW<br>**Card #:** [Blastoise & Piplup GX (Alternate Full Art)](https://www.tcgplayer.com/product/201334)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $517.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11070,6 +22110,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design LY\|300](https://tcgplayer-cdn.tcgplayer.com/product/201332_in_1000x1000.jpg) | **Design:** LY<br>**Card #:** [Charizard & Braixen GX (Full Art)](https://www.tcgplayer.com/product/201332)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $88.53 |
 
 
@@ -11102,7 +22174,71 @@ Unique designs: **728**
 
 
 
-| ![Design LZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201331_in_1000x1000.jpg) | **Design:** LZ<br>**Card #:** [Vileplume GX (Full Art)](https://www.tcgplayer.com/product/201331)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $141.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design LZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/201331_in_1000x1000.jpg) | **Design:** LZ<br>**Card #:** [Vileplume GX (Full Art)](https://www.tcgplayer.com/product/201331)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $141.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11166,7 +22302,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MB\|300](https://tcgplayer-cdn.tcgplayer.com/product/201307_in_1000x1000.jpg) | **Design:** MB<br>**Card #:** [Silvally GX (Full Art)](https://www.tcgplayer.com/product/201307)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11230,7 +22430,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MD\|300](https://tcgplayer-cdn.tcgplayer.com/product/201285_in_1000x1000.jpg) | **Design:** MD<br>**Card #:** [Mega Lopunny & Jigglypuff GX (Full Art)](https://www.tcgplayer.com/product/201285)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11294,6 +22558,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MF\|300](https://tcgplayer-cdn.tcgplayer.com/product/201250_in_1000x1000.jpg) | **Design:** MF<br>**Card #:** [Solgaleo & Lunala GX (Full Art)](https://www.tcgplayer.com/product/201250)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $325.84 |
 
 
@@ -11326,7 +22622,6 @@ Unique designs: **728**
 
 
 
-| ![Design MG\|300](https://tcgplayer-cdn.tcgplayer.com/product/197732_in_1000x1000.jpg) | **Design:** MG<br>**Card #:** [Jessie & James (Full Art)](https://www.tcgplayer.com/product/197732)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $56.61 |
 
 
 
@@ -11358,7 +22653,8 @@ Unique designs: **728**
 
 
 
-| ![Design MH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197730_in_1000x1000.jpg) | **Design:** MH<br>**Card #:** [Giovanni's Exile (Full Art)](https://www.tcgplayer.com/product/197730)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.30 |
+
+| ![Design MG\|300](https://tcgplayer-cdn.tcgplayer.com/product/197732_in_1000x1000.jpg) | **Design:** MG<br>**Card #:** [Jessie & James (Full Art)](https://www.tcgplayer.com/product/197732)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.10 |
 
 
 
@@ -11390,7 +22686,135 @@ Unique designs: **728**
 
 
 
-| ![Design MI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197726_in_1000x1000.jpg) | **Design:** MI<br>**Card #:** [Moltres & Zapdos & Articuno GX (Full Art)](https://www.tcgplayer.com/product/197726)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design MH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197730_in_1000x1000.jpg) | **Design:** MH<br>**Card #:** [Giovanni's Exile (Full Art)](https://www.tcgplayer.com/product/197730)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design MI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197726_in_1000x1000.jpg) | **Design:** MI<br>**Card #:** [Moltres & Zapdos & Articuno GX (Full Art)](https://www.tcgplayer.com/product/197726)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11454,7 +22878,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MK\|300](https://tcgplayer-cdn.tcgplayer.com/product/195296_in_1000x1000.jpg) | **Design:** MK<br>**Card #:** [Misty's Favor (Full Art)](https://www.tcgplayer.com/product/195296)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $377.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11518,7 +23006,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MM\|300](https://tcgplayer-cdn.tcgplayer.com/product/195294_in_1000x1000.jpg) | **Design:** MM<br>**Card #:** [Coach Trainer (Full Art)](https://www.tcgplayer.com/product/195294)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11582,7 +23134,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MO\|300](https://tcgplayer-cdn.tcgplayer.com/product/195292_in_1000x1000.jpg) | **Design:** MO<br>**Card #:** [Blue's Tactics (Full Art)](https://www.tcgplayer.com/product/195292)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $60.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11646,7 +23262,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/195159_in_1000x1000.jpg) | **Design:** MQ<br>**Card #:** [Naganadel GX (Full Art)](https://www.tcgplayer.com/product/195159)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11710,7 +23390,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MS\|300](https://tcgplayer-cdn.tcgplayer.com/product/195139_in_1000x1000.jpg) | **Design:** MS<br>**Card #:** [Garchomp & Giratina GX (Full Art)](https://www.tcgplayer.com/product/195139)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $62.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11774,6 +23518,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MU\|300](https://tcgplayer-cdn.tcgplayer.com/product/195089_in_1000x1000.jpg) | **Design:** MU<br>**Card #:** [Mega Sableye & Tyranitar GX (Full Art)](https://www.tcgplayer.com/product/195089)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $47.21 |
 
 
@@ -11806,7 +23582,71 @@ Unique designs: **728**
 
 
 
-| ![Design MV\|300](https://tcgplayer-cdn.tcgplayer.com/product/195053_in_1000x1000.jpg) | **Design:** MV<br>**Card #:** [Aerodactyl GX (Full Art)](https://www.tcgplayer.com/product/195053)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design MV\|300](https://tcgplayer-cdn.tcgplayer.com/product/195053_in_1000x1000.jpg) | **Design:** MV<br>**Card #:** [Aerodactyl GX (Full Art)](https://www.tcgplayer.com/product/195053)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11870,7 +23710,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MX\|300](https://tcgplayer-cdn.tcgplayer.com/product/194998_in_1000x1000.jpg) | **Design:** MX<br>**Card #:** [Mewtwo & Mew GX (Full Art)](https://www.tcgplayer.com/product/194998)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $235.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11934,7 +23838,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design MZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/194978_in_1000x1000.jpg) | **Design:** MZ<br>**Card #:** [Raichu & Alolan Raichu GX (Full Art)](https://www.tcgplayer.com/product/194978)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $55.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -11998,7 +23966,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NB\|300](https://tcgplayer-cdn.tcgplayer.com/product/194955_in_1000x1000.jpg) | **Design:** NB<br>**Card #:** [Slowpoke & Psyduck GX (Alternate Full Art)](https://www.tcgplayer.com/product/194955)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $408.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12062,6 +24094,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ND\|300](https://tcgplayer-cdn.tcgplayer.com/product/194942_in_1000x1000.jpg) | **Design:** ND<br>**Card #:** [Heatran GX (Full Art)](https://www.tcgplayer.com/product/194942)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.50 |
 
 
@@ -12094,7 +24158,71 @@ Unique designs: **728**
 
 
 
-| ![Design NE\|300](https://tcgplayer-cdn.tcgplayer.com/product/194917_in_1000x1000.jpg) | **Design:** NE<br>**Card #:** [Rowlet & Alolan Exeggutor GX (Alternate Full Art)](https://www.tcgplayer.com/product/194917)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $139.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NE\|300](https://tcgplayer-cdn.tcgplayer.com/product/194917_in_1000x1000.jpg) | **Design:** NE<br>**Card #:** [Rowlet & Alolan Exeggutor GX (Alternate Full Art)](https://www.tcgplayer.com/product/194917)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $139.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12158,7 +24286,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NG\|300](https://tcgplayer-cdn.tcgplayer.com/product/189320_in_1000x1000.jpg) | **Design:** NG<br>**Card #:** [Celesteela GX (Full Art)](https://www.tcgplayer.com/product/189320)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12222,6 +24414,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NI\|300](https://tcgplayer-cdn.tcgplayer.com/product/189316_in_1000x1000.jpg) | **Design:** NI<br>**Card #:** [Gardevoir & Sylveon GX (205) (Alternate Full Art)](https://www.tcgplayer.com/product/189316)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $672.21 |
 
 
@@ -12254,7 +24478,71 @@ Unique designs: **728**
 
 
 
-| ![Design NJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189315_in_1000x1000.jpg) | **Design:** NJ<br>**Card #:** [Gardevoir & Sylveon GX (204) (Full Art)](https://www.tcgplayer.com/product/189315)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $134.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189315_in_1000x1000.jpg) | **Design:** NJ<br>**Card #:** [Gardevoir & Sylveon GX (204) (Full Art)](https://www.tcgplayer.com/product/189315)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $136.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12318,6 +24606,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NL\|300](https://tcgplayer-cdn.tcgplayer.com/product/189310_in_1000x1000.jpg) | **Design:** NL<br>**Card #:** [Greninja & Zoroark GX (201) (Alternate Full Art)](https://www.tcgplayer.com/product/189310)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $393.14 |
 
 
@@ -12350,7 +24670,71 @@ Unique designs: **728**
 
 
 
-| ![Design NM\|300](https://tcgplayer-cdn.tcgplayer.com/product/189309_in_1000x1000.jpg) | **Design:** NM<br>**Card #:** [Greninja & Zoroark GX (200) (Full Art)](https://www.tcgplayer.com/product/189309)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $72.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NM\|300](https://tcgplayer-cdn.tcgplayer.com/product/189309_in_1000x1000.jpg) | **Design:** NM<br>**Card #:** [Greninja & Zoroark GX (200) (Full Art)](https://www.tcgplayer.com/product/189309)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $72.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12414,7 +24798,6 @@ Unique designs: **728**
 
 
 
-| ![Design NO\|300](https://tcgplayer-cdn.tcgplayer.com/product/189307_in_1000x1000.jpg) | **Design:** NO<br>**Card #:** [Marshadow & Machamp GX (198) (Full Art)](https://www.tcgplayer.com/product/189307)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.76 |
 
 
 
@@ -12446,7 +24829,8 @@ Unique designs: **728**
 
 
 
-| ![Design NP\|300](https://tcgplayer-cdn.tcgplayer.com/product/189306_in_1000x1000.jpg) | **Design:** NP<br>**Card #:** [Muk & Alolan Muk GX (197) (Full Art)](https://www.tcgplayer.com/product/189306)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.15 |
+
+| ![Design NO\|300](https://tcgplayer-cdn.tcgplayer.com/product/189307_in_1000x1000.jpg) | **Design:** NO<br>**Card #:** [Marshadow & Machamp GX (198) (Full Art)](https://www.tcgplayer.com/product/189307)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.79 |
 
 
 
@@ -12478,7 +24862,135 @@ Unique designs: **728**
 
 
 
-| ![Design NQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189305_in_1000x1000.jpg) | **Design:** NQ<br>**Card #:** [Muk & Alolan Muk GX (196) (Full Art)](https://www.tcgplayer.com/product/189305)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NP\|300](https://tcgplayer-cdn.tcgplayer.com/product/189306_in_1000x1000.jpg) | **Design:** NP<br>**Card #:** [Muk & Alolan Muk GX (197) (Full Art)](https://www.tcgplayer.com/product/189306)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189305_in_1000x1000.jpg) | **Design:** NQ<br>**Card #:** [Muk & Alolan Muk GX (196) (Full Art)](https://www.tcgplayer.com/product/189305)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12542,7 +25054,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NS\|300](https://tcgplayer-cdn.tcgplayer.com/product/189303_in_1000x1000.jpg) | **Design:** NS<br>**Card #:** [Pheromosa & Buzzwole GX (191) (Full Art)](https://www.tcgplayer.com/product/189303)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12606,7 +25182,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NU\|300](https://tcgplayer-cdn.tcgplayer.com/product/189293_in_1000x1000.jpg) | **Design:** NU<br>**Card #:** [Red's Challenge (Full Art)](https://www.tcgplayer.com/product/189293)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $156.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12670,7 +25310,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NW\|300](https://tcgplayer-cdn.tcgplayer.com/product/189282_in_1000x1000.jpg) | **Design:** NW<br>**Card #:** [Koga's Trap (Full Art)](https://www.tcgplayer.com/product/189282)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $35.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12734,6 +25438,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design NY\|300](https://tcgplayer-cdn.tcgplayer.com/product/189278_in_1000x1000.jpg) | **Design:** NY<br>**Card #:** [Green's Exploration (Full Art)](https://www.tcgplayer.com/product/189278)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.62 |
 
 
@@ -12766,7 +25502,71 @@ Unique designs: **728**
 
 
 
-| ![Design NZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189250_in_1000x1000.jpg) | **Design:** NZ<br>**Card #:** [Persian GX (Full Art)](https://www.tcgplayer.com/product/189250)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design NZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/189250_in_1000x1000.jpg) | **Design:** NZ<br>**Card #:** [Persian GX (Full Art)](https://www.tcgplayer.com/product/189250)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12830,6 +25630,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OB\|300](https://tcgplayer-cdn.tcgplayer.com/product/189208_in_1000x1000.jpg) | **Design:** OB<br>**Card #:** [Honchkrow GX (Full Art)](https://www.tcgplayer.com/product/189208)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.81 |
 
 
@@ -12862,7 +25694,6 @@ Unique designs: **728**
 
 
 
-| ![Design OC\|300](https://tcgplayer-cdn.tcgplayer.com/product/189158_in_1000x1000.jpg) | **Design:** OC<br>**Card #:** [Dedenne GX (Full Art)](https://www.tcgplayer.com/product/189158)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.25 |
 
 
 
@@ -12894,7 +25725,8 @@ Unique designs: **728**
 
 
 
-| ![Design OD\|300](https://tcgplayer-cdn.tcgplayer.com/product/189051_in_1000x1000.jpg) | **Design:** OD<br>**Card #:** [Venomoth GX (Full Art)](https://www.tcgplayer.com/product/189051)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.54 |
+
+| ![Design OC\|300](https://tcgplayer-cdn.tcgplayer.com/product/189158_in_1000x1000.jpg) | **Design:** OC<br>**Card #:** [Dedenne GX (Full Art)](https://www.tcgplayer.com/product/189158)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.30 |
 
 
 
@@ -12926,7 +25758,135 @@ Unique designs: **728**
 
 
 
-| ![Design OE\|300](https://tcgplayer-cdn.tcgplayer.com/product/183964_in_1000x1000.jpg) | **Design:** OE<br>**Card #:** [Magikarp & Wailord GX (Alternate Full Art)](https://www.tcgplayer.com/product/183964)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $968.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OD\|300](https://tcgplayer-cdn.tcgplayer.com/product/189051_in_1000x1000.jpg) | **Design:** OD<br>**Card #:** [Venomoth GX (Full Art)](https://www.tcgplayer.com/product/189051)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OE\|300](https://tcgplayer-cdn.tcgplayer.com/product/183964_in_1000x1000.jpg) | **Design:** OE<br>**Card #:** [Magikarp & Wailord GX (Alternate Full Art)](https://www.tcgplayer.com/product/183964)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $984.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -12990,6 +25950,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OG\|300](https://tcgplayer-cdn.tcgplayer.com/product/183958_in_1000x1000.jpg) | **Design:** OG<br>**Card #:** [Sabrina's Suggestion (Full Art)](https://www.tcgplayer.com/product/183958)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $225.88 |
 
 
@@ -13022,7 +26014,71 @@ Unique designs: **728**
 
 
 
-| ![Design OH\|300](https://tcgplayer-cdn.tcgplayer.com/product/183952_in_1000x1000.jpg) | **Design:** OH<br>**Card #:** [Nita (Full Art)](https://www.tcgplayer.com/product/183952)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OH\|300](https://tcgplayer-cdn.tcgplayer.com/product/183952_in_1000x1000.jpg) | **Design:** OH<br>**Card #:** [Nita (Full Art)](https://www.tcgplayer.com/product/183952)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13086,7 +26142,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/183948_in_1000x1000.jpg) | **Design:** OJ<br>**Card #:** [Morgan (Full Art)](https://www.tcgplayer.com/product/183948)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13150,7 +26270,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OL\|300](https://tcgplayer-cdn.tcgplayer.com/product/183940_in_1000x1000.jpg) | **Design:** OL<br>**Card #:** [Ingo & Emmet (Full Art)](https://www.tcgplayer.com/product/183940)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13214,7 +26398,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ON\|300](https://tcgplayer-cdn.tcgplayer.com/product/183933_in_1000x1000.jpg) | **Design:** ON<br>**Card #:** [Erika's Hospitality (Full Art)](https://www.tcgplayer.com/product/183933)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $146.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13278,7 +26526,6 @@ Unique designs: **728**
 
 
 
-| ![Design OP\|300](https://tcgplayer-cdn.tcgplayer.com/product/183925_in_1000x1000.jpg) | **Design:** OP<br>**Card #:** [Brock's Grit (Full Art)](https://www.tcgplayer.com/product/183925)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.63 |
 
 
 
@@ -13310,7 +26557,8 @@ Unique designs: **728**
 
 
 
-| ![Design OQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/183908_in_1000x1000.jpg) | **Design:** OQ<br>**Card #:** [Eevee & Snorlax GX (Full Art)](https://www.tcgplayer.com/product/183908)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $251.35 |
+
+| ![Design OP\|300](https://tcgplayer-cdn.tcgplayer.com/product/183925_in_1000x1000.jpg) | **Design:** OP<br>**Card #:** [Brock's Grit (Full Art)](https://www.tcgplayer.com/product/183925)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.42 |
 
 
 
@@ -13342,7 +26590,135 @@ Unique designs: **728**
 
 
 
-| ![Design OR\|300](https://tcgplayer-cdn.tcgplayer.com/product/183899_in_1000x1000.jpg) | **Design:** OR<br>**Card #:** [Latias & Latios GX (Alternate Full Art)](https://www.tcgplayer.com/product/183899)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4,766.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/183908_in_1000x1000.jpg) | **Design:** OQ<br>**Card #:** [Eevee & Snorlax GX (Full Art)](https://www.tcgplayer.com/product/183908)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $250.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OR\|300](https://tcgplayer-cdn.tcgplayer.com/product/183899_in_1000x1000.jpg) | **Design:** OR<br>**Card #:** [Latias & Latios GX (Alternate Full Art)](https://www.tcgplayer.com/product/183899)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4,141.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13406,7 +26782,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OT\|300](https://tcgplayer-cdn.tcgplayer.com/product/183889_in_1000x1000.jpg) | **Design:** OT<br>**Card #:** [Cobalion GX (Full Art)](https://www.tcgplayer.com/product/183889)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13470,7 +26910,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OV\|300](https://tcgplayer-cdn.tcgplayer.com/product/183875_in_1000x1000.jpg) | **Design:** OV<br>**Card #:** [Hoopa GX (Full Art)](https://www.tcgplayer.com/product/183875)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13534,7 +27038,71 @@ Unique designs: **728**
 
 
 
-| ![Design OX\|300](https://tcgplayer-cdn.tcgplayer.com/product/183829_in_1000x1000.jpg) | **Design:** OX<br>**Card #:** [Gengar & Mimikyu GX (Full Art)](https://www.tcgplayer.com/product/183829)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $424.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design OX\|300](https://tcgplayer-cdn.tcgplayer.com/product/183829_in_1000x1000.jpg) | **Design:** OX<br>**Card #:** [Gengar & Mimikyu GX (Full Art)](https://www.tcgplayer.com/product/183829)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $426.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13598,6 +27166,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design OZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/183805_in_1000x1000.jpg) | **Design:** OZ<br>**Card #:** [Pikachu & Zekrom GX (Full Art)](https://www.tcgplayer.com/product/183805)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $178.07 |
 
 
@@ -13630,7 +27230,71 @@ Unique designs: **728**
 
 
 
-| ![Design PA\|300](https://tcgplayer-cdn.tcgplayer.com/product/183771_in_1000x1000.jpg) | **Design:** PA<br>**Card #:** [Celebi & Venusaur GX (Full Art)](https://www.tcgplayer.com/product/183771)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PA\|300](https://tcgplayer-cdn.tcgplayer.com/product/183771_in_1000x1000.jpg) | **Design:** PA<br>**Card #:** [Celebi & Venusaur GX (Full Art)](https://www.tcgplayer.com/product/183771)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $68.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13694,7 +27358,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PC\|300](https://tcgplayer-cdn.tcgplayer.com/product/179024_in_1000x1000.jpg) | **Design:** PC<br>**Card #:** [Professor Elm's Lecture (Full Art)](https://www.tcgplayer.com/product/179024)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $190.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13758,7 +27486,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PE\|300](https://tcgplayer-cdn.tcgplayer.com/product/179016_in_1000x1000.jpg) | **Design:** PE<br>**Card #:** [Mina (Full Art)](https://www.tcgplayer.com/product/179016)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $88.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13822,7 +27614,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PG\|300](https://tcgplayer-cdn.tcgplayer.com/product/179009_in_1000x1000.jpg) | **Design:** PG<br>**Card #:** [Kahili (Full Art)](https://www.tcgplayer.com/product/179009)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $54.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13886,7 +27742,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PI\|300](https://tcgplayer-cdn.tcgplayer.com/product/178981_in_1000x1000.jpg) | **Design:** PI<br>**Card #:** [Lugia GX (Full Art)](https://www.tcgplayer.com/product/178981)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $145.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -13950,7 +27870,71 @@ Unique designs: **728**
 
 
 
-| ![Design PK\|300](https://tcgplayer-cdn.tcgplayer.com/product/178950_in_1000x1000.jpg) | **Design:** PK<br>**Card #:** [Alolan Ninetales GX (Full Art)](https://www.tcgplayer.com/product/178950)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $47.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PK\|300](https://tcgplayer-cdn.tcgplayer.com/product/178950_in_1000x1000.jpg) | **Design:** PK<br>**Card #:** [Alolan Ninetales GX (Full Art)](https://www.tcgplayer.com/product/178950)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $48.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14014,7 +27998,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PM\|300](https://tcgplayer-cdn.tcgplayer.com/product/178935_in_1000x1000.jpg) | **Design:** PM<br>**Card #:** [Tyranitar GX (Full Art)](https://www.tcgplayer.com/product/178935)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14078,7 +28126,71 @@ Unique designs: **728**
 
 
 
-| ![Design PO\|300](https://tcgplayer-cdn.tcgplayer.com/product/178896_in_1000x1000.jpg) | **Design:** PO<br>**Card #:** [Zeraora GX (Full Art)](https://www.tcgplayer.com/product/178896)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PO\|300](https://tcgplayer-cdn.tcgplayer.com/product/178896_in_1000x1000.jpg) | **Design:** PO<br>**Card #:** [Zeraora GX (Full Art)](https://www.tcgplayer.com/product/178896)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $46.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14142,7 +28254,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/178858_in_1000x1000.jpg) | **Design:** PQ<br>**Card #:** [Blacephalon GX (Full Art)](https://www.tcgplayer.com/product/178858)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $46.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14206,7 +28382,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PS\|300](https://tcgplayer-cdn.tcgplayer.com/product/178836_in_1000x1000.jpg) | **Design:** PS<br>**Card #:** [Virizion GX (Full Art)](https://www.tcgplayer.com/product/178836)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14270,6 +28510,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PU\|300](https://tcgplayer-cdn.tcgplayer.com/product/178815_in_1000x1000.jpg) | **Design:** PU<br>**Card #:** [Shuckle GX (Full Art)](https://www.tcgplayer.com/product/178815)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.74 |
 
 
@@ -14302,7 +28574,71 @@ Unique designs: **728**
 
 
 
-| ![Design PV\|300](https://tcgplayer-cdn.tcgplayer.com/product/175500_in_1000x1000.jpg) | **Design:** PV<br>**Card #:** [Zinnia (Full Art)](https://www.tcgplayer.com/product/175500)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design PV\|300](https://tcgplayer-cdn.tcgplayer.com/product/175500_in_1000x1000.jpg) | **Design:** PV<br>**Card #:** [Zinnia (Full Art)](https://www.tcgplayer.com/product/175500)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14366,7 +28702,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PX\|300](https://tcgplayer-cdn.tcgplayer.com/product/175498_in_1000x1000.jpg) | **Design:** PX<br>**Card #:** [Altaria GX (Full Art)](https://www.tcgplayer.com/product/175498)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14430,6 +28830,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design PZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/175496_in_1000x1000.jpg) | **Design:** PZ<br>**Card #:** [Kingdra GX (Full Art)](https://www.tcgplayer.com/product/175496)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.45 |
 
 
@@ -14462,7 +28894,6 @@ Unique designs: **728**
 
 
 
-| ![Design QA\|300](https://tcgplayer-cdn.tcgplayer.com/product/175495_in_1000x1000.jpg) | **Design:** QA<br>**Card #:** [Reshiram GX (Full Art)](https://www.tcgplayer.com/product/175495)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.63 |
 
 
 
@@ -14494,7 +28925,104 @@ Unique designs: **728**
 
 
 
-| ![Design QB\|300](https://tcgplayer-cdn.tcgplayer.com/product/171020_in_1000x1000.jpg) | **Design:** QB<br>**Card #:** [Underground Expedition (Full Art)](https://www.tcgplayer.com/product/171020)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.24 |
+
+| ![Design QA\|300](https://tcgplayer-cdn.tcgplayer.com/product/175495_in_1000x1000.jpg) | **Design:** QA<br>**Card #:** [Reshiram GX (Full Art)](https://www.tcgplayer.com/product/175495)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QB\|300](https://tcgplayer-cdn.tcgplayer.com/product/171020_in_1000x1000.jpg) | **Design:** QB<br>**Card #:** [Underground Expedition (Full Art)](https://www.tcgplayer.com/product/171020)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14558,7 +29086,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QD\|300](https://tcgplayer-cdn.tcgplayer.com/product/171018_in_1000x1000.jpg) | **Design:** QD<br>**Card #:** [Tate & Liza (Full Art)](https://www.tcgplayer.com/product/171018)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14622,6 +29214,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QF\|300](https://tcgplayer-cdn.tcgplayer.com/product/171016_in_1000x1000.jpg) | **Design:** QF<br>**Card #:** [Lisia (Full Art)](https://www.tcgplayer.com/product/171016)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $202.87 |
 
 
@@ -14654,7 +29278,71 @@ Unique designs: **728**
 
 
 
-| ![Design QG\|300](https://tcgplayer-cdn.tcgplayer.com/product/171015_in_1000x1000.jpg) | **Design:** QG<br>**Card #:** [Copycat (Full Art)](https://www.tcgplayer.com/product/171015)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QG\|300](https://tcgplayer-cdn.tcgplayer.com/product/171015_in_1000x1000.jpg) | **Design:** QG<br>**Card #:** [Copycat (Full Art)](https://www.tcgplayer.com/product/171015)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14718,6 +29406,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QI\|300](https://tcgplayer-cdn.tcgplayer.com/product/171013_in_1000x1000.jpg) | **Design:** QI<br>**Card #:** [Apricorn Maker (Full Art)](https://www.tcgplayer.com/product/171013)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.70 |
 
 
@@ -14750,7 +29470,6 @@ Unique designs: **728**
 
 
 
-| ![Design QJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/170937_in_1000x1000.jpg) | **Design:** QJ<br>**Card #:** [Rayquaza GX (Full Art)](https://www.tcgplayer.com/product/170937)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $183.55 |
 
 
 
@@ -14782,7 +29501,104 @@ Unique designs: **728**
 
 
 
-| ![Design QK\|300](https://tcgplayer-cdn.tcgplayer.com/product/170928_in_1000x1000.jpg) | **Design:** QK<br>**Card #:** [Stakataka GX (Full Art)](https://www.tcgplayer.com/product/170928)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.10 |
+
+| ![Design QJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/170937_in_1000x1000.jpg) | **Design:** QJ<br>**Card #:** [Rayquaza GX (Full Art)](https://www.tcgplayer.com/product/170937)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $182.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QK\|300](https://tcgplayer-cdn.tcgplayer.com/product/170928_in_1000x1000.jpg) | **Design:** QK<br>**Card #:** [Stakataka GX (Full Art)](https://www.tcgplayer.com/product/170928)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14846,7 +29662,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QM\|300](https://tcgplayer-cdn.tcgplayer.com/product/170888_in_1000x1000.jpg) | **Design:** QM<br>**Card #:** [Banette GX (Full Art)](https://www.tcgplayer.com/product/170888)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14910,7 +29790,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QO\|300](https://tcgplayer-cdn.tcgplayer.com/product/170866_in_1000x1000.jpg) | **Design:** QO<br>**Card #:** [Electrode GX (Full Art)](https://www.tcgplayer.com/product/170866)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -14974,7 +29918,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/170842_in_1000x1000.jpg) | **Design:** QQ<br>**Card #:** [Blaziken GX (Full Art)](https://www.tcgplayer.com/product/170842)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15038,6 +30046,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QS\|300](https://tcgplayer-cdn.tcgplayer.com/product/165783_in_1000x1000.jpg) | **Design:** QS<br>**Card #:** [Crasher Wake (Full Art)](https://www.tcgplayer.com/product/165783)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.56 |
 
 
@@ -15070,7 +30110,71 @@ Unique designs: **728**
 
 
 
-| ![Design QT\|300](https://tcgplayer-cdn.tcgplayer.com/product/165780_in_1000x1000.jpg) | **Design:** QT<br>**Card #:** [Lucario GX (Full Art)](https://www.tcgplayer.com/product/165780)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $37.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QT\|300](https://tcgplayer-cdn.tcgplayer.com/product/165780_in_1000x1000.jpg) | **Design:** QT<br>**Card #:** [Lucario GX (Full Art)](https://www.tcgplayer.com/product/165780)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15134,7 +30238,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design QV\|300](https://tcgplayer-cdn.tcgplayer.com/product/165769_in_1000x1000.jpg) | **Design:** QV<br>**Card #:** [Diantha (Full Art)](https://www.tcgplayer.com/product/165769)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15198,7 +30366,71 @@ Unique designs: **728**
 
 
 
-| ![Design QX\|300](https://tcgplayer-cdn.tcgplayer.com/product/165756_in_1000x1000.jpg) | **Design:** QX<br>**Card #:** [Ultra Necrozma GX (Full Art)](https://www.tcgplayer.com/product/165756)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QX\|300](https://tcgplayer-cdn.tcgplayer.com/product/165756_in_1000x1000.jpg) | **Design:** QX<br>**Card #:** [Ultra Necrozma GX (Full Art)](https://www.tcgplayer.com/product/165756)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15262,7 +30494,71 @@ Unique designs: **728**
 
 
 
-| ![Design QZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/165739_in_1000x1000.jpg) | **Design:** QZ<br>**Card #:** [Dialga GX (Full Art)](https://www.tcgplayer.com/product/165739)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design QZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/165739_in_1000x1000.jpg) | **Design:** QZ<br>**Card #:** [Dialga GX (Full Art)](https://www.tcgplayer.com/product/165739)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15326,7 +30622,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RB\|300](https://tcgplayer-cdn.tcgplayer.com/product/165726_in_1000x1000.jpg) | **Design:** RB<br>**Card #:** [Zygarde GX (Full Art)](https://www.tcgplayer.com/product/165726)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15390,7 +30750,6 @@ Unique designs: **728**
 
 
 
-| ![Design RD\|300](https://tcgplayer-cdn.tcgplayer.com/product/165674_in_1000x1000.jpg) | **Design:** RD<br>**Card #:** [Greninja GX (Full Art)](https://www.tcgplayer.com/product/165674)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.75 |
 
 
 
@@ -15422,7 +30781,8 @@ Unique designs: **728**
 
 
 
-| ![Design RE\|300](https://tcgplayer-cdn.tcgplayer.com/product/165668_in_1000x1000.jpg) | **Design:** RE<br>**Card #:** [Palkia GX (Full Art)](https://www.tcgplayer.com/product/165668)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.14 |
+
+| ![Design RD\|300](https://tcgplayer-cdn.tcgplayer.com/product/165674_in_1000x1000.jpg) | **Design:** RD<br>**Card #:** [Greninja GX (Full Art)](https://www.tcgplayer.com/product/165674)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.32 |
 
 
 
@@ -15454,7 +30814,135 @@ Unique designs: **728**
 
 
 
-| ![Design RF\|300](https://tcgplayer-cdn.tcgplayer.com/product/157772_in_1000x1000.jpg) | **Design:** RF<br>**Card #:** [Volkner (Full Art)](https://www.tcgplayer.com/product/157772)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RE\|300](https://tcgplayer-cdn.tcgplayer.com/product/165668_in_1000x1000.jpg) | **Design:** RE<br>**Card #:** [Palkia GX (Full Art)](https://www.tcgplayer.com/product/165668)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RF\|300](https://tcgplayer-cdn.tcgplayer.com/product/157772_in_1000x1000.jpg) | **Design:** RF<br>**Card #:** [Volkner (Full Art)](https://www.tcgplayer.com/product/157772)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15518,7 +31006,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RH\|300](https://tcgplayer-cdn.tcgplayer.com/product/157770_in_1000x1000.jpg) | **Design:** RH<br>**Card #:** [Mars (Full Art)](https://www.tcgplayer.com/product/157770)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $56.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15582,7 +31134,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/157768_in_1000x1000.jpg) | **Design:** RJ<br>**Card #:** [Looker (Full Art)](https://www.tcgplayer.com/product/157768)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15646,7 +31262,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RL\|300](https://tcgplayer-cdn.tcgplayer.com/product/157766_in_1000x1000.jpg) | **Design:** RL<br>**Card #:** [Lana (Full Art)](https://www.tcgplayer.com/product/157766)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15710,7 +31390,71 @@ Unique designs: **728**
 
 
 
-| ![Design RN\|300](https://tcgplayer-cdn.tcgplayer.com/product/157764_in_1000x1000.jpg) | **Design:** RN<br>**Card #:** [Cynthia (Full Art)](https://www.tcgplayer.com/product/157764)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $225.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RN\|300](https://tcgplayer-cdn.tcgplayer.com/product/157764_in_1000x1000.jpg) | **Design:** RN<br>**Card #:** [Cynthia (Full Art)](https://www.tcgplayer.com/product/157764)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $225.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15774,6 +31518,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RP\|300](https://tcgplayer-cdn.tcgplayer.com/product/157762_in_1000x1000.jpg) | **Design:** RP<br>**Card #:** [Dialga GX (Full Art)](https://www.tcgplayer.com/product/157762)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.64 |
 
 
@@ -15806,7 +31582,71 @@ Unique designs: **728**
 
 
 
-| ![Design RQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/157761_in_1000x1000.jpg) | **Design:** RQ<br>**Card #:** [Dusk Mane Necrozma GX (Full Art)](https://www.tcgplayer.com/product/157761)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/157761_in_1000x1000.jpg) | **Design:** RQ<br>**Card #:** [Dusk Mane Necrozma GX (Full Art)](https://www.tcgplayer.com/product/157761)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15870,7 +31710,71 @@ Unique designs: **728**
 
 
 
-| ![Design RS\|300](https://tcgplayer-cdn.tcgplayer.com/product/157759_in_1000x1000.jpg) | **Design:** RS<br>**Card #:** [Dawn Wings Necrozma GX (Full Art)](https://www.tcgplayer.com/product/157759)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design RS\|300](https://tcgplayer-cdn.tcgplayer.com/product/157759_in_1000x1000.jpg) | **Design:** RS<br>**Card #:** [Dawn Wings Necrozma GX (Full Art)](https://www.tcgplayer.com/product/157759)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15934,7 +31838,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RU\|300](https://tcgplayer-cdn.tcgplayer.com/product/157757_in_1000x1000.jpg) | **Design:** RU<br>**Card #:** [Glaceon GX (Full Art)](https://www.tcgplayer.com/product/157757)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $48.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -15998,7 +31966,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RW\|300](https://tcgplayer-cdn.tcgplayer.com/product/157755_in_1000x1000.jpg) | **Design:** RW<br>**Card #:** [Leafeon GX (Full Art)](https://www.tcgplayer.com/product/157755)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16062,7 +32094,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design RY\|300](https://tcgplayer-cdn.tcgplayer.com/product/149143_in_1000x1000.jpg) | **Design:** RY<br>**Card #:** [Lusamine (Full Art)](https://www.tcgplayer.com/product/149143)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $42.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16126,7 +32222,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SA\|300](https://tcgplayer-cdn.tcgplayer.com/product/149140_in_1000x1000.jpg) | **Design:** SA<br>**Card #:** [Silvally GX (Full Art)](https://www.tcgplayer.com/product/149140)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16190,7 +32350,71 @@ Unique designs: **728**
 
 
 
-| ![Design SC\|300](https://tcgplayer-cdn.tcgplayer.com/product/149136_in_1000x1000.jpg) | **Design:** SC<br>**Card #:** [Kartana GX (Full Art)](https://www.tcgplayer.com/product/149136)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SC\|300](https://tcgplayer-cdn.tcgplayer.com/product/149136_in_1000x1000.jpg) | **Design:** SC<br>**Card #:** [Kartana GX (Full Art)](https://www.tcgplayer.com/product/149136)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16254,7 +32478,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SE\|300](https://tcgplayer-cdn.tcgplayer.com/product/149132_in_1000x1000.jpg) | **Design:** SE<br>**Card #:** [Buzzwole GX (Full Art)](https://www.tcgplayer.com/product/149132)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16318,7 +32606,71 @@ Unique designs: **728**
 
 
 
-| ![Design SG\|300](https://tcgplayer-cdn.tcgplayer.com/product/149128_in_1000x1000.jpg) | **Design:** SG<br>**Card #:** [Alolan Golem GX (Full Art)](https://www.tcgplayer.com/product/149128)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SG\|300](https://tcgplayer-cdn.tcgplayer.com/product/149128_in_1000x1000.jpg) | **Design:** SG<br>**Card #:** [Alolan Golem GX (Full Art)](https://www.tcgplayer.com/product/149128)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16382,6 +32734,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SI\|300](https://tcgplayer-cdn.tcgplayer.com/product/146736_in_1000x1000.jpg) | **Design:** SI<br>**Card #:** [Entei GX (Full Art)](https://www.tcgplayer.com/product/146736)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.88 |
 
 
@@ -16414,7 +32798,71 @@ Unique designs: **728**
 
 
 
-| ![Design SJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/146731_in_1000x1000.jpg) | **Design:** SJ<br>**Card #:** [Pokemon Breeder (Full Art)](https://www.tcgplayer.com/product/146731)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/146731_in_1000x1000.jpg) | **Design:** SJ<br>**Card #:** [Pokemon Breeder (Full Art)](https://www.tcgplayer.com/product/146731)<br>**Set:** Shining Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16478,6 +32926,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SL\|300](https://tcgplayer-cdn.tcgplayer.com/product/138641_in_1000x1000.jpg) | **Design:** SL<br>**Card #:** [Lycanroc GX (Full Art)](https://www.tcgplayer.com/product/138641)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.75 |
 
 
@@ -16510,7 +32990,71 @@ Unique designs: **728**
 
 
 
-| ![Design SM\|300](https://tcgplayer-cdn.tcgplayer.com/product/138638_in_1000x1000.jpg) | **Design:** SM<br>**Card #:** [Tapu Bulu GX (Full Art)](https://www.tcgplayer.com/product/138638)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SM\|300](https://tcgplayer-cdn.tcgplayer.com/product/138638_in_1000x1000.jpg) | **Design:** SM<br>**Card #:** [Tapu Bulu GX (Full Art)](https://www.tcgplayer.com/product/138638)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16574,7 +33118,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SO\|300](https://tcgplayer-cdn.tcgplayer.com/product/138619_in_1000x1000.jpg) | **Design:** SO<br>**Card #:** [Sophocles (Full Art)](https://www.tcgplayer.com/product/138619)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16638,7 +33246,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/138613_in_1000x1000.jpg) | **Design:** SQ<br>**Card #:** [Kiawe (Full Art)](https://www.tcgplayer.com/product/138613)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16702,7 +33374,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SS\|300](https://tcgplayer-cdn.tcgplayer.com/product/138609_in_1000x1000.jpg) | **Design:** SS<br>**Card #:** [Acerola (Full Art)](https://www.tcgplayer.com/product/138609)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16766,7 +33502,71 @@ Unique designs: **728**
 
 
 
-| ![Design SU\|300](https://tcgplayer-cdn.tcgplayer.com/product/138586_in_1000x1000.jpg) | **Design:** SU<br>**Card #:** [Gardevoir GX (Full Art)](https://www.tcgplayer.com/product/138586)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SU\|300](https://tcgplayer-cdn.tcgplayer.com/product/138586_in_1000x1000.jpg) | **Design:** SU<br>**Card #:** [Gardevoir GX (Full Art)](https://www.tcgplayer.com/product/138586)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16830,7 +33630,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SW\|300](https://tcgplayer-cdn.tcgplayer.com/product/138573_in_1000x1000.jpg) | **Design:** SW<br>**Card #:** [Alolan Muk GX (Full Art)](https://www.tcgplayer.com/product/138573)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16894,6 +33758,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design SY\|300](https://tcgplayer-cdn.tcgplayer.com/product/138549_in_1000x1000.jpg) | **Design:** SY<br>**Card #:** [Machamp GX (Full Art)](https://www.tcgplayer.com/product/138549)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.52 |
 
 
@@ -16926,7 +33822,71 @@ Unique designs: **728**
 
 
 
-| ![Design SZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/138546_in_1000x1000.jpg) | **Design:** SZ<br>**Card #:** [Necrozma GX (Full Art)](https://www.tcgplayer.com/product/138546)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design SZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/138546_in_1000x1000.jpg) | **Design:** SZ<br>**Card #:** [Necrozma GX (Full Art)](https://www.tcgplayer.com/product/138546)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -16990,7 +33950,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TB\|300](https://tcgplayer-cdn.tcgplayer.com/product/138504_in_1000x1000.jpg) | **Design:** TB<br>**Card #:** [Salazzle GX (Full Art)](https://www.tcgplayer.com/product/138504)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17054,7 +34078,6 @@ Unique designs: **728**
 
 
 
-| ![Design TD\|300](https://tcgplayer-cdn.tcgplayer.com/product/138295_in_1000x1000.jpg) | **Design:** TD<br>**Card #:** [Golisopod GX (Full Art)](https://www.tcgplayer.com/product/138295)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.10 |
 
 
 
@@ -17086,7 +34109,104 @@ Unique designs: **728**
 
 
 
-| ![Design TE\|300](https://tcgplayer-cdn.tcgplayer.com/product/131053_in_1000x1000.jpg) | **Design:** TE<br>**Card #:** [Mallow (Full Art)](https://www.tcgplayer.com/product/131053)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.00 |
+
+| ![Design TD\|300](https://tcgplayer-cdn.tcgplayer.com/product/138295_in_1000x1000.jpg) | **Design:** TD<br>**Card #:** [Golisopod GX (Full Art)](https://www.tcgplayer.com/product/138295)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TE\|300](https://tcgplayer-cdn.tcgplayer.com/product/131053_in_1000x1000.jpg) | **Design:** TE<br>**Card #:** [Mallow (Full Art)](https://www.tcgplayer.com/product/131053)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17150,7 +34270,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TG\|300](https://tcgplayer-cdn.tcgplayer.com/product/131051_in_1000x1000.jpg) | **Design:** TG<br>**Card #:** [Hala (Full Art)](https://www.tcgplayer.com/product/131051)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17214,6 +34398,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TI\|300](https://tcgplayer-cdn.tcgplayer.com/product/131017_in_1000x1000.jpg) | **Design:** TI<br>**Card #:** [Kommo-o GX (Full Art)](https://www.tcgplayer.com/product/131017)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.95 |
 
 
@@ -17246,7 +34462,71 @@ Unique designs: **728**
 
 
 
-| ![Design TJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/131007_in_1000x1000.jpg) | **Design:** TJ<br>**Card #:** [Sylveon GX (Full Art)](https://www.tcgplayer.com/product/131007)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $71.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/131007_in_1000x1000.jpg) | **Design:** TJ<br>**Card #:** [Sylveon GX (Full Art)](https://www.tcgplayer.com/product/131007)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $71.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17310,7 +34590,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TL\|300](https://tcgplayer-cdn.tcgplayer.com/product/130985_in_1000x1000.jpg) | **Design:** TL<br>**Card #:** [Lycanroc GX (Full Art)](https://www.tcgplayer.com/product/130985)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17374,7 +34718,71 @@ Unique designs: **728**
 
 
 
-| ![Design TN\|300](https://tcgplayer-cdn.tcgplayer.com/product/130964_in_1000x1000.jpg) | **Design:** TN<br>**Card #:** [Toxapex GX (Full Art)](https://www.tcgplayer.com/product/130964)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TN\|300](https://tcgplayer-cdn.tcgplayer.com/product/130964_in_1000x1000.jpg) | **Design:** TN<br>**Card #:** [Toxapex GX (Full Art)](https://www.tcgplayer.com/product/130964)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17438,7 +34846,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TP\|300](https://tcgplayer-cdn.tcgplayer.com/product/130948_in_1000x1000.jpg) | **Design:** TP<br>**Card #:** [Vikavolt GX (Full Art)](https://www.tcgplayer.com/product/130948)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17502,7 +34974,6 @@ Unique designs: **728**
 
 
 
-| ![Design TR\|300](https://tcgplayer-cdn.tcgplayer.com/product/130921_in_1000x1000.jpg) | **Design:** TR<br>**Card #:** [Alolan Ninetales GX (Full Art)](https://www.tcgplayer.com/product/130921)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.22 |
 
 
 
@@ -17534,7 +35005,8 @@ Unique designs: **728**
 
 
 
-| ![Design TS\|300](https://tcgplayer-cdn.tcgplayer.com/product/130765_in_1000x1000.jpg) | **Design:** TS<br>**Card #:** [Turtonator GX (Full Art)](https://www.tcgplayer.com/product/130765)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.63 |
+
+| ![Design TR\|300](https://tcgplayer-cdn.tcgplayer.com/product/130921_in_1000x1000.jpg) | **Design:** TR<br>**Card #:** [Alolan Ninetales GX (Full Art)](https://www.tcgplayer.com/product/130921)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.41 |
 
 
 
@@ -17566,7 +35038,135 @@ Unique designs: **728**
 
 
 
-| ![Design TT\|300](https://tcgplayer-cdn.tcgplayer.com/product/127021_in_1000x1000.jpg) | **Design:** TT<br>**Card #:** [Team Skull Grunt (Full Art)](https://www.tcgplayer.com/product/127021)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TS\|300](https://tcgplayer-cdn.tcgplayer.com/product/130765_in_1000x1000.jpg) | **Design:** TS<br>**Card #:** [Turtonator GX (Full Art)](https://www.tcgplayer.com/product/130765)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TT\|300](https://tcgplayer-cdn.tcgplayer.com/product/127021_in_1000x1000.jpg) | **Design:** TT<br>**Card #:** [Team Skull Grunt (Full Art)](https://www.tcgplayer.com/product/127021)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17630,6 +35230,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design TV\|300](https://tcgplayer-cdn.tcgplayer.com/product/127019_in_1000x1000.jpg) | **Design:** TV<br>**Card #:** [Lillie (Full Art)](https://www.tcgplayer.com/product/127019)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $37.51 |
 
 
@@ -17662,7 +35294,6 @@ Unique designs: **728**
 
 
 
-| ![Design TW\|300](https://tcgplayer-cdn.tcgplayer.com/product/127018_in_1000x1000.jpg) | **Design:** TW<br>**Card #:** [Ilima (Full Art)](https://www.tcgplayer.com/product/127018)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.26 |
 
 
 
@@ -17694,7 +35325,8 @@ Unique designs: **728**
 
 
 
-| ![Design TX\|300](https://tcgplayer-cdn.tcgplayer.com/product/127017_in_1000x1000.jpg) | **Design:** TX<br>**Card #:** [Gumshoos GX (Full Art)](https://www.tcgplayer.com/product/127017)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.28 |
+
+| ![Design TW\|300](https://tcgplayer-cdn.tcgplayer.com/product/127018_in_1000x1000.jpg) | **Design:** TW<br>**Card #:** [Ilima (Full Art)](https://www.tcgplayer.com/product/127018)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.25 |
 
 
 
@@ -17726,7 +35358,135 @@ Unique designs: **728**
 
 
 
-| ![Design TY\|300](https://tcgplayer-cdn.tcgplayer.com/product/127016_in_1000x1000.jpg) | **Design:** TY<br>**Card #:** [Tauros GX (Full Art)](https://www.tcgplayer.com/product/127016)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TX\|300](https://tcgplayer-cdn.tcgplayer.com/product/127017_in_1000x1000.jpg) | **Design:** TX<br>**Card #:** [Gumshoos GX (Full Art)](https://www.tcgplayer.com/product/127017)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design TY\|300](https://tcgplayer-cdn.tcgplayer.com/product/127016_in_1000x1000.jpg) | **Design:** TY<br>**Card #:** [Tauros GX (Full Art)](https://www.tcgplayer.com/product/127016)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17790,7 +35550,71 @@ Unique designs: **728**
 
 
 
-| ![Design UA\|300](https://tcgplayer-cdn.tcgplayer.com/product/127014_in_1000x1000.jpg) | **Design:** UA<br>**Card #:** [Umbreon GX (Full Art)](https://www.tcgplayer.com/product/127014)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UA\|300](https://tcgplayer-cdn.tcgplayer.com/product/127014_in_1000x1000.jpg) | **Design:** UA<br>**Card #:** [Umbreon GX (Full Art)](https://www.tcgplayer.com/product/127014)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17854,7 +35678,6 @@ Unique designs: **728**
 
 
 
-| ![Design UC\|300](https://tcgplayer-cdn.tcgplayer.com/product/127012_in_1000x1000.jpg) | **Design:** UC<br>**Card #:** [Espeon GX (Full Art)](https://www.tcgplayer.com/product/127012)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.94 |
 
 
 
@@ -17886,7 +35709,8 @@ Unique designs: **728**
 
 
 
-| ![Design UD\|300](https://tcgplayer-cdn.tcgplayer.com/product/127011_in_1000x1000.jpg) | **Design:** UD<br>**Card #:** [Lapras GX (Full Art)](https://www.tcgplayer.com/product/127011)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.16 |
+
+| ![Design UC\|300](https://tcgplayer-cdn.tcgplayer.com/product/127012_in_1000x1000.jpg) | **Design:** UC<br>**Card #:** [Espeon GX (Full Art)](https://www.tcgplayer.com/product/127012)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.09 |
 
 
 
@@ -17918,7 +35742,135 @@ Unique designs: **728**
 
 
 
-| ![Design UE\|300](https://tcgplayer-cdn.tcgplayer.com/product/127010_in_1000x1000.jpg) | **Design:** UE<br>**Card #:** [Lurantis GX (Full Art)](https://www.tcgplayer.com/product/127010)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UD\|300](https://tcgplayer-cdn.tcgplayer.com/product/127011_in_1000x1000.jpg) | **Design:** UD<br>**Card #:** [Lapras GX (Full Art)](https://www.tcgplayer.com/product/127011)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UE\|300](https://tcgplayer-cdn.tcgplayer.com/product/127010_in_1000x1000.jpg) | **Design:** UE<br>**Card #:** [Lurantis GX (Full Art)](https://www.tcgplayer.com/product/127010)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -17982,7 +35934,71 @@ Unique designs: **728**
 
 
 
-| ![Design UG\|300](https://tcgplayer-cdn.tcgplayer.com/product/124120_in_1000x1000.jpg) | **Design:** UG<br>**Card #:** [Brock's Grit (Full Art)](https://www.tcgplayer.com/product/124120)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UG\|300](https://tcgplayer-cdn.tcgplayer.com/product/124120_in_1000x1000.jpg) | **Design:** UG<br>**Card #:** [Brock's Grit (Full Art)](https://www.tcgplayer.com/product/124120)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18046,7 +36062,71 @@ Unique designs: **728**
 
 
 
-| ![Design UI\|300](https://tcgplayer-cdn.tcgplayer.com/product/124118_in_1000x1000.jpg) | **Design:** UI<br>**Card #:** [M Pidgeot EX (Full Art)](https://www.tcgplayer.com/product/124118)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UI\|300](https://tcgplayer-cdn.tcgplayer.com/product/124118_in_1000x1000.jpg) | **Design:** UI<br>**Card #:** [M Pidgeot EX (Full Art)](https://www.tcgplayer.com/product/124118)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18110,7 +36190,6 @@ Unique designs: **728**
 
 
 
-| ![Design UK\|300](https://tcgplayer-cdn.tcgplayer.com/product/124116_in_1000x1000.jpg) | **Design:** UK<br>**Card #:** [Mewtwo EX (Full Art)](https://www.tcgplayer.com/product/124116)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $47.89 |
 
 
 
@@ -18142,7 +36221,104 @@ Unique designs: **728**
 
 
 
-| ![Design UL\|300](https://tcgplayer-cdn.tcgplayer.com/product/124115_in_1000x1000.jpg) | **Design:** UL<br>**Card #:** [M Blastoise EX (Full Art)](https://www.tcgplayer.com/product/124115)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $66.73 |
+
+| ![Design UK\|300](https://tcgplayer-cdn.tcgplayer.com/product/124116_in_1000x1000.jpg) | **Design:** UK<br>**Card #:** [Mewtwo EX (Full Art)](https://www.tcgplayer.com/product/124116)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $47.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UL\|300](https://tcgplayer-cdn.tcgplayer.com/product/124115_in_1000x1000.jpg) | **Design:** UL<br>**Card #:** [M Blastoise EX (Full Art)](https://www.tcgplayer.com/product/124115)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $66.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18206,7 +36382,71 @@ Unique designs: **728**
 
 
 
-| ![Design UN\|300](https://tcgplayer-cdn.tcgplayer.com/product/124113_in_1000x1000.jpg) | **Design:** UN<br>**Card #:** [M Venusaur EX (Full Art)](https://www.tcgplayer.com/product/124113)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UN\|300](https://tcgplayer-cdn.tcgplayer.com/product/124113_in_1000x1000.jpg) | **Design:** UN<br>**Card #:** [M Venusaur EX (Full Art)](https://www.tcgplayer.com/product/124113)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18270,6 +36510,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UP\|300](https://tcgplayer-cdn.tcgplayer.com/product/121236_in_1000x1000.jpg) | **Design:** UP<br>**Card #:** [M Gardevoir EX (Full Art)](https://www.tcgplayer.com/product/121236)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.76 |
 
 
@@ -18302,7 +36574,71 @@ Unique designs: **728**
 
 
 
-| ![Design UQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/121235_in_1000x1000.jpg) | **Design:** UQ<br>**Card #:** [Gardevoir EX (Full Art)](https://www.tcgplayer.com/product/121235)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/121235_in_1000x1000.jpg) | **Design:** UQ<br>**Card #:** [Gardevoir EX (Full Art)](https://www.tcgplayer.com/product/121235)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18366,6 +36702,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design US\|300](https://tcgplayer-cdn.tcgplayer.com/product/121233_in_1000x1000.jpg) | **Design:** US<br>**Card #:** [M Steelix EX (Full Art)](https://www.tcgplayer.com/product/121233)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.36 |
 
 
@@ -18398,7 +36766,71 @@ Unique designs: **728**
 
 
 
-| ![Design UT\|300](https://tcgplayer-cdn.tcgplayer.com/product/121232_in_1000x1000.jpg) | **Design:** UT<br>**Card #:** [Steelix EX (Full Art)](https://www.tcgplayer.com/product/121232)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UT\|300](https://tcgplayer-cdn.tcgplayer.com/product/121232_in_1000x1000.jpg) | **Design:** UT<br>**Card #:** [Steelix EX (Full Art)](https://www.tcgplayer.com/product/121232)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18462,6 +36894,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design UV\|300](https://tcgplayer-cdn.tcgplayer.com/product/117895_in_1000x1000.jpg) | **Design:** UV<br>**Card #:** [Altaria EX (Full Art)](https://www.tcgplayer.com/product/117895)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.51 |
 
 
@@ -18494,7 +36958,71 @@ Unique designs: **728**
 
 
 
-| ![Design UW\|300](https://tcgplayer-cdn.tcgplayer.com/product/117894_in_1000x1000.jpg) | **Design:** UW<br>**Card #:** [Kingdra EX (Full Art)](https://www.tcgplayer.com/product/117894)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UW\|300](https://tcgplayer-cdn.tcgplayer.com/product/117894_in_1000x1000.jpg) | **Design:** UW<br>**Card #:** [Kingdra EX (Full Art)](https://www.tcgplayer.com/product/117894)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18558,7 +37086,71 @@ Unique designs: **728**
 
 
 
-| ![Design UY\|300](https://tcgplayer-cdn.tcgplayer.com/product/117892_in_1000x1000.jpg) | **Design:** UY<br>**Card #:** [Genesect EX (Full Art)](https://www.tcgplayer.com/product/117892)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design UY\|300](https://tcgplayer-cdn.tcgplayer.com/product/117892_in_1000x1000.jpg) | **Design:** UY<br>**Card #:** [Genesect EX (Full Art)](https://www.tcgplayer.com/product/117892)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18622,6 +37214,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VA\|300](https://tcgplayer-cdn.tcgplayer.com/product/117890_in_1000x1000.jpg) | **Design:** VA<br>**Card #:** [M Alakazam EX (Full Art)](https://www.tcgplayer.com/product/117890)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $78.66 |
 
 
@@ -18654,7 +37278,71 @@ Unique designs: **728**
 
 
 
-| ![Design VB\|300](https://tcgplayer-cdn.tcgplayer.com/product/117889_in_1000x1000.jpg) | **Design:** VB<br>**Card #:** [Alakazam EX (Full Art)](https://www.tcgplayer.com/product/117889)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VB\|300](https://tcgplayer-cdn.tcgplayer.com/product/117889_in_1000x1000.jpg) | **Design:** VB<br>**Card #:** [Alakazam EX (Full Art)](https://www.tcgplayer.com/product/117889)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18718,7 +37406,71 @@ Unique designs: **728**
 
 
 
-| ![Design VD\|300](https://tcgplayer-cdn.tcgplayer.com/product/117884_in_1000x1000.jpg) | **Design:** VD<br>**Card #:** [Team Rocket's Handiwork (Full Art)](https://www.tcgplayer.com/product/117884)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VD\|300](https://tcgplayer-cdn.tcgplayer.com/product/117884_in_1000x1000.jpg) | **Design:** VD<br>**Card #:** [Team Rocket's Handiwork (Full Art)](https://www.tcgplayer.com/product/117884)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18782,7 +37534,71 @@ Unique designs: **728**
 
 
 
-| ![Design VF\|300](https://tcgplayer-cdn.tcgplayer.com/product/113772_in_1000x1000.jpg) | **Design:** VF<br>**Card #:** [Gardevoir EX (Full Art)](https://www.tcgplayer.com/product/113772)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $95.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VF\|300](https://tcgplayer-cdn.tcgplayer.com/product/113772_in_1000x1000.jpg) | **Design:** VF<br>**Card #:** [Gardevoir EX (Full Art)](https://www.tcgplayer.com/product/113772)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $95.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18846,7 +37662,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VH\|300](https://tcgplayer-cdn.tcgplayer.com/product/113764_in_1000x1000.jpg) | **Design:** VH<br>**Card #:** [Sylveon EX (Full Art)](https://www.tcgplayer.com/product/113764)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $189.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18910,7 +37790,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/111643_in_1000x1000.jpg) | **Design:** VJ<br>**Card #:** [Ho-Oh EX (Full Art)](https://www.tcgplayer.com/product/111643)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $76.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -18974,7 +37918,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VL\|300](https://tcgplayer-cdn.tcgplayer.com/product/111564_in_1000x1000.jpg) | **Design:** VL<br>**Card #:** [Scizor EX (Full Art)](https://www.tcgplayer.com/product/111564)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19038,7 +38046,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VN\|300](https://tcgplayer-cdn.tcgplayer.com/product/111558_in_1000x1000.jpg) | **Design:** VN<br>**Card #:** [Espeon EX (Full Art)](https://www.tcgplayer.com/product/111558)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $84.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19102,7 +38174,71 @@ Unique designs: **728**
 
 
 
-| ![Design VP\|300](https://tcgplayer-cdn.tcgplayer.com/product/111533_in_1000x1000.jpg) | **Design:** VP<br>**Card #:** [M Gyarados EX (Full Art)](https://www.tcgplayer.com/product/111533)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $130.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VP\|300](https://tcgplayer-cdn.tcgplayer.com/product/111533_in_1000x1000.jpg) | **Design:** VP<br>**Card #:** [M Gyarados EX (Full Art)](https://www.tcgplayer.com/product/111533)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $129.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19166,7 +38302,71 @@ Unique designs: **728**
 
 
 
-| ![Design VR\|300](https://tcgplayer-cdn.tcgplayer.com/product/107281_in_1000x1000.jpg) | **Design:** VR<br>**Card #:** [Giovanni's Scheme (Full Art)](https://www.tcgplayer.com/product/107281)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VR\|300](https://tcgplayer-cdn.tcgplayer.com/product/107281_in_1000x1000.jpg) | **Design:** VR<br>**Card #:** [Giovanni's Scheme (Full Art)](https://www.tcgplayer.com/product/107281)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19230,7 +38430,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VT\|300](https://tcgplayer-cdn.tcgplayer.com/product/107279_in_1000x1000.jpg) | **Design:** VT<br>**Card #:** [M Mewtwo EX (160 Full Art)](https://www.tcgplayer.com/product/107279)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $140.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19294,7 +38558,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design VV\|300](https://tcgplayer-cdn.tcgplayer.com/product/107277_in_1000x1000.jpg) | **Design:** VV<br>**Card #:** [Mewtwo EX (157 Full Art)](https://www.tcgplayer.com/product/107277)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $84.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19358,7 +38686,71 @@ Unique designs: **728**
 
 
 
-| ![Design VX\|300](https://tcgplayer-cdn.tcgplayer.com/product/107275_in_1000x1000.jpg) | **Design:** VX<br>**Card #:** [M Glalie EX (Full Art)](https://www.tcgplayer.com/product/107275)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VX\|300](https://tcgplayer-cdn.tcgplayer.com/product/107275_in_1000x1000.jpg) | **Design:** VX<br>**Card #:** [M Glalie EX (Full Art)](https://www.tcgplayer.com/product/107275)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19422,7 +38814,71 @@ Unique designs: **728**
 
 
 
-| ![Design VZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/107273_in_1000x1000.jpg) | **Design:** VZ<br>**Card #:** [M Houndoom EX (Full Art)](https://www.tcgplayer.com/product/107273)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design VZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/107273_in_1000x1000.jpg) | **Design:** VZ<br>**Card #:** [M Houndoom EX (Full Art)](https://www.tcgplayer.com/product/107273)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $60.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19486,7 +38942,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WB\|300](https://tcgplayer-cdn.tcgplayer.com/product/101520_in_1000x1000.jpg) | **Design:** WB<br>**Card #:** [M Rayquaza EX (Shiny Full Art)](https://www.tcgplayer.com/product/101520)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1,102.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19550,7 +39070,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WD\|300](https://tcgplayer-cdn.tcgplayer.com/product/101518_in_1000x1000.jpg) | **Design:** WD<br>**Card #:** [Primal Kyogre EX (Shiny Full Art)](https://www.tcgplayer.com/product/101518)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $416.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19614,7 +39198,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WF\|300](https://tcgplayer-cdn.tcgplayer.com/product/101516_in_1000x1000.jpg) | **Design:** WF<br>**Card #:** [Lugia EX (94 Full Art)](https://www.tcgplayer.com/product/101516)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $307.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19678,7 +39326,71 @@ Unique designs: **728**
 
 
 
-| ![Design WH\|300](https://tcgplayer-cdn.tcgplayer.com/product/101514_in_1000x1000.jpg) | **Design:** WH<br>**Card #:** [M Tyranitar EX (92 Full Art)](https://www.tcgplayer.com/product/101514)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $117.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design WH\|300](https://tcgplayer-cdn.tcgplayer.com/product/101514_in_1000x1000.jpg) | **Design:** WH<br>**Card #:** [M Tyranitar EX (92 Full Art)](https://www.tcgplayer.com/product/101514)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $117.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19742,6 +39454,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/101512_in_1000x1000.jpg) | **Design:** WJ<br>**Card #:** [Machamp EX (90 Full Art)](https://www.tcgplayer.com/product/101512)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.63 |
 
 
@@ -19774,7 +39518,71 @@ Unique designs: **728**
 
 
 
-| ![Design WK\|300](https://tcgplayer-cdn.tcgplayer.com/product/101511_in_1000x1000.jpg) | **Design:** WK<br>**Card #:** [Hoopa EX (89 Full Art)](https://www.tcgplayer.com/product/101511)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design WK\|300](https://tcgplayer-cdn.tcgplayer.com/product/101511_in_1000x1000.jpg) | **Design:** WK<br>**Card #:** [Hoopa EX (89 Full Art)](https://www.tcgplayer.com/product/101511)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19838,7 +39646,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WM\|300](https://tcgplayer-cdn.tcgplayer.com/product/101509_in_1000x1000.jpg) | **Design:** WM<br>**Card #:** [Ampharos EX (87 Full Art)](https://www.tcgplayer.com/product/101509)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $86.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19902,7 +39774,71 @@ Unique designs: **728**
 
 
 
-| ![Design WO\|300](https://tcgplayer-cdn.tcgplayer.com/product/101507_in_1000x1000.jpg) | **Design:** WO<br>**Card #:** [Sceptile EX (84 Full Art)](https://www.tcgplayer.com/product/101507)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design WO\|300](https://tcgplayer-cdn.tcgplayer.com/product/101507_in_1000x1000.jpg) | **Design:** WO<br>**Card #:** [Sceptile EX (84 Full Art)](https://www.tcgplayer.com/product/101507)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -19966,7 +39902,6 @@ Unique designs: **728**
 
 
 
-| ![Design WQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/98144_in_1000x1000.jpg) | **Design:** WQ<br>**Card #:** [Winona (108 Full Art)](https://www.tcgplayer.com/product/98144)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $37.00 |
 
 
 
@@ -19998,7 +39933,104 @@ Unique designs: **728**
 
 
 
-| ![Design WR\|300](https://tcgplayer-cdn.tcgplayer.com/product/98143_in_1000x1000.jpg) | **Design:** WR<br>**Card #:** [Wally (107 Full Art)](https://www.tcgplayer.com/product/98143)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.11 |
+
+| ![Design WQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/98144_in_1000x1000.jpg) | **Design:** WQ<br>**Card #:** [Winona (108 Full Art)](https://www.tcgplayer.com/product/98144)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $37.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design WR\|300](https://tcgplayer-cdn.tcgplayer.com/product/98143_in_1000x1000.jpg) | **Design:** WR<br>**Card #:** [Wally (107 Full Art)](https://www.tcgplayer.com/product/98143)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20062,6 +40094,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WT\|300](https://tcgplayer-cdn.tcgplayer.com/product/98141_in_1000x1000.jpg) | **Design:** WT<br>**Card #:** [M Rayquaza EX (105 Full Art)](https://www.tcgplayer.com/product/98141)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $718.47 |
 
 
@@ -20094,7 +40158,71 @@ Unique designs: **728**
 
 
 
-| ![Design WU\|300](https://tcgplayer-cdn.tcgplayer.com/product/98140_in_1000x1000.jpg) | **Design:** WU<br>**Card #:** [Rayquaza EX (104 Full Art)](https://www.tcgplayer.com/product/98140)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $327.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design WU\|300](https://tcgplayer-cdn.tcgplayer.com/product/98140_in_1000x1000.jpg) | **Design:** WU<br>**Card #:** [Rayquaza EX (104 Full Art)](https://www.tcgplayer.com/product/98140)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $324.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20158,7 +40286,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WW\|300](https://tcgplayer-cdn.tcgplayer.com/product/98138_in_1000x1000.jpg) | **Design:** WW<br>**Card #:** [M Latios EX (102 Full Art)](https://www.tcgplayer.com/product/98138)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $100.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20222,7 +40414,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design WY\|300](https://tcgplayer-cdn.tcgplayer.com/product/98136_in_1000x1000.jpg) | **Design:** WY<br>**Card #:** [M Gallade EX (100 Full Art)](https://www.tcgplayer.com/product/98136)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20286,7 +40542,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XA\|300](https://tcgplayer-cdn.tcgplayer.com/product/98134_in_1000x1000.jpg) | **Design:** XA<br>**Card #:** [Thundurus EX (98 Full Art)](https://www.tcgplayer.com/product/98134)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20350,7 +40670,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XC\|300](https://tcgplayer-cdn.tcgplayer.com/product/96057_in_1000x1000.jpg) | **Design:** XC<br>**Card #:** [Professor Birch's Observations (159 Full Art)](https://www.tcgplayer.com/product/96057)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20414,7 +40798,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XE\|300](https://tcgplayer-cdn.tcgplayer.com/product/96055_in_1000x1000.jpg) | **Design:** XE<br>**Card #:** [Archie's Ace in the Hole (157 Full Art)](https://www.tcgplayer.com/product/96055)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $25.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20478,7 +40926,6 @@ Unique designs: **728**
 
 
 
-| ![Design XG\|300](https://tcgplayer-cdn.tcgplayer.com/product/96053_in_1000x1000.jpg) | **Design:** XG<br>**Card #:** [Gardevoir EX (155 Full Art)](https://www.tcgplayer.com/product/96053)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $76.16 |
 
 
 
@@ -20510,7 +40957,104 @@ Unique designs: **728**
 
 
 
-| ![Design XH\|300](https://tcgplayer-cdn.tcgplayer.com/product/96052_in_1000x1000.jpg) | **Design:** XH<br>**Card #:** [M Aggron EX (154 Full Art)](https://www.tcgplayer.com/product/96052)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $93.09 |
+
+| ![Design XG\|300](https://tcgplayer-cdn.tcgplayer.com/product/96053_in_1000x1000.jpg) | **Design:** XG<br>**Card #:** [Gardevoir EX (155 Full Art)](https://www.tcgplayer.com/product/96053)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $76.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design XH\|300](https://tcgplayer-cdn.tcgplayer.com/product/96052_in_1000x1000.jpg) | **Design:** XH<br>**Card #:** [M Aggron EX (154 Full Art)](https://www.tcgplayer.com/product/96052)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $92.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20574,7 +41118,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/96050_in_1000x1000.jpg) | **Design:** XJ<br>**Card #:** [Sharpedo EX (152 Full Art)](https://www.tcgplayer.com/product/96050)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20638,7 +41246,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XL\|300](https://tcgplayer-cdn.tcgplayer.com/product/96048_in_1000x1000.jpg) | **Design:** XL<br>**Card #:** [Groudon EX (150 Full Art)](https://www.tcgplayer.com/product/96048)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $174.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20702,6 +41374,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XN\|300](https://tcgplayer-cdn.tcgplayer.com/product/96046_in_1000x1000.jpg) | **Design:** XN<br>**Card #:** [Kyogre EX (148 Full Art)](https://www.tcgplayer.com/product/96046)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $191.72 |
 
 
@@ -20734,7 +41438,6 @@ Unique designs: **728**
 
 
 
-| ![Design XO\|300](https://tcgplayer-cdn.tcgplayer.com/product/96045_in_1000x1000.jpg) | **Design:** XO<br>**Card #:** [Wailord EX (147 Full Art)](https://www.tcgplayer.com/product/96045)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $55.07 |
 
 
 
@@ -20766,7 +41469,8 @@ Unique designs: **728**
 
 
 
-| ![Design XP\|300](https://tcgplayer-cdn.tcgplayer.com/product/96044_in_1000x1000.jpg) | **Design:** XP<br>**Card #:** [Camerupt EX (146 Full Art)](https://www.tcgplayer.com/product/96044)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.92 |
+
+| ![Design XO\|300](https://tcgplayer-cdn.tcgplayer.com/product/96045_in_1000x1000.jpg) | **Design:** XO<br>**Card #:** [Wailord EX (147 Full Art)](https://www.tcgplayer.com/product/96045)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $56.50 |
 
 
 
@@ -20798,7 +41502,135 @@ Unique designs: **728**
 
 
 
-| ![Design XQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/96043_in_1000x1000.jpg) | **Design:** XQ<br>**Card #:** [Trevenant EX (145 Full Art)](https://www.tcgplayer.com/product/96043)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design XP\|300](https://tcgplayer-cdn.tcgplayer.com/product/96044_in_1000x1000.jpg) | **Design:** XP<br>**Card #:** [Camerupt EX (146 Full Art)](https://www.tcgplayer.com/product/96044)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $34.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design XQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/96043_in_1000x1000.jpg) | **Design:** XQ<br>**Card #:** [Trevenant EX (145 Full Art)](https://www.tcgplayer.com/product/96043)<br>**Set:** XY - Primal Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20862,7 +41694,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XS\|300](https://tcgplayer-cdn.tcgplayer.com/product/94685_in_1000x1000.jpg) | **Design:** XS<br>**Card #:** [Florges EX (116 Full Art)](https://www.tcgplayer.com/product/94685)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20926,7 +41822,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XU\|300](https://tcgplayer-cdn.tcgplayer.com/product/94683_in_1000x1000.jpg) | **Design:** XU<br>**Card #:** [Gengar EX (114 Full Art)](https://www.tcgplayer.com/product/94683)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $841.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -20990,7 +41950,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XW\|300](https://tcgplayer-cdn.tcgplayer.com/product/94679_in_1000x1000.jpg) | **Design:** XW<br>**Card #:** [Xerosic (119 Full Art)](https://www.tcgplayer.com/product/94679)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21054,7 +42078,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design XY\|300](https://tcgplayer-cdn.tcgplayer.com/product/92290_in_1000x1000.jpg) | **Design:** XY<br>**Card #:** [Lucario EX (107 Full Art)](https://www.tcgplayer.com/product/92290)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $140.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21118,7 +42206,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YA\|300](https://tcgplayer-cdn.tcgplayer.com/product/92288_in_1000x1000.jpg) | **Design:** YA<br>**Card #:** [Heracross EX (105 Full Art)](https://www.tcgplayer.com/product/92288)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21182,7 +42334,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YC\|300](https://tcgplayer-cdn.tcgplayer.com/product/92274_in_1000x1000.jpg) | **Design:** YC<br>**Card #:** [Fossil Researcher (110 Full Art)](https://www.tcgplayer.com/product/92274)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21246,7 +42462,71 @@ Unique designs: **728**
 
 
 
-| ![Design YE\|300](https://tcgplayer-cdn.tcgplayer.com/product/92254_in_1000x1000.jpg) | **Design:** YE<br>**Card #:** [Dragonite EX (108 Full Art)](https://www.tcgplayer.com/product/92254)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $166.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design YE\|300](https://tcgplayer-cdn.tcgplayer.com/product/92254_in_1000x1000.jpg) | **Design:** YE<br>**Card #:** [Dragonite EX (108 Full Art)](https://www.tcgplayer.com/product/92254)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $164.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21310,7 +42590,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YG\|300](https://tcgplayer-cdn.tcgplayer.com/product/91243_in_1000x1000.jpg) | **Design:** YG<br>**Card #:** [Pokemon Center Lady (105 Full Art)](https://www.tcgplayer.com/product/91243)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $54.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21374,7 +42718,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YI\|300](https://tcgplayer-cdn.tcgplayer.com/product/91241_in_1000x1000.jpg) | **Design:** YI<br>**Card #:** [Kangaskhan EX (103 Full Art)](https://www.tcgplayer.com/product/91241)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21438,7 +42846,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YK\|300](https://tcgplayer-cdn.tcgplayer.com/product/91239_in_1000x1000.jpg) | **Design:** YK<br>**Card #:** [Magnezone EX (101 Full Art)](https://www.tcgplayer.com/product/91239)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21502,6 +42974,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YM\|300](https://tcgplayer-cdn.tcgplayer.com/product/90743_in_1000x1000.jpg) | **Design:** YM<br>**Card #:** [Zekrom EX (97 Full Art)](https://www.tcgplayer.com/product/90743)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $269.98 |
 
 
@@ -21534,7 +43038,71 @@ Unique designs: **728**
 
 
 
-| ![Design YN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90738_in_1000x1000.jpg) | **Design:** YN<br>**Card #:** [Zekrom (114 Full Art)](https://www.tcgplayer.com/product/90738)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $136.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design YN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90738_in_1000x1000.jpg) | **Design:** YN<br>**Card #:** [Zekrom (114 Full Art)](https://www.tcgplayer.com/product/90738)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $139.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21598,7 +43166,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YP\|300](https://tcgplayer-cdn.tcgplayer.com/product/90672_in_1000x1000.jpg) | **Design:** YP<br>**Card #:** [Xerneas EX (146 Full Art)](https://www.tcgplayer.com/product/90672)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $118.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21662,7 +43294,71 @@ Unique designs: **728**
 
 
 
-| ![Design YR\|300](https://tcgplayer-cdn.tcgplayer.com/product/90394_in_1000x1000.jpg) | **Design:** YR<br>**Card #:** [Virizion EX (Full Art)](https://www.tcgplayer.com/product/90394)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design YR\|300](https://tcgplayer-cdn.tcgplayer.com/product/90394_in_1000x1000.jpg) | **Design:** YR<br>**Card #:** [Virizion EX (Full Art)](https://www.tcgplayer.com/product/90394)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $53.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21726,7 +43422,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YT\|300](https://tcgplayer-cdn.tcgplayer.com/product/90352_in_1000x1000.jpg) | **Design:** YT<br>**Card #:** [Victini EX (131 Full Art)](https://www.tcgplayer.com/product/90352)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $194.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21790,7 +43550,71 @@ Unique designs: **728**
 
 
 
-| ![Design YV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90325_in_1000x1000.jpg) | **Design:** YV<br>**Card #:** [Venusaur EX (141 Full Art)](https://www.tcgplayer.com/product/90325)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $126.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design YV\|300](https://tcgplayer-cdn.tcgplayer.com/product/90325_in_1000x1000.jpg) | **Design:** YV<br>**Card #:** [Venusaur EX (141 Full Art)](https://www.tcgplayer.com/product/90325)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $128.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21854,6 +43678,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design YX\|300](https://tcgplayer-cdn.tcgplayer.com/product/89980_in_1000x1000.jpg) | **Design:** YX<br>**Card #:** [Tornadus EX (108 Full Art)](https://www.tcgplayer.com/product/89980)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $80.00 |
 
 
@@ -21886,7 +43742,71 @@ Unique designs: **728**
 
 
 
-| ![Design YY\|300](https://tcgplayer-cdn.tcgplayer.com/product/89977_in_1000x1000.jpg) | **Design:** YY<br>**Card #:** [Tornadus (98 Full Art)](https://www.tcgplayer.com/product/89977)<br>**Set:** Emerging Powers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design YY\|300](https://tcgplayer-cdn.tcgplayer.com/product/89977_in_1000x1000.jpg) | **Design:** YY<br>**Card #:** [Tornadus (98 Full Art)](https://www.tcgplayer.com/product/89977)<br>**Set:** Emerging Powers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -21950,7 +43870,71 @@ Unique designs: **728**
 
 
 
-| ![Design ZA\|300](https://tcgplayer-cdn.tcgplayer.com/product/89906_in_1000x1000.jpg) | **Design:** ZA<br>**Card #:** [Thundurus (97 Full Art)](https://www.tcgplayer.com/product/89906)<br>**Set:** Emerging Powers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ZA\|300](https://tcgplayer-cdn.tcgplayer.com/product/89906_in_1000x1000.jpg) | **Design:** ZA<br>**Card #:** [Thundurus (97 Full Art)](https://www.tcgplayer.com/product/89906)<br>**Set:** Emerging Powers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22014,7 +43998,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZC\|300](https://tcgplayer-cdn.tcgplayer.com/product/89891_in_1000x1000.jpg) | **Design:** ZC<br>**Card #:** [Terrakion (99 Full Art)](https://www.tcgplayer.com/product/89891)<br>**Set:** Noble Victories<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $48.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22078,7 +44126,71 @@ Unique designs: **728**
 
 
 
-| ![Design ZE\|300](https://tcgplayer-cdn.tcgplayer.com/product/89249_in_1000x1000.jpg) | **Design:** ZE<br>**Card #:** [Skarmory EX (145 Full Art)](https://www.tcgplayer.com/product/89249)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ZE\|300](https://tcgplayer-cdn.tcgplayer.com/product/89249_in_1000x1000.jpg) | **Design:** ZE<br>**Card #:** [Skarmory EX (145 Full Art)](https://www.tcgplayer.com/product/89249)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22142,7 +44254,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZG\|300](https://tcgplayer-cdn.tcgplayer.com/product/89112_in_1000x1000.jpg) | **Design:** ZG<br>**Card #:** [Shaymin EX (94 Full Art)](https://www.tcgplayer.com/product/89112)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $167.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22206,7 +44382,6 @@ Unique designs: **728**
 
 
 
-| ![Design ZI\|300](https://tcgplayer-cdn.tcgplayer.com/product/88712_in_1000x1000.jpg) | **Design:** ZI<br>**Card #:** [Reshiram (Full Art)](https://www.tcgplayer.com/product/88712)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $205.10 |
 
 
 
@@ -22238,7 +44413,104 @@ Unique designs: **728**
 
 
 
-| ![Design ZJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88710_in_1000x1000.jpg) | **Design:** ZJ<br>**Card #:** [Reshiram (113 Full Art)](https://www.tcgplayer.com/product/88710)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $109.88 |
+
+| ![Design ZI\|300](https://tcgplayer-cdn.tcgplayer.com/product/88712_in_1000x1000.jpg) | **Design:** ZI<br>**Card #:** [Reshiram (Full Art)](https://www.tcgplayer.com/product/88712)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $200.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ZJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/88710_in_1000x1000.jpg) | **Design:** ZJ<br>**Card #:** [Reshiram (113 Full Art)](https://www.tcgplayer.com/product/88710)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $111.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22302,7 +44574,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZL\|300](https://tcgplayer-cdn.tcgplayer.com/product/88667_in_1000x1000.jpg) | **Design:** ZL<br>**Card #:** [Regigigas EX (99 Full Art)](https://www.tcgplayer.com/product/88667)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $122.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22366,7 +44702,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZN\|300](https://tcgplayer-cdn.tcgplayer.com/product/88542_in_1000x1000.jpg) | **Design:** ZN<br>**Card #:** [Raikou EX (105 Full Art)](https://www.tcgplayer.com/product/88542)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $322.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22430,7 +44830,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZP\|300](https://tcgplayer-cdn.tcgplayer.com/product/87916_in_1000x1000.jpg) | **Design:** ZP<br>**Card #:** [Palkia EX (Team Plasma) (100 Full Art)](https://www.tcgplayer.com/product/87916)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $514.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22494,7 +44958,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZR\|300](https://tcgplayer-cdn.tcgplayer.com/product/87432_in_1000x1000.jpg) | **Design:** ZR<br>**Card #:** [Mewtwo EX (98 Full Art)](https://www.tcgplayer.com/product/87432)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $272.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22558,7 +45086,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZT\|300](https://tcgplayer-cdn.tcgplayer.com/product/87412_in_1000x1000.jpg) | **Design:** ZT<br>**Card #:** [Mew EX (120 Full Art)](https://www.tcgplayer.com/product/87412)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $423.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22622,7 +45214,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZV\|300](https://tcgplayer-cdn.tcgplayer.com/product/86916_in_1000x1000.jpg) | **Design:** ZV<br>**Card #:** [Lugia EX (Team Plasma) (134 Full Art)](https://www.tcgplayer.com/product/86916)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3,010.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22686,7 +45342,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZX\|300](https://tcgplayer-cdn.tcgplayer.com/product/86662_in_1000x1000.jpg) | **Design:** ZX<br>**Card #:** [Latias EX (112 Full Art)](https://www.tcgplayer.com/product/86662)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $261.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22750,7 +45470,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design ZZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86570_in_1000x1000.jpg) | **Design:** ZZ<br>**Card #:** [Kyurem EX (96 Full Art)](https://www.tcgplayer.com/product/86570)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $234.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22814,7 +45598,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86439_in_1000x1000.jpg) | **Design:** AAB<br>**Card #:** [Keldeo EX (142 Full Art)](https://www.tcgplayer.com/product/86439)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $155.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22878,7 +45726,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86289_in_1000x1000.jpg) | **Design:** AAD<br>**Card #:** [Iris (101 Full Art)](https://www.tcgplayer.com/product/86289)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $120.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22942,7 +45854,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86053_in_1000x1000.jpg) | **Design:** AAF<br>**Card #:** [Heatran EX (Team Plasma) (Full Art)](https://www.tcgplayer.com/product/86053)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $204.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23006,7 +45982,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85741_in_1000x1000.jpg) | **Design:** AAH<br>**Card #:** [Giratina EX (124 Full Art)](https://www.tcgplayer.com/product/85741)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $618.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23070,7 +46110,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/85666_in_1000x1000.jpg) | **Design:** AAJ<br>**Card #:** [Genesect EX (Team Plasma) (97 Full Art)](https://www.tcgplayer.com/product/85666)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $279.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23134,7 +46238,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAL\|300](https://tcgplayer-cdn.tcgplayer.com/product/85196_in_1000x1000.jpg) | **Design:** AAL<br>**Card #:** [Emolga EX (143 Full Art)](https://www.tcgplayer.com/product/85196)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $55.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23198,7 +46366,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAN\|300](https://tcgplayer-cdn.tcgplayer.com/product/84809_in_1000x1000.jpg) | **Design:** AAN<br>**Card #:** [Dialga EX (Team Plasma) (99 Full Art)](https://www.tcgplayer.com/product/84809)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $462.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23262,7 +46494,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAP\|300](https://tcgplayer-cdn.tcgplayer.com/product/84709_in_1000x1000.jpg) | **Design:** AAP<br>**Card #:** [Darkrai EX (107 Full Art)](https://www.tcgplayer.com/product/84709)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $822.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23326,7 +46622,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAR\|300](https://tcgplayer-cdn.tcgplayer.com/product/84390_in_1000x1000.jpg) | **Design:** AAR<br>**Card #:** [Colress (Team Plasma) (135 Full Art)](https://www.tcgplayer.com/product/84390)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $90.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23390,7 +46750,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAT\|300](https://tcgplayer-cdn.tcgplayer.com/product/84381_in_1000x1000.jpg) | **Design:** AAT<br>**Card #:** [Cobalion (100 Full Art)](https://www.tcgplayer.com/product/84381)<br>**Set:** Noble Victories<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $61.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23454,6 +46878,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAV\|300](https://tcgplayer-cdn.tcgplayer.com/product/84153_in_1000x1000.jpg) | **Design:** AAV<br>**Card #:** [Celebi EX (141 Full Art)](https://www.tcgplayer.com/product/84153)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $138.67 |
 
 
@@ -23486,7 +46942,71 @@ Unique designs: **728**
 
 
 
-| ![Design AAW\|300](https://tcgplayer-cdn.tcgplayer.com/product/83902_in_1000x1000.jpg) | **Design:** AAW<br>**Card #:** [Blastoise EX (142 Full Art)](https://www.tcgplayer.com/product/83902)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $179.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AAW\|300](https://tcgplayer-cdn.tcgplayer.com/product/83902_in_1000x1000.jpg) | **Design:** AAW<br>**Card #:** [Blastoise EX (142 Full Art)](https://www.tcgplayer.com/product/83902)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $184.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -23550,6 +47070,38 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAY\|300](https://tcgplayer-cdn.tcgplayer.com/product/83816_in_1000x1000.jpg) | **Design:** AAY<br>**Card #:** [Bianca (147 Full Art)](https://www.tcgplayer.com/product/83816)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $237.32 |
 
 
@@ -23582,7 +47134,71 @@ Unique designs: **728**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AAZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/83657_in_1000x1000.jpg) | **Design:** AAZ<br>**Card #:** [Articuno EX (Team Plasma) (132 Full Art)](https://www.tcgplayer.com/product/83657)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $822.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

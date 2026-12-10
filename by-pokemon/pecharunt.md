@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675955_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pecharunt (Energy Symbol Pattern) 143/217](https://www.tcgplayer.com/product/677104)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675955_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pecharunt (Poke Ball) 143/217](https://www.tcgplayer.com/product/676964)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675955_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pecharunt (Energy Symbol Pattern) 143/217](https://www.tcgplayer.com/product/677104)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675955_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pecharunt 143/217](https://www.tcgplayer.com/product/675955)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675955_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pecharunt (Poke Ball) 143/217](https://www.tcgplayer.com/product/676964)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675955_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pecharunt 143/217](https://www.tcgplayer.com/product/675955)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560349_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pecharunt ex - 039/064](https://www.tcgplayer.com/product/560349)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Double Rare Black ★★<br>**Market:** $9.16 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610518_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pecharunt ex 163/131](https://www.tcgplayer.com/product/610518)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.21 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560349_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pecharunt ex - 039/064](https://www.tcgplayer.com/product/560349)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Double Rare Black ★★<br>**Market:** $9.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610518_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pecharunt ex 163/131](https://www.tcgplayer.com/product/610518)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **8**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/564137_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pecharunt - 129](https://www.tcgplayer.com/product/564137)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.63 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **8**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/562025_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pecharunt - 149](https://www.tcgplayer.com/product/562025)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.70 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/564137_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pecharunt - 129](https://www.tcgplayer.com/product/564137)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/562025_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pecharunt - 149](https://www.tcgplayer.com/product/562025)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **8**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/560404_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pecharunt ex - 093/064](https://www.tcgplayer.com/product/560404)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.26 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/560396_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pecharunt ex - 085/064](https://www.tcgplayer.com/product/560396)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.01 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/560404_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pecharunt ex - 093/064](https://www.tcgplayer.com/product/560404)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $25.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/560396_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pecharunt ex - 085/064](https://www.tcgplayer.com/product/560396)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

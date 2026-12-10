@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **36** across **28** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **30**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675963_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dragonair (Energy Symbol Pattern) 151/217](https://www.tcgplayer.com/product/677110)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **30**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675963_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dragonair 151/217](https://www.tcgplayer.com/product/675963)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -446,8 +829,8 @@ Unique designs: **30**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517020_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dragonair - 181/165](https://www.tcgplayer.com/product/517020)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $36.82 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675963_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dragonair 151/217](https://www.tcgplayer.com/product/675963)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -478,7 +861,6 @@ Unique designs: **30**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516711_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dragonair - 148/165](https://www.tcgplayer.com/product/516711)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 
 
 
@@ -510,7 +892,169 @@ Unique designs: **30**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509644_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dragonair 158/197](https://www.tcgplayer.com/product/509644)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517020_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dragonair - 181/165](https://www.tcgplayer.com/product/517020)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $36.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516711_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dragonair - 148/165](https://www.tcgplayer.com/product/516711)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509644_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dragonair 158/197](https://www.tcgplayer.com/product/509644)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonair (Delta Species) - 28/101 (Prerelease)](https://www.tcgplayer.com/product/277680)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $150.72 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **30**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonair (Delta Species) 28/101](https://www.tcgplayer.com/product/84907)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $8.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dragonair (Delta Species) 28/101](https://www.tcgplayer.com/product/84907)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $8.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84900_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dragonair 52/146](https://www.tcgplayer.com/product/84900)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $14.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **30**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/195145_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dragonair (150)](https://www.tcgplayer.com/product/195145)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/195145_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dragonair (150)](https://www.tcgplayer.com/product/195145)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/183905_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dragonair 118/181](https://www.tcgplayer.com/product/183905)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **30**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126967_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dragonair 95/149](https://www.tcgplayer.com/product/126967)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/126967_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dragonair 95/149](https://www.tcgplayer.com/product/126967)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **30**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42358_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dragonair 018/102](https://www.tcgplayer.com/product/42358)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $17.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42358_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Dragonair 018/102](https://www.tcgplayer.com/product/42358)<br>**Set:** Base Set<br>**Rarity:** Rare ★<br>**Market:** $17.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86737_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Light Dragonair 022/105](https://www.tcgplayer.com/product/86737)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $108.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84906_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Dragonair - 42/113 (Delta Species) 042/113](https://www.tcgplayer.com/product/84906)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $14.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84904_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dragonair 82/116](https://www.tcgplayer.com/product/84904)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $2.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **30**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84902_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dragonair (3)](https://www.tcgplayer.com/product/84902)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $8.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84902_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dragonair (3)](https://www.tcgplayer.com/product/84902)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $8.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **30**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84899_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dragonair - 14/97](https://www.tcgplayer.com/product/84899)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $13.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84899_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dragonair - 14/97](https://www.tcgplayer.com/product/84899)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $14.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84583_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Dragonair - 032/109](https://www.tcgplayer.com/product/84583)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $28.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **30**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84581_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dark Dragonair 038/110](https://www.tcgplayer.com/product/84581)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $6.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **30**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/42467_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dragonair 022/130](https://www.tcgplayer.com/product/42467)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $17.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/42467_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Dragonair 022/130](https://www.tcgplayer.com/product/42467)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $17.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

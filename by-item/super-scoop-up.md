@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/92283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Super Scoop Up - 2015 (Rowan Stavenow) 100/111](https://www.tcgplayer.com/product/481261)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/92283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Super Scoop Up 100/111](https://www.tcgplayer.com/product/92283)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/146725_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Super Scoop Up 66/73](https://www.tcgplayer.com/product/146725)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +294,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138642_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Super Scoop Up 124/147](https://www.tcgplayer.com/product/138642)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
 
 
 
@@ -166,7 +326,23 @@ Unique designs: **10**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89637_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Super Scoop Up 100/113](https://www.tcgplayer.com/product/89637)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89637_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Super Scoop Up 100/113](https://www.tcgplayer.com/product/89637)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
 
 
 
@@ -182,7 +358,23 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89635_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Super Scoop Up 151/165](https://www.tcgplayer.com/product/89635)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $2.30 |
+
+
+
+
+
+
+
+
 
 
 

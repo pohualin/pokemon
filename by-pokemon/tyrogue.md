@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654410_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tyrogue 071/132](https://www.tcgplayer.com/product/654410)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654410_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tyrogue 071/132](https://www.tcgplayer.com/product/654410)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90131_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tyrogue 33/123](https://www.tcgplayer.com/product/90131)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $3.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tyrogue 36/95](https://www.tcgplayer.com/product/90132)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $3.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **8**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90129_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tyrogue 33/115](https://www.tcgplayer.com/product/90129)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $18.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90129_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tyrogue 33/115](https://www.tcgplayer.com/product/90129)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $18.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90127_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tyrogue 063/147](https://www.tcgplayer.com/product/90127)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $33.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

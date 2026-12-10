@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **61** across **35** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **51**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **51**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blastoise ex (Stellar Crown Stamp) 030/142](https://www.tcgplayer.com/product/648587)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.29 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **51**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blastoise ex 030/142](https://www.tcgplayer.com/product/567256)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.31 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blastoise ex (Stellar Crown Stamp) 030/142](https://www.tcgplayer.com/product/648587)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.28 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **51**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/527988_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blastoise 003/034](https://www.tcgplayer.com/product/527988)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $52.94 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **51**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/517046_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blastoise ex - 200/165](https://www.tcgplayer.com/product/517046)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $106.92 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567256_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blastoise ex 030/142](https://www.tcgplayer.com/product/567256)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.28 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **51**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/517015_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blastoise ex - 184/165](https://www.tcgplayer.com/product/517015)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.90 |
 
 
 
@@ -478,7 +763,234 @@ Unique designs: **51**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502551_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blastoise ex - 009/165](https://www.tcgplayer.com/product/502551)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.47 |
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/527988_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blastoise 003/034](https://www.tcgplayer.com/product/527988)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $53.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/517046_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blastoise ex - 200/165](https://www.tcgplayer.com/product/517046)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $104.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/517015_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blastoise ex - 184/165](https://www.tcgplayer.com/product/517015)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/502551_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blastoise ex - 009/165](https://www.tcgplayer.com/product/502551)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83898_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blastoise 16/101](https://www.tcgplayer.com/product/83898)<br>**Set:** Plasma Blast<br>**Rarity:** Holo Rare ★<br>**Market:** $25.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83900_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Blastoise ex 104/112](https://www.tcgplayer.com/product/83900)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $800.00 |
 
 
@@ -638,7 +1246,6 @@ Unique designs: **51**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/274468_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Radiant Blastoise 018/078](https://www.tcgplayer.com/product/274468)<br>**Set:** Pokemon GO<br>**Rarity:** Radiant Rare ★<br>**Market:** $12.50 |
 
 
 
@@ -670,8 +1277,8 @@ Unique designs: **51**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/274453_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Blastoise 017/078](https://www.tcgplayer.com/product/274453)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $1.95 |
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/274468_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Radiant Blastoise 018/078](https://www.tcgplayer.com/product/274468)<br>**Set:** Pokemon GO<br>**Rarity:** Radiant Rare ★<br>**Market:** $12.46 |
 
 
 
@@ -702,7 +1309,6 @@ Unique designs: **51**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250319_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Blastoise 2/102](https://www.tcgplayer.com/product/250319)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $14.61 |
 
 
 
@@ -734,9 +1340,9 @@ Unique designs: **51**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/234299_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Blastoise VMAX - SWSH103](https://www.tcgplayer.com/product/234299)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $33.97 |
 
 
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/274453_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Blastoise 017/078](https://www.tcgplayer.com/product/274453)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $1.94 |
 
 
 
@@ -766,7 +1372,201 @@ Unique designs: **51**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232724_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blastoise V - SWSH101](https://www.tcgplayer.com/product/232724)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250319_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Blastoise 2/102](https://www.tcgplayer.com/product/250319)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $14.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/234299_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Blastoise VMAX - SWSH103](https://www.tcgplayer.com/product/234299)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $33.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232724_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blastoise V - SWSH101](https://www.tcgplayer.com/product/232724)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $8.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83895_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Blastoise - 13/95 (Prerelease)](https://www.tcgplayer.com/product/211517)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $159.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/201612_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Blastoise & Piplup GX (Secret) 253/236](https://www.tcgplayer.com/product/201612)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $195.35 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **51**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/201334_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Blastoise & Piplup GX (Alternate Full Art) 215/236](https://www.tcgplayer.com/product/201334)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $511.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/201334_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Blastoise & Piplup GX (Alternate Full Art) 215/236](https://www.tcgplayer.com/product/201334)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $517.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **51**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/200352_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Blastoise & Piplup GX 38/236](https://www.tcgplayer.com/product/200352)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $76.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/200352_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Blastoise & Piplup GX 38/236](https://www.tcgplayer.com/product/200352)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $76.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/189100_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Blastoise GX (Secret) 218/214](https://www.tcgplayer.com/product/189100)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $143.39 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **51**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/189097_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Blastoise GX 35/214](https://www.tcgplayer.com/product/189097)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/189097_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Blastoise GX 35/214](https://www.tcgplayer.com/product/189097)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **51**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/183796_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Blastoise 25/181](https://www.tcgplayer.com/product/183796)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $12.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/183796_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Blastoise 25/181](https://www.tcgplayer.com/product/183796)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $12.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/174489_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Blastoise - 14/100 (National Championships) 014/100](https://www.tcgplayer.com/product/174490)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $244.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/131329_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Blastoise - 16/101 (Cosmos Holo) 016/101](https://www.tcgplayer.com/product/165634)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $34.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/145612_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Blastoise - 13/95 (Cracked Ice Holo) 013/095](https://www.tcgplayer.com/product/145612)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $62.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,6 +2782,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84569_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Blastoise 004/110](https://www.tcgplayer.com/product/84569)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $337.48 |
 
 
@@ -1438,7 +2846,6 @@ Unique designs: **51**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/124115_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [M Blastoise EX (Full Art) 102/108](https://www.tcgplayer.com/product/124115)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $66.73 |
 
 
 
@@ -1470,8 +2877,8 @@ Unique designs: **51**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/124035_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [M Blastoise EX 22/108](https://www.tcgplayer.com/product/124035)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.10 |
 
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/124115_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [M Blastoise EX (Full Art) 102/108](https://www.tcgplayer.com/product/124115)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $66.53 |
 
 
 
@@ -1502,7 +2909,6 @@ Unique designs: **51**
 
 
 
-| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/124034_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Blastoise EX 21/108](https://www.tcgplayer.com/product/124034)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.60 |
 
 
 
@@ -1534,7 +2940,169 @@ Unique designs: **51**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/123456_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Blastoise - 31/149 (Non-Holo) 031/149](https://www.tcgplayer.com/product/123456)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $5.86 |
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/124035_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [M Blastoise EX 22/108](https://www.tcgplayer.com/product/124035)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/124034_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Blastoise EX 21/108](https://www.tcgplayer.com/product/124034)<br>**Set:** XY - Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/123456_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Blastoise - 31/149 (Non-Holo) 031/149](https://www.tcgplayer.com/product/123456)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $5.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,6 +3166,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/113676_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [M Blastoise EX 18/83](https://www.tcgplayer.com/product/113676)<br>**Set:** Generations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.78 |
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **51**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/113675_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Blastoise EX 17/83](https://www.tcgplayer.com/product/113675)<br>**Set:** Generations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/113675_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Blastoise EX 17/83](https://www.tcgplayer.com/product/113675)<br>**Set:** Generations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/42360_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Blastoise 002/102](https://www.tcgplayer.com/product/42360)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $230.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,6 +3486,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86954_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [M Blastoise EX 30/146](https://www.tcgplayer.com/product/86954)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $31.48 |
 
 
@@ -1790,7 +3550,71 @@ Unique designs: **51**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84570_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Dark Blastoise (20)](https://www.tcgplayer.com/product/84570)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $69.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/84570_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Dark Blastoise (20)](https://www.tcgplayer.com/product/84570)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $68.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,7 +3678,6 @@ Unique designs: **51**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/83902_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Blastoise EX (142 Full Art) 142/146](https://www.tcgplayer.com/product/83902)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $179.05 |
 
 
 
@@ -1886,7 +3709,104 @@ Unique designs: **51**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/83901_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Blastoise EX 29/146](https://www.tcgplayer.com/product/83901)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.37 |
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/83902_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Blastoise EX (142 Full Art) 142/146](https://www.tcgplayer.com/product/83902)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $184.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/83901_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Blastoise EX 29/146](https://www.tcgplayer.com/product/83901)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1950,7 +3870,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/83897_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Blastoise 137/135](https://www.tcgplayer.com/product/83897)<br>**Set:** Plasma Storm<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1099.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2014,7 +3998,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/83894_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Blastoise 2/127](https://www.tcgplayer.com/product/83894)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $109.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2078,7 +4126,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/83892_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Blastoise 14/100](https://www.tcgplayer.com/product/83892)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $23.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2142,7 +4254,71 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/83890_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Blastoise (37) 037/165](https://www.tcgplayer.com/product/83890)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $109.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2206,6 +4382,38 @@ Unique designs: **51**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/83888_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Blastoise (4) 004/165](https://www.tcgplayer.com/product/83888)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $96.21 |
 
 
@@ -2238,7 +4446,71 @@ Unique designs: **51**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/42464_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Blastoise 002/130](https://www.tcgplayer.com/product/42464)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $152.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/42464_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Blastoise 002/130](https://www.tcgplayer.com/product/42464)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $152.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

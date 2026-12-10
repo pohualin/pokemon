@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **18** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654375_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Abomasnow ex - 036/132](https://www.tcgplayer.com/product/654375)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Abomasnow ex - 157/132](https://www.tcgplayer.com/product/654496)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.52 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654375_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Abomasnow ex - 036/132](https://www.tcgplayer.com/product/654375)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632873_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Abomasnow 060/182](https://www.tcgplayer.com/product/632873)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 
 
 
@@ -446,9 +764,9 @@ Unique designs: **17**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534472_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abomasnow 101/091](https://www.tcgplayer.com/product/534472)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.17 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Abomasnow ex - 157/132](https://www.tcgplayer.com/product/654496)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.51 |
 
 
 
@@ -478,7 +796,201 @@ Unique designs: **17**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497422_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Abomasnow 011/193](https://www.tcgplayer.com/product/497422)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632873_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Abomasnow 060/182](https://www.tcgplayer.com/product/632873)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534472_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abomasnow 101/091](https://www.tcgplayer.com/product/534472)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497422_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Abomasnow 011/193](https://www.tcgplayer.com/product/497422)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241659_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Abomasnow - 010/198 (Holiday Calendar)](https://www.tcgplayer.com/product/283285)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272472_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Abomasnow TG01/TG30](https://www.tcgplayer.com/product/272472)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **17**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194963_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Abomasnow 42/236](https://www.tcgplayer.com/product/194963)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194963_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Abomasnow 42/236](https://www.tcgplayer.com/product/194963)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/157655_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Abomasnow 38/156](https://www.tcgplayer.com/product/157655)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/107159_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Abomasnow 40/162](https://www.tcgplayer.com/product/107159)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
@@ -830,7 +1630,6 @@ Unique designs: **17**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83442_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Abomasnow 26/101](https://www.tcgplayer.com/product/83442)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
 
@@ -862,7 +1661,104 @@ Unique designs: **17**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83441_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Abomasnow 12/100](https://www.tcgplayer.com/product/83441)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $1.63 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83442_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Abomasnow 26/101](https://www.tcgplayer.com/product/83442)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83441_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Abomasnow 12/100](https://www.tcgplayer.com/product/83441)<br>**Set:** Stormfront<br>**Rarity:** Rare ★<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -895,6 +1791,38 @@ Unique designs: **17**
 
 
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83440_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Abomasnow 19/123](https://www.tcgplayer.com/product/83440)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

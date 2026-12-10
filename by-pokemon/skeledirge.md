@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **16** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590053_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skeledirge 031/191](https://www.tcgplayer.com/product/590053)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590053_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skeledirge 031/191](https://www.tcgplayer.com/product/590053)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487879_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skeledirge 038/198](https://www.tcgplayer.com/product/583519)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.78 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487879_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skeledirge - Armarouge 36 038/198](https://www.tcgplayer.com/product/557067)<br>**Set:** Battle Academy 2024<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487879_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skeledirge 038/198](https://www.tcgplayer.com/product/583519)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487879_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skeledirge - Armarouge 36 038/198](https://www.tcgplayer.com/product/557067)<br>**Set:** Battle Academy 2024<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487879_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skeledirge 038/198](https://www.tcgplayer.com/product/487879)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523816_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skeledirge ex 137/182](https://www.tcgplayer.com/product/523816)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523816_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skeledirge ex 137/182](https://www.tcgplayer.com/product/523816)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,6 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497448_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skeledirge ex - 037/193](https://www.tcgplayer.com/product/497448)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.82 |
 
 
 
@@ -670,7 +1277,104 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/537975_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skeledirge ex - 081](https://www.tcgplayer.com/product/537975)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.07 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497448_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skeledirge ex - 037/193](https://www.tcgplayer.com/product/497448)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/537975_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skeledirge ex - 081](https://www.tcgplayer.com/product/537975)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497693_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skeledirge ex - 272/193](https://www.tcgplayer.com/product/497693)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.60 |
 
 
 
@@ -766,7 +1469,8 @@ Unique designs: **9**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497677_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skeledirge ex - 258/193](https://www.tcgplayer.com/product/497677)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.08 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497693_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skeledirge ex - 272/193](https://www.tcgplayer.com/product/497693)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $6.76 |
 
 
 
@@ -798,7 +1502,135 @@ Unique designs: **9**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497639_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skeledirge ex - 233/193](https://www.tcgplayer.com/product/497639)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497677_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skeledirge ex - 258/193](https://www.tcgplayer.com/product/497677)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497639_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skeledirge ex - 233/193](https://www.tcgplayer.com/product/497639)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

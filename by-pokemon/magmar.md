@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **32** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623447_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmar 020/159](https://www.tcgplayer.com/product/623447)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623447_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmar 020/159](https://www.tcgplayer.com/product/623447)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527941_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magmar 006/034](https://www.tcgplayer.com/product/527941)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.09 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516689_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmar 126/165](https://www.tcgplayer.com/product/516689)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -478,7 +893,8 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263705_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magmar 019/172](https://www.tcgplayer.com/product/263705)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516689_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmar 126/165](https://www.tcgplayer.com/product/516689)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
 
@@ -510,7 +926,135 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213105_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magmar 029/192](https://www.tcgplayer.com/product/213105)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263705_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magmar 019/172](https://www.tcgplayer.com/product/263705)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213105_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magmar 029/192](https://www.tcgplayer.com/product/213105)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197652_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magmar 10/68](https://www.tcgplayer.com/product/197652)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **31**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157635_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magmar 18/156](https://www.tcgplayer.com/product/157635)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157635_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magmar 18/156](https://www.tcgplayer.com/product/157635)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/113674_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magmar 16/83](https://www.tcgplayer.com/product/113674)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **31**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42378_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magmar 036/102](https://www.tcgplayer.com/product/42378)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42378_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magmar 036/102](https://www.tcgplayer.com/product/42378)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87054_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Magmar ex 100/109](https://www.tcgplayer.com/product/87054)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $88.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87052_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Magmar 62/95](https://www.tcgplayer.com/product/87052)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87050_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Magmar 52/95](https://www.tcgplayer.com/product/87050)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **31**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87049_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Magmar 65](https://www.tcgplayer.com/product/87049)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87049_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Magmar 65](https://www.tcgplayer.com/product/87049)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87047_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Magmar 54/123](https://www.tcgplayer.com/product/87047)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87045_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Magmar 44/109](https://www.tcgplayer.com/product/87045)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $4.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **31**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87043_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Magmar 44/53](https://www.tcgplayer.com/product/87043)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $33.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87043_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Magmar 44/53](https://www.tcgplayer.com/product/87043)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $33.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/83873_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Blaine's Magmar 037/132](https://www.tcgplayer.com/product/83873)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $9.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **31**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42514_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Magmar 051/130](https://www.tcgplayer.com/product/42514)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/42514_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Magmar 051/130](https://www.tcgplayer.com/product/42514)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

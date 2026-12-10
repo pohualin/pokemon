@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451750_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armaldo 096/195](https://www.tcgplayer.com/product/451750)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451750_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armaldo 096/195](https://www.tcgplayer.com/product/451750)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +366,39 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201144_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Armaldo 112/236](https://www.tcgplayer.com/product/201144)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201144_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Armaldo 112/236](https://www.tcgplayer.com/product/201144)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83623_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Armaldo ex (Holo) 016/017](https://www.tcgplayer.com/product/97806)<br>**Set:** POP Series 1<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $150.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83624_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Armaldo ex 84/92](https://www.tcgplayer.com/product/83624)<br>**Set:** EX Legend Maker<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $144.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +558,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83621_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Armaldo 18/146](https://www.tcgplayer.com/product/83621)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $4.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83619_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armaldo 1/100](https://www.tcgplayer.com/product/83619)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $29.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

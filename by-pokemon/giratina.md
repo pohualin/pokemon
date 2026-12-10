@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **42** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **34**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726527_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Giratina (What's Your Favorite Stamp) 045/103](https://www.tcgplayer.com/product/728590)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $73.21 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **34**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726527_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Giratina 045/103](https://www.tcgplayer.com/product/726527)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726527_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Giratina (What's Your Favorite Stamp) 045/103](https://www.tcgplayer.com/product/728590)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $73.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726527_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Giratina 045/103](https://www.tcgplayer.com/product/726527)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giratina VSTAR - 131/196](https://www.tcgplayer.com/product/513780)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.49 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **34**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giratina VSTAR 131/196](https://www.tcgplayer.com/product/284051)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.28 |
 
 
 
@@ -478,7 +893,8 @@ Unique designs: **34**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284050_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giratina V - 130/196](https://www.tcgplayer.com/product/513779)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.87 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giratina VSTAR 131/196](https://www.tcgplayer.com/product/284051)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.23 |
 
 
 
@@ -510,7 +926,135 @@ Unique designs: **34**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284050_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giratina V 130/196](https://www.tcgplayer.com/product/284050)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284050_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giratina V - 130/196](https://www.tcgplayer.com/product/513779)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284050_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giratina V 130/196](https://www.tcgplayer.com/product/284050)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126558_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Giratina - XY184](https://www.tcgplayer.com/product/126558)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $36.34 |
 
 
@@ -606,7 +1182,6 @@ Unique designs: **34**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/101479_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Giratina EX - 2016 (Shunto Sadahiro) 57/98](https://www.tcgplayer.com/product/481757)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.90 |
 
 
 
@@ -638,8 +1213,8 @@ Unique designs: **34**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/101479_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Giratina EX 57/98](https://www.tcgplayer.com/product/101479)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.75 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/101479_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Giratina EX - 2016 (Shunto Sadahiro) 57/98](https://www.tcgplayer.com/product/481757)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.99 |
 
 
 
@@ -670,7 +1245,6 @@ Unique designs: **34**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478100_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Giratina VSTAR (Secret) GG69/GG70](https://www.tcgplayer.com/product/478100)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $233.57 |
 
 
 
@@ -702,9 +1276,9 @@ Unique designs: **34**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/450657_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Giratina V - SWSH259](https://www.tcgplayer.com/product/450657)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.97 |
 
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/101479_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Giratina EX 57/98](https://www.tcgplayer.com/product/101479)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.87 |
 
 
 
@@ -734,7 +1308,201 @@ Unique designs: **34**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284167_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Giratina VSTAR (212) (Secret)](https://www.tcgplayer.com/product/284167)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478100_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Giratina VSTAR (Secret) GG69/GG70](https://www.tcgplayer.com/product/478100)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $232.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/450657_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Giratina V - SWSH259](https://www.tcgplayer.com/product/450657)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284167_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Giratina VSTAR (212) (Secret)](https://www.tcgplayer.com/product/284167)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **34**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/284137_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Giratina V (Alternate Full Art) 186/196](https://www.tcgplayer.com/product/284137)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $744.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/284137_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Giratina V (Alternate Full Art) 186/196](https://www.tcgplayer.com/product/284137)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $740.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/200553_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Giratina - 97/214 (Cosmos Holo) 097/214](https://www.tcgplayer.com/product/228537)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $47.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **34**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197873_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Garchomp & Giratina GX - SM193](https://www.tcgplayer.com/product/197873)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $107.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/197873_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Garchomp & Giratina GX - SM193](https://www.tcgplayer.com/product/197873)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $107.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/195139_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Garchomp & Giratina GX (Full Art) 228/236](https://www.tcgplayer.com/product/195139)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $62.65 |
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **34**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/195138_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Garchomp & Giratina GX 146/236](https://www.tcgplayer.com/product/195138)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $51.55 |
 
 
 
@@ -1054,7 +2045,104 @@ Unique designs: **34**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/195016_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Giratina 86/236](https://www.tcgplayer.com/product/195016)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $11.43 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/195138_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Garchomp & Giratina GX 146/236](https://www.tcgplayer.com/product/195138)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $50.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/195016_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Giratina 86/236](https://www.tcgplayer.com/product/195016)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $11.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/177903_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Giratina - SM151 (Prerelease) [Staff]](https://www.tcgplayer.com/product/178795)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $400.00 |
 
 
@@ -1150,7 +2270,6 @@ Unique designs: **34**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/177903_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Giratina - SM151 (Prerelease)](https://www.tcgplayer.com/product/177903)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $33.04 |
 
 
 
@@ -1182,7 +2301,104 @@ Unique designs: **34**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/157675_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Giratina Prism Star 58/156](https://www.tcgplayer.com/product/157675)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Prism Rare ★<br>**Market:** $82.06 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/177903_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Giratina - SM151 (Prerelease)](https://www.tcgplayer.com/product/177903)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $32.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/157675_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Giratina Prism Star 58/156](https://www.tcgplayer.com/product/157675)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Prism Rare ★<br>**Market:** $82.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/101515_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Giratina EX (93 Full Art) 93/98](https://www.tcgplayer.com/product/101515)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $166.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85743_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Giratina LV.X - DP38](https://www.tcgplayer.com/product/85743)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $169.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,6 +2718,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85741_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Giratina EX (124 Full Art) 124/124](https://www.tcgplayer.com/product/85741)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $618.98 |
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **34**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85740_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Giratina EX 92/124](https://www.tcgplayer.com/product/85740)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $36.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/85740_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Giratina EX 92/124](https://www.tcgplayer.com/product/85740)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $37.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85738_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Giratina (Team Plasma) 62/135](https://www.tcgplayer.com/product/85738)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $12.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,6 +3038,38 @@ Unique designs: **34**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85736_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Giratina (10)](https://www.tcgplayer.com/product/85736)<br>**Set:** Platinum<br>**Rarity:** Holo Rare ★<br>**Market:** $162.48 |
 
 
@@ -1566,7 +3102,6 @@ Unique designs: **34**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85735_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Giratina (27)](https://www.tcgplayer.com/product/85735)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $11.78 |
 
 
 
@@ -1598,7 +3133,104 @@ Unique designs: **34**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85734_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Giratina (28)](https://www.tcgplayer.com/product/85734)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $20.43 |
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85735_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Giratina (27)](https://www.tcgplayer.com/product/85735)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $11.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85734_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Giratina (28)](https://www.tcgplayer.com/product/85734)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $20.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1631,6 +3263,38 @@ Unique designs: **34**
 
 
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85733_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Giratina 4/146](https://www.tcgplayer.com/product/85733)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $95.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

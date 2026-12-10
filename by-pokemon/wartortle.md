@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **23**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **23**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527987_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wartortle 002/034](https://www.tcgplayer.com/product/527987)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $12.30 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **23**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517038_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wartortle - 171/165](https://www.tcgplayer.com/product/517038)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $47.64 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527987_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wartortle 002/034](https://www.tcgplayer.com/product/527987)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $12.40 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **23**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wartortle - 008/165](https://www.tcgplayer.com/product/502550)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517038_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wartortle - 171/165](https://www.tcgplayer.com/product/517038)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $46.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wartortle - 008/165](https://www.tcgplayer.com/product/502550)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90486_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wartortle 50/112](https://www.tcgplayer.com/product/90486)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $5.52 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **23**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/285695_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wartortle - 50/112 (Prerelease) 050/112](https://www.tcgplayer.com/product/285695)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $68.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/285695_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wartortle - 50/112 (Prerelease) 050/112](https://www.tcgplayer.com/product/285695)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $74.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/209568_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wartortle - 42/100 (State Championships) 042/100](https://www.tcgplayer.com/product/209568)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $76.66 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **23**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/193276_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wartortle - 034/214 (Premium Collection Promo)](https://www.tcgplayer.com/product/193276)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $4.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/193276_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wartortle - 034/214 (Premium Collection Promo)](https://www.tcgplayer.com/product/193276)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $5.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183795_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wartortle 24/181](https://www.tcgplayer.com/product/183795)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42526_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wartortle 063/130](https://www.tcgplayer.com/product/42526)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **23**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42385_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wartortle 042/102](https://www.tcgplayer.com/product/42385)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $5.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42385_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wartortle 042/102](https://www.tcgplayer.com/product/42385)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $5.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **23**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90492_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wartortle 30/149](https://www.tcgplayer.com/product/90492)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90492_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wartortle 30/149](https://www.tcgplayer.com/product/90492)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $1.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90490_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Wartortle 65/127](https://www.tcgplayer.com/product/90490)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $4.05 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **23**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90489_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Wartortle 75/132](https://www.tcgplayer.com/product/90489)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $3.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90489_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Wartortle 75/132](https://www.tcgplayer.com/product/90489)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $3.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,6 +1950,38 @@ Unique designs: **23**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90487_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Wartortle - 042/100](https://www.tcgplayer.com/product/90487)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $5.01 |
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **23**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90485_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Wartortle 092/165](https://www.tcgplayer.com/product/90485)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $31.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90485_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Wartortle 092/165](https://www.tcgplayer.com/product/90485)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $31.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **23**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84669_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Wartortle 039/110](https://www.tcgplayer.com/product/84669)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84669_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Wartortle 039/110](https://www.tcgplayer.com/product/84669)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1119,6 +2239,38 @@ Unique designs: **23**
 
 
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/46472_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Wartortle 15/18](https://www.tcgplayer.com/product/46472)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $86.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

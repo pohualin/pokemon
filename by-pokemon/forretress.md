@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497416_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Forretress ex - 005/193](https://www.tcgplayer.com/product/546468)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.86 |
 
 
 
@@ -382,7 +701,104 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497416_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Forretress ex - 005/193](https://www.tcgplayer.com/product/497416)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.61 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497416_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Forretress ex - 005/193](https://www.tcgplayer.com/product/546468)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497416_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Forretress ex - 005/193](https://www.tcgplayer.com/product/497416)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535297_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Forretress ex - 212/091](https://www.tcgplayer.com/product/535297)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $0.91 |
 
 
@@ -478,7 +926,6 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Forretress ex - 002/091](https://www.tcgplayer.com/product/534133)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
 
 
 
@@ -510,7 +957,8 @@ Unique designs: **24**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497634_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Forretress ex - 230/193](https://www.tcgplayer.com/product/497634)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.29 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Forretress ex - 002/091](https://www.tcgplayer.com/product/534133)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 
 
 
@@ -542,7 +990,135 @@ Unique designs: **24**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488027_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Forretress 139/198](https://www.tcgplayer.com/product/488027)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497634_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Forretress ex - 230/193](https://www.tcgplayer.com/product/497634)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488027_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Forretress 139/198](https://www.tcgplayer.com/product/488027)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178939_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Forretress 124/214](https://www.tcgplayer.com/product/178939)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85554_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Forretress G 61/111](https://www.tcgplayer.com/product/85554)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 
 
@@ -702,7 +1374,6 @@ Unique designs: **24**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85553_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Forretress 5/95](https://www.tcgplayer.com/product/85553)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $8.61 |
 
 
 
@@ -734,7 +1405,8 @@ Unique designs: **24**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85552_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Forretress (13)](https://www.tcgplayer.com/product/85552)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $0.74 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85553_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Forretress 5/95](https://www.tcgplayer.com/product/85553)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $8.26 |
 
 
 
@@ -766,7 +1438,135 @@ Unique designs: **24**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85551_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Forretress (3)](https://www.tcgplayer.com/product/85551)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $5.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85552_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Forretress (13)](https://www.tcgplayer.com/product/85552)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85551_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Forretress (3)](https://www.tcgplayer.com/product/85551)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $5.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85549_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Forretress 009/017](https://www.tcgplayer.com/product/85549)<br>**Set:** POP Series 3<br>**Rarity:** Uncommon ◆<br>**Market:** $18.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **24**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85547_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Forretress 28/97](https://www.tcgplayer.com/product/85547)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85547_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Forretress 28/97](https://www.tcgplayer.com/product/85547)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,6 +1886,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85545_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Forretress (21)](https://www.tcgplayer.com/product/85545)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $13.24 |
 
 
@@ -990,7 +1950,71 @@ Unique designs: **24**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85544_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Forretress (9) 009/144](https://www.tcgplayer.com/product/85544)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $14.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85544_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Forretress (9) 009/144](https://www.tcgplayer.com/product/85544)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $14.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85542_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Forretress (2) 02/75](https://www.tcgplayer.com/product/85542)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $63.19 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **24**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84598_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dark Forretress 035/105](https://www.tcgplayer.com/product/84598)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $12.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84598_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dark Forretress 035/105](https://www.tcgplayer.com/product/84598)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $12.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

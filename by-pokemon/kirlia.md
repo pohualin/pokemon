@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **48** across **34** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **35**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,6 +670,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kirlia (Cosmos Holo) 059/132](https://www.tcgplayer.com/product/668455)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 
 
@@ -382,7 +734,6 @@ Unique designs: **35**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kirlia 059/132](https://www.tcgplayer.com/product/654398)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **35**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451722_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kirlia - 068/195 (Cosmos Holo)](https://www.tcgplayer.com/product/703805)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654398_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kirlia 059/132](https://www.tcgplayer.com/product/654398)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451722_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kirlia - 068/195 (Cosmos Holo)](https://www.tcgplayer.com/product/703805)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451722_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kirlia - 068/195](https://www.tcgplayer.com/product/518688)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675900_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kirlia (Energy Symbol Pattern) 088/217](https://www.tcgplayer.com/product/677061)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **35**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675900_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kirlia (Love Ball) 088/217](https://www.tcgplayer.com/product/676921)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675900_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kirlia (Love Ball) 088/217](https://www.tcgplayer.com/product/676921)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241721_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kirlia (060/198) - 2023 (Tord Reklev)](https://www.tcgplayer.com/product/542046)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534659_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kirlia - 154/091](https://www.tcgplayer.com/product/534659)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $8.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,6 @@ Unique designs: **35**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516526_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kirlia 015/015](https://www.tcgplayer.com/product/516526)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.78 |
 
 
 
@@ -798,7 +1533,104 @@ Unique designs: **35**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490072_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kirlia - 212/198](https://www.tcgplayer.com/product/490072)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $34.35 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/516526_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kirlia 015/015](https://www.tcgplayer.com/product/516526)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/490072_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kirlia - 212/198](https://www.tcgplayer.com/product/490072)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $35.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138584_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kirlia - 2017 (Diego Cassiraga) 92/147](https://www.tcgplayer.com/product/481886)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86468_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kirlia - 2010 (Michael Pramawat) 51/127](https://www.tcgplayer.com/product/480066)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/479793_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kirlia - 2008 (Jason Klaczynski) 8/17](https://www.tcgplayer.com/product/479793)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86459_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kirlia - 34/109](https://www.tcgplayer.com/product/86459)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,6 +2206,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/451846_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kirlia - SWSH271 (Prerelease)](https://www.tcgplayer.com/product/451846)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.32 |
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **35**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/272262_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Kirlia 061/189](https://www.tcgplayer.com/product/272262)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/272262_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Kirlia 061/189](https://www.tcgplayer.com/product/272262)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86466_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Kirlia 53/132](https://www.tcgplayer.com/product/86466)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $2.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **35**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/197801_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Kirlia SV35/SV94](https://www.tcgplayer.com/product/197801)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/197801_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Kirlia SV35/SV94](https://www.tcgplayer.com/product/197801)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/171033_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Kirlia - 92a/147 092a/147](https://www.tcgplayer.com/product/171033)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $8.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **35**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/107188_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Kirlia 69/162](https://www.tcgplayer.com/product/107188)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/107188_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Kirlia 69/162](https://www.tcgplayer.com/product/107188)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,7 +2910,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86473_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Kirlia (Delta Species) 33/101](https://www.tcgplayer.com/product/86473)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86471_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Kirlia 60/113](https://www.tcgplayer.com/product/86471)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86469_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Kirlia 56/99](https://www.tcgplayer.com/product/86469)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86465_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Kirlia 31/108](https://www.tcgplayer.com/product/86465)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86463_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Kirlia 47/113](https://www.tcgplayer.com/product/86463)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,6 +3550,38 @@ Unique designs: **35**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/86461_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Kirlia 40/100](https://www.tcgplayer.com/product/86461)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $5.79 |
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **35**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/86460_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Kirlia - 35/109](https://www.tcgplayer.com/product/86460)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $3.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/86460_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Kirlia - 35/109](https://www.tcgplayer.com/product/86460)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $4.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

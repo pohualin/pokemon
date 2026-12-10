@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **35** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85665_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Genesect EX (Team Plasma) 11/101](https://www.tcgplayer.com/product/716158)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $5.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85665_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Genesect EX (Team Plasma) 11/101](https://www.tcgplayer.com/product/716158)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85665_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Genesect EX (Team Plasma) 11/101](https://www.tcgplayer.com/product/85665)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $32.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85665_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Genesect EX (Team Plasma) 11/101](https://www.tcgplayer.com/product/85665)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $33.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Genesect ex - 067/086](https://www.tcgplayer.com/product/671556)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.60 |
 
 
 
@@ -478,7 +893,8 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Genesect ex 067/086](https://www.tcgplayer.com/product/642518)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.77 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Genesect ex - 067/086](https://www.tcgplayer.com/product/671556)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.64 |
 
 
 
@@ -510,7 +926,135 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662161_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Genesect (Cosmos Holo) (Best Buy Exclusive) 008/094](https://www.tcgplayer.com/product/664012)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $9.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Genesect ex 067/086](https://www.tcgplayer.com/product/642518)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662161_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Genesect (Cosmos Holo) (Best Buy Exclusive) 008/094](https://www.tcgplayer.com/product/664012)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $9.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642621_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Genesect ex - 169/086](https://www.tcgplayer.com/product/642621)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560350_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Genesect - 040/064 (Cosmos Holo)](https://www.tcgplayer.com/product/619120)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $2.45 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **26**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560350_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Genesect 040/064](https://www.tcgplayer.com/product/560350)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560350_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Genesect 040/064](https://www.tcgplayer.com/product/560350)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253333_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Genesect V - 185/264](https://www.tcgplayer.com/product/489294)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $61.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253333_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Genesect V 185/264](https://www.tcgplayer.com/product/253333)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.71 |
 
 
@@ -830,7 +1630,6 @@ Unique designs: **26**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253155_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Genesect V (Alternate Full Art) 255/264](https://www.tcgplayer.com/product/253155)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $30.17 |
 
 
 
@@ -862,7 +1661,8 @@ Unique designs: **26**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253154_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Genesect V (Full Art) 254/264](https://www.tcgplayer.com/product/253154)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.18 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/253155_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Genesect V (Alternate Full Art) 255/264](https://www.tcgplayer.com/product/253155)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $29.96 |
 
 
 
@@ -894,7 +1694,135 @@ Unique designs: **26**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226380_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Genesect 016/185](https://www.tcgplayer.com/product/226380)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253154_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Genesect V (Full Art) 254/264](https://www.tcgplayer.com/product/253154)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/226380_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Genesect 016/185](https://www.tcgplayer.com/product/226380)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178947_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Genesect GX (Secret) 224/214](https://www.tcgplayer.com/product/178947)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $51.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/178945_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Genesect GX 130/214](https://www.tcgplayer.com/product/178945)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2142,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/127131_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Genesect - XY196](https://www.tcgplayer.com/product/127131)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $6.83 |
 
 
@@ -1118,7 +2206,6 @@ Unique designs: **26**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/125322_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Genesect XY119](https://www.tcgplayer.com/product/125322)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $20.40 |
 
 
 
@@ -1150,7 +2237,104 @@ Unique designs: **26**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/117892_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Genesect EX (Full Art) 120/124](https://www.tcgplayer.com/product/117892)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.31 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/125322_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Genesect XY119](https://www.tcgplayer.com/product/125322)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $20.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/117892_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Genesect EX (Full Art) 120/124](https://www.tcgplayer.com/product/117892)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/108421_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Genesect - BW101](https://www.tcgplayer.com/product/108421)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $72.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85666_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Genesect EX (Team Plasma) (97 Full Art) 97/101](https://www.tcgplayer.com/product/85666)<br>**Set:** Plasma Blast<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $279.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85663_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Genesect - BW99](https://www.tcgplayer.com/product/85663)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $10.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/85661_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Genesect 10/101](https://www.tcgplayer.com/product/85661)<br>**Set:** Plasma Blast<br>**Rarity:** Rare ★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

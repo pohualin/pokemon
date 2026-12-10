@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +270,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,6 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272209_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kricketot 009/189](https://www.tcgplayer.com/product/272209)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 
 
 
@@ -190,7 +349,56 @@ Unique designs: **10**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201163_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kricketot 13/236](https://www.tcgplayer.com/product/201163)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272209_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kricketot 009/189](https://www.tcgplayer.com/product/272209)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201163_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kricketot 13/236](https://www.tcgplayer.com/product/201163)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111508_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kricketot 5/122](https://www.tcgplayer.com/product/111508)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111508_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kricketot 5/122](https://www.tcgplayer.com/product/111508)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -254,7 +494,39 @@ Unique designs: **10**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86530_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kricketot 65/102](https://www.tcgplayer.com/product/86530)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86530_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kricketot 65/102](https://www.tcgplayer.com/product/86530)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +558,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86528_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kricketot 78/127](https://www.tcgplayer.com/product/86528)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86527_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kricketot 86/123](https://www.tcgplayer.com/product/86527)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

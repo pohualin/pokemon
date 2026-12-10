@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **19** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **17**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **17**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675979_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zangoose ex 167/217](https://www.tcgplayer.com/product/675979)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **17**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590098_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zangoose 149/191](https://www.tcgplayer.com/product/590098)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675979_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zangoose ex 167/217](https://www.tcgplayer.com/product/675979)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.58 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **17**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488036_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zangoose - 147/198](https://www.tcgplayer.com/product/488036)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590098_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zangoose 149/191](https://www.tcgplayer.com/product/590098)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488036_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zangoose - 147/198](https://www.tcgplayer.com/product/488036)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zangoose - 2009 (Jason Martinez) 66/127](https://www.tcgplayer.com/product/479986)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $10.76 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **17**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zangoose 66/127](https://www.tcgplayer.com/product/90707)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zangoose 66/127](https://www.tcgplayer.com/product/90707)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $1.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89846_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Zangoose 23/95](https://www.tcgplayer.com/product/89846)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $6.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201295_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zangoose 173/236](https://www.tcgplayer.com/product/201295)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/97068_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Team Magma's Zangoose 22/34](https://www.tcgplayer.com/product/97068)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $1.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,6 @@ Unique designs: **17**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90708_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zangoose 39/95](https://www.tcgplayer.com/product/90708)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $1.85 |
 
 
 
@@ -766,7 +1469,104 @@ Unique designs: **17**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90706_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zangoose 59/106](https://www.tcgplayer.com/product/90706)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90708_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zangoose 39/95](https://www.tcgplayer.com/product/90708)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90706_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zangoose 59/106](https://www.tcgplayer.com/product/90706)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90704_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zangoose 34/110](https://www.tcgplayer.com/product/90704)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $1.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **17**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90702_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zangoose 14/100](https://www.tcgplayer.com/product/90702)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $40.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

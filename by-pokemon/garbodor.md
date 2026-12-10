@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **32** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **22**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **22**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693492_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Garbodor 057/086](https://www.tcgplayer.com/product/693492)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693492_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Garbodor 057/086](https://www.tcgplayer.com/product/693492)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642172_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Garbodor (Master Ball Pattern) 060/086](https://www.tcgplayer.com/product/642342)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $10.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,6 +862,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642254_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Garbodor - 141/086](https://www.tcgplayer.com/product/642254)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.99 |
 
 
@@ -478,7 +926,71 @@ Unique designs: **22**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523885_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Garbodor - 204/182](https://www.tcgplayer.com/product/523885)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523885_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Garbodor - 204/182](https://www.tcgplayer.com/product/523885)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111598_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Garbodor (57) - 2018 (Robin Schulz)](https://www.tcgplayer.com/product/481970)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111598_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Garbodor (57) - 2017 (Naoto Suzuki)](https://www.tcgplayer.com/product/481869)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **22**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111598_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Garbodor 57/122](https://www.tcgplayer.com/product/111598)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Holo Rare ★<br>**Market:** $1.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111598_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Garbodor 57/122](https://www.tcgplayer.com/product/111598)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Holo Rare ★<br>**Market:** $1.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/130957_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Garbodor (51) - 2018 (Magnus Pedersen)](https://www.tcgplayer.com/product/481967)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/130957_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Garbodor 51/145](https://www.tcgplayer.com/product/130957)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,6 @@ Unique designs: **22**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246740_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Garbodor VMAX (Secret) 216/203](https://www.tcgplayer.com/product/246740)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.49 |
 
 
 
@@ -894,7 +1725,104 @@ Unique designs: **22**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246738_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Garbodor VMAX 101/203](https://www.tcgplayer.com/product/246738)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.78 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246740_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Garbodor VMAX (Secret) 216/203](https://www.tcgplayer.com/product/246740)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246738_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Garbodor VMAX 101/203](https://www.tcgplayer.com/product/246738)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **22**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246735_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Garbodor V 100/203](https://www.tcgplayer.com/product/246735)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/246735_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Garbodor V 100/203](https://www.tcgplayer.com/product/246735)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/213211_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Garbodor - SWSH025 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213212)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $69.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/213210_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Garbodor 118/192](https://www.tcgplayer.com/product/213210)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85620_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Garbodor (Team Plasma) (67)](https://www.tcgplayer.com/product/85620)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $1.57 |
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **22**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85619_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Garbodor (Team Plasma) (66)](https://www.tcgplayer.com/product/85619)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $5.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85619_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Garbodor (Team Plasma) (66)](https://www.tcgplayer.com/product/85619)<br>**Set:** Plasma Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $5.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85617_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Garbodor (119 Secret Rare) 119/116](https://www.tcgplayer.com/product/85617)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $278.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **22**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85615_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Garbodor 49/101](https://www.tcgplayer.com/product/85615)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

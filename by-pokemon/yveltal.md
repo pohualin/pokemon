@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **38** across **25** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654427_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yveltal - 088/132 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729909)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654427_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yveltal - 088/132 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729909)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654427_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yveltal (EB Games) 088/132](https://www.tcgplayer.com/product/658354)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $31.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,6 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654427_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yveltal 088/132](https://www.tcgplayer.com/product/654427)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716493_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yveltal 100/128](https://www.tcgplayer.com/product/716493)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654427_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yveltal 088/132](https://www.tcgplayer.com/product/654427)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716493_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yveltal 100/128](https://www.tcgplayer.com/product/716493)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **31**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684386_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yveltal ex - 053/088](https://www.tcgplayer.com/product/684386)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **31**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684387_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yveltal ex - 105/088](https://www.tcgplayer.com/product/684387)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.47 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684386_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yveltal ex - 053/088](https://www.tcgplayer.com/product/684386)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/684387_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yveltal ex - 105/088](https://www.tcgplayer.com/product/684387)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523793_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Yveltal - Darkrai Deck 118/182](https://www.tcgplayer.com/product/556917)<br>**Set:** Battle Academy 2024<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523886_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yveltal - 205/182](https://www.tcgplayer.com/product/523886)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523886_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yveltal - 205/182](https://www.tcgplayer.com/product/523886)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **31**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/121194_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Yveltal 65/114](https://www.tcgplayer.com/product/121194)<br>**Set:** XY - Steam Siege<br>**Rarity:** Holo Rare ★<br>**Market:** $0.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/121194_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Yveltal 65/114](https://www.tcgplayer.com/product/121194)<br>**Set:** XY - Steam Siege<br>**Rarity:** Holo Rare ★<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,6 @@ Unique designs: **31**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250315_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Yveltal 019/025](https://www.tcgplayer.com/product/250315)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
 
 
 
@@ -862,7 +1661,104 @@ Unique designs: **31**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232519_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Yveltal 046/072](https://www.tcgplayer.com/product/232519)<br>**Set:** Shining Fates<br>**Rarity:** Amazing Rare ✦<br>**Market:** $1.75 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/250315_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Yveltal 019/025](https://www.tcgplayer.com/product/250315)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232519_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Yveltal 046/072](https://www.tcgplayer.com/product/232519)<br>**Set:** Shining Fates<br>**Rarity:** Amazing Rare ✦<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **31**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/183873_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Yveltal 95/181](https://www.tcgplayer.com/product/183873)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $2.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/183873_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Yveltal 95/181](https://www.tcgplayer.com/product/183873)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $2.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/165734_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Yveltal GX (Full Art) 124/131](https://www.tcgplayer.com/product/165734)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/148352_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Yveltal EX - XY150a](https://www.tcgplayer.com/product/148352)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $249.76 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **31**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146717_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Yveltal 54/73](https://www.tcgplayer.com/product/146717)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/146717_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Yveltal 54/73](https://www.tcgplayer.com/product/146717)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/131737_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Yveltal - 65/114 (Pokemon League) 065/114](https://www.tcgplayer.com/product/131737)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.53 |
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **31**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/121953_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Yveltal EX - XY150 (Shiny)](https://www.tcgplayer.com/product/121953)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $14.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/121953_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Yveltal EX - XY150 (Shiny)](https://www.tcgplayer.com/product/121953)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $14.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,6 +2462,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/113758_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Yveltal RC16/RC32](https://www.tcgplayer.com/product/113758)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $5.10 |
 
 
@@ -1278,7 +2526,6 @@ Unique designs: **31**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/107213_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Yveltal 94/162](https://www.tcgplayer.com/product/107213)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.23 |
 
 
 
@@ -1310,7 +2557,104 @@ Unique designs: **31**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/96395_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Yveltal - XY32](https://www.tcgplayer.com/product/96395)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $9.53 |
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/107213_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Yveltal 94/162](https://www.tcgplayer.com/product/107213)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/96395_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Yveltal - XY32](https://www.tcgplayer.com/product/96395)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $9.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/90701_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Yveltal EX - XY08](https://www.tcgplayer.com/product/90701)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $18.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/90699_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Yveltal EX 79/146](https://www.tcgplayer.com/product/90699)<br>**Set:** XY Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/90697_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Yveltal 78/146](https://www.tcgplayer.com/product/90697)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

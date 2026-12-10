@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693496_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goomy 066/086](https://www.tcgplayer.com/product/693496)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Goomy 132/196](https://www.tcgplayer.com/product/284053)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693496_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goomy 066/086](https://www.tcgplayer.com/product/693496)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **9**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goomy 195/264](https://www.tcgplayer.com/product/253353)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **9**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165752_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goomy (92)](https://www.tcgplayer.com/product/165752)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Goomy 132/196](https://www.tcgplayer.com/product/284053)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goomy 195/264](https://www.tcgplayer.com/product/253353)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165752_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goomy (92)](https://www.tcgplayer.com/product/165752)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **9**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131010_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Goomy 94/145](https://www.tcgplayer.com/product/131010)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.70 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **9**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101480_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Goomy 58/98](https://www.tcgplayer.com/product/101480)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131010_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Goomy 94/145](https://www.tcgplayer.com/product/131010)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101480_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Goomy 58/98](https://www.tcgplayer.com/product/101480)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91209_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Goomy 72/106](https://www.tcgplayer.com/product/91209)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

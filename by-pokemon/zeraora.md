@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **39** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/696831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zeraora - 057/128 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729907)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/696831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zeraora 057/128](https://www.tcgplayer.com/product/696831)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/696831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zeraora - 057/128 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729907)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/713285_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zeraora - 103 (30th Celebration)](https://www.tcgplayer.com/product/713285)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $21.12 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/710754_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Zeraora ex - 089](https://www.tcgplayer.com/product/710754)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.56 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/696831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zeraora 057/128](https://www.tcgplayer.com/product/696831)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/704871_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Zeraora ex - 114/084](https://www.tcgplayer.com/product/704871)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $33.92 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **32**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/704855_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Zeraora ex - 098/084](https://www.tcgplayer.com/product/704855)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.33 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/713285_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zeraora - 103 (30th Celebration)](https://www.tcgplayer.com/product/713285)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $20.49 |
 
 
 
@@ -510,7 +795,266 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/704784_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Zeraora ex - 027/084](https://www.tcgplayer.com/product/704784)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/710754_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Zeraora ex - 089](https://www.tcgplayer.com/product/710754)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/704871_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mega Zeraora ex - 114/084](https://www.tcgplayer.com/product/704871)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $34.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/704855_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mega Zeraora ex - 098/084](https://www.tcgplayer.com/product/704855)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/704784_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mega Zeraora ex - 027/084](https://www.tcgplayer.com/product/704784)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,6 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/632888_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zeraora - 078/182](https://www.tcgplayer.com/product/704472)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 
 
 
@@ -606,7 +1149,8 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/632888_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zeraora 078/182](https://www.tcgplayer.com/product/632888)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/632888_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zeraora - 078/182](https://www.tcgplayer.com/product/704472)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 
 
 
@@ -638,7 +1182,135 @@ Unique designs: **32**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/567434_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zeraora - 151/142](https://www.tcgplayer.com/product/567434)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/632888_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zeraora 078/182](https://www.tcgplayer.com/product/632888)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/567434_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zeraora - 151/142](https://www.tcgplayer.com/product/567434)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/542801_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Zeraora 057/162](https://www.tcgplayer.com/product/542801)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
@@ -734,7 +1405,8 @@ Unique designs: **32**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226459_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zeraora - 061/185 (Cosmos Holo)](https://www.tcgplayer.com/product/514449)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.40 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/542801_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Zeraora 057/162](https://www.tcgplayer.com/product/542801)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -766,7 +1438,135 @@ Unique designs: **32**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226459_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zeraora 061/185](https://www.tcgplayer.com/product/226459)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226459_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zeraora - 061/185 (Cosmos Holo)](https://www.tcgplayer.com/product/514449)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/226459_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zeraora 061/185](https://www.tcgplayer.com/product/226459)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178895_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zeraora GX 86/214](https://www.tcgplayer.com/product/178895)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.40 |
 
 
@@ -862,7 +1694,6 @@ Unique designs: **32**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/478169_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zeraora VSTAR 055/159](https://www.tcgplayer.com/product/478169)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.69 |
 
 
 
@@ -894,7 +1725,8 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/478168_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zeraora VMAX 054/159](https://www.tcgplayer.com/product/478168)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.81 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/478169_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zeraora VSTAR 055/159](https://www.tcgplayer.com/product/478169)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.62 |
 
 
 
@@ -926,7 +1758,135 @@ Unique designs: **32**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/478164_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zeraora V 053/159](https://www.tcgplayer.com/product/478164)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/478168_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zeraora VMAX 054/159](https://www.tcgplayer.com/product/478168)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/478164_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zeraora V 053/159](https://www.tcgplayer.com/product/478164)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,6 @@ Unique designs: **32**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/478071_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zeraora VSTAR GG43/GG70](https://www.tcgplayer.com/product/478071)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $19.95 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **32**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/477062_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Zeraora VMAX GG42/GG70](https://www.tcgplayer.com/product/477062)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.82 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/478071_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Zeraora VSTAR GG43/GG70](https://www.tcgplayer.com/product/478071)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/477062_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Zeraora VMAX GG42/GG70](https://www.tcgplayer.com/product/477062)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **32**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241710_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zeraora V 053/198](https://www.tcgplayer.com/product/241710)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241710_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Zeraora V 053/198](https://www.tcgplayer.com/product/241710)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,6 @@ Unique designs: **32**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/451398_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Zeraora V TG16/TG30](https://www.tcgplayer.com/product/451398)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.13 |
 
 
 
@@ -1182,8 +2301,8 @@ Unique designs: **32**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/449520_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Zeraora VSTAR - SWSH265](https://www.tcgplayer.com/product/449520)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.23 |
 
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/451398_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Zeraora V TG16/TG30](https://www.tcgplayer.com/product/451398)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.17 |
 
 
 
@@ -1214,7 +2333,6 @@ Unique designs: **32**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/449519_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Zeraora VMAX - SWSH264](https://www.tcgplayer.com/product/449519)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.26 |
 
 
 
@@ -1246,7 +2364,169 @@ Unique designs: **32**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/449518_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zeraora V - SWSH263](https://www.tcgplayer.com/product/449518)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.28 |
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/449520_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Zeraora VSTAR - SWSH265](https://www.tcgplayer.com/product/449520)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/449519_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Zeraora VMAX - SWSH264](https://www.tcgplayer.com/product/449519)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/449518_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Zeraora V - SWSH263](https://www.tcgplayer.com/product/449518)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/253258_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Zeraora 102/264](https://www.tcgplayer.com/product/253258)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/241711_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Zeraora V (Full Art) 165/198](https://www.tcgplayer.com/product/241711)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,6 +2846,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/189161_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Zeraora 60/214](https://www.tcgplayer.com/product/189161)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
 
 
@@ -1470,7 +2910,6 @@ Unique designs: **32**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/183827_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Zeraora 52/181](https://www.tcgplayer.com/product/183827)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.97 |
 
 
 
@@ -1502,7 +2941,8 @@ Unique designs: **32**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/178897_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Zeraora GX (Secret) 221/214](https://www.tcgplayer.com/product/178897)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $91.24 |
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/183827_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Zeraora 52/181](https://www.tcgplayer.com/product/183827)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.95 |
 
 
 
@@ -1534,7 +2974,135 @@ Unique designs: **32**
 
 
 
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/178896_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Zeraora GX (Full Art) 201/214](https://www.tcgplayer.com/product/178896)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/178897_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Zeraora GX (Secret) 221/214](https://www.tcgplayer.com/product/178897)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $90.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/178896_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Zeraora GX (Full Art) 201/214](https://www.tcgplayer.com/product/178896)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $46.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

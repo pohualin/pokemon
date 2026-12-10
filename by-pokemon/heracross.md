@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **28**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **28**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heracross 001/103](https://www.tcgplayer.com/product/727563)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **28**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662187_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Heracross ex - 108/094](https://www.tcgplayer.com/product/662187)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.64 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heracross 001/103](https://www.tcgplayer.com/product/727563)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **28**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Heracross ex - 004/094](https://www.tcgplayer.com/product/662186)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **28**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550052_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Heracross 008/167](https://www.tcgplayer.com/product/550052)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662187_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Heracross ex - 108/094](https://www.tcgplayer.com/product/662187)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.78 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **28**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Heracross - 194/193](https://www.tcgplayer.com/product/497597)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $28.06 |
 
 
 
@@ -478,7 +763,234 @@ Unique designs: **28**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497417_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Heracross - 006/193](https://www.tcgplayer.com/product/497417)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Heracross ex - 004/094](https://www.tcgplayer.com/product/662186)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550052_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Heracross 008/167](https://www.tcgplayer.com/product/550052)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Heracross - 194/193](https://www.tcgplayer.com/product/497597)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $28.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497417_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Heracross - 006/193](https://www.tcgplayer.com/product/497417)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272208_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Heracross 008/189](https://www.tcgplayer.com/product/272208)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
@@ -574,7 +1118,71 @@ Unique designs: **28**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241653_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Heracross 006/198](https://www.tcgplayer.com/product/241653)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241653_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Heracross 006/198](https://www.tcgplayer.com/product/241653)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/201156_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Heracross 9/236](https://www.tcgplayer.com/product/201156)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178817_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Heracross 18/214](https://www.tcgplayer.com/product/178817)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **28**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/92291_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Heracross EX (Secret) 112/111](https://www.tcgplayer.com/product/92291)<br>**Set:** XY - Furious Fists<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $48.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/92291_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [M Heracross EX (Secret) 112/111](https://www.tcgplayer.com/product/92291)<br>**Set:** XY - Furious Fists<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $47.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/92174_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [M Heracross EX 5/111](https://www.tcgplayer.com/product/92174)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **28**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86068_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Heracross E4 24/111](https://www.tcgplayer.com/product/86068)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $9.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86068_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Heracross E4 24/111](https://www.tcgplayer.com/product/86068)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $9.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86066_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Heracross 8/149](https://www.tcgplayer.com/product/86066)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86064_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Heracross 28/130](https://www.tcgplayer.com/product/86064)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/86062_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Heracross 7/101](https://www.tcgplayer.com/product/86062)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $55.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86060_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Heracross 041/105](https://www.tcgplayer.com/product/86060)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $14.33 |
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **28**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86059_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Heracross 006/111](https://www.tcgplayer.com/product/86059)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $279.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642489_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Solosis (Poke Ball Pattern) 037/086](https://www.tcgplayer.com/product/642733)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642489_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Solosis (Master Ball Pattern) 037/086](https://www.tcgplayer.com/product/642660)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $4.14 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642489_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Solosis (Poke Ball Pattern) 037/086](https://www.tcgplayer.com/product/642733)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642489_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Solosis 037/086](https://www.tcgplayer.com/product/642489)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642572_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Solosis - 118/086](https://www.tcgplayer.com/product/642572)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.05 |
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642489_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Solosis (Master Ball Pattern) 037/086](https://www.tcgplayer.com/product/642660)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $4.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642489_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Solosis 037/086](https://www.tcgplayer.com/product/642489)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642572_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Solosis - 118/086](https://www.tcgplayer.com/product/642572)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89420_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Solosis - 2011 (Ross Cawthon) 55/114](https://www.tcgplayer.com/product/480494)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **10**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451730_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Solosis 076/195](https://www.tcgplayer.com/product/451730)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451730_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Solosis 076/195](https://www.tcgplayer.com/product/451730)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89424_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Solosis (74)](https://www.tcgplayer.com/product/89424)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,6 +1310,38 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89422_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Solosis 42/101](https://www.tcgplayer.com/product/89422)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 
 
@@ -702,7 +1374,71 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89421_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Solosis 50/101](https://www.tcgplayer.com/product/89421)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

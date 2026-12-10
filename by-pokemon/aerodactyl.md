@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **25** across **17** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **24**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **24**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516705_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aerodactyl 142/165](https://www.tcgplayer.com/product/516705)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **24**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284154_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aerodactyl VSTAR (Secret) 199/196](https://www.tcgplayer.com/product/284154)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $13.98 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516705_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aerodactyl 142/165](https://www.tcgplayer.com/product/516705)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284154_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aerodactyl VSTAR (Secret) 199/196](https://www.tcgplayer.com/product/284154)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **24**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284122_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aerodactyl V (Alternate Full Art) 180/196](https://www.tcgplayer.com/product/284122)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $193.31 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **24**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283980_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aerodactyl V 092/196](https://www.tcgplayer.com/product/283980)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284122_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aerodactyl V (Alternate Full Art) 180/196](https://www.tcgplayer.com/product/284122)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $193.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283980_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aerodactyl V 092/196](https://www.tcgplayer.com/product/283980)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195054_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Aerodactyl GX (Secret) 244/236](https://www.tcgplayer.com/product/195054)<br>**Set:** SM - Unified Minds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.17 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **24**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195053_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Aerodactyl GX (Full Art) 224/236](https://www.tcgplayer.com/product/195053)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195053_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Aerodactyl GX (Full Art) 224/236](https://www.tcgplayer.com/product/195053)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183919_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Aerodactyl 130/181](https://www.tcgplayer.com/product/183919)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/44418_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Aerodactyl (1) 01/62](https://www.tcgplayer.com/product/44418)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $97.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/114008_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [M Aerodactyl EX XY98](https://www.tcgplayer.com/product/114008)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $24.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/106526_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Aerodactyl (16)](https://www.tcgplayer.com/product/106526)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $24.64 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **24**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83474_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Aerodactyl GL 55/111](https://www.tcgplayer.com/product/83474)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83474_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Aerodactyl GL 55/111](https://www.tcgplayer.com/product/83474)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83472_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Aerodactyl (Delta Species) 35/110](https://www.tcgplayer.com/product/83472)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $10.92 |
 
 
@@ -926,7 +1822,71 @@ Unique designs: **24**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83471_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Aerodactyl 53/108](https://www.tcgplayer.com/product/83471)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $3.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83471_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Aerodactyl 53/108](https://www.tcgplayer.com/product/83471)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $3.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/83469_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Aerodactyl 15/100](https://www.tcgplayer.com/product/83469)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $9.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,6 +2078,38 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/83466_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Aerodactyl 15/64](https://www.tcgplayer.com/product/83466)<br>**Set:** Neo Revelation<br>**Rarity:** Rare ★<br>**Market:** $34.88 |
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **24**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/83465_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Aerodactyl 001/144](https://www.tcgplayer.com/product/83465)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $84.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

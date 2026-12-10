@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **17** across **16** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **15**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **15**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654393_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Abra 054/132](https://www.tcgplayer.com/product/654393)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **15**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550124_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Abra 080/167](https://www.tcgplayer.com/product/550124)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654393_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Abra 054/132](https://www.tcgplayer.com/product/654393)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **15**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534631_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Abra 148/091](https://www.tcgplayer.com/product/534631)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.63 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516268_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abra - 063/165 (Cosmos Holo)](https://www.tcgplayer.com/product/520727)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.69 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550124_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Abra 080/167](https://www.tcgplayer.com/product/550124)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **15**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516268_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abra 063/165](https://www.tcgplayer.com/product/516268)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534631_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Abra 148/091](https://www.tcgplayer.com/product/534631)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516268_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abra - 063/165 (Cosmos Holo)](https://www.tcgplayer.com/product/520727)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516268_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abra 063/165](https://www.tcgplayer.com/product/516268)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **15**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/42386_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Abra 043/102](https://www.tcgplayer.com/product/42386)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/42386_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Abra 043/102](https://www.tcgplayer.com/product/42386)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88864_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sabrina's Abra (93) 093/132](https://www.tcgplayer.com/product/88864)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $6.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88862_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sabrina's Abra 19/53](https://www.tcgplayer.com/product/88862)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $50.24 |
 
 
@@ -670,7 +1310,6 @@ Unique designs: **15**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83448_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Abra 69/123](https://www.tcgplayer.com/product/83448)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $2.37 |
 
 
 
@@ -702,7 +1341,104 @@ Unique designs: **15**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83447_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Abra 093/165](https://www.tcgplayer.com/product/83447)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $6.24 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83448_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Abra 69/123](https://www.tcgplayer.com/product/83448)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $2.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83447_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Abra 093/165](https://www.tcgplayer.com/product/83447)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $6.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83445_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Abra 49/82](https://www.tcgplayer.com/product/83445)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $3.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **15**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/42484_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Abra 065/130](https://www.tcgplayer.com/product/42484)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

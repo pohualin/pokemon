@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **37** across **20** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **31**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726535_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Morpeko 070/103](https://www.tcgplayer.com/product/726535)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716460_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Morpeko - 061/128](https://www.tcgplayer.com/product/716460)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726535_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Morpeko 070/103](https://www.tcgplayer.com/product/726535)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **31**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716223_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Morpeko - 135/128](https://www.tcgplayer.com/product/716223)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.65 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **31**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/704874_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Morpeko ex - 117/084](https://www.tcgplayer.com/product/704874)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $62.38 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716460_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Morpeko - 061/128](https://www.tcgplayer.com/product/716460)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/704859_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Morpeko ex - 102/084](https://www.tcgplayer.com/product/704859)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.49 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/704812_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Morpeko ex - 055/084](https://www.tcgplayer.com/product/704812)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/716223_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Morpeko - 135/128](https://www.tcgplayer.com/product/716223)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.71 |
 
 
 
@@ -510,7 +795,266 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523796_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morpeko - 121/182 (Cosmos Holo)](https://www.tcgplayer.com/product/703824)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/704874_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Morpeko ex - 117/084](https://www.tcgplayer.com/product/704874)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $61.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/704859_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Morpeko ex - 102/084](https://www.tcgplayer.com/product/704859)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/704812_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Morpeko ex - 055/084](https://www.tcgplayer.com/product/704812)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523796_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morpeko - 121/182 (Cosmos Holo)](https://www.tcgplayer.com/product/703824)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523796_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morpeko - 121/182](https://www.tcgplayer.com/product/547650)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.68 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **31**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523796_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morpeko - 121/182](https://www.tcgplayer.com/product/523796)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523796_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morpeko - 121/182](https://www.tcgplayer.com/product/523796)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **31**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/632944_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Marnie's Morpeko 137/182](https://www.tcgplayer.com/product/632944)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/632944_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Marnie's Morpeko 137/182](https://www.tcgplayer.com/product/632944)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **31**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550116_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Morpeko 072/167](https://www.tcgplayer.com/product/550116)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550116_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Morpeko 072/167](https://www.tcgplayer.com/product/550116)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/451770_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Morpeko 116/195](https://www.tcgplayer.com/product/451770)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 
 
@@ -830,7 +1630,6 @@ Unique designs: **31**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253267_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Morpeko - 109/264 (#23 Pikachu Stamped)](https://www.tcgplayer.com/product/268212)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.35 |
 
 
 
@@ -862,7 +1661,8 @@ Unique designs: **31**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253267_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Morpeko (109)](https://www.tcgplayer.com/product/253267)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253267_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Morpeko - 109/264 (#23 Pikachu Stamped)](https://www.tcgplayer.com/product/268212)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.36 |
 
 
 
@@ -894,7 +1694,135 @@ Unique designs: **31**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263813_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Morpeko V 095/172](https://www.tcgplayer.com/product/263813)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/253267_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Morpeko (109)](https://www.tcgplayer.com/product/253267)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/263813_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Morpeko V 095/172](https://www.tcgplayer.com/product/263813)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,6 @@ Unique designs: **31**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/241881_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Morpeko - SWSH116](https://www.tcgplayer.com/product/241881)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.71 |
 
 
 
@@ -990,8 +1917,8 @@ Unique designs: **31**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/234229_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Morpeko 098/163](https://www.tcgplayer.com/product/234229)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/241881_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Morpeko - SWSH116](https://www.tcgplayer.com/product/241881)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.72 |
 
 
 
@@ -1022,7 +1949,6 @@ Unique designs: **31**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/206428_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Morpeko - SWSH012 (General Mills Promo)](https://www.tcgplayer.com/product/232766)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $9.98 |
 
 
 
@@ -1054,9 +1980,9 @@ Unique designs: **31**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/206428_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Morpeko - SWSH012](https://www.tcgplayer.com/product/206428)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.03 |
 
 
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/234229_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Morpeko 098/163](https://www.tcgplayer.com/product/234229)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 
 
 
@@ -1086,7 +2012,6 @@ Unique designs: **31**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/232478_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Morpeko VMAX 038/072](https://www.tcgplayer.com/product/232478)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.09 |
 
 
 
@@ -1118,10 +2043,10 @@ Unique designs: **31**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/232475_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Morpeko V 037/072](https://www.tcgplayer.com/product/232475)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.95 |
 
 
 
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/206428_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Morpeko - SWSH012 (General Mills Promo)](https://www.tcgplayer.com/product/232766)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $9.84 |
 
 
 
@@ -1150,7 +2075,6 @@ Unique designs: **31**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/232470_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Morpeko (036) 036/072](https://www.tcgplayer.com/product/232470)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 
 
 
@@ -1182,7 +2106,299 @@ Unique designs: **31**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/232468_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Morpeko (035) 035/072](https://www.tcgplayer.com/product/232468)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/206428_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Morpeko - SWSH012](https://www.tcgplayer.com/product/206428)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $5.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/232478_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Morpeko VMAX 038/072](https://www.tcgplayer.com/product/232478)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/232475_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Morpeko V 037/072](https://www.tcgplayer.com/product/232475)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/232470_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Morpeko (036) 036/072](https://www.tcgplayer.com/product/232470)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/232468_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Morpeko (035) 035/072](https://www.tcgplayer.com/product/232468)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/223757_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Morpeko V - SWSH056](https://www.tcgplayer.com/product/223757)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,6 @@ Unique designs: **31**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/210579_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Morpeko - SWSH031](https://www.tcgplayer.com/product/210579)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.71 |
 
 
 
@@ -1342,7 +2621,8 @@ Unique designs: **31**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/208381_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Morpeko VMAX (Secret) 204/202](https://www.tcgplayer.com/product/208381)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $24.77 |
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/210579_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Morpeko - SWSH031](https://www.tcgplayer.com/product/210579)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.72 |
 
 
 
@@ -1374,7 +2654,135 @@ Unique designs: **31**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/208380_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Morpeko VMAX 080/202](https://www.tcgplayer.com/product/208380)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/208381_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Morpeko VMAX (Secret) 204/202](https://www.tcgplayer.com/product/208381)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $25.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/208380_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Morpeko VMAX 080/202](https://www.tcgplayer.com/product/208380)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **31**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/208377_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Morpeko V 079/202](https://www.tcgplayer.com/product/208377)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/208377_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Morpeko V 079/202](https://www.tcgplayer.com/product/208377)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1471,6 +2943,38 @@ Unique designs: **31**
 
 
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/208376_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Morpeko 078/202](https://www.tcgplayer.com/product/208376)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

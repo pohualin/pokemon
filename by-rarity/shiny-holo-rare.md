@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **246** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **243**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **243**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/232521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arctovish](https://www.tcgplayer.com/product/232521)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.66 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **243**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eternatus VMAX](https://www.tcgplayer.com/product/232518)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.85 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/232521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Arctovish](https://www.tcgplayer.com/product/232521)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.67 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **243**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232517_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eternatus V](https://www.tcgplayer.com/product/232517)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.79 |
 
 
 
@@ -414,7 +700,169 @@ Unique designs: **243**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232516_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dubwool V](https://www.tcgplayer.com/product/232516)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.04 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232518_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Eternatus VMAX](https://www.tcgplayer.com/product/232518)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232517_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Eternatus V](https://www.tcgplayer.com/product/232517)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232516_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dubwool V](https://www.tcgplayer.com/product/232516)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **243**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232513_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ditto V](https://www.tcgplayer.com/product/232513)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.05 |
 
 
 
@@ -510,8 +957,8 @@ Unique designs: **243**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232511_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grimmsnarl VMAX](https://www.tcgplayer.com/product/232511)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.30 |
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232513_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ditto V](https://www.tcgplayer.com/product/232513)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.17 |
 
 
 
@@ -542,7 +989,6 @@ Unique designs: **243**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grimmsnarl V](https://www.tcgplayer.com/product/232510)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.45 |
 
 
 
@@ -574,9 +1020,9 @@ Unique designs: **243**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232508_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Falinks V](https://www.tcgplayer.com/product/232508)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.24 |
 
 
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232511_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grimmsnarl VMAX](https://www.tcgplayer.com/product/232511)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.33 |
 
 
 
@@ -606,7 +1052,6 @@ Unique designs: **243**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232507_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Indeedee V](https://www.tcgplayer.com/product/232507)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $0.91 |
 
 
 
@@ -638,10 +1083,10 @@ Unique designs: **243**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232506_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Toxtricity VMAX](https://www.tcgplayer.com/product/232506)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.74 |
 
 
 
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232510_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grimmsnarl V](https://www.tcgplayer.com/product/232510)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.55 |
 
 
 
@@ -670,7 +1115,6 @@ Unique designs: **243**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232504_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Toxtricity V](https://www.tcgplayer.com/product/232504)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.57 |
 
 
 
@@ -702,11 +1146,11 @@ Unique designs: **243**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/232502_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lapras VMAX](https://www.tcgplayer.com/product/232502)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.52 |
 
 
 
 
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232508_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Falinks V](https://www.tcgplayer.com/product/232508)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.25 |
 
 
 
@@ -734,7 +1178,6 @@ Unique designs: **243**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/232501_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lapras V](https://www.tcgplayer.com/product/232501)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.75 |
 
 
 
@@ -766,12 +1209,12 @@ Unique designs: **243**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/232500_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Centiskorch VMAX](https://www.tcgplayer.com/product/232500)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.82 |
 
 
 
 
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232507_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Indeedee V](https://www.tcgplayer.com/product/232507)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $0.95 |
 
 
 
@@ -798,7 +1241,6 @@ Unique designs: **243**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/232498_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Centiskorch V](https://www.tcgplayer.com/product/232498)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.19 |
 
 
 
@@ -830,13 +1272,13 @@ Unique designs: **243**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/232496_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Charizard VMAX](https://www.tcgplayer.com/product/232496)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $107.06 |
 
 
 
 
 
 
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232506_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Toxtricity VMAX](https://www.tcgplayer.com/product/232506)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.90 |
 
 
 
@@ -862,7 +1304,6 @@ Unique designs: **243**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/232495_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Rillaboom VMAX](https://www.tcgplayer.com/product/232495)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.82 |
 
 
 
@@ -894,7 +1335,6 @@ Unique designs: **243**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/232494_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rillaboom V](https://www.tcgplayer.com/product/232494)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.29 |
 
 
 
@@ -902,6 +1342,7 @@ Unique designs: **243**
 
 
 
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232504_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Toxtricity V](https://www.tcgplayer.com/product/232504)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.54 |
 
 
 
@@ -926,7 +1367,6 @@ Unique designs: **243**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/232493_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dubwool](https://www.tcgplayer.com/product/232493)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.36 |
 
 
 
@@ -958,7 +1398,6 @@ Unique designs: **243**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/232492_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Wooloo](https://www.tcgplayer.com/product/232492)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.74 |
 
 
 
@@ -967,6 +1406,7 @@ Unique designs: **243**
 
 
 
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/232502_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lapras VMAX](https://www.tcgplayer.com/product/232502)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.46 |
 
 
 
@@ -990,7 +1430,6 @@ Unique designs: **243**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/232491_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Corvisquire](https://www.tcgplayer.com/product/232491)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.62 |
 
 
 
@@ -1022,7 +1461,624 @@ Unique designs: **243**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/232489_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Rookidee](https://www.tcgplayer.com/product/232489)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.67 |
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/232501_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lapras V](https://www.tcgplayer.com/product/232501)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/232500_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Centiskorch VMAX](https://www.tcgplayer.com/product/232500)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/232498_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Centiskorch V](https://www.tcgplayer.com/product/232498)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/232496_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Charizard VMAX](https://www.tcgplayer.com/product/232496)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $106.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/232495_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Rillaboom VMAX](https://www.tcgplayer.com/product/232495)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/232494_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Rillaboom V](https://www.tcgplayer.com/product/232494)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/232493_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dubwool](https://www.tcgplayer.com/product/232493)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/232492_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Wooloo](https://www.tcgplayer.com/product/232492)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/232491_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Corvisquire](https://www.tcgplayer.com/product/232491)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/232489_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Rookidee](https://www.tcgplayer.com/product/232489)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,6 +2142,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/232487_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Skwovet](https://www.tcgplayer.com/product/232487)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.56 |
 
 
@@ -1118,7 +2206,6 @@ Unique designs: **243**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/197817_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Oranguru](https://www.tcgplayer.com/product/232486)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.83 |
 
 
 
@@ -1150,8 +2237,8 @@ Unique designs: **243**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/197817_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Oranguru](https://www.tcgplayer.com/product/197817)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.09 |
 
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/197817_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Oranguru](https://www.tcgplayer.com/product/232486)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.84 |
 
 
 
@@ -1182,7 +2269,6 @@ Unique designs: **243**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/232485_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Bunnelby](https://www.tcgplayer.com/product/232485)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.12 |
 
 
 
@@ -1214,7 +2300,169 @@ Unique designs: **243**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/232483_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Swanna](https://www.tcgplayer.com/product/232483)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.62 |
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/197817_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Oranguru](https://www.tcgplayer.com/product/197817)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/232485_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Bunnelby](https://www.tcgplayer.com/product/232485)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/232483_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Swanna](https://www.tcgplayer.com/product/232483)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **243**
 
 
 
-| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232480_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Cinccino](https://www.tcgplayer.com/product/232480)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232480_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Cinccino](https://www.tcgplayer.com/product/232480)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,6 +2654,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232477_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Duraludon](https://www.tcgplayer.com/product/232477)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.39 |
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **243**
 
 
 
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/232476_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Copperajah](https://www.tcgplayer.com/product/232476)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/232476_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Copperajah](https://www.tcgplayer.com/product/232476)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,6 @@ Unique designs: **243**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/232473_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Corviknight](https://www.tcgplayer.com/product/232473)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.37 |
 
 
 
@@ -1470,7 +2877,8 @@ Unique designs: **243**
 
 
 
-| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232472_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Galarian Stunfisk](https://www.tcgplayer.com/product/232472)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.47 |
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/232473_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Corviknight](https://www.tcgplayer.com/product/232473)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.34 |
 
 
 
@@ -1502,7 +2910,135 @@ Unique designs: **243**
 
 
 
-| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232471_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Galarian Perrserker](https://www.tcgplayer.com/product/232471)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232472_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Galarian Stunfisk](https://www.tcgplayer.com/product/232472)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232471_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Galarian Perrserker](https://www.tcgplayer.com/product/232471)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,6 @@ Unique designs: **243**
 
 
 
-| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/232466_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Grimmsnarl](https://www.tcgplayer.com/product/232466)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.50 |
 
 
 
@@ -1598,7 +3133,104 @@ Unique designs: **243**
 
 
 
-| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/232465_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Morgrem](https://www.tcgplayer.com/product/232465)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.07 |
+
+| ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/232466_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Grimmsnarl](https://www.tcgplayer.com/product/232466)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AN\|300](https://tcgplayer-cdn.tcgplayer.com/product/232465_in_1000x1000.jpg) | **Design:** AN<br>**Card #:** [Morgrem](https://www.tcgplayer.com/product/232465)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,7 +3294,71 @@ Unique designs: **243**
 
 
 
-| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/232462_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Thievul](https://www.tcgplayer.com/product/232462)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AP\|300](https://tcgplayer-cdn.tcgplayer.com/product/232462_in_1000x1000.jpg) | **Design:** AP<br>**Card #:** [Thievul](https://www.tcgplayer.com/product/232462)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1726,7 +3422,71 @@ Unique designs: **243**
 
 
 
-| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/232457_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Galarian Obstagoon](https://www.tcgplayer.com/product/232457)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AR\|300](https://tcgplayer-cdn.tcgplayer.com/product/232457_in_1000x1000.jpg) | **Design:** AR<br>**Card #:** [Galarian Obstagoon](https://www.tcgplayer.com/product/232457)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1790,7 +3550,71 @@ Unique designs: **243**
 
 
 
-| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/232454_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Galarian Zigzagoon](https://www.tcgplayer.com/product/232454)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AT\|300](https://tcgplayer-cdn.tcgplayer.com/product/232454_in_1000x1000.jpg) | **Design:** AT<br>**Card #:** [Galarian Zigzagoon](https://www.tcgplayer.com/product/232454)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1854,7 +3678,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AV\|300](https://tcgplayer-cdn.tcgplayer.com/product/232451_in_1000x1000.jpg) | **Design:** AV<br>**Card #:** [Koffing](https://www.tcgplayer.com/product/232451)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1918,7 +3806,6 @@ Unique designs: **243**
 
 
 
-| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/232447_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Falinks](https://www.tcgplayer.com/product/232447)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.18 |
 
 
 
@@ -1950,7 +3837,104 @@ Unique designs: **243**
 
 
 
-| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/232445_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Grapploct](https://www.tcgplayer.com/product/232445)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.98 |
+
+| ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/232447_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Falinks](https://www.tcgplayer.com/product/232447)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AY\|300](https://tcgplayer-cdn.tcgplayer.com/product/232445_in_1000x1000.jpg) | **Design:** AY<br>**Card #:** [Grapploct](https://www.tcgplayer.com/product/232445)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2014,7 +3998,6 @@ Unique designs: **243**
 
 
 
-| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/232442_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Sandaconda](https://www.tcgplayer.com/product/232442)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.30 |
 
 
 
@@ -2046,7 +4029,104 @@ Unique designs: **243**
 
 
 
-| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/232441_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Silicobra](https://www.tcgplayer.com/product/232441)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.74 |
+
+| ![Design BA\|300](https://tcgplayer-cdn.tcgplayer.com/product/232442_in_1000x1000.jpg) | **Design:** BA<br>**Card #:** [Sandaconda](https://www.tcgplayer.com/product/232442)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BB\|300](https://tcgplayer-cdn.tcgplayer.com/product/232441_in_1000x1000.jpg) | **Design:** BB<br>**Card #:** [Silicobra](https://www.tcgplayer.com/product/232441)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2110,7 +4190,71 @@ Unique designs: **243**
 
 
 
-| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232439_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Carkol](https://www.tcgplayer.com/product/232439)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232439_in_1000x1000.jpg) | **Design:** BD<br>**Card #:** [Carkol](https://www.tcgplayer.com/product/232439)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **243**
 
 
 
-| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232436_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Galarian Runerigus](https://www.tcgplayer.com/product/232436)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232436_in_1000x1000.jpg) | **Design:** BF<br>**Card #:** [Galarian Runerigus](https://www.tcgplayer.com/product/232436)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2238,7 +4446,6 @@ Unique designs: **243**
 
 
 
-| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232432_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Galarian Sirfetch'd](https://www.tcgplayer.com/product/232432)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.32 |
 
 
 
@@ -2270,8 +4477,8 @@ Unique designs: **243**
 
 
 
-| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/232431_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Galarian Farfetch'd](https://www.tcgplayer.com/product/232431)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.61 |
 
+| ![Design BH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232432_in_1000x1000.jpg) | **Design:** BH<br>**Card #:** [Galarian Sirfetch'd](https://www.tcgplayer.com/product/232432)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.30 |
 
 
 
@@ -2302,7 +4509,6 @@ Unique designs: **243**
 
 
 
-| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232429_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Dragapult](https://www.tcgplayer.com/product/232429)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.66 |
 
 
 
@@ -2334,7 +4540,169 @@ Unique designs: **243**
 
 
 
-| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232428_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Drakloak](https://www.tcgplayer.com/product/232428)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.47 |
+
+
+| ![Design BI\|300](https://tcgplayer-cdn.tcgplayer.com/product/232431_in_1000x1000.jpg) | **Design:** BI<br>**Card #:** [Galarian Farfetch'd](https://www.tcgplayer.com/product/232431)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232429_in_1000x1000.jpg) | **Design:** BJ<br>**Card #:** [Dragapult](https://www.tcgplayer.com/product/232429)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232428_in_1000x1000.jpg) | **Design:** BK<br>**Card #:** [Drakloak](https://www.tcgplayer.com/product/232428)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2398,6 +4766,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BM\|300](https://tcgplayer-cdn.tcgplayer.com/product/232425_in_1000x1000.jpg) | **Design:** BM<br>**Card #:** [Indeedee](https://www.tcgplayer.com/product/232425)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.25 |
 
 
@@ -2430,7 +4830,71 @@ Unique designs: **243**
 
 
 
-| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/232423_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Alcremie](https://www.tcgplayer.com/product/232423)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BN\|300](https://tcgplayer-cdn.tcgplayer.com/product/232423_in_1000x1000.jpg) | **Design:** BN<br>**Card #:** [Alcremie](https://www.tcgplayer.com/product/232423)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2494,7 +4958,71 @@ Unique designs: **243**
 
 
 
-| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/232421_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Hatterene](https://www.tcgplayer.com/product/232421)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BP\|300](https://tcgplayer-cdn.tcgplayer.com/product/232421_in_1000x1000.jpg) | **Design:** BP<br>**Card #:** [Hatterene](https://www.tcgplayer.com/product/232421)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2558,7 +5086,6 @@ Unique designs: **243**
 
 
 
-| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/232417_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Hatenna](https://www.tcgplayer.com/product/232417)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.73 |
 
 
 
@@ -2590,7 +5117,104 @@ Unique designs: **243**
 
 
 
-| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/232416_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Polteageist](https://www.tcgplayer.com/product/232416)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.34 |
+
+| ![Design BR\|300](https://tcgplayer-cdn.tcgplayer.com/product/232417_in_1000x1000.jpg) | **Design:** BR<br>**Card #:** [Hatenna](https://www.tcgplayer.com/product/232417)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BS\|300](https://tcgplayer-cdn.tcgplayer.com/product/232416_in_1000x1000.jpg) | **Design:** BS<br>**Card #:** [Polteageist](https://www.tcgplayer.com/product/232416)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2654,7 +5278,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BU\|300](https://tcgplayer-cdn.tcgplayer.com/product/232413_in_1000x1000.jpg) | **Design:** BU<br>**Card #:** [Dedenne](https://www.tcgplayer.com/product/232413)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2718,6 +5406,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design BW\|300](https://tcgplayer-cdn.tcgplayer.com/product/232411_in_1000x1000.jpg) | **Design:** BW<br>**Card #:** [Galarian Corsola](https://www.tcgplayer.com/product/232411)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.68 |
 
 
@@ -2750,7 +5470,71 @@ Unique designs: **243**
 
 
 
-| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/232410_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Galarian Rapidash](https://www.tcgplayer.com/product/232410)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design BX\|300](https://tcgplayer-cdn.tcgplayer.com/product/232410_in_1000x1000.jpg) | **Design:** BX<br>**Card #:** [Galarian Rapidash](https://www.tcgplayer.com/product/232410)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2814,7 +5598,6 @@ Unique designs: **243**
 
 
 
-| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232405_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Arctozolt](https://www.tcgplayer.com/product/232405)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.43 |
 
 
 
@@ -2846,7 +5629,104 @@ Unique designs: **243**
 
 
 
-| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/232404_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Dracozolt](https://www.tcgplayer.com/product/232404)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.31 |
+
+| ![Design BZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232405_in_1000x1000.jpg) | **Design:** BZ<br>**Card #:** [Arctozolt](https://www.tcgplayer.com/product/232405)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CA\|300](https://tcgplayer-cdn.tcgplayer.com/product/232404_in_1000x1000.jpg) | **Design:** CA<br>**Card #:** [Dracozolt](https://www.tcgplayer.com/product/232404)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2910,7 +5790,6 @@ Unique designs: **243**
 
 
 
-| ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/232401_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Pincurchin](https://www.tcgplayer.com/product/232401)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.26 |
 
 
 
@@ -2942,8 +5821,8 @@ Unique designs: **243**
 
 
 
-| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232400_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Toxtricity](https://www.tcgplayer.com/product/232400)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.90 |
 
+| ![Design CC\|300](https://tcgplayer-cdn.tcgplayer.com/product/232401_in_1000x1000.jpg) | **Design:** CC<br>**Card #:** [Pincurchin](https://www.tcgplayer.com/product/232401)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.31 |
 
 
 
@@ -2974,7 +5853,6 @@ Unique designs: **243**
 
 
 
-| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232399_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Toxel](https://www.tcgplayer.com/product/232399)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.84 |
 
 
 
@@ -3006,9 +5884,9 @@ Unique designs: **243**
 
 
 
-| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232397_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Boltund](https://www.tcgplayer.com/product/232397)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.45 |
 
 
+| ![Design CD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232400_in_1000x1000.jpg) | **Design:** CD<br>**Card #:** [Toxtricity](https://www.tcgplayer.com/product/232400)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.94 |
 
 
 
@@ -3038,7 +5916,6 @@ Unique designs: **243**
 
 
 
-| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/232395_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Yamper](https://www.tcgplayer.com/product/232395)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.89 |
 
 
 
@@ -3070,7 +5947,234 @@ Unique designs: **243**
 
 
 
-| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232393_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Rotom](https://www.tcgplayer.com/product/232393)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.49 |
+
+
+
+| ![Design CE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232399_in_1000x1000.jpg) | **Design:** CE<br>**Card #:** [Toxel](https://www.tcgplayer.com/product/232399)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232397_in_1000x1000.jpg) | **Design:** CF<br>**Card #:** [Boltund](https://www.tcgplayer.com/product/232397)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CG\|300](https://tcgplayer-cdn.tcgplayer.com/product/232395_in_1000x1000.jpg) | **Design:** CG<br>**Card #:** [Yamper](https://www.tcgplayer.com/product/232395)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232393_in_1000x1000.jpg) | **Design:** CH<br>**Card #:** [Rotom](https://www.tcgplayer.com/product/232393)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3134,6 +6238,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232390_in_1000x1000.jpg) | **Design:** CJ<br>**Card #:** [Eiscue](https://www.tcgplayer.com/product/232390)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.35 |
 
 
@@ -3166,7 +6302,6 @@ Unique designs: **243**
 
 
 
-| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232388_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Frosmoth](https://www.tcgplayer.com/product/232388)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.66 |
 
 
 
@@ -3198,7 +6333,104 @@ Unique designs: **243**
 
 
 
-| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/232387_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Snom](https://www.tcgplayer.com/product/232387)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.81 |
+
+| ![Design CK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232388_in_1000x1000.jpg) | **Design:** CK<br>**Card #:** [Frosmoth](https://www.tcgplayer.com/product/232388)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CL\|300](https://tcgplayer-cdn.tcgplayer.com/product/232387_in_1000x1000.jpg) | **Design:** CL<br>**Card #:** [Snom](https://www.tcgplayer.com/product/232387)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3262,6 +6494,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design CN\|300](https://tcgplayer-cdn.tcgplayer.com/product/232384_in_1000x1000.jpg) | **Design:** CN<br>**Card #:** [Arrokuda](https://www.tcgplayer.com/product/232384)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.52 |
 
 
@@ -3294,7 +6558,6 @@ Unique designs: **243**
 
 
 
-| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/232383_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Cramorant](https://www.tcgplayer.com/product/232383)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.11 |
 
 
 
@@ -3326,7 +6589,8 @@ Unique designs: **243**
 
 
 
-| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/232382_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Drednaw](https://www.tcgplayer.com/product/232382)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.20 |
+
+| ![Design CO\|300](https://tcgplayer-cdn.tcgplayer.com/product/232383_in_1000x1000.jpg) | **Design:** CO<br>**Card #:** [Cramorant](https://www.tcgplayer.com/product/232383)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.13 |
 
 
 
@@ -3358,7 +6622,135 @@ Unique designs: **243**
 
 
 
-| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232379_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Chewtle](https://www.tcgplayer.com/product/232379)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CP\|300](https://tcgplayer-cdn.tcgplayer.com/product/232382_in_1000x1000.jpg) | **Design:** CP<br>**Card #:** [Drednaw](https://www.tcgplayer.com/product/232382)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232379_in_1000x1000.jpg) | **Design:** CQ<br>**Card #:** [Chewtle](https://www.tcgplayer.com/product/232379)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3422,7 +6814,6 @@ Unique designs: **243**
 
 
 
-| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/232377_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Drizzile](https://www.tcgplayer.com/product/232377)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.61 |
 
 
 
@@ -3454,7 +6845,104 @@ Unique designs: **243**
 
 
 
-| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/232375_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Sobble](https://www.tcgplayer.com/product/232375)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.30 |
+
+| ![Design CS\|300](https://tcgplayer-cdn.tcgplayer.com/product/232377_in_1000x1000.jpg) | **Design:** CS<br>**Card #:** [Drizzile](https://www.tcgplayer.com/product/232377)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CT\|300](https://tcgplayer-cdn.tcgplayer.com/product/232375_in_1000x1000.jpg) | **Design:** CT<br>**Card #:** [Sobble](https://www.tcgplayer.com/product/232375)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3518,7 +7006,71 @@ Unique designs: **243**
 
 
 
-| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/232373_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Galarian Darumaka](https://www.tcgplayer.com/product/232373)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CV\|300](https://tcgplayer-cdn.tcgplayer.com/product/232373_in_1000x1000.jpg) | **Design:** CV<br>**Card #:** [Galarian Darumaka](https://www.tcgplayer.com/product/232373)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3582,7 +7134,6 @@ Unique designs: **243**
 
 
 
-| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/232370_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Galarian Mr. Rime](https://www.tcgplayer.com/product/232370)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.46 |
 
 
 
@@ -3614,7 +7165,8 @@ Unique designs: **243**
 
 
 
-| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/232369_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Galarian Mr. Mime](https://www.tcgplayer.com/product/232369)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.35 |
+
+| ![Design CX\|300](https://tcgplayer-cdn.tcgplayer.com/product/232370_in_1000x1000.jpg) | **Design:** CX<br>**Card #:** [Galarian Mr. Rime](https://www.tcgplayer.com/product/232370)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.43 |
 
 
 
@@ -3646,7 +7198,135 @@ Unique designs: **243**
 
 
 
-| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232368_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Centiskorch](https://www.tcgplayer.com/product/232368)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CY\|300](https://tcgplayer-cdn.tcgplayer.com/product/232369_in_1000x1000.jpg) | **Design:** CY<br>**Card #:** [Galarian Mr. Mime](https://www.tcgplayer.com/product/232369)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design CZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232368_in_1000x1000.jpg) | **Design:** CZ<br>**Card #:** [Centiskorch](https://www.tcgplayer.com/product/232368)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3710,7 +7390,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DB\|300](https://tcgplayer-cdn.tcgplayer.com/product/232365_in_1000x1000.jpg) | **Design:** DB<br>**Card #:** [Cinderace](https://www.tcgplayer.com/product/232365)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3774,7 +7518,6 @@ Unique designs: **243**
 
 
 
-| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232362_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Scorbunny](https://www.tcgplayer.com/product/232362)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.64 |
 
 
 
@@ -3806,8 +7549,8 @@ Unique designs: **243**
 
 
 
-| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232361_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Appletun](https://www.tcgplayer.com/product/232361)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.65 |
 
+| ![Design DD\|300](https://tcgplayer-cdn.tcgplayer.com/product/232362_in_1000x1000.jpg) | **Design:** DD<br>**Card #:** [Scorbunny](https://www.tcgplayer.com/product/232362)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.72 |
 
 
 
@@ -3838,7 +7581,6 @@ Unique designs: **243**
 
 
 
-| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232360_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Flapple](https://www.tcgplayer.com/product/232360)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.60 |
 
 
 
@@ -3870,9 +7612,9 @@ Unique designs: **243**
 
 
 
-| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/232359_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Applin](https://www.tcgplayer.com/product/232359)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.53 |
 
 
+| ![Design DE\|300](https://tcgplayer-cdn.tcgplayer.com/product/232361_in_1000x1000.jpg) | **Design:** DE<br>**Card #:** [Appletun](https://www.tcgplayer.com/product/232361)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $10.26 |
 
 
 
@@ -3902,7 +7644,201 @@ Unique designs: **243**
 
 
 
-| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232357_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Eldegoss](https://www.tcgplayer.com/product/232357)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DF\|300](https://tcgplayer-cdn.tcgplayer.com/product/232360_in_1000x1000.jpg) | **Design:** DF<br>**Card #:** [Flapple](https://www.tcgplayer.com/product/232360)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DG\|300](https://tcgplayer-cdn.tcgplayer.com/product/232359_in_1000x1000.jpg) | **Design:** DG<br>**Card #:** [Applin](https://www.tcgplayer.com/product/232359)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DH\|300](https://tcgplayer-cdn.tcgplayer.com/product/232357_in_1000x1000.jpg) | **Design:** DH<br>**Card #:** [Eldegoss](https://www.tcgplayer.com/product/232357)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3966,7 +7902,6 @@ Unique designs: **243**
 
 
 
-| ![Design DJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232354_in_1000x1000.jpg) | **Design:** DJ<br>**Card #:** [Orbeetle](https://www.tcgplayer.com/product/232354)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.26 |
 
 
 
@@ -3998,7 +7933,104 @@ Unique designs: **243**
 
 
 
-| ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232353_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Dottler](https://www.tcgplayer.com/product/232353)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.34 |
+
+| ![Design DJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232354_in_1000x1000.jpg) | **Design:** DJ<br>**Card #:** [Orbeetle](https://www.tcgplayer.com/product/232354)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DK\|300](https://tcgplayer-cdn.tcgplayer.com/product/232353_in_1000x1000.jpg) | **Design:** DK<br>**Card #:** [Dottler](https://www.tcgplayer.com/product/232353)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4062,7 +8094,71 @@ Unique designs: **243**
 
 
 
-| ![Design DM\|300](https://tcgplayer-cdn.tcgplayer.com/product/232350_in_1000x1000.jpg) | **Design:** DM<br>**Card #:** [Rillaboom](https://www.tcgplayer.com/product/232350)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DM\|300](https://tcgplayer-cdn.tcgplayer.com/product/232350_in_1000x1000.jpg) | **Design:** DM<br>**Card #:** [Rillaboom](https://www.tcgplayer.com/product/232350)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4126,7 +8222,71 @@ Unique designs: **243**
 
 
 
-| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/232346_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Grookey](https://www.tcgplayer.com/product/232346)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.05 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DO\|300](https://tcgplayer-cdn.tcgplayer.com/product/232346_in_1000x1000.jpg) | **Design:** DO<br>**Card #:** [Grookey](https://www.tcgplayer.com/product/232346)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4190,6 +8350,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232344_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Dartrix](https://www.tcgplayer.com/product/232344)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.01 |
 
 
@@ -4222,7 +8414,71 @@ Unique designs: **243**
 
 
 
-| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232344_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Dartrix](https://www.tcgplayer.com/product/197740)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/232344_in_1000x1000.jpg) | **Design:** DQ<br>**Card #:** [Dartrix](https://www.tcgplayer.com/product/197740)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4286,7 +8542,71 @@ Unique designs: **243**
 
 
 
-| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/232343_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Rowlet](https://www.tcgplayer.com/product/197739)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DR\|300](https://tcgplayer-cdn.tcgplayer.com/product/232343_in_1000x1000.jpg) | **Design:** DR<br>**Card #:** [Rowlet](https://www.tcgplayer.com/product/197739)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4350,7 +8670,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DT\|300](https://tcgplayer-cdn.tcgplayer.com/product/197847_in_1000x1000.jpg) | **Design:** DT<br>**Card #:** [Tapu Koko GX](https://www.tcgplayer.com/product/197847)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $19.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4414,6 +8798,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DV\|300](https://tcgplayer-cdn.tcgplayer.com/product/197845_in_1000x1000.jpg) | **Design:** DV<br>**Card #:** [Tapu Bulu GX](https://www.tcgplayer.com/product/197845)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.06 |
 
 
@@ -4446,7 +8862,71 @@ Unique designs: **243**
 
 
 
-| ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/197844_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Shrine of Punishment](https://www.tcgplayer.com/product/197844)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design DW\|300](https://tcgplayer-cdn.tcgplayer.com/product/197844_in_1000x1000.jpg) | **Design:** DW<br>**Card #:** [Shrine of Punishment](https://www.tcgplayer.com/product/197844)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4510,7 +8990,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design DY\|300](https://tcgplayer-cdn.tcgplayer.com/product/197842_in_1000x1000.jpg) | **Design:** DY<br>**Card #:** [Brooklet Hill](https://www.tcgplayer.com/product/197842)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $25.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4574,7 +9118,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EA\|300](https://tcgplayer-cdn.tcgplayer.com/product/197840_in_1000x1000.jpg) | **Design:** EA<br>**Card #:** [Lady](https://www.tcgplayer.com/product/197840)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $14.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4638,7 +9246,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197838_in_1000x1000.jpg) | **Design:** EC<br>**Card #:** [Guzma](https://www.tcgplayer.com/product/197838)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $22.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4702,7 +9374,6 @@ Unique designs: **243**
 
 
 
-| ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/197836_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Cynthia](https://www.tcgplayer.com/product/197836)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $169.59 |
 
 
 
@@ -4734,8 +9405,8 @@ Unique designs: **243**
 
 
 
-| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/197835_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Aether Foundation Employee](https://www.tcgplayer.com/product/197835)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.70 |
 
+| ![Design EE\|300](https://tcgplayer-cdn.tcgplayer.com/product/197836_in_1000x1000.jpg) | **Design:** EE<br>**Card #:** [Cynthia](https://www.tcgplayer.com/product/197836)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $168.12 |
 
 
 
@@ -4766,7 +9437,6 @@ Unique designs: **243**
 
 
 
-| ![Design EG\|300](https://tcgplayer-cdn.tcgplayer.com/product/197834_in_1000x1000.jpg) | **Design:** EG<br>**Card #:** [Drampa GX](https://www.tcgplayer.com/product/197834)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.29 |
 
 
 
@@ -4798,9 +9468,9 @@ Unique designs: **243**
 
 
 
-| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197833_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Silvally GX](https://www.tcgplayer.com/product/197833)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.37 |
 
 
+| ![Design EF\|300](https://tcgplayer-cdn.tcgplayer.com/product/197835_in_1000x1000.jpg) | **Design:** EF<br>**Card #:** [Aether Foundation Employee](https://www.tcgplayer.com/product/197835)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.75 |
 
 
 
@@ -4830,7 +9500,201 @@ Unique designs: **243**
 
 
 
-| ![Design EI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197832_in_1000x1000.jpg) | **Design:** EI<br>**Card #:** [Noivern GX](https://www.tcgplayer.com/product/197832)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $19.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EG\|300](https://tcgplayer-cdn.tcgplayer.com/product/197834_in_1000x1000.jpg) | **Design:** EG<br>**Card #:** [Drampa GX](https://www.tcgplayer.com/product/197834)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197833_in_1000x1000.jpg) | **Design:** EH<br>**Card #:** [Silvally GX](https://www.tcgplayer.com/product/197833)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197832_in_1000x1000.jpg) | **Design:** EI<br>**Card #:** [Noivern GX](https://www.tcgplayer.com/product/197832)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $19.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4894,7 +9758,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EK\|300](https://tcgplayer-cdn.tcgplayer.com/product/197830_in_1000x1000.jpg) | **Design:** EK<br>**Card #:** [Sylveon GX](https://www.tcgplayer.com/product/197830)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $228.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -4958,7 +9886,6 @@ Unique designs: **243**
 
 
 
-| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/197828_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Stakataka GX](https://www.tcgplayer.com/product/197828)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.17 |
 
 
 
@@ -4990,7 +9917,104 @@ Unique designs: **243**
 
 
 
-| ![Design EN\|300](https://tcgplayer-cdn.tcgplayer.com/product/197827_in_1000x1000.jpg) | **Design:** EN<br>**Card #:** [Kartana GX](https://www.tcgplayer.com/product/197827)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.94 |
+
+| ![Design EM\|300](https://tcgplayer-cdn.tcgplayer.com/product/197828_in_1000x1000.jpg) | **Design:** EM<br>**Card #:** [Stakataka GX](https://www.tcgplayer.com/product/197828)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EN\|300](https://tcgplayer-cdn.tcgplayer.com/product/197827_in_1000x1000.jpg) | **Design:** EN<br>**Card #:** [Kartana GX](https://www.tcgplayer.com/product/197827)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5054,7 +10078,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EP\|300](https://tcgplayer-cdn.tcgplayer.com/product/197825_in_1000x1000.jpg) | **Design:** EP<br>**Card #:** [Guzzlord GX](https://www.tcgplayer.com/product/197825)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5118,7 +10206,71 @@ Unique designs: **243**
 
 
 
-| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/197823_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Umbreon GX](https://www.tcgplayer.com/product/197823)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $314.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ER\|300](https://tcgplayer-cdn.tcgplayer.com/product/197823_in_1000x1000.jpg) | **Design:** ER<br>**Card #:** [Umbreon GX](https://www.tcgplayer.com/product/197823)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $314.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5182,7 +10334,71 @@ Unique designs: **243**
 
 
 
-| ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/197821_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Lycanroc GX (SV67)](https://www.tcgplayer.com/product/197821)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $21.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ET\|300](https://tcgplayer-cdn.tcgplayer.com/product/197821_in_1000x1000.jpg) | **Design:** ET<br>**Card #:** [Lycanroc GX (SV67)](https://www.tcgplayer.com/product/197821)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $20.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5246,7 +10462,71 @@ Unique designs: **243**
 
 
 
-| ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/197819_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Type: Null](https://www.tcgplayer.com/product/197819)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EV\|300](https://tcgplayer-cdn.tcgplayer.com/product/197819_in_1000x1000.jpg) | **Design:** EV<br>**Card #:** [Type: Null](https://www.tcgplayer.com/product/197819)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5310,6 +10590,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design EX\|300](https://tcgplayer-cdn.tcgplayer.com/product/197816_in_1000x1000.jpg) | **Design:** EX<br>**Card #:** [Lucario GX](https://www.tcgplayer.com/product/197816)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $85.44 |
 
 
@@ -5342,7 +10654,6 @@ Unique designs: **243**
 
 
 
-| ![Design EY\|300](https://tcgplayer-cdn.tcgplayer.com/product/197815_in_1000x1000.jpg) | **Design:** EY<br>**Card #:** [Noibat](https://www.tcgplayer.com/product/197815)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.22 |
 
 
 
@@ -5374,7 +10685,104 @@ Unique designs: **243**
 
 
 
-| ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197814_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Naganadel GX](https://www.tcgplayer.com/product/197814)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $14.03 |
+
+| ![Design EY\|300](https://tcgplayer-cdn.tcgplayer.com/product/197815_in_1000x1000.jpg) | **Design:** EY<br>**Card #:** [Noibat](https://www.tcgplayer.com/product/197815)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design EZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197814_in_1000x1000.jpg) | **Design:** EZ<br>**Card #:** [Naganadel GX](https://www.tcgplayer.com/product/197814)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $14.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5438,6 +10846,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FB\|300](https://tcgplayer-cdn.tcgplayer.com/product/197812_in_1000x1000.jpg) | **Design:** FB<br>**Card #:** [Nihilego GX](https://www.tcgplayer.com/product/197812)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $25.44 |
 
 
@@ -5470,7 +10910,71 @@ Unique designs: **243**
 
 
 
-| ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197811_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Eevee](https://www.tcgplayer.com/product/197811)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $44.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197811_in_1000x1000.jpg) | **Design:** FC<br>**Card #:** [Eevee](https://www.tcgplayer.com/product/197811)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $44.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5534,7 +11038,71 @@ Unique designs: **243**
 
 
 
-| ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/197809_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Garchomp](https://www.tcgplayer.com/product/197809)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FE\|300](https://tcgplayer-cdn.tcgplayer.com/product/197809_in_1000x1000.jpg) | **Design:** FE<br>**Card #:** [Garchomp](https://www.tcgplayer.com/product/197809)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5598,6 +11166,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FG\|300](https://tcgplayer-cdn.tcgplayer.com/product/197807_in_1000x1000.jpg) | **Design:** FG<br>**Card #:** [Gabite](https://www.tcgplayer.com/product/197807)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.05 |
 
 
@@ -5630,7 +11230,6 @@ Unique designs: **243**
 
 
 
-| ![Design FH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197806_in_1000x1000.jpg) | **Design:** FH<br>**Card #:** [Mewtwo GX](https://www.tcgplayer.com/product/197806)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $144.40 |
 
 
 
@@ -5662,7 +11261,8 @@ Unique designs: **243**
 
 
 
-| ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197805_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Gible](https://www.tcgplayer.com/product/197805)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.25 |
+
+| ![Design FH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197806_in_1000x1000.jpg) | **Design:** FH<br>**Card #:** [Mewtwo GX](https://www.tcgplayer.com/product/197806)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $141.68 |
 
 
 
@@ -5694,7 +11294,135 @@ Unique designs: **243**
 
 
 
-| ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197804_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Altaria](https://www.tcgplayer.com/product/197804)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197805_in_1000x1000.jpg) | **Design:** FI<br>**Card #:** [Gible](https://www.tcgplayer.com/product/197805)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197804_in_1000x1000.jpg) | **Design:** FJ<br>**Card #:** [Altaria](https://www.tcgplayer.com/product/197804)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5758,7 +11486,6 @@ Unique designs: **243**
 
 
 
-| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/197802_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Diancie](https://www.tcgplayer.com/product/197802)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.30 |
 
 
 
@@ -5790,8 +11517,8 @@ Unique designs: **243**
 
 
 
-| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/197801_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Kirlia](https://www.tcgplayer.com/product/197801)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.88 |
 
+| ![Design FL\|300](https://tcgplayer-cdn.tcgplayer.com/product/197802_in_1000x1000.jpg) | **Design:** FL<br>**Card #:** [Diancie](https://www.tcgplayer.com/product/197802)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.29 |
 
 
 
@@ -5822,7 +11549,6 @@ Unique designs: **243**
 
 
 
-| ![Design FN\|300](https://tcgplayer-cdn.tcgplayer.com/product/197800_in_1000x1000.jpg) | **Design:** FN<br>**Card #:** [Electrode GX](https://www.tcgplayer.com/product/197800)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.76 |
 
 
 
@@ -5854,9 +11580,9 @@ Unique designs: **243**
 
 
 
-| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/197799_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Ralts](https://www.tcgplayer.com/product/197799)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.38 |
 
 
+| ![Design FM\|300](https://tcgplayer-cdn.tcgplayer.com/product/197801_in_1000x1000.jpg) | **Design:** FM<br>**Card #:** [Kirlia](https://www.tcgplayer.com/product/197801)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.77 |
 
 
 
@@ -5886,7 +11612,201 @@ Unique designs: **243**
 
 
 
-| ![Design FP\|300](https://tcgplayer-cdn.tcgplayer.com/product/197798_in_1000x1000.jpg) | **Design:** FP<br>**Card #:** [Kartana](https://www.tcgplayer.com/product/197798)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FN\|300](https://tcgplayer-cdn.tcgplayer.com/product/197800_in_1000x1000.jpg) | **Design:** FN<br>**Card #:** [Electrode GX](https://www.tcgplayer.com/product/197800)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FO\|300](https://tcgplayer-cdn.tcgplayer.com/product/197799_in_1000x1000.jpg) | **Design:** FO<br>**Card #:** [Ralts](https://www.tcgplayer.com/product/197799)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FP\|300](https://tcgplayer-cdn.tcgplayer.com/product/197798_in_1000x1000.jpg) | **Design:** FP<br>**Card #:** [Kartana](https://www.tcgplayer.com/product/197798)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -5950,7 +11870,6 @@ Unique designs: **243**
 
 
 
-| ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/197796_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Celesteela](https://www.tcgplayer.com/product/197796)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.58 |
 
 
 
@@ -5982,7 +11901,104 @@ Unique designs: **243**
 
 
 
-| ![Design FS\|300](https://tcgplayer-cdn.tcgplayer.com/product/197795_in_1000x1000.jpg) | **Design:** FS<br>**Card #:** [Glaceon GX](https://www.tcgplayer.com/product/197795)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $55.24 |
+
+| ![Design FR\|300](https://tcgplayer-cdn.tcgplayer.com/product/197796_in_1000x1000.jpg) | **Design:** FR<br>**Card #:** [Celesteela](https://www.tcgplayer.com/product/197796)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FS\|300](https://tcgplayer-cdn.tcgplayer.com/product/197795_in_1000x1000.jpg) | **Design:** FS<br>**Card #:** [Glaceon GX](https://www.tcgplayer.com/product/197795)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $54.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6046,7 +12062,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FU\|300](https://tcgplayer-cdn.tcgplayer.com/product/197793_in_1000x1000.jpg) | **Design:** FU<br>**Card #:** [Beldum](https://www.tcgplayer.com/product/197793)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6110,7 +12190,71 @@ Unique designs: **243**
 
 
 
-| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/197791_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Articuno GX](https://www.tcgplayer.com/product/197791)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $42.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design FW\|300](https://tcgplayer-cdn.tcgplayer.com/product/197791_in_1000x1000.jpg) | **Design:** FW<br>**Card #:** [Articuno GX](https://www.tcgplayer.com/product/197791)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $42.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6174,7 +12318,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design FY\|300](https://tcgplayer-cdn.tcgplayer.com/product/197789_in_1000x1000.jpg) | **Design:** FY<br>**Card #:** [Alolan Ninetales GX](https://www.tcgplayer.com/product/197789)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $53.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6238,7 +12446,6 @@ Unique designs: **243**
 
 
 
-| ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/197787_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Turtonator GX](https://www.tcgplayer.com/product/197787)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.22 |
 
 
 
@@ -6270,7 +12477,104 @@ Unique designs: **243**
 
 
 
-| ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/197786_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Guzzlord](https://www.tcgplayer.com/product/197786)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.83 |
+
+| ![Design GA\|300](https://tcgplayer-cdn.tcgplayer.com/product/197787_in_1000x1000.jpg) | **Design:** GA<br>**Card #:** [Turtonator GX](https://www.tcgplayer.com/product/197787)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GB\|300](https://tcgplayer-cdn.tcgplayer.com/product/197786_in_1000x1000.jpg) | **Design:** GB<br>**Card #:** [Guzzlord](https://www.tcgplayer.com/product/197786)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6334,7 +12638,71 @@ Unique designs: **243**
 
 
 
-| ![Design GD\|300](https://tcgplayer-cdn.tcgplayer.com/product/197784_in_1000x1000.jpg) | **Design:** GD<br>**Card #:** [Zorua](https://www.tcgplayer.com/product/197784)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GD\|300](https://tcgplayer-cdn.tcgplayer.com/product/197784_in_1000x1000.jpg) | **Design:** GD<br>**Card #:** [Zorua](https://www.tcgplayer.com/product/197784)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $16.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6398,7 +12766,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GF\|300](https://tcgplayer-cdn.tcgplayer.com/product/197782_in_1000x1000.jpg) | **Design:** GF<br>**Card #:** [Ho-Oh GX](https://www.tcgplayer.com/product/197782)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $37.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6462,6 +12894,38 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GH\|300](https://tcgplayer-cdn.tcgplayer.com/product/197780_in_1000x1000.jpg) | **Design:** GH<br>**Card #:** [Charizard GX](https://www.tcgplayer.com/product/197780)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $776.63 |
 
 
@@ -6494,7 +12958,6 @@ Unique designs: **243**
 
 
 
-| ![Design GI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197779_in_1000x1000.jpg) | **Design:** GI<br>**Card #:** [Lucario](https://www.tcgplayer.com/product/197779)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $22.48 |
 
 
 
@@ -6526,7 +12989,104 @@ Unique designs: **243**
 
 
 
-| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197778_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Riolu](https://www.tcgplayer.com/product/197778)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.28 |
+
+| ![Design GI\|300](https://tcgplayer-cdn.tcgplayer.com/product/197779_in_1000x1000.jpg) | **Design:** GI<br>**Card #:** [Lucario](https://www.tcgplayer.com/product/197779)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $22.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197778_in_1000x1000.jpg) | **Design:** GJ<br>**Card #:** [Riolu](https://www.tcgplayer.com/product/197778)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $12.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6590,7 +13150,6 @@ Unique designs: **243**
 
 
 
-| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/197776_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Golisopod GX](https://www.tcgplayer.com/product/197776)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.02 |
 
 
 
@@ -6622,8 +13181,8 @@ Unique designs: **243**
 
 
 
-| ![Design GM\|300](https://tcgplayer-cdn.tcgplayer.com/product/197775_in_1000x1000.jpg) | **Design:** GM<br>**Card #:** [Poipole](https://www.tcgplayer.com/product/197775)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.21 |
 
+| ![Design GL\|300](https://tcgplayer-cdn.tcgplayer.com/product/197776_in_1000x1000.jpg) | **Design:** GL<br>**Card #:** [Golisopod GX](https://www.tcgplayer.com/product/197776)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.09 |
 
 
 
@@ -6654,7 +13213,6 @@ Unique designs: **243**
 
 
 
-| ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/197774_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Decidueye GX](https://www.tcgplayer.com/product/197774)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $21.49 |
 
 
 
@@ -6686,7 +13244,169 @@ Unique designs: **243**
 
 
 
-| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/197773_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Malamar](https://www.tcgplayer.com/product/197773)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.81 |
+
+
+| ![Design GM\|300](https://tcgplayer-cdn.tcgplayer.com/product/197775_in_1000x1000.jpg) | **Design:** GM<br>**Card #:** [Poipole](https://www.tcgplayer.com/product/197775)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GN\|300](https://tcgplayer-cdn.tcgplayer.com/product/197774_in_1000x1000.jpg) | **Design:** GN<br>**Card #:** [Decidueye GX](https://www.tcgplayer.com/product/197774)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $21.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GO\|300](https://tcgplayer-cdn.tcgplayer.com/product/197773_in_1000x1000.jpg) | **Design:** GO<br>**Card #:** [Malamar](https://www.tcgplayer.com/product/197773)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6750,7 +13470,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design GQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197771_in_1000x1000.jpg) | **Design:** GQ<br>**Card #:** [Shuppet](https://www.tcgplayer.com/product/197771)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6814,7 +13598,71 @@ Unique designs: **243**
 
 
 
-| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/197769_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Seviper](https://www.tcgplayer.com/product/197769)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GS\|300](https://tcgplayer-cdn.tcgplayer.com/product/197769_in_1000x1000.jpg) | **Design:** GS<br>**Card #:** [Seviper](https://www.tcgplayer.com/product/197769)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6878,7 +13726,6 @@ Unique designs: **243**
 
 
 
-| ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/197767_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Voltorb](https://www.tcgplayer.com/product/197767)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.86 |
 
 
 
@@ -6910,7 +13757,104 @@ Unique designs: **243**
 
 
 
-| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/197766_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Frogadier](https://www.tcgplayer.com/product/197766)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.05 |
+
+| ![Design GU\|300](https://tcgplayer-cdn.tcgplayer.com/product/197767_in_1000x1000.jpg) | **Design:** GU<br>**Card #:** [Voltorb](https://www.tcgplayer.com/product/197767)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $4.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GV\|300](https://tcgplayer-cdn.tcgplayer.com/product/197766_in_1000x1000.jpg) | **Design:** GV<br>**Card #:** [Frogadier](https://www.tcgplayer.com/product/197766)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6974,7 +13918,71 @@ Unique designs: **243**
 
 
 
-| ![Design GX\|300](https://tcgplayer-cdn.tcgplayer.com/product/197764_in_1000x1000.jpg) | **Design:** GX<br>**Card #:** [Quagsire](https://www.tcgplayer.com/product/197764)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design GX\|300](https://tcgplayer-cdn.tcgplayer.com/product/197764_in_1000x1000.jpg) | **Design:** GX<br>**Card #:** [Quagsire](https://www.tcgplayer.com/product/197764)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $18.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7038,7 +14046,6 @@ Unique designs: **243**
 
 
 
-| ![Design GZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197762_in_1000x1000.jpg) | **Design:** GZ<br>**Card #:** [Alolan Vulpix](https://www.tcgplayer.com/product/197762)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.95 |
 
 
 
@@ -7070,7 +14077,104 @@ Unique designs: **243**
 
 
 
-| ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/197745_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Charmeleon](https://www.tcgplayer.com/product/197745)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.47 |
+
+| ![Design GZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/197762_in_1000x1000.jpg) | **Design:** GZ<br>**Card #:** [Alolan Vulpix](https://www.tcgplayer.com/product/197762)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $13.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HA\|300](https://tcgplayer-cdn.tcgplayer.com/product/197745_in_1000x1000.jpg) | **Design:** HA<br>**Card #:** [Charmeleon](https://www.tcgplayer.com/product/197745)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7134,7 +14238,6 @@ Unique designs: **243**
 
 
 
-| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197743_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Pheromosa](https://www.tcgplayer.com/product/197743)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.50 |
 
 
 
@@ -7166,7 +14269,104 @@ Unique designs: **243**
 
 
 
-| ![Design HD\|300](https://tcgplayer-cdn.tcgplayer.com/product/197741_in_1000x1000.jpg) | **Design:** HD<br>**Card #:** [Wimpod](https://www.tcgplayer.com/product/197741)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.02 |
+
+| ![Design HC\|300](https://tcgplayer-cdn.tcgplayer.com/product/197743_in_1000x1000.jpg) | **Design:** HC<br>**Card #:** [Pheromosa](https://www.tcgplayer.com/product/197743)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HD\|300](https://tcgplayer-cdn.tcgplayer.com/product/197741_in_1000x1000.jpg) | **Design:** HD<br>**Card #:** [Wimpod](https://www.tcgplayer.com/product/197741)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7230,7 +14430,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HF\|300](https://tcgplayer-cdn.tcgplayer.com/product/146720_in_1000x1000.jpg) | **Design:** HF<br>**Card #:** [Shining Arceus](https://www.tcgplayer.com/product/146720)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $35.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7294,7 +14558,71 @@ Unique designs: **243**
 
 
 
-| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/146701_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Shining Jirachi](https://www.tcgplayer.com/product/146701)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $40.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HH\|300](https://tcgplayer-cdn.tcgplayer.com/product/146701_in_1000x1000.jpg) | **Design:** HH<br>**Card #:** [Shining Jirachi](https://www.tcgplayer.com/product/146701)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $40.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7358,7 +14686,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/146698_in_1000x1000.jpg) | **Design:** HJ<br>**Card #:** [Mewtwo GX (Secret Shining)](https://www.tcgplayer.com/product/146698)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $793.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7422,7 +14814,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HL\|300](https://tcgplayer-cdn.tcgplayer.com/product/146661_in_1000x1000.jpg) | **Design:** HL<br>**Card #:** [Shining Genesect](https://www.tcgplayer.com/product/146661)<br>**Set:** Shining Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $14.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7486,7 +14942,71 @@ Unique designs: **243**
 
 
 
-| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90443_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Vulpix (Shiny)](https://www.tcgplayer.com/product/90443)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $174.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design HN\|300](https://tcgplayer-cdn.tcgplayer.com/product/90443_in_1000x1000.jpg) | **Design:** HN<br>**Card #:** [Vulpix (Shiny)](https://www.tcgplayer.com/product/90443)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $187.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7550,7 +15070,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HP\|300](https://tcgplayer-cdn.tcgplayer.com/product/89659_in_1000x1000.jpg) | **Design:** HP<br>**Card #:** [Swablu (Shiny)](https://www.tcgplayer.com/product/89659)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $77.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7614,7 +15198,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HR\|300](https://tcgplayer-cdn.tcgplayer.com/product/89178_in_1000x1000.jpg) | **Design:** HR<br>**Card #:** [Shinx (Shiny)](https://www.tcgplayer.com/product/89178)<br>**Set:** Arceus<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $225.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7678,7 +15326,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HT\|300](https://tcgplayer-cdn.tcgplayer.com/product/88629_in_1000x1000.jpg) | **Design:** HT<br>**Card #:** [Rayquaza (Shiny)](https://www.tcgplayer.com/product/88629)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $700.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7742,7 +15454,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HV\|300](https://tcgplayer-cdn.tcgplayer.com/product/88291_in_1000x1000.jpg) | **Design:** HV<br>**Card #:** [Ponyta (Shiny)](https://www.tcgplayer.com/product/88291)<br>**Set:** Arceus<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $301.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7806,7 +15582,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HX\|300](https://tcgplayer-cdn.tcgplayer.com/product/87456_in_1000x1000.jpg) | **Design:** HX<br>**Card #:** [Milotic (Shiny)](https://www.tcgplayer.com/product/87456)<br>**Set:** Supreme Victors<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $298.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7870,7 +15710,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design HZ\|300](https://tcgplayer-cdn.tcgplayer.com/product/86838_in_1000x1000.jpg) | **Design:** HZ<br>**Card #:** [Lotad (Shiny)](https://www.tcgplayer.com/product/86838)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $141.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7934,7 +15838,71 @@ Unique designs: **243**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design IB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86127_in_1000x1000.jpg) | **Design:** IB<br>**Card #:** [Ho-Oh (Shiny)](https://www.tcgplayer.com/product/86127)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $749.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -7998,7 +15966,71 @@ Unique designs: **243**
 
 
 
-| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/85274_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Entei (Shiny)](https://www.tcgplayer.com/product/85274)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $399.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design ID\|300](https://tcgplayer-cdn.tcgplayer.com/product/85274_in_1000x1000.jpg) | **Design:** ID<br>**Card #:** [Entei (Shiny)](https://www.tcgplayer.com/product/85274)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $152.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8062,7 +16094,6 @@ Unique designs: **243**
 
 
 
-| ![Design IF\|300](https://tcgplayer-cdn.tcgplayer.com/product/84958_in_1000x1000.jpg) | **Design:** IF<br>**Card #:** [Drifloon (Shiny)](https://www.tcgplayer.com/product/84958)<br>**Set:** Stormfront<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $71.55 |
 
 
 
@@ -8094,7 +16125,8 @@ Unique designs: **243**
 
 
 
-| ![Design IG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84807_in_1000x1000.jpg) | **Design:** IG<br>**Card #:** [Dialga (Shiny)](https://www.tcgplayer.com/product/84807)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $325.98 |
+
+| ![Design IF\|300](https://tcgplayer-cdn.tcgplayer.com/product/84958_in_1000x1000.jpg) | **Design:** IF<br>**Card #:** [Drifloon (Shiny)](https://www.tcgplayer.com/product/84958)<br>**Set:** Stormfront<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $81.29 |
 
 
 
@@ -8126,7 +16158,135 @@ Unique designs: **243**
 
 
 
-| ![Design IH\|300](https://tcgplayer-cdn.tcgplayer.com/product/84758_in_1000x1000.jpg) | **Design:** IH<br>**Card #:** [Deoxys (Shiny)](https://www.tcgplayer.com/product/84758)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $850.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IG\|300](https://tcgplayer-cdn.tcgplayer.com/product/84807_in_1000x1000.jpg) | **Design:** IG<br>**Card #:** [Dialga (Shiny)](https://www.tcgplayer.com/product/84807)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $359.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design IH\|300](https://tcgplayer-cdn.tcgplayer.com/product/84758_in_1000x1000.jpg) | **Design:** IH<br>**Card #:** [Deoxys (Shiny)](https://www.tcgplayer.com/product/84758)<br>**Set:** Call of Legends<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1,200.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -8159,6 +16319,38 @@ Unique designs: **243**
 
 
 | ![Design II\|300](https://tcgplayer-cdn.tcgplayer.com/product/83700_in_1000x1000.jpg) | **Design:** II<br>**Card #:** [Bagon (Shiny)](https://www.tcgplayer.com/product/83700)<br>**Set:** Arceus<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $150.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

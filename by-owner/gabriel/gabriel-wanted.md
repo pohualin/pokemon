@@ -2,12 +2,12 @@
 
 **Owner:** Gabriel — [collection](gabriel-collection.md)
 
-**Last updated:** 2026-12-09
+**Last updated:** 2026-12-10
 
 The buy list for the three sets Gabriel collects — Maschiff, Mabosstiff and
 Black Belt's Training — plus five single cards added on 2026-11-22. **16
-missing designs** cost **~$159.69**; buying **every printing** (26 products)
-costs **~$164.32**. Market is the 2026-12-09 TCGplayer snapshot — not a
+missing designs** cost **~$161.17**; buying **every printing** (26 products)
+costs **~$165.76**. Market is the 2026-12-10 TCGplayer snapshot — not a
 purchase price.
 
 Owned cards are tracked separately in
@@ -18,49 +18,49 @@ Owned cards are tracked separately in
 
 | Card | New designs | Design cost | All products | Product cost |
 |---|---|---|---|---|
-| Maschiff | 2 | $0.17 | 5 | $1.19 |
-| Mabosstiff | 4 | $2.29 | 7 | $5.37 |
-| Black Belt's Training | 5 | $1.52 | 9 | $2.05 |
-| Reshiram & Charizard GX | 1 | $40.50 | 1 | $40.50 |
-| Mew V | 1 | $93.52 | 1 | $93.52 |
-| Watchog | 1 | $1.20 | 1 | $1.20 |
-| Gravity Mountain | 1 | $11.45 | 1 | $11.45 |
+| Maschiff | 2 | $0.18 | 5 | $1.22 |
+| Mabosstiff | 4 | $2.32 | 7 | $5.36 |
+| Black Belt's Training | 5 | $1.56 | 9 | $2.07 |
+| Reshiram & Charizard GX | 1 | $40.55 | 1 | $40.55 |
+| Mew V | 1 | $94.46 | 1 | $94.46 |
+| Watchog | 1 | $1.08 | 1 | $1.08 |
+| Gravity Mountain | 1 | $11.98 | 1 | $11.98 |
 | Meowscarada ex | 1 | $9.04 | 1 | $9.04 |
-| **Total** | **16** | **$159.69** | **26** | **$164.32** |
+| **Total** | **16** | **$161.17** | **26** | **$165.76** |
 
 ## Maschiff — 2 designs, 5 products
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/497650_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/497650_in_1000x1000.jpg" width="55" alt="Maschiff 142/193"></a> | D | 142/193 | Maschiff | SV02: Paldea Evolved | Common | $0.12 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/704814_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/704814_in_1000x1000.jpg" width="55" alt="Maschiff 057/084"></a> | F | 057/084 | Maschiff | ME05: Pitch Black | Common | $0.05 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/704814_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/704814_in_1000x1000.jpg" width="55" alt="Maschiff 057/084"></a> | F | 057/084 | Maschiff | ME05: Pitch Black | Common | $0.06 | New art |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/534424_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/534424_in_1000x1000.jpg" width="55" alt="Maschiff 062/091 Paldean Fates"></a> | C | 062/091 | Maschiff | SV: Paldean Fates | Common | $0.08 | Alt of 141/193 |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/599652_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/599652_in_1000x1000.jpg" width="55" alt="Maschiff 062/091 promo"></a> | C | 062/091 | Maschiff | Miscellaneous Cards & Products | Promo | $0.63 | Alt of 141/193 |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/544444_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/544444_in_1000x1000.jpg" width="55" alt="Maschiff 142/193 Cosmos Holo"></a> | D | 142/193 | Maschiff (Cosmos Holo) | Miscellaneous Cards & Products | Common | $0.31 | Alt of 142/193 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/599652_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/599652_in_1000x1000.jpg" width="55" alt="Maschiff 062/091 promo"></a> | C | 062/091 | Maschiff | Miscellaneous Cards & Products | Promo | $0.64 | Alt of 141/193 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/544444_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/544444_in_1000x1000.jpg" width="55" alt="Maschiff 142/193 Cosmos Holo"></a> | D | 142/193 | Maschiff (Cosmos Holo) | Miscellaneous Cards & Products | Common | $0.32 | Alt of 142/193 |
 
 ## Mabosstiff — 4 designs, 7 products
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg" width="55" alt="Arven's Mabosstiff ex 139/182"></a> | F | 139/182 | Arven's Mabosstiff ex | SV10: Destined Rivals | Double Rare | $0.52 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg" width="55" alt="Arven's Mabosstiff ex 139/182"></a> | F | 139/182 | Arven's Mabosstiff ex | SV10: Destined Rivals | Double Rare | $0.53 | New art |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/704815_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/704815_in_1000x1000.jpg" width="55" alt="Mabosstiff 058/084"></a> | B | 058/084 | Mabosstiff | ME05: Pitch Black | Common | $0.08 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/542255_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/542255_in_1000x1000.jpg" width="55" alt="Mabosstiff ex 086"></a> | E | 086 | Mabosstiff ex | SV: Scarlet & Violet Promo Cards | Promo | $0.38 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/633018_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/633018_in_1000x1000.jpg" width="55" alt="Arven's Mabosstiff ex 218/182"></a> | A | 218/182 | Arven's Mabosstiff ex | SV10: Destined Rivals | Ultra Rare | $1.31 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg" width="55" alt="Arven's Mabosstiff ex 139/182 Prize Pack"></a> | F | 139/182 | Arven's Mabosstiff ex | Prize Pack Series | Double Rare | $0.52 | Alt of 139/182 |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/534425_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/534425_in_1000x1000.jpg" width="55" alt="Mabosstiff 063/091"></a> | D | 063/091 | Mabosstiff | SV: Paldean Fates | Rare | $0.12 | Alt of 137/198 |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/535135_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/535135_in_1000x1000.jpg" width="55" alt="Mabosstiff 188/091 Shiny"></a> | D | 188/091 | Mabosstiff | SV: Paldean Fates | Shiny Rare | $2.44 | Alt of 137/198 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/542255_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/542255_in_1000x1000.jpg" width="55" alt="Mabosstiff ex 086"></a> | E | 086 | Mabosstiff ex | SV: Scarlet & Violet Promo Cards | Promo | $0.43 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/633018_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/633018_in_1000x1000.jpg" width="55" alt="Arven's Mabosstiff ex 218/182"></a> | A | 218/182 | Arven's Mabosstiff ex | SV10: Destined Rivals | Ultra Rare | $1.28 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/632946_in_1000x1000.jpg" width="55" alt="Arven's Mabosstiff ex 139/182 Prize Pack"></a> | F | 139/182 | Arven's Mabosstiff ex | Prize Pack Series | Double Rare | $0.53 | Alt of 139/182 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/534425_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/534425_in_1000x1000.jpg" width="55" alt="Mabosstiff 063/091"></a> | D | 063/091 | Mabosstiff | SV: Paldean Fates | Rare | $0.14 | Alt of 137/198 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/535135_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/535135_in_1000x1000.jpg" width="55" alt="Mabosstiff 188/091 Shiny"></a> | D | 188/091 | Mabosstiff | SV: Paldean Fates | Shiny Rare | $2.37 | Alt of 137/198 |
 
 ## Black Belt's Training — 5 designs, 9 products
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/623571_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/623571_in_1000x1000.jpg" width="55" alt="Black Belt's Training 144/159"></a> | F | 144/159 | Black Belt's Training | SV09: Journey Together | Common | $0.17 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/623572_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/623572_in_1000x1000.jpg" width="55" alt="Black Belt's Training 145/159"></a> | G | 145/159 | Black Belt's Training | SV09: Journey Together | Common | $0.16 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/664825_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/664825_in_1000x1000.jpg" width="55" alt="Black Belt's Training 219"></a> | I | 219 | Black Belt's Training | SV: Scarlet & Violet Promo Cards | Promo | $0.26 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/664824_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/664824_in_1000x1000.jpg" width="55" alt="Black Belt's Training 220"></a> | H | 220 | Black Belt's Training | SV: Scarlet & Violet Promo Cards | Promo | $0.29 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/676067_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/676067_in_1000x1000.jpg" width="55" alt="Black Belt's Training 255/217"></a> | J | 255/217 | Black Belt's Training | ME: Ascended Heroes | Ultra Rare | $0.64 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg" width="55" alt="Black Belt's Training 096/131 Poké Ball"></a> | A | 096/131 | Black Belt's Training (Poké Ball Pattern) | SV: Prismatic Evolutions | Common | $0.14 | Alt of 096/131 |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/610452_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/610452_in_1000x1000.jpg" width="55" alt="Black Belt's Training 097/131 Poké Ball"></a> | C | 097/131 | Black Belt's Training (Poké Ball Pattern) | SV: Prismatic Evolutions | Common | $0.13 | Alt of 097/131 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/623572_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/623572_in_1000x1000.jpg" width="55" alt="Black Belt's Training 145/159"></a> | G | 145/159 | Black Belt's Training | SV09: Journey Together | Common | $0.14 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/664825_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/664825_in_1000x1000.jpg" width="55" alt="Black Belt's Training 219"></a> | I | 219 | Black Belt's Training | SV: Scarlet & Violet Promo Cards | Promo | $0.25 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/664824_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/664824_in_1000x1000.jpg" width="55" alt="Black Belt's Training 220"></a> | H | 220 | Black Belt's Training | SV: Scarlet & Violet Promo Cards | Promo | $0.28 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/676067_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/676067_in_1000x1000.jpg" width="55" alt="Black Belt's Training 255/217"></a> | J | 255/217 | Black Belt's Training | ME: Ascended Heroes | Ultra Rare | $0.72 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/610451_in_1000x1000.jpg" width="55" alt="Black Belt's Training 096/131 Poké Ball"></a> | A | 096/131 | Black Belt's Training (Poké Ball Pattern) | SV: Prismatic Evolutions | Common | $0.13 | Alt of 096/131 |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/610452_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/610452_in_1000x1000.jpg" width="55" alt="Black Belt's Training 097/131 Poké Ball"></a> | C | 097/131 | Black Belt's Training (Poké Ball Pattern) | SV: Prismatic Evolutions | Common | $0.12 | Alt of 097/131 |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/610453_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/610453_in_1000x1000.jpg" width="55" alt="Black Belt's Training 098/131 Poké Ball"></a> | B | 098/131 | Black Belt's Training (Poké Ball Pattern) | SV: Prismatic Evolutions | Common | $0.15 | Alt of 098/131 |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/610454_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/610454_in_1000x1000.jpg" width="55" alt="Black Belt's Training 099/131 Poké Ball"></a> | D | 099/131 | Black Belt's Training (Poké Ball Pattern) | SV: Prismatic Evolutions | Common | $0.11 | Alt of 099/131 |
 
@@ -68,10 +68,10 @@ Owned cards are tracked separately in
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/253394_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/253394_in_1000x1000.jpg" width="55" alt="Reshiram & Charizard GX SM247"></a> | B | SM247 | Reshiram & Charizard GX | SM Promos | Promo | $40.50 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/253147_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/253147_in_1000x1000.jpg" width="55" alt="Mew V 251/264"></a> | AP | 251/264 | Mew V (Alternate Full Art) | SWSH08: Fusion Strike | Ultra Rare | $93.52 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/693560_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/693560_in_1000x1000.jpg" width="55" alt="Watchog 097/086"></a> | E | 097/086 | Watchog | ME04: Chaos Rising | Illustration Rare | $1.20 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/593857_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/593857_in_1000x1000.jpg" width="55" alt="Gravity Mountain 250/191"></a> | B | 250/191 | Gravity Mountain | SV08: Surging Sparks | Hyper Rare | $11.45 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/253394_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/253394_in_1000x1000.jpg" width="55" alt="Reshiram & Charizard GX SM247"></a> | B | SM247 | Reshiram & Charizard GX | SM Promos | Promo | $40.55 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/253147_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/253147_in_1000x1000.jpg" width="55" alt="Mew V 251/264"></a> | AP | 251/264 | Mew V (Alternate Full Art) | SWSH08: Fusion Strike | Ultra Rare | $94.46 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/693560_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/693560_in_1000x1000.jpg" width="55" alt="Watchog 097/086"></a> | E | 097/086 | Watchog | ME04: Chaos Rising | Illustration Rare | $1.08 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/593857_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/593857_in_1000x1000.jpg" width="55" alt="Gravity Mountain 250/191"></a> | B | 250/191 | Gravity Mountain | SV08: Surging Sparks | Hyper Rare | $11.98 | New art |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/497692_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/497692_in_1000x1000.jpg" width="55" alt="Meowscarada ex 271/193"></a> | G | 271/193 | Meowscarada ex | SV02: Paldea Evolved | Hyper Rare | $9.04 | New art |
 
 Design letters follow the card reference notes: [Reshiram &amp; Charizard GX](../../by-pokemon/reshiram-charizard-gx.md),
@@ -113,10 +113,10 @@ these numbers.
 ## Notes
 
 - **235/182 is owned**, so the expensive half of the three-set list is done.
-  Its 11 remaining designs total **$3.98** — nothing left costs more than $1.31.
-- The five single cards are **$155.71** at market — 98% of the whole design list.
-  Mew V 251/264 alone is $93.52 and Reshiram & Charizard GX SM247 is $40.50.
-- The 10 alt printings ($4.63) add no new artwork — skip them unless Gabriel
+  Its 11 remaining designs total **$4.06** — nothing left costs more than $1.28.
+- The five single cards are **$157.11** at market — 97% of the whole design list.
+  Mew V 251/264 alone is $94.46 and Reshiram & Charizard GX SM247 is $40.55.
+- The 10 alt printings ($4.59) add no new artwork — skip them unless Gabriel
   collects treatments rather than designs.
 - Prices are the 2026-12-03 market snapshot, not purchase prices.
 - The single cards were added from photos of the cards themselves; the photos

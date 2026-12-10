@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **40** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **36**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **36**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89162_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shining Celebi 106/105](https://www.tcgplayer.com/product/716205)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $14.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89162_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shining Celebi 106/105](https://www.tcgplayer.com/product/716205)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $15.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **36**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Celebi 012/132](https://www.tcgplayer.com/product/654351)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 
 
 
@@ -414,7 +765,104 @@ Unique designs: **36**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567230_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Celebi 004/142](https://www.tcgplayer.com/product/567230)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Celebi 012/132](https://www.tcgplayer.com/product/654351)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567230_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Celebi 004/142](https://www.tcgplayer.com/product/567230)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84148_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Celebi (Prime) 92/102](https://www.tcgplayer.com/product/84148)<br>**Set:** Triumphant<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $118.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **36**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84147_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Celebi 3/102](https://www.tcgplayer.com/product/84147)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $24.91 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **36**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253138_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Celebi V (Alternate Full Art) 245/264](https://www.tcgplayer.com/product/253138)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $73.91 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84147_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Celebi 3/102](https://www.tcgplayer.com/product/84147)<br>**Set:** Triumphant<br>**Rarity:** Holo Rare ★<br>**Market:** $25.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253138_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Celebi V (Alternate Full Art) 245/264](https://www.tcgplayer.com/product/253138)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $74.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **36**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241656_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Celebi VMAX 008/198](https://www.tcgplayer.com/product/241656)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241656_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Celebi VMAX 008/198](https://www.tcgplayer.com/product/241656)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,6 @@ Unique designs: **36**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241654_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Celebi V 007/198](https://www.tcgplayer.com/product/241654)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.79 |
 
 
 
@@ -734,8 +1405,8 @@ Unique designs: **36**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232352_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Celebi 003/072](https://www.tcgplayer.com/product/232352)<br>**Set:** Shining Fates<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241654_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Celebi V 007/198](https://www.tcgplayer.com/product/241654)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.81 |
 
 
 
@@ -766,7 +1437,6 @@ Unique designs: **36**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226371_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Celebi 009/185](https://www.tcgplayer.com/product/226371)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Amazing Rare ✦<br>**Market:** $9.24 |
 
 
 
@@ -798,7 +1468,169 @@ Unique designs: **36**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/206047_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Celebi V 001/202](https://www.tcgplayer.com/product/206047)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.02 |
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232352_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Celebi 003/072](https://www.tcgplayer.com/product/232352)<br>**Set:** Shining Fates<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226371_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Celebi 009/185](https://www.tcgplayer.com/product/226371)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Amazing Rare ✦<br>**Market:** $8.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/206047_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Celebi V 001/202](https://www.tcgplayer.com/product/206047)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **36**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/194920_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Celebi 4/236](https://www.tcgplayer.com/product/194920)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $5.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/194920_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Celebi 4/236](https://www.tcgplayer.com/product/194920)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $5.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/183772_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Celebi & Venusaur GX (Secret) 182/181](https://www.tcgplayer.com/product/183772)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $158.01 |
 
 
@@ -958,7 +1886,6 @@ Unique designs: **36**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/183771_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Celebi & Venusaur GX (Full Art) 159/181](https://www.tcgplayer.com/product/183771)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $67.27 |
 
 
 
@@ -990,7 +1917,104 @@ Unique designs: **36**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/183770_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Celebi & Venusaur GX 1/181](https://www.tcgplayer.com/product/183770)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.40 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/183771_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Celebi & Venusaur GX (Full Art) 159/181](https://www.tcgplayer.com/product/183771)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $68.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/183770_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Celebi & Venusaur GX 1/181](https://www.tcgplayer.com/product/183770)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.97 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/148427_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Shining Celebi - SM79](https://www.tcgplayer.com/product/148427)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $59.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/114526_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Celebi - XY111](https://www.tcgplayer.com/product/114526)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $53.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84151_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Celebi ex (Holo) 017/017](https://www.tcgplayer.com/product/97808)<br>**Set:** POP Series 2<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $181.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84571_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Celebi 4/101](https://www.tcgplayer.com/product/84571)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $87.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/84152_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Celebi EX 9/149](https://www.tcgplayer.com/product/84152)<br>**Set:** Boundaries Crossed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $44.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/84149_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Celebi Star 100/100](https://www.tcgplayer.com/product/84149)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1,300.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/84145_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Celebi - 029 (EX Collector's Carry Tin)](https://www.tcgplayer.com/product/84145)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $99.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/84143_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Celebi 50/53](https://www.tcgplayer.com/product/84143)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $105.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **36**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/84141_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Celebi (3)](https://www.tcgplayer.com/product/84141)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $352.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

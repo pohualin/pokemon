@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **23** across **19** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **21**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632983_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanma - 183/182](https://www.tcgplayer.com/product/632983)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.91 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **21**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632830_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanma - 002/182](https://www.tcgplayer.com/product/632830)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632983_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanma - 183/182](https://www.tcgplayer.com/product/632983)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.86 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **21**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/627706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanma - 185 (Cosmos Holo)](https://www.tcgplayer.com/product/627706)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632830_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanma - 002/182](https://www.tcgplayer.com/product/632830)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/627706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanma - 185 (Cosmos Holo)](https://www.tcgplayer.com/product/627706)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94136_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanma 3/119](https://www.tcgplayer.com/product/94136)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanma 84/102](https://www.tcgplayer.com/product/90688)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272206_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yanma 006/189](https://www.tcgplayer.com/product/272206)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226366_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Yanma 006/185](https://www.tcgplayer.com/product/226366)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157619_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Yanma 2/156](https://www.tcgplayer.com/product/157619)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
@@ -734,7 +1438,71 @@ Unique designs: **21**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/120995_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Yanma 6/114](https://www.tcgplayer.com/product/120995)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/120995_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Yanma 6/114](https://www.tcgplayer.com/product/120995)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90687_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Yanma (Shiny) SH9](https://www.tcgplayer.com/product/90687)<br>**Set:** Supreme Victors<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $77.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90685_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Yanma 128/146](https://www.tcgplayer.com/product/90685)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90683_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Yanma 28/109](https://www.tcgplayer.com/product/90683)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $17.95 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **21**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90681_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Yanma (36)](https://www.tcgplayer.com/product/90681)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $14.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90681_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Yanma (36)](https://www.tcgplayer.com/product/90681)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $14.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1023,6 +2047,38 @@ Unique designs: **21**
 
 
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90680_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Yanma (17)](https://www.tcgplayer.com/product/90680)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $169.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

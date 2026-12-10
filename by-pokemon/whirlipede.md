@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **12** across **9** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,6 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642507_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whirlipede (Poke Ball Pattern) 055/086](https://www.tcgplayer.com/product/642749)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 
 
 
@@ -174,7 +317,56 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642507_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whirlipede (Master Ball Pattern) 055/086](https://www.tcgplayer.com/product/642676)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $16.54 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642507_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whirlipede (Poke Ball Pattern) 055/086](https://www.tcgplayer.com/product/642749)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642507_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whirlipede (Master Ball Pattern) 055/086](https://www.tcgplayer.com/product/642676)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $16.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642588_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Whirlipede - 133/086](https://www.tcgplayer.com/product/642588)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642588_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Whirlipede - 133/086](https://www.tcgplayer.com/product/642588)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241781_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Whirlipede 106/198](https://www.tcgplayer.com/product/241781)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **10**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138539_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Whirlipede 57/147](https://www.tcgplayer.com/product/138539)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138539_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Whirlipede 57/147](https://www.tcgplayer.com/product/138539)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,7 +590,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90572_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Whirlipede 73/149](https://www.tcgplayer.com/product/90572)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -334,7 +654,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90570_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Whirlipede 53/114](https://www.tcgplayer.com/product/90570)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

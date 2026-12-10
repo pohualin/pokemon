@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **28** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693561_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Weedle 001/086](https://www.tcgplayer.com/product/693561)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Weedle 013/165](https://www.tcgplayer.com/product/502562)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693561_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Weedle 001/086](https://www.tcgplayer.com/product/693561)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Weedle 013/165](https://www.tcgplayer.com/product/502562)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **26**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Weedle 93/106](https://www.tcgplayer.com/product/90544)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90544_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Weedle 93/106](https://www.tcgplayer.com/product/90544)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,6 @@ Unique designs: **26**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Weedle 001/185](https://www.tcgplayer.com/product/226360)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -510,7 +957,104 @@ Unique designs: **26**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/222995_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Weedle 02/73](https://www.tcgplayer.com/product/222995)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Weedle 001/185](https://www.tcgplayer.com/product/226360)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/222995_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Weedle 02/73](https://www.tcgplayer.com/product/222995)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183773_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Weedle (2)](https://www.tcgplayer.com/product/183773)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **26**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149022_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Weedle 1/111](https://www.tcgplayer.com/product/149022)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149022_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Weedle 1/111](https://www.tcgplayer.com/product/149022)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/110406_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Weedle - 1/12 001/012](https://www.tcgplayer.com/product/110406)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $12.51 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42414_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Weedle 069/102](https://www.tcgplayer.com/product/42414)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42414_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Weedle 069/102](https://www.tcgplayer.com/product/42414)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **26**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90549_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Weedle 1/39](https://www.tcgplayer.com/product/90549)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $1.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90549_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Weedle 1/39](https://www.tcgplayer.com/product/90549)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $1.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90547_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Weedle 1/116](https://www.tcgplayer.com/product/90547)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90545_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Weedle 86/111](https://www.tcgplayer.com/product/90545)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
@@ -958,7 +1886,6 @@ Unique designs: **26**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90543_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Weedle 87/113](https://www.tcgplayer.com/product/90543)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.68 |
 
 
 
@@ -990,7 +1917,104 @@ Unique designs: **26**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90542_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Weedle 86/112](https://www.tcgplayer.com/product/90542)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90543_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Weedle 87/113](https://www.tcgplayer.com/product/90543)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90542_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Weedle 86/112](https://www.tcgplayer.com/product/90542)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90540_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Weedle (114)](https://www.tcgplayer.com/product/90540)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $31.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90538_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Weedle 70/75](https://www.tcgplayer.com/product/90538)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $4.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42551_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Weedle 100/130](https://www.tcgplayer.com/product/42551)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

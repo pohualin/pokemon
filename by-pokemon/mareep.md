@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **34** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **31**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **31**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630820_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Mareep 072/182](https://www.tcgplayer.com/product/630820)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630820_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Mareep 072/182](https://www.tcgplayer.com/product/630820)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556923_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mareep - Pikachu 45 107](https://www.tcgplayer.com/product/556926)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556923_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mareep - Pikachu 19 107](https://www.tcgplayer.com/product/556923)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,6 @@ Unique designs: **31**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478063_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mareep GG34/GG70](https://www.tcgplayer.com/product/478063)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.52 |
 
 
 
@@ -574,7 +1085,104 @@ Unique designs: **31**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246895_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mareep 054/203](https://www.tcgplayer.com/product/246895)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478063_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mareep GG34/GG70](https://www.tcgplayer.com/product/478063)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246895_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mareep 054/203](https://www.tcgplayer.com/product/246895)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,7 +1246,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/228853_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mareep - 75/214 (Toys R Us Promo) 075/214](https://www.tcgplayer.com/product/228853)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $108.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/183814_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Mareep 41/181](https://www.tcgplayer.com/product/183814)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
@@ -734,7 +1438,6 @@ Unique designs: **31**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/178885_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mareep (76)](https://www.tcgplayer.com/product/178885)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
 
@@ -766,7 +1469,8 @@ Unique designs: **31**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178884_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mareep (75)](https://www.tcgplayer.com/product/178884)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.08 |
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/178885_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Mareep (76)](https://www.tcgplayer.com/product/178885)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 
 
 
@@ -798,7 +1502,135 @@ Unique designs: **31**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/121127_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mareep 38/114](https://www.tcgplayer.com/product/121127)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178884_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mareep (75)](https://www.tcgplayer.com/product/178884)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $1.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/121127_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mareep 38/114](https://www.tcgplayer.com/product/121127)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87208_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Mareep 38/124](https://www.tcgplayer.com/product/87208)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87206_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Mareep (#20) 20/30](https://www.tcgplayer.com/product/87206)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $2.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87204_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Mareep 73/123](https://www.tcgplayer.com/product/87204)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87202_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Mareep 014/017](https://www.tcgplayer.com/product/87202)<br>**Set:** POP Series 7<br>**Rarity:** Common ●<br>**Market:** $8.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87200_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Mareep 5/12](https://www.tcgplayer.com/product/87200)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87198_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Mareep 67/109](https://www.tcgplayer.com/product/87198)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $2.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **31**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87196_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Mareep 119/165](https://www.tcgplayer.com/product/87196)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $5.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87196_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Mareep 119/165](https://www.tcgplayer.com/product/87196)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $5.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **31**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/87194_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Mareep 075/105](https://www.tcgplayer.com/product/87194)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $8.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **31**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87192_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Mareep 58/75](https://www.tcgplayer.com/product/87192)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $4.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/87192_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Mareep 58/75](https://www.tcgplayer.com/product/87192)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $4.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

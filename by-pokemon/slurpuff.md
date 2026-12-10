@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **13** across **10** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **11**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,6 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675906_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slurpuff - 094/217 (Love Ball)](https://www.tcgplayer.com/product/676926)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 
 
 
@@ -382,8 +701,8 @@ Unique designs: **11**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675906_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slurpuff - 094/217](https://www.tcgplayer.com/product/675906)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675906_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slurpuff - 094/217 (Love Ball)](https://www.tcgplayer.com/product/676926)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 
 
 
@@ -414,7 +733,6 @@ Unique designs: **11**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676048_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slurpuff - 236/217](https://www.tcgplayer.com/product/676048)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.34 |
 
 
 
@@ -446,9 +764,9 @@ Unique designs: **11**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550134_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slurpuff 090/167](https://www.tcgplayer.com/product/550134)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675906_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slurpuff - 094/217](https://www.tcgplayer.com/product/675906)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 
 
 
@@ -478,7 +796,6 @@ Unique designs: **11**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slurpuff 084/195](https://www.tcgplayer.com/product/451738)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 
 
 
@@ -510,10 +827,10 @@ Unique designs: **11**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241729_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slurpuff 068/198](https://www.tcgplayer.com/product/241729)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676048_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slurpuff - 236/217](https://www.tcgplayer.com/product/676048)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.29 |
 
 
 
@@ -542,7 +859,266 @@ Unique designs: **11**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201202_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slurpuff 154/236](https://www.tcgplayer.com/product/201202)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $2.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550134_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slurpuff 090/167](https://www.tcgplayer.com/product/550134)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slurpuff 084/195](https://www.tcgplayer.com/product/451738)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241729_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slurpuff 068/198](https://www.tcgplayer.com/product/241729)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201202_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slurpuff 154/236](https://www.tcgplayer.com/product/201202)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $2.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **11**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/113762_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slurpuff RC20/RC32](https://www.tcgplayer.com/product/113762)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $7.63 |
 
 
 
@@ -638,7 +1213,104 @@ Unique designs: **11**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/96377_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slurpuff - XY15](https://www.tcgplayer.com/product/96377)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $4.68 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/113762_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slurpuff RC20/RC32](https://www.tcgplayer.com/product/113762)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $7.67 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/96377_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slurpuff - XY15](https://www.tcgplayer.com/product/96377)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $4.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,7 +1374,71 @@ Unique designs: **11**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89349_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Slurpuff 95/146](https://www.tcgplayer.com/product/89349)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $1.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

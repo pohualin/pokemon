@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **44** across **29** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **41**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **41**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Metagross (Delta Species) 11/113](https://www.tcgplayer.com/product/716157)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $3.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Metagross (Delta Species) 11/113](https://www.tcgplayer.com/product/716157)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $3.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **41**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693522_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Metagross 061/086](https://www.tcgplayer.com/product/693522)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
 
@@ -446,8 +829,8 @@ Unique designs: **41**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676101_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Steven's Metagross ex 289/217](https://www.tcgplayer.com/product/676101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.19 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693522_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Metagross 061/086](https://www.tcgplayer.com/product/693522)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 
 
 
@@ -478,7 +861,6 @@ Unique designs: **41**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/630824_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Steven's Metagross ex 145/182](https://www.tcgplayer.com/product/630824)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.90 |
 
 
 
@@ -510,9 +892,9 @@ Unique designs: **41**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623490_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Metagross 063/159](https://www.tcgplayer.com/product/623490)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/676101_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Steven's Metagross ex 289/217](https://www.tcgplayer.com/product/676101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $59.16 |
 
 
 
@@ -542,7 +924,201 @@ Unique designs: **41**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542899_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Metagross - 178/162](https://www.tcgplayer.com/product/542899)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $30.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/630824_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Steven's Metagross ex 145/182](https://www.tcgplayer.com/product/630824)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623490_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Metagross 063/159](https://www.tcgplayer.com/product/623490)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542899_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Metagross - 178/162](https://www.tcgplayer.com/product/542899)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $31.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,6 @@ Unique designs: **41**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451773_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Metagross 119/195](https://www.tcgplayer.com/product/451773)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -638,7 +1213,8 @@ Unique designs: **41**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241790_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Metagross VMAX (Secret) 208/198](https://www.tcgplayer.com/product/241790)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.56 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451773_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Metagross 119/195](https://www.tcgplayer.com/product/451773)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -670,7 +1246,135 @@ Unique designs: **41**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241789_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Metagross VMAX 113/198](https://www.tcgplayer.com/product/241789)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241790_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Metagross VMAX (Secret) 208/198](https://www.tcgplayer.com/product/241790)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241789_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Metagross VMAX 113/198](https://www.tcgplayer.com/product/241789)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **41**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/241787_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Metagross V 112/198](https://www.tcgplayer.com/product/241787)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/241787_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Metagross V 112/198](https://www.tcgplayer.com/product/241787)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,6 +1566,38 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/226572_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Metagross 118/185](https://www.tcgplayer.com/product/226572)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 
 
@@ -830,7 +1630,71 @@ Unique designs: **41**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/198530_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Metagross GX - 157a/145](https://www.tcgplayer.com/product/198530)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $30.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/198530_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Metagross GX - 157a/145](https://www.tcgplayer.com/product/198530)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $30.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/173255_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Metagross - 95/168 (Prerelease Kit Exclusive) 095/168](https://www.tcgplayer.com/product/173255)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -958,7 +1886,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/153240_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Metagross - 7/147 (Cracked Ice Holo) 007/147](https://www.tcgplayer.com/product/153240)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $20.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/130999_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Metagross GX (Secret) 157/145](https://www.tcgplayer.com/product/130999)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $44.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/130997_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Metagross GX 85/145](https://www.tcgplayer.com/product/130997)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/101472_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Metagross (50)](https://www.tcgplayer.com/product/101472)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $4.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/87344_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Metagross - BW75 (Team Plasma) (Prerelease) [Staff]](https://www.tcgplayer.com/product/97090)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $469.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/96398_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [M Metagross EX (Shiny) XY35](https://www.tcgplayer.com/product/96398)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $70.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1342,7 +2654,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/92416_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Metagross - 10/146 (DP Legends Awakened) 010/146](https://www.tcgplayer.com/product/92416)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1406,7 +2782,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/87346_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Metagross ex 95/101](https://www.tcgplayer.com/product/87346)<br>**Set:** EX Hidden Legends<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $210.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1470,6 +2910,38 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/87343_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Metagross (Team Plasma) 52/116](https://www.tcgplayer.com/product/87343)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $21.21 |
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **41**
 
 
 
-| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87341_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Metagross 18/90](https://www.tcgplayer.com/product/87341)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $2.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/87341_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Metagross 18/90](https://www.tcgplayer.com/product/87341)<br>**Set:** Undaunted<br>**Rarity:** Rare ★<br>**Market:** $2.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/87339_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Metagross 7](https://www.tcgplayer.com/product/87339)<br>**Set:** Supreme Victors<br>**Rarity:** Holo Rare ★<br>**Market:** $13.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/87337_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Metagross 11/107](https://www.tcgplayer.com/product/87337)<br>**Set:** EX Deoxys<br>**Rarity:** Holo Rare ★<br>**Market:** $20.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **41**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/87335_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Metagross 11/101](https://www.tcgplayer.com/product/87335)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $69.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **52** across **27** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **32**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon - 005/131 (Cosmos Holo) 005/131](https://www.tcgplayer.com/product/654704)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon - 005/131 (Cosmos Holo) 005/131](https://www.tcgplayer.com/product/654704)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,6 +734,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon (Poke Ball Pattern) 005/131](https://www.tcgplayer.com/product/610540)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $1.21 |
 
 
@@ -414,7 +798,6 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon 005/131](https://www.tcgplayer.com/product/610360)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
 
@@ -446,7 +829,104 @@ Unique designs: **32**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon 011/167](https://www.tcgplayer.com/product/550055)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon 005/131](https://www.tcgplayer.com/product/610360)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550055_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Leafeon 011/167](https://www.tcgplayer.com/product/550055)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610361_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Leafeon ex - 006/131 (Prismatic Evolutions Stamp) 006/131](https://www.tcgplayer.com/product/618107)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.81 |
 
 
 
@@ -542,8 +1021,8 @@ Unique designs: **32**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610361_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Leafeon ex 006/131](https://www.tcgplayer.com/product/610361)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.76 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610361_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Leafeon ex - 006/131 (Prismatic Evolutions Stamp) 006/131](https://www.tcgplayer.com/product/618107)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.77 |
 
 
 
@@ -574,7 +1053,6 @@ Unique designs: **32**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/611829_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Leafeon - 170 (Cosmos Holo) 170](https://www.tcgplayer.com/product/611829)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.55 |
 
 
 
@@ -606,7 +1084,169 @@ Unique designs: **32**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610499_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Leafeon ex 144/131](https://www.tcgplayer.com/product/610499)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $232.97 |
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610361_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Leafeon ex 006/131](https://www.tcgplayer.com/product/610361)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $3.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/611829_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Leafeon - 170 (Cosmos Holo) 170](https://www.tcgplayer.com/product/611829)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610499_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Leafeon ex 144/131](https://www.tcgplayer.com/product/610499)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $232.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,6 @@ Unique designs: **32**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/262566_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Leafeon VSTAR SWSH195](https://www.tcgplayer.com/product/262566)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.97 |
 
 
 
@@ -702,8 +1341,8 @@ Unique designs: **32**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478080_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Leafeon VSTAR 014/159](https://www.tcgplayer.com/product/478080)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.48 |
 
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/262566_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Leafeon VSTAR SWSH195](https://www.tcgplayer.com/product/262566)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.96 |
 
 
 
@@ -734,7 +1373,6 @@ Unique designs: **32**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478070_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Leafeon V 013/159](https://www.tcgplayer.com/product/478070)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.11 |
 
 
 
@@ -766,9 +1404,9 @@ Unique designs: **32**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/477060_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Leafeon VSTAR GG35/GG70](https://www.tcgplayer.com/product/477060)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $78.35 |
 
 
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478080_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Leafeon VSTAR 014/159](https://www.tcgplayer.com/product/478080)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.53 |
 
 
 
@@ -798,7 +1436,201 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246691_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Leafeon VMAX 008/203](https://www.tcgplayer.com/product/475976)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $118.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478070_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Leafeon V 013/159](https://www.tcgplayer.com/product/478070)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/477060_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Leafeon VSTAR GG35/GG70](https://www.tcgplayer.com/product/477060)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $79.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246691_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Leafeon VMAX 008/203](https://www.tcgplayer.com/product/475976)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $120.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **32**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246691_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Leafeon VMAX 008/203](https://www.tcgplayer.com/product/246691)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/246691_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Leafeon VMAX 008/203](https://www.tcgplayer.com/product/246691)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,6 @@ Unique designs: **32**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246685_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Leafeon V 007/203](https://www.tcgplayer.com/product/246685)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.33 |
 
 
 
@@ -958,7 +1853,104 @@ Unique designs: **32**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272213_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Leafeon 013/189](https://www.tcgplayer.com/product/272213)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/246685_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Leafeon V 007/203](https://www.tcgplayer.com/product/246685)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/272213_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Leafeon 013/189](https://www.tcgplayer.com/product/272213)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,6 @@ Unique designs: **32**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/262563_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Leafeon V SWSH194](https://www.tcgplayer.com/product/262563)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.65 |
 
 
 
@@ -1054,7 +2045,104 @@ Unique designs: **32**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/246696_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Leafeon VMAX (Alternate Art Secret) 205/203](https://www.tcgplayer.com/product/246696)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $347.68 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/262563_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Leafeon V SWSH194](https://www.tcgplayer.com/product/262563)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/246696_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Leafeon VMAX (Alternate Art Secret) 205/203](https://www.tcgplayer.com/product/246696)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $344.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/246686_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Leafeon V (Full Art) 166/203](https://www.tcgplayer.com/product/246686)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $28.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86680_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Leafeon - 17/90 (Prerelease) 17/90](https://www.tcgplayer.com/product/221177)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $149.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1246,7 +2462,71 @@ Unique designs: **32**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/211627_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Leafeon SM237](https://www.tcgplayer.com/product/211627)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/211627_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Leafeon SM237](https://www.tcgplayer.com/product/211627)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1310,7 +2590,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86683_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Leafeon - 11/116 (Regional Championship Promo) 11](https://www.tcgplayer.com/product/183200)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86683_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Leafeon - 11/116 (State Championships) [Staff] 011/116](https://www.tcgplayer.com/product/148725)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $275.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86683_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Leafeon - 11/116 (BW Plasma Freeze) 011/116](https://www.tcgplayer.com/product/91386)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $23.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **32**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/177112_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Leafeon GX SM146](https://www.tcgplayer.com/product/177112)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/177112_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Leafeon GX SM146](https://www.tcgplayer.com/product/177112)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $5.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,6 +3102,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/157755_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Leafeon GX (Full Art) 139/156](https://www.tcgplayer.com/product/157755)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.06 |
 
 
@@ -1598,7 +3166,71 @@ Unique designs: **32**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/157630_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Leafeon GX 13/156](https://www.tcgplayer.com/product/157630)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.70 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/157630_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Leafeon GX 13/156](https://www.tcgplayer.com/product/157630)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1662,6 +3294,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86678_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Leafeon - 24/100 (DP Majestic Dawn) 024/100](https://www.tcgplayer.com/product/93313)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $35.37 |
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **32**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86678_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Leafeon (24) 24/100](https://www.tcgplayer.com/product/86678)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $15.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86678_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Leafeon (24) 24/100](https://www.tcgplayer.com/product/86678)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $15.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/92176_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Leafeon 7/111](https://www.tcgplayer.com/product/92176)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $2.83 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/86684_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Leafeon LV.X 99/100](https://www.tcgplayer.com/product/86684)<br>**Set:** Majestic Dawn<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $300.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,6 +3742,38 @@ Unique designs: **32**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/86681_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Leafeon 13/95](https://www.tcgplayer.com/product/86681)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $61.26 |
 
 
@@ -1918,7 +3806,71 @@ Unique designs: **32**
 
 
 
-| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86679_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Leafeon 45/111](https://www.tcgplayer.com/product/86679)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $3.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/86679_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Leafeon 45/111](https://www.tcgplayer.com/product/86679)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $3.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1951,6 +3903,38 @@ Unique designs: **32**
 
 
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/86677_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Leafeon (7) 7/100](https://www.tcgplayer.com/product/86677)<br>**Set:** Majestic Dawn<br>**Rarity:** Holo Rare ★<br>**Market:** $96.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

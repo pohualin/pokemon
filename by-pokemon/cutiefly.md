@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **9**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **9**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Cutiefly 066/159](https://www.tcgplayer.com/product/623493)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **9**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542893_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cutiefly - 172/162](https://www.tcgplayer.com/product/542893)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.68 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Cutiefly 066/159](https://www.tcgplayer.com/product/623493)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542893_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cutiefly - 172/162](https://www.tcgplayer.com/product/542893)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.91 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/281494_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cutiefly - 11/15 011/015](https://www.tcgplayer.com/product/281494)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.29 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **9**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246862_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cutiefly 078/203](https://www.tcgplayer.com/product/246862)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246862_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cutiefly 078/203](https://www.tcgplayer.com/product/246862)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,6 +990,38 @@ Unique designs: **9**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/152690_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cutiefly - 10/12 010/012](https://www.tcgplayer.com/product/152690)<br>**Set:** McDonald's Promos 2017<br>**Rarity:** Promo<br>**Market:** $5.28 |
 
 
@@ -542,7 +1054,71 @@ Unique designs: **9**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138589_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cutiefly 95/147](https://www.tcgplayer.com/product/138589)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138589_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cutiefly 95/147](https://www.tcgplayer.com/product/138589)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -575,6 +1151,38 @@ Unique designs: **9**
 
 
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126964_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cutiefly 92/149](https://www.tcgplayer.com/product/126964)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **15** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Munkidori (Energy Symbol Pattern) 099/217](https://www.tcgplayer.com/product/677071)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 
 
 
@@ -350,7 +637,8 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Munkidori (Dusk Ball) 099/217](https://www.tcgplayer.com/product/676931)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Munkidori (Energy Symbol Pattern) 099/217](https://www.tcgplayer.com/product/677071)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
 
 
@@ -382,7 +670,135 @@ Unique designs: **7**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Munkidori 099/217](https://www.tcgplayer.com/product/675911)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Munkidori (Dusk Ball) 099/217](https://www.tcgplayer.com/product/676931)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675911_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Munkidori 099/217](https://www.tcgplayer.com/product/675911)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -446,7 +862,71 @@ Unique designs: **7**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560347_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Munkidori ex - 037/064](https://www.tcgplayer.com/product/560347)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560347_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Munkidori ex - 037/064](https://www.tcgplayer.com/product/560347)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,6 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550139_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munkidori (Cosmos Holo) 095/167](https://www.tcgplayer.com/product/570567)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
 
 
 
@@ -542,8 +1021,8 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550139_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munkidori - 095/167](https://www.tcgplayer.com/product/551686)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550139_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munkidori (Cosmos Holo) 095/167](https://www.tcgplayer.com/product/570567)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
 
 
 
@@ -574,7 +1053,6 @@ Unique designs: **7**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550139_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munkidori 095/167](https://www.tcgplayer.com/product/550139)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -606,9 +1084,9 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munkidori (Master Ball Pattern) 044/131](https://www.tcgplayer.com/product/610667)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $9.43 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550139_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munkidori - 095/167](https://www.tcgplayer.com/product/551686)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
 
 
 
@@ -638,7 +1116,6 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munkidori (Poke Ball Pattern) 044/131](https://www.tcgplayer.com/product/610566)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
 
 
 
@@ -670,10 +1147,10 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munkidori 044/131](https://www.tcgplayer.com/product/610399)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550139_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munkidori 095/167](https://www.tcgplayer.com/product/550139)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -702,7 +1179,6 @@ Unique designs: **7**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560402_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Munkidori ex - 091/064](https://www.tcgplayer.com/product/560402)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.02 |
 
 
 
@@ -734,11 +1210,11 @@ Unique designs: **7**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560394_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Munkidori ex - 083/064](https://www.tcgplayer.com/product/560394)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.35 |
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munkidori (Master Ball Pattern) 044/131](https://www.tcgplayer.com/product/610667)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $9.41 |
 
 
 
@@ -766,7 +1242,331 @@ Unique designs: **7**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/560383_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Munkidori 072/064](https://www.tcgplayer.com/product/560383)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munkidori (Poke Ball Pattern) 044/131](https://www.tcgplayer.com/product/610566)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610399_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munkidori 044/131](https://www.tcgplayer.com/product/610399)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/560402_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Munkidori ex - 091/064](https://www.tcgplayer.com/product/560402)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/560394_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Munkidori ex - 083/064](https://www.tcgplayer.com/product/560394)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/560383_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Munkidori 072/064](https://www.tcgplayer.com/product/560383)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

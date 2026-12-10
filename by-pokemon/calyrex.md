@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **29** across **7** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **21**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241698_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ice Rider Calyrex V - 045/198](https://www.tcgplayer.com/product/476006)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241698_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ice Rider Calyrex V 045/198](https://www.tcgplayer.com/product/241698)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **21**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ice Rider Calyrex VMAX - 046/198](https://www.tcgplayer.com/product/476007)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ice Rider Calyrex VMAX - 046/198](https://www.tcgplayer.com/product/476007)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $37.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **21**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ice Rider Calyrex VMAX 046/198](https://www.tcgplayer.com/product/241701)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ice Rider Calyrex VMAX 046/198](https://www.tcgplayer.com/product/241701)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,6 +1182,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shadow Rider Calyrex VMAX - 075/198](https://www.tcgplayer.com/product/476034)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.65 |
 
 
@@ -638,7 +1246,71 @@ Unique designs: **21**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shadow Rider Calyrex VMAX 075/198](https://www.tcgplayer.com/product/241738)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shadow Rider Calyrex VMAX 075/198](https://www.tcgplayer.com/product/241738)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -702,6 +1374,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241735_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shadow Rider Calyrex V 074/198](https://www.tcgplayer.com/product/241735)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.82 |
 
 
@@ -734,7 +1438,6 @@ Unique designs: **21**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272502_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shadow Rider Calyrex VMAX (Secret) TG30/TG30](https://www.tcgplayer.com/product/272502)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.56 |
 
 
 
@@ -766,7 +1469,8 @@ Unique designs: **21**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272501_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ice Rider Calyrex VMAX (Secret) TG29/TG30](https://www.tcgplayer.com/product/272501)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.09 |
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272502_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shadow Rider Calyrex VMAX (Secret) TG30/TG30](https://www.tcgplayer.com/product/272502)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.73 |
 
 
 
@@ -798,7 +1502,135 @@ Unique designs: **21**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272489_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shadow Rider Calyrex VMAX TG18/TG30](https://www.tcgplayer.com/product/272489)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272501_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ice Rider Calyrex VMAX (Secret) TG29/TG30](https://www.tcgplayer.com/product/272501)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272489_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shadow Rider Calyrex VMAX TG18/TG30](https://www.tcgplayer.com/product/272489)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/272486_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ice Rider Calyrex VMAX TG15/TG30](https://www.tcgplayer.com/product/272486)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **21**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/245868_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ice Rider Calyrex V - SWSH130](https://www.tcgplayer.com/product/245868)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/245868_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ice Rider Calyrex V - SWSH130](https://www.tcgplayer.com/product/245868)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/241740_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shadow Rider Calyrex VMAX (Alternate Art Secret) 205/198](https://www.tcgplayer.com/product/241740)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $50.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,6 @@ Unique designs: **21**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/241737_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shadow Rider Calyrex V (Alternate Full Art) 172/198](https://www.tcgplayer.com/product/241737)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.04 |
 
 
 
@@ -1086,7 +2109,104 @@ Unique designs: **21**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/241736_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shadow Rider Calyrex V (Full Art) 171/198](https://www.tcgplayer.com/product/241736)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.34 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/241737_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shadow Rider Calyrex V (Alternate Full Art) 172/198](https://www.tcgplayer.com/product/241737)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/241736_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shadow Rider Calyrex V (Full Art) 171/198](https://www.tcgplayer.com/product/241736)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **21**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241702_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Ice Rider Calyrex VMAX (Secret) 202/198](https://www.tcgplayer.com/product/241702)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.79 |
 
 
@@ -1182,7 +2334,71 @@ Unique designs: **21**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/241700_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Ice Rider Calyrex V (Alternate Full Art) 164/198](https://www.tcgplayer.com/product/241700)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/241700_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Ice Rider Calyrex V (Alternate Full Art) 164/198](https://www.tcgplayer.com/product/241700)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.01 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1215,6 +2431,38 @@ Unique designs: **21**
 
 
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/241699_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Ice Rider Calyrex V (Full Art) 163/198](https://www.tcgplayer.com/product/241699)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

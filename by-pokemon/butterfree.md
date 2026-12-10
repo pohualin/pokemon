@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **26** across **22** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **26**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **26**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Butterfree 003/159](https://www.tcgplayer.com/product/623430)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **26**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502561_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Butterfree 012/165](https://www.tcgplayer.com/product/502561)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623430_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Butterfree 003/159](https://www.tcgplayer.com/product/623430)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502561_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Butterfree 012/165](https://www.tcgplayer.com/product/502561)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,6 @@ Unique designs: **26**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Butterfree VMAX (Secret) 190/189](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.53 |
 
 
 
@@ -446,7 +829,8 @@ Unique designs: **26**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Butterfree V (Full Art) 177/189](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.37 |
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Butterfree VMAX (Secret) 190/189](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.52 |
 
 
 
@@ -478,7 +862,135 @@ Unique designs: **26**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219055_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Butterfree VMAX 002/189](https://www.tcgplayer.com/product/219055)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Butterfree V (Full Art) 177/189](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219055_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Butterfree VMAX 002/189](https://www.tcgplayer.com/product/219055)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,6 +1054,38 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213073_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Butterfree 003/192](https://www.tcgplayer.com/product/213073)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
@@ -574,7 +1118,6 @@ Unique designs: **26**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Butterfree 3/68](https://www.tcgplayer.com/product/197645)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 
 
 
@@ -606,7 +1149,104 @@ Unique designs: **26**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/189042_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Butterfree 4/214](https://www.tcgplayer.com/product/189042)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.64 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Butterfree 3/68](https://www.tcgplayer.com/product/197645)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/189042_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Butterfree 4/214](https://www.tcgplayer.com/product/189042)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **26**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/126874_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Butterfree 3/149](https://www.tcgplayer.com/product/126874)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/126874_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Butterfree 3/149](https://www.tcgplayer.com/product/126874)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113663_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Butterfree 5/83](https://www.tcgplayer.com/product/113663)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $4.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84068_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Butterfree FB 17](https://www.tcgplayer.com/product/84068)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $8.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84066_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Butterfree 14/106](https://www.tcgplayer.com/product/84066)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $14.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84064_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Butterfree (38) 038/165](https://www.tcgplayer.com/product/84064)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $35.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84061_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Butterfree 19/75](https://www.tcgplayer.com/product/84061)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $38.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1054,7 +2078,71 @@ Unique designs: **26**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/46483_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Butterfree 09/18](https://www.tcgplayer.com/product/46483)<br>**Set:** Southern Islands<br>**Rarity:** Promo<br>**Market:** $55.73 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1118,7 +2206,71 @@ Unique designs: **26**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42473_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Butterfree 034/130](https://www.tcgplayer.com/product/42473)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/42473_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Butterfree 034/130](https://www.tcgplayer.com/product/42473)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

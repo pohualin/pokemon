@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **59** across **37** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **50**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **50**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Articuno - 018/128](https://www.tcgplayer.com/product/716451)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **50**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716220_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Articuno - 132/128](https://www.tcgplayer.com/product/716220)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.07 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Articuno - 018/128](https://www.tcgplayer.com/product/716451)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **50**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713265_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Articuno - 097 (30th Celebration)](https://www.tcgplayer.com/product/713265)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.36 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **50**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno - 051/182 (Non-Holo)](https://www.tcgplayer.com/product/693139)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.25 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716220_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Articuno - 132/128](https://www.tcgplayer.com/product/716220)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.89 |
 
 
 
@@ -446,7 +732,6 @@ Unique designs: **50**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno - 051/182 (Cosmos Holo)](https://www.tcgplayer.com/product/658500)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.52 |
 
 
 
@@ -478,10 +763,10 @@ Unique designs: **50**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno - 051/182 (Cosmos Holo) (Destined Rivals Stamp)](https://www.tcgplayer.com/product/635484)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $21.08 |
 
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/713265_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Articuno - 097 (30th Celebration)](https://www.tcgplayer.com/product/713265)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.33 |
 
 
 
@@ -510,7 +795,6 @@ Unique designs: **50**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno 051/182](https://www.tcgplayer.com/product/632864)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -542,11 +826,11 @@ Unique designs: **50**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623459_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Articuno - 032/159 (Holiday Calendar)](https://www.tcgplayer.com/product/650961)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.59 |
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno - 051/182 (Non-Holo)](https://www.tcgplayer.com/product/693139)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $4.30 |
 
 
 
@@ -574,7 +858,6 @@ Unique designs: **50**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623459_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Articuno - 032/159](https://www.tcgplayer.com/product/623459)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 
 
 
@@ -606,12 +889,12 @@ Unique designs: **50**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623588_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Articuno - 161/159](https://www.tcgplayer.com/product/623588)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.44 |
 
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno - 051/182 (Cosmos Holo)](https://www.tcgplayer.com/product/658500)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.51 |
 
 
 
@@ -638,7 +921,6 @@ Unique designs: **50**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/527996_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Articuno 009/034](https://www.tcgplayer.com/product/527996)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $14.50 |
 
 
 
@@ -670,13 +952,13 @@ Unique designs: **50**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516707_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Articuno 144/165](https://www.tcgplayer.com/product/516707)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 
 
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno - 051/182 (Cosmos Holo) (Destined Rivals Stamp)](https://www.tcgplayer.com/product/635484)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $21.27 |
 
 
 
@@ -702,7 +984,6 @@ Unique designs: **50**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451669_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Articuno (Cosmos Holo) 036/195](https://www.tcgplayer.com/product/489359)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.97 |
 
 
 
@@ -734,7 +1015,6 @@ Unique designs: **50**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451669_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Articuno 036/195](https://www.tcgplayer.com/product/451669)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
 
 
 
@@ -742,6 +1022,7 @@ Unique designs: **50**
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632864_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Articuno 051/182](https://www.tcgplayer.com/product/632864)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 
 
 
@@ -766,7 +1047,526 @@ Unique designs: **50**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488271_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Articuno - SWSH282](https://www.tcgplayer.com/product/488271)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623459_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Articuno - 032/159 (Holiday Calendar)](https://www.tcgplayer.com/product/650961)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623459_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Articuno - 032/159](https://www.tcgplayer.com/product/623459)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623588_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Articuno - 161/159](https://www.tcgplayer.com/product/623588)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/527996_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Articuno 009/034](https://www.tcgplayer.com/product/527996)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $14.89 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/516707_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Articuno 144/165](https://www.tcgplayer.com/product/516707)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451669_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Articuno (Cosmos Holo) 036/195](https://www.tcgplayer.com/product/489359)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/451669_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Articuno 036/195](https://www.tcgplayer.com/product/451669)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488271_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Galarian Articuno - SWSH282](https://www.tcgplayer.com/product/488271)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.39 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **50**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98053_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Articuno (17 Delta) 17/108](https://www.tcgplayer.com/product/98053)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $4.02 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98053_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Articuno (17 Delta) 17/108](https://www.tcgplayer.com/product/98053)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $4.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,7 +1758,6 @@ Unique designs: **50**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241717_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Galarian Articuno V 058/198](https://www.tcgplayer.com/product/241717)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
 
 
 
@@ -926,7 +1789,104 @@ Unique designs: **50**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246837_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Galarian Articuno - 063/203](https://www.tcgplayer.com/product/476016)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $11.99 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241717_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Galarian Articuno V 058/198](https://www.tcgplayer.com/product/241717)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.77 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246837_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Galarian Articuno - 063/203](https://www.tcgplayer.com/product/476016)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $11.93 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -990,7 +1950,6 @@ Unique designs: **50**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246837_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Galarian Articuno 063/203](https://www.tcgplayer.com/product/246837)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.46 |
 
 
 
@@ -1022,7 +1981,104 @@ Unique designs: **50**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/276959_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Articuno 024/078](https://www.tcgplayer.com/product/276959)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.40 |
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/246837_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Galarian Articuno 063/203](https://www.tcgplayer.com/product/246837)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/276959_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Articuno 024/078](https://www.tcgplayer.com/product/276959)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,6 @@ Unique designs: **50**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/263901_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Galarian Articuno V (Secret) 181/172](https://www.tcgplayer.com/product/263901)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.60 |
 
 
 
@@ -1118,7 +2173,104 @@ Unique designs: **50**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/246927_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Galarian Articuno - SWSH123 (Prerelease)](https://www.tcgplayer.com/product/246927)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.29 |
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/263901_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Galarian Articuno V (Secret) 181/172](https://www.tcgplayer.com/product/263901)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/246927_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Galarian Articuno - SWSH123 (Prerelease)](https://www.tcgplayer.com/product/246927)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1182,7 +2334,6 @@ Unique designs: **50**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241718_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Galarian Articuno V (Full Art) 169/198](https://www.tcgplayer.com/product/241718)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.86 |
 
 
 
@@ -1214,8 +2365,8 @@ Unique designs: **50**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/197791_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Articuno GX SV54/SV94](https://www.tcgplayer.com/product/197791)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $42.30 |
 
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/241718_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Galarian Articuno V (Full Art) 169/198](https://www.tcgplayer.com/product/241718)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.04 |
 
 
 
@@ -1246,7 +2397,6 @@ Unique designs: **50**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197728_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Moltres & Zapdos & Articuno GX (Secret) 69/68](https://www.tcgplayer.com/product/197728)<br>**Set:** Hidden Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.24 |
 
 
 
@@ -1278,9 +2428,9 @@ Unique designs: **50**
 
 
 
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/197726_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Moltres & Zapdos & Articuno GX (Full Art) 66/68](https://www.tcgplayer.com/product/197726)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.89 |
 
 
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/197791_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Articuno GX SV54/SV94](https://www.tcgplayer.com/product/197791)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $42.40 |
 
 
 
@@ -1310,7 +2460,6 @@ Unique designs: **50**
 
 
 
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/197688_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Moltres & Zapdos & Articuno GX 44/68](https://www.tcgplayer.com/product/197688)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $43.03 |
 
 
 
@@ -1342,10 +2491,10 @@ Unique designs: **50**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/189659_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Moltres & Zapdos & Articuno GX SM210](https://www.tcgplayer.com/product/189659)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $139.29 |
 
 
 
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/197728_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Moltres & Zapdos & Articuno GX (Secret) 69/68](https://www.tcgplayer.com/product/197728)<br>**Set:** Hidden Fates<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $43.32 |
 
 
 
@@ -1374,7 +2523,266 @@ Unique designs: **50**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/183803_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Articuno 32/181](https://www.tcgplayer.com/product/183803)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $3.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/197726_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Moltres & Zapdos & Articuno GX (Full Art) 66/68](https://www.tcgplayer.com/product/197726)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/197688_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Moltres & Zapdos & Articuno GX 44/68](https://www.tcgplayer.com/product/197688)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $42.43 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/189659_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Moltres & Zapdos & Articuno GX SM210](https://www.tcgplayer.com/product/189659)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $140.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/183803_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Articuno 32/181](https://www.tcgplayer.com/product/183803)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $3.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/170848_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Articuno GX (Secret) 171/168](https://www.tcgplayer.com/product/170848)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $71.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/170846_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Articuno GX 31/168](https://www.tcgplayer.com/product/170846)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1566,7 +3102,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/131315_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Articuno - 16/108 (XY Roaring Skies) 016/108](https://www.tcgplayer.com/product/131315)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $10.85 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/106518_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Articuno (2) 02/62](https://www.tcgplayer.com/product/106518)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $197.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/88768_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Rocket's Articuno ex 96/109](https://www.tcgplayer.com/product/88768)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $125.00 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AK\|300](https://tcgplayer-cdn.tcgplayer.com/product/83656_in_1000x1000.jpg) | **Design:** AK<br>**Card #:** [Articuno EX (Team Plasma) 25/135](https://www.tcgplayer.com/product/83656)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $54.71 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AM\|300](https://tcgplayer-cdn.tcgplayer.com/product/83654_in_1000x1000.jpg) | **Design:** AM<br>**Card #:** [Articuno ex 114/112](https://www.tcgplayer.com/product/83654)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $337.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,7 +3742,71 @@ Unique designs: **50**
 
 
 
-| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/83652_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Articuno 27/99](https://www.tcgplayer.com/product/83652)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $11.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AO\|300](https://tcgplayer-cdn.tcgplayer.com/product/83652_in_1000x1000.jpg) | **Design:** AO<br>**Card #:** [Articuno 27/99](https://www.tcgplayer.com/product/83652)<br>**Set:** Next Destinies<br>**Rarity:** Holo Rare ★<br>**Market:** $11.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1950,7 +3870,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AQ\|300](https://tcgplayer-cdn.tcgplayer.com/product/83650_in_1000x1000.jpg) | **Design:** AQ<br>**Card #:** [Articuno (16)](https://www.tcgplayer.com/product/83650)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $16.63 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2014,7 +3998,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AS\|300](https://tcgplayer-cdn.tcgplayer.com/product/83648_in_1000x1000.jpg) | **Design:** AS<br>**Card #:** [Articuno (48)](https://www.tcgplayer.com/product/83648)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $93.79 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2078,7 +4126,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AU\|300](https://tcgplayer-cdn.tcgplayer.com/product/83645_in_1000x1000.jpg) | **Design:** AU<br>**Card #:** [Articuno (4) 004/144](https://www.tcgplayer.com/product/83645)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $106.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2142,6 +4254,38 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AW\|300](https://tcgplayer-cdn.tcgplayer.com/product/83643_in_1000x1000.jpg) | **Design:** AW<br>**Card #:** [Articuno 002/110](https://www.tcgplayer.com/product/83643)<br>**Set:** Legendary Collection<br>**Rarity:** Holo Rare ★<br>**Market:** $72.30 |
 
 
@@ -2174,7 +4318,71 @@ Unique designs: **50**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AX\|300](https://tcgplayer-cdn.tcgplayer.com/product/44425_in_1000x1000.jpg) | **Design:** AX<br>**Card #:** [Articuno (17)](https://www.tcgplayer.com/product/44425)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $35.48 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

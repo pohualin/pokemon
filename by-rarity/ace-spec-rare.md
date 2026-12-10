@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **58** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **29**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,7 +542,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sparkling Crystal - 142/142](https://www.tcgplayer.com/product/619161)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $5.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sparkling Crystal](https://www.tcgplayer.com/product/567416)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,7 +926,71 @@ Unique designs: **29**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589933_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Search Pro](https://www.tcgplayer.com/product/589933)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/589933_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Search Pro](https://www.tcgplayer.com/product/589933)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **29**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590028_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Precious Trolley](https://www.tcgplayer.com/product/590028)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $2.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590028_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Precious Trolley](https://www.tcgplayer.com/product/590028)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $2.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **29**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589880_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Brilliant Blender](https://www.tcgplayer.com/product/589880)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589880_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Brilliant Blender](https://www.tcgplayer.com/product/589880)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.47 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **29**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610471_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Max Rod](https://www.tcgplayer.com/product/610471)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.50 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610471_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Max Rod](https://www.tcgplayer.com/product/610471)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.53 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **29**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590042_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scramble Switch](https://www.tcgplayer.com/product/590042)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590042_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scramble Switch](https://www.tcgplayer.com/product/590042)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher - 2024 (Jesse Parker)](https://www.tcgplayer.com/product/637521)<br>**Set:** World Championship Decks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,6 +1694,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher - 2024 (Sakuya O.)](https://www.tcgplayer.com/product/637518)<br>**Set:** World Championship Decks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.75 |
 
 
@@ -894,7 +1758,6 @@ Unique designs: **29**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher](https://www.tcgplayer.com/product/610474)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.45 |
 
 
 
@@ -926,7 +1789,8 @@ Unique designs: **29**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher - 157/162](https://www.tcgplayer.com/product/577139)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.17 |
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher](https://www.tcgplayer.com/product/610474)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.40 |
 
 
 
@@ -958,7 +1822,135 @@ Unique designs: **29**
 
 
 
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher](https://www.tcgplayer.com/product/542674)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.86 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher - 157/162](https://www.tcgplayer.com/product/577139)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/610474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Prime Catcher](https://www.tcgplayer.com/product/542674)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **29**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550207_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Secret Box](https://www.tcgplayer.com/product/550207)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550207_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Secret Box](https://www.tcgplayer.com/product/550207)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,6 @@ Unique designs: **29**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/567397_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grand Tree](https://www.tcgplayer.com/product/567397)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.43 |
 
 
 
@@ -1118,7 +2173,8 @@ Unique designs: **29**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550209_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Unfair Stamp - 165/167](https://www.tcgplayer.com/product/619174)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $66.95 |
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/567397_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grand Tree](https://www.tcgplayer.com/product/567397)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.48 |
 
 
 
@@ -1150,7 +2206,135 @@ Unique designs: **29**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550209_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Unfair Stamp](https://www.tcgplayer.com/product/550209)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $18.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550209_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Unfair Stamp - 165/167](https://www.tcgplayer.com/product/619174)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $66.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/550209_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Unfair Stamp](https://www.tcgplayer.com/product/550209)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $18.75 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1214,7 +2398,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/550208_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Survival Brace](https://www.tcgplayer.com/product/550208)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1278,7 +2526,6 @@ Unique designs: **29**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/610483_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Scoop Up Cyclone](https://www.tcgplayer.com/product/610483)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.61 |
 
 
 
@@ -1310,7 +2557,104 @@ Unique designs: **29**
 
 
 
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/610483_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Scoop Up Cyclone](https://www.tcgplayer.com/product/550206)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.39 |
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/610483_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Scoop Up Cyclone](https://www.tcgplayer.com/product/610483)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.57 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/610483_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Scoop Up Cyclone](https://www.tcgplayer.com/product/550206)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **29**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/560371_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Neutralization Zone](https://www.tcgplayer.com/product/560371)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/560371_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Neutralization Zone](https://www.tcgplayer.com/product/560371)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/550211_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Legacy Energy](https://www.tcgplayer.com/product/550211)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $3.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1502,7 +2974,6 @@ Unique designs: **29**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/550196_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hyper Aroma](https://www.tcgplayer.com/product/550196)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.32 |
 
 
 
@@ -1534,7 +3005,8 @@ Unique designs: **29**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/610486_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Treasure Tracker](https://www.tcgplayer.com/product/610486)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.25 |
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/550196_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Hyper Aroma](https://www.tcgplayer.com/product/550196)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.30 |
 
 
 
@@ -1566,7 +3038,135 @@ Unique designs: **29**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/610472_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Maximum Belt](https://www.tcgplayer.com/product/610472)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/610486_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Treasure Tracker](https://www.tcgplayer.com/product/610486)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/610472_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Maximum Belt](https://www.tcgplayer.com/product/610472)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1630,7 +3230,6 @@ Unique designs: **29**
 
 
 
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/610472_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Maximum Belt](https://www.tcgplayer.com/product/542670)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.64 |
 
 
 
@@ -1662,7 +3261,8 @@ Unique designs: **29**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/590007_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Miracle Headset](https://www.tcgplayer.com/product/590007)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.62 |
+
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/610472_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Maximum Belt](https://www.tcgplayer.com/product/542670)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.58 |
 
 
 
@@ -1694,7 +3294,135 @@ Unique designs: **29**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/590000_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Megaton Blower](https://www.tcgplayer.com/product/590000)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/590007_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Miracle Headset](https://www.tcgplayer.com/product/590007)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/590000_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Megaton Blower](https://www.tcgplayer.com/product/590000)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **29**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/589862_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Amulet of Hope](https://www.tcgplayer.com/product/589862)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/589862_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Amulet of Hope](https://www.tcgplayer.com/product/589862)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/542682_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Neo Upper Energy](https://www.tcgplayer.com/product/542682)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $10.94 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,6 +3742,38 @@ Unique designs: **29**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/542675_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Reboot Pod](https://www.tcgplayer.com/product/542675)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.35 |
 
 
@@ -1918,7 +3806,6 @@ Unique designs: **29**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/542667_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hero's Cape - 152/162](https://www.tcgplayer.com/product/577584)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $36.46 |
 
 
 
@@ -1950,8 +3837,8 @@ Unique designs: **29**
 
 
 
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/542667_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hero's Cape](https://www.tcgplayer.com/product/542667)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $27.71 |
 
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/542667_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hero's Cape - 152/162](https://www.tcgplayer.com/product/577584)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $36.85 |
 
 
 
@@ -1982,7 +3869,6 @@ Unique designs: **29**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/567392_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Deluxe Bomb](https://www.tcgplayer.com/product/567392)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.31 |
 
 
 
@@ -2014,9 +3900,9 @@ Unique designs: **29**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Awakening Drum - 141/162](https://www.tcgplayer.com/product/565280)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.96 |
 
 
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/542667_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Hero's Cape](https://www.tcgplayer.com/product/542667)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $27.64 |
 
 
 
@@ -2046,7 +3932,6 @@ Unique designs: **29**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Awakening Drum](https://www.tcgplayer.com/product/542654)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.41 |
 
 
 
@@ -2078,10 +3963,10 @@ Unique designs: **29**
 
 
 
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/560373_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Poke Vital A](https://www.tcgplayer.com/product/560373)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.54 |
 
 
 
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/567392_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Deluxe Bomb](https://www.tcgplayer.com/product/567392)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.30 |
 
 
 
@@ -2110,7 +3995,266 @@ Unique designs: **29**
 
 
 
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/560369_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dangerous Laser](https://www.tcgplayer.com/product/560369)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Awakening Drum - 141/162](https://www.tcgplayer.com/product/565280)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.90 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/542654_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Awakening Drum](https://www.tcgplayer.com/product/542654)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.40 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/560373_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Poke Vital A](https://www.tcgplayer.com/product/560373)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/560369_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Dangerous Laser](https://www.tcgplayer.com/product/560369)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.56 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2143,6 +4287,38 @@ Unique designs: **29**
 
 
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/542668_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Master Ball](https://www.tcgplayer.com/product/542668)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $1.84 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

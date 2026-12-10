@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **54** across **26** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **38**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **38**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716456_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zekrom 056/128](https://www.tcgplayer.com/product/716456)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **38**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/714373)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $20.34 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716456_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zekrom 056/128](https://www.tcgplayer.com/product/716456)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/714373)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $20.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,7 +798,71 @@ Unique designs: **38**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/183804)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183804_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikachu & Zekrom GX 33/181](https://www.tcgplayer.com/product/183804)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $45.49 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -478,6 +926,38 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zekrom ex - 034/086 (Left Stamp)](https://www.tcgplayer.com/product/671743)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.89 |
 
 
@@ -510,7 +990,6 @@ Unique designs: **38**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zekrom ex (Black Bolt Stamped) 034/086](https://www.tcgplayer.com/product/668957)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
 
 
 
@@ -542,8 +1021,8 @@ Unique designs: **38**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zekrom ex 034/086](https://www.tcgplayer.com/product/642486)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zekrom ex (Black Bolt Stamped) 034/086](https://www.tcgplayer.com/product/668957)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
 
 
 
@@ -574,7 +1053,6 @@ Unique designs: **38**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom - 155/217 (Cosmos Holo)](https://www.tcgplayer.com/product/704447)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
 
 
 
@@ -606,9 +1084,9 @@ Unique designs: **38**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom - 155/217](https://www.tcgplayer.com/product/704446)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 
 
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zekrom ex 034/086](https://www.tcgplayer.com/product/642486)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
 
 
 
@@ -638,7 +1116,6 @@ Unique designs: **38**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom (Energy Symbol Pattern) 155/217](https://www.tcgplayer.com/product/677113)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 
 
 
@@ -670,10 +1147,10 @@ Unique designs: **38**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom (Poke Ball) 155/217](https://www.tcgplayer.com/product/676973)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom - 155/217 (Cosmos Holo)](https://www.tcgplayer.com/product/704447)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.54 |
 
 
 
@@ -702,7 +1179,6 @@ Unique designs: **38**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom 155/217](https://www.tcgplayer.com/product/675967)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 
 
 
@@ -734,11 +1210,11 @@ Unique designs: **38**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/680480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zekrom - 031 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/680481)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $44.18 |
 
 
 
 
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom - 155/217](https://www.tcgplayer.com/product/704446)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 
 
 
@@ -766,7 +1242,331 @@ Unique designs: **38**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/680480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zekrom - 031](https://www.tcgplayer.com/product/680480)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom (Energy Symbol Pattern) 155/217](https://www.tcgplayer.com/product/677113)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom (Poke Ball) 155/217](https://www.tcgplayer.com/product/676973)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/675967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N's Zekrom 155/217](https://www.tcgplayer.com/product/675967)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/680480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zekrom - 031 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/680481)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $44.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/680480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Zekrom - 031](https://www.tcgplayer.com/product/680480)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.55 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,7 +1630,71 @@ Unique designs: **38**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523700_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zekrom - 066/182 (Cosmos Holo)](https://www.tcgplayer.com/product/602870)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523700_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zekrom - 066/182 (Cosmos Holo)](https://www.tcgplayer.com/product/602870)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -894,6 +1758,38 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/642623_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Zekrom ex - 172/086](https://www.tcgplayer.com/product/642623)<br>**Set:** SV: Black Bolt<br>**Rarity:** Black White Rare<br>**Market:** $501.64 |
 
 
@@ -926,7 +1822,6 @@ Unique designs: **38**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642618_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zekrom ex - 166/086](https://www.tcgplayer.com/product/642618)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $187.82 |
 
 
 
@@ -958,7 +1853,104 @@ Unique designs: **38**
 
 
 
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642610_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zekrom ex - 158/086](https://www.tcgplayer.com/product/642610)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.85 |
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/642618_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Zekrom ex - 166/086](https://www.tcgplayer.com/product/642618)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $187.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/642610_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Zekrom ex - 158/086](https://www.tcgplayer.com/product/642610)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.88 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90735_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Zekrom 50/99](https://www.tcgplayer.com/product/90735)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $1.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90732_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zekrom 47/114](https://www.tcgplayer.com/product/90732)<br>**Set:** Black and White<br>**Rarity:** Holo Rare ★<br>**Market:** $9.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,6 +2270,38 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/226458_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zekrom 060/185](https://www.tcgplayer.com/product/226458)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
 
 
@@ -1182,7 +2334,6 @@ Unique designs: **38**
 
 
 
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/264205_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zekrom TG05/TG30](https://www.tcgplayer.com/product/264205)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.56 |
 
 
 
@@ -1214,8 +2365,8 @@ Unique designs: **38**
 
 
 
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253397_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pikachu & Zekrom GX - SM248](https://www.tcgplayer.com/product/253397)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $35.33 |
 
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/264205_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zekrom TG05/TG30](https://www.tcgplayer.com/product/264205)<br>**Set:** SWSH09: Brilliant Stars Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.54 |
 
 
 
@@ -1246,7 +2397,6 @@ Unique designs: **38**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90738_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zekrom 114/114](https://www.tcgplayer.com/product/250338)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $15.53 |
 
 
 
@@ -1278,9 +2428,9 @@ Unique designs: **38**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90738_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zekrom (114 Full Art) 114/114](https://www.tcgplayer.com/product/90738)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $136.90 |
 
 
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/253397_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pikachu & Zekrom GX - SM248](https://www.tcgplayer.com/product/253397)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $35.31 |
 
 
 
@@ -1310,7 +2460,201 @@ Unique designs: **38**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/250308_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Zekrom 010/025](https://www.tcgplayer.com/product/250308)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90738_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zekrom 114/114](https://www.tcgplayer.com/product/250338)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $15.62 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90738_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zekrom (114 Full Art) 114/114](https://www.tcgplayer.com/product/90738)<br>**Set:** Black and White<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $139.58 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/250308_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Zekrom 010/025](https://www.tcgplayer.com/product/250308)<br>**Set:** Celebrations<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1374,7 +2718,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/201620_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Reshiram & Zekrom GX (Secret) 259/236](https://www.tcgplayer.com/product/201620)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $228.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1438,7 +2846,6 @@ Unique designs: **38**
 
 
 
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/201205_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Reshiram & Zekrom GX 157/236](https://www.tcgplayer.com/product/201205)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $111.59 |
 
 
 
@@ -1470,7 +2877,104 @@ Unique designs: **38**
 
 
 
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/185985_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pikachu & Zekrom GX SM168](https://www.tcgplayer.com/product/185985)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $198.79 |
+
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/201205_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Reshiram & Zekrom GX 157/236](https://www.tcgplayer.com/product/201205)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $111.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/185985_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pikachu & Zekrom GX SM168](https://www.tcgplayer.com/product/185985)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $199.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1534,7 +3038,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/183805_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Pikachu & Zekrom GX (Full Art) 162/181](https://www.tcgplayer.com/product/183805)<br>**Set:** SM - Team Up<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $178.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1598,6 +3166,38 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/175476_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Zekrom 46/70](https://www.tcgplayer.com/product/175476)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $1.25 |
 
 
@@ -1630,7 +3230,71 @@ Unique designs: **38**
 
 
 
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/146692_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Zekrom 35/73](https://www.tcgplayer.com/product/146692)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/146692_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Zekrom 35/73](https://www.tcgplayer.com/product/146692)<br>**Set:** Shining Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $0.46 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1694,7 +3358,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/98100_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Zekrom 64/108](https://www.tcgplayer.com/product/98100)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $2.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1758,7 +3486,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/90743_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Zekrom EX (97 Full Art) 97/99](https://www.tcgplayer.com/product/90743)<br>**Set:** Next Destinies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $269.98 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3614,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/90741_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Zekrom EX - BW38](https://www.tcgplayer.com/product/90741)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $13.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1886,7 +3742,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/90739_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Zekrom (115 Full Art Secret Rare) 115/113](https://www.tcgplayer.com/product/90739)<br>**Set:** Legendary Treasures<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $496.59 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1950,7 +3870,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AJ\|300](https://tcgplayer-cdn.tcgplayer.com/product/90736_in_1000x1000.jpg) | **Design:** AJ<br>**Card #:** [Zekrom 39/116](https://www.tcgplayer.com/product/90736)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $11.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2014,7 +3998,71 @@ Unique designs: **38**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design AL\|300](https://tcgplayer-cdn.tcgplayer.com/product/90733_in_1000x1000.jpg) | **Design:** AL<br>**Card #:** [Zekrom - BW005](https://www.tcgplayer.com/product/90733)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $8.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

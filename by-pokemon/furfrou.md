@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **18** across **13** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,71 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furfrou 067/088](https://www.tcgplayer.com/product/684443)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furfrou 067/088](https://www.tcgplayer.com/product/684443)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -382,7 +734,6 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Poke Ball Pattern) 088/131](https://www.tcgplayer.com/product/610601)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
 
 
@@ -414,8 +765,8 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou 088/131](https://www.tcgplayer.com/product/610443)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Poke Ball Pattern) 088/131](https://www.tcgplayer.com/product/610601)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 
 
 
@@ -446,7 +797,6 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Furfrou 051/064](https://www.tcgplayer.com/product/560362)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -478,9 +828,9 @@ Unique designs: **16**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241808_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Furfrou 126/198](https://www.tcgplayer.com/product/241808)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou 088/131](https://www.tcgplayer.com/product/610443)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 
 
 
@@ -510,7 +860,201 @@ Unique designs: **16**
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165761_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Furfrou 99/131](https://www.tcgplayer.com/product/165761)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Furfrou 051/064](https://www.tcgplayer.com/product/560362)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241808_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Furfrou 126/198](https://www.tcgplayer.com/product/241808)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165761_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Furfrou 99/131](https://www.tcgplayer.com/product/165761)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111628_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Furfrou 95/122](https://www.tcgplayer.com/product/111628)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98018_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Furfrou (#20 - Noivern) 20/30](https://www.tcgplayer.com/product/98018)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $2.84 |
 
 
@@ -670,7 +1310,6 @@ Unique designs: **16**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/97987_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Furfrou (#22 - Sylveon) 22/30](https://www.tcgplayer.com/product/97987)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 
 
 
@@ -702,7 +1341,104 @@ Unique designs: **16**
 
 
 
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/97981_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Furfrou (#16 - Sylveon) 16/30](https://www.tcgplayer.com/product/97981)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/97987_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Furfrou (#22 - Sylveon) 22/30](https://www.tcgplayer.com/product/97987)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/97981_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Furfrou (#16 - Sylveon) 16/30](https://www.tcgplayer.com/product/97981)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -766,7 +1502,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/91224_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Furfrou 87/106](https://www.tcgplayer.com/product/91224)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -830,6 +1630,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85587_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Furfrou (32)](https://www.tcgplayer.com/product/85587)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $2.36 |
 
 
@@ -862,7 +1694,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85586_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Furfrou 114/146](https://www.tcgplayer.com/product/85586)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.78 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

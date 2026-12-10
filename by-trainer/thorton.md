@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/284100_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Thorton 167/196](https://www.tcgplayer.com/product/284100)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
 
 
 
@@ -58,7 +114,15 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284148_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thorton (Full Art) 195/196](https://www.tcgplayer.com/product/284148)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284148_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thorton (Full Art) 195/196](https://www.tcgplayer.com/product/284148)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.03 |
+
+
+
+
 
 
 

@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **22** across **14** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **16**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **16**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trubbish 056/086](https://www.tcgplayer.com/product/693557)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 
 
 
@@ -350,8 +637,8 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish (Poke Ball Pattern) 059/086](https://www.tcgplayer.com/product/642413)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trubbish 056/086](https://www.tcgplayer.com/product/693557)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -382,7 +669,6 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish (Master Ball Pattern) 059/086](https://www.tcgplayer.com/product/642341)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.16 |
 
 
 
@@ -414,9 +700,9 @@ Unique designs: **16**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish 059/086](https://www.tcgplayer.com/product/642171)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 
 
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish (Poke Ball Pattern) 059/086](https://www.tcgplayer.com/product/642413)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 
 
 
@@ -446,7 +732,201 @@ Unique designs: **16**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642253_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trubbish - 140/086](https://www.tcgplayer.com/product/642253)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish (Master Ball Pattern) 059/086](https://www.tcgplayer.com/product/642341)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.12 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish 059/086](https://www.tcgplayer.com/product/642171)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642253_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trubbish - 140/086](https://www.tcgplayer.com/product/642253)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.28 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trubbish - 2018 (Robin Schulz) 56/122](https://www.tcgplayer.com/product/482027)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.52 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,7 +1118,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trubbish - 2017 (Naoto Suzuki) 56/122](https://www.tcgplayer.com/product/481919)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.29 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -638,6 +1246,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trubbish 56/122](https://www.tcgplayer.com/product/111597)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 
 
@@ -670,7 +1310,71 @@ Unique designs: **16**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253382_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Trubbish 168/264](https://www.tcgplayer.com/product/253382)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253382_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Trubbish 168/264](https://www.tcgplayer.com/product/253382)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/223043_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Trubbish 43/73](https://www.tcgplayer.com/product/223043)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/130956_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Trubbish 50/145](https://www.tcgplayer.com/product/130956)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.87 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90069_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Trubbish (65)](https://www.tcgplayer.com/product/90069)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,6 +1822,38 @@ Unique designs: **16**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90067_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Trubbish (63)](https://www.tcgplayer.com/product/90067)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
 
 
@@ -958,7 +1886,71 @@ Unique designs: **16**
 
 
 
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90066_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Trubbish 53/124](https://www.tcgplayer.com/product/90066)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $4.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90066_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Trubbish 53/124](https://www.tcgplayer.com/product/90066)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $4.27 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -991,6 +1983,38 @@ Unique designs: **16**
 
 
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90065_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Trubbish 48/101](https://www.tcgplayer.com/product/90065)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $3.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

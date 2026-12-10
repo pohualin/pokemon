@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **27** across **23** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,7 +318,135 @@ Unique designs: **25**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -286,6 +542,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -318,7 +606,6 @@ Unique designs: **25**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Pinsir 001/182](https://www.tcgplayer.com/product/632829)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 
 
 
@@ -350,7 +637,104 @@ Unique designs: **25**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610358_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pinsir (Master Ball Pattern) 003/131](https://www.tcgplayer.com/product/610639)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.35 |
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632829_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Pinsir 001/182](https://www.tcgplayer.com/product/632829)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610358_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pinsir (Master Ball Pattern) 003/131](https://www.tcgplayer.com/product/610639)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610358_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pinsir 003/131](https://www.tcgplayer.com/product/610358)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
@@ -446,7 +862,6 @@ Unique designs: **25**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550212_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pinsir - 168/167](https://www.tcgplayer.com/product/550212)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.82 |
 
 
 
@@ -478,7 +893,104 @@ Unique designs: **25**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550047_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pinsir - 003/167](https://www.tcgplayer.com/product/550047)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550212_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pinsir - 168/167](https://www.tcgplayer.com/product/550212)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.17 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550047_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pinsir - 003/167](https://www.tcgplayer.com/product/550047)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -542,7 +1054,71 @@ Unique designs: **25**
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516690_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pinsir 127/165](https://www.tcgplayer.com/product/516690)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516690_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pinsir 127/165](https://www.tcgplayer.com/product/516690)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -606,7 +1182,71 @@ Unique designs: **25**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/197648_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pinsir GX 6/68](https://www.tcgplayer.com/product/197648)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/197648_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pinsir GX 6/68](https://www.tcgplayer.com/product/197648)<br>**Set:** Hidden Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.33 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -670,7 +1310,71 @@ Unique designs: **25**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178801_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pinsir 4/214](https://www.tcgplayer.com/product/178801)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178801_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pinsir 4/214](https://www.tcgplayer.com/product/178801)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -734,7 +1438,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/113667_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pinsir 9/83](https://www.tcgplayer.com/product/113667)<br>**Set:** Generations<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -798,7 +1566,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/106987_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pinsir (25)](https://www.tcgplayer.com/product/106987)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $18.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -862,7 +1694,71 @@ Unique designs: **25**
 
 
 
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88140_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pinsir 1/99](https://www.tcgplayer.com/product/88140)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88140_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pinsir 1/99](https://www.tcgplayer.com/product/88140)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.68 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -926,7 +1822,6 @@ Unique designs: **25**
 
 
 
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88138_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pinsir 75](https://www.tcgplayer.com/product/88138)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
 
 
 
@@ -958,7 +1853,104 @@ Unique designs: **25**
 
 
 
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88137_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Pinsir 59/132](https://www.tcgplayer.com/product/88137)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88138_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pinsir 75](https://www.tcgplayer.com/product/88138)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88137_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Pinsir 59/132](https://www.tcgplayer.com/product/88137)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1022,7 +2014,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/88135_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pinsir 13/101](https://www.tcgplayer.com/product/88135)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $23.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1086,7 +2142,71 @@ Unique designs: **25**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85725_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Giovanni's Pinsir 024/132](https://www.tcgplayer.com/product/85725)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $28.61 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1150,7 +2270,71 @@ Unique designs: **25**
 
 
 
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/42501_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Pinsir 029/130](https://www.tcgplayer.com/product/42501)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $4.14 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/42501_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Pinsir 029/130](https://www.tcgplayer.com/product/42501)<br>**Set:** Base Set 2<br>**Rarity:** Rare ★<br>**Market:** $4.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

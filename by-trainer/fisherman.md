@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **8** across **7** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **6**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **6**
 
 
 
-**Last updated:** 2026-12-06 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,11 +82,23 @@ Unique designs: **6**
 
 
 
+
+
+
+
 | --- | --- |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528027_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fisherman 022/034](https://www.tcgplayer.com/product/528027)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.33 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528027_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fisherman 022/034](https://www.tcgplayer.com/product/528027)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.34 |
+
+
+
+
 
 
 
@@ -54,7 +106,15 @@ Unique designs: **6**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107254_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fisherman 136/162](https://www.tcgplayer.com/product/107254)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+
+
+
+
 
 
 
@@ -62,7 +122,15 @@ Unique designs: **6**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fisherman 92/123](https://www.tcgplayer.com/product/85472)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $15.62 |
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fisherman 92/123](https://www.tcgplayer.com/product/85472)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $15.94 |
+
+
+
+
 
 
 
@@ -70,11 +138,23 @@ Unique designs: **6**
 
 
 
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170991_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fisherman 130/168](https://www.tcgplayer.com/product/170991)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 
 
 
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85471_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fisherman 125/144](https://www.tcgplayer.com/product/85471)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $16.28 |
+
+
+
+
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85471_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fisherman 125/144](https://www.tcgplayer.com/product/85471)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $16.36 |
+
+
+
+
 
 
 
