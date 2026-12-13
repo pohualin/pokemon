@@ -14,7 +14,103 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **1** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +142,54 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +206,103 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +326,30 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +358,55 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632973_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Bother-Bot 172/182](https://www.tcgplayer.com/product/632973)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632973_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Bother-Bot 172/182](https://www.tcgplayer.com/product/632973)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

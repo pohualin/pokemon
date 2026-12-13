@@ -14,7 +14,103 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +142,54 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +206,103 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +326,55 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +390,55 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Scientist - 2007 (Jeremy Scharff-Kim) 97/113](https://www.tcgplayer.com/product/479684)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.72 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +454,55 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Scientist - 2007 (Jun Hasebe) 97/113](https://www.tcgplayer.com/product/479682)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.03 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +518,55 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Scientist 97/113](https://www.tcgplayer.com/product/86152)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $6.81 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86152_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Scientist 97/113](https://www.tcgplayer.com/product/86152)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $6.76 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

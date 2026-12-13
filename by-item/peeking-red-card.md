@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/149122_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Peeking Red Card 97/111](https://www.tcgplayer.com/product/149122)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/149122_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Peeking Red Card 97/111](https://www.tcgplayer.com/product/149122)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
+
+
+
+
 
 
 

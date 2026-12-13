@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **11** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,7 +158,71 @@ Unique designs: **10**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-11 01:59
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -142,6 +270,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -158,7 +302,39 @@ Unique designs: **10**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Diggersby 065/088](https://www.tcgplayer.com/product/684442)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Diggersby 065/088](https://www.tcgplayer.com/product/684442)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.06 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +366,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253314_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Diggersby 215/264](https://www.tcgplayer.com/product/253314)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 
 
@@ -206,7 +398,39 @@ Unique designs: **10**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219491_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Diggersby 096/189](https://www.tcgplayer.com/product/219491)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219491_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Diggersby 096/189](https://www.tcgplayer.com/product/219491)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149113_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Diggersby (18) 88/111](https://www.tcgplayer.com/product/168248)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165760_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Diggersby 98/131](https://www.tcgplayer.com/product/165760)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -302,6 +590,22 @@ Unique designs: **10**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94656_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Diggersby 88/119](https://www.tcgplayer.com/product/94656)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 
 
@@ -318,7 +622,39 @@ Unique designs: **10**
 
 
 
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84816_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Diggersby 112/146](https://www.tcgplayer.com/product/84816)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84816_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Diggersby 112/146](https://www.tcgplayer.com/product/84816)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

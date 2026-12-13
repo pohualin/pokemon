@@ -14,7 +14,103 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +142,54 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +206,103 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +326,55 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -102,6 +390,30 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107257_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giovanni's Scheme - 138/162 (Regional Championships)](https://www.tcgplayer.com/product/173641)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $21.83 |
 
 
@@ -110,7 +422,6 @@ Unique designs: **3**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107257_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giovanni's Scheme 138/162](https://www.tcgplayer.com/product/107257)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 
 
 
@@ -118,7 +429,80 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/107281_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giovanni's Scheme (Full Art) 162/162](https://www.tcgplayer.com/product/107281)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $20.80 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107257_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Giovanni's Scheme 138/162](https://www.tcgplayer.com/product/107257)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/107281_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Giovanni's Scheme (Full Art) 162/162](https://www.tcgplayer.com/product/107281)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

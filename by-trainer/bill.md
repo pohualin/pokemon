@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **7** across **4** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527907_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill (CLC) 018/034](https://www.tcgplayer.com/product/527954)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.24 |
+
+
+
+
 
 
 
@@ -58,7 +114,15 @@ Unique designs: **5**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bill 108/110](https://www.tcgplayer.com/product/83836)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.15 |
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bill 108/110](https://www.tcgplayer.com/product/83836)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.14 |
+
+
+
+
 
 
 
@@ -66,11 +130,23 @@ Unique designs: **5**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bill (#5) 5/30](https://www.tcgplayer.com/product/83833)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bill (#5) 5/30](https://www.tcgplayer.com/product/83833)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+
+
+
+
 
 
 
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83832_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bill 89/123](https://www.tcgplayer.com/product/83832)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
 
 
 

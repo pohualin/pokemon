@@ -14,7 +14,103 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **10** across **5** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +142,54 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -62,7 +206,103 @@ Unique designs: **4**
 
 
 
-**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +326,55 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -102,6 +390,30 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal - 2006 (Miska Saari) 88/115](https://www.tcgplayer.com/product/477898)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
 
 
@@ -110,7 +422,55 @@ Unique designs: **4**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal 88/115](https://www.tcgplayer.com/product/88235)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal 88/115](https://www.tcgplayer.com/product/88235)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.18 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -126,6 +486,30 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal - 2005 (Curran Hill) 97/112](https://www.tcgplayer.com/product/477567)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.13 |
 
 
@@ -134,7 +518,55 @@ Unique designs: **4**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal 97/112](https://www.tcgplayer.com/product/88239)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $6.54 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal 97/112](https://www.tcgplayer.com/product/88239)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $6.60 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +582,55 @@ Unique designs: **4**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Reversal - 2004 (Tsuguyoshi Yamato) 87/109](https://www.tcgplayer.com/product/477415)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.65 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -166,7 +646,55 @@ Unique designs: **4**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88238_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Reversal 146/165](https://www.tcgplayer.com/product/88238)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $3.64 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88238_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Reversal 146/165](https://www.tcgplayer.com/product/88238)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $3.66 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,7 +6,55 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +70,30 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +102,55 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +162,31 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -50,7 +194,31 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/175492_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Switch Raft 62/70](https://www.tcgplayer.com/product/175492)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $1.82 |
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/175492_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Switch Raft 62/70](https://www.tcgplayer.com/product/175492)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

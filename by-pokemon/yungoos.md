@@ -14,7 +14,103 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **8** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,7 +142,103 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -70,6 +262,30 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -78,7 +294,6 @@ Unique designs: **8**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yungoos 109/132](https://www.tcgplayer.com/product/654448)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 
 
 
@@ -86,7 +301,6 @@ Unique designs: **8**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509729_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yungoos 176/197](https://www.tcgplayer.com/product/509729)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 
 
 
@@ -94,7 +308,105 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478153_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yungoos 117/159](https://www.tcgplayer.com/product/478153)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yungoos 109/132](https://www.tcgplayer.com/product/654448)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509729_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yungoos 176/197](https://www.tcgplayer.com/product/509729)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478153_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yungoos 117/159](https://www.tcgplayer.com/product/478153)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +422,55 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157729_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yungoos 112/156](https://www.tcgplayer.com/product/157729)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -126,6 +486,30 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/152693_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yungoos - 12/12 012/012](https://www.tcgplayer.com/product/152693)<br>**Set:** McDonald's Promos 2017<br>**Rarity:** Promo<br>**Market:** $5.72 |
 
 
@@ -134,7 +518,55 @@ Unique designs: **8**
 
 
 
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126981_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Yungoos 109/149](https://www.tcgplayer.com/product/126981)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126981_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Yungoos 109/149](https://www.tcgplayer.com/product/126981)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -30,7 +54,23 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84516_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crystal Beach - 2008 (Paul Atanassov) 75/100](https://www.tcgplayer.com/product/479773)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.30 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84516_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crystal Beach - 2008 (Paul Atanassov) 75/100](https://www.tcgplayer.com/product/479773)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
+
+
+
+
 
 
 
@@ -58,7 +114,15 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84516_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crystal Beach 75/100](https://www.tcgplayer.com/product/84516)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $2.99 |
+
+
+
+
 
 
 

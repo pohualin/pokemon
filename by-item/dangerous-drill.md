@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
 
 
 
@@ -42,15 +82,31 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | --- | --- |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/183930_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dangerous Drill 138/181](https://www.tcgplayer.com/product/183930)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/183930_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dangerous Drill 138/181](https://www.tcgplayer.com/product/183930)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
 
 
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183929_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dangerous Drill (Secret) 192/181](https://www.tcgplayer.com/product/183929)<br>**Set:** SM - Team Up<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.66 |
+
+
+
+
 
 
 

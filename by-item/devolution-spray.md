@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-07 02:00
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,11 +98,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/117867_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Devolution Spray 95/124](https://www.tcgplayer.com/product/117867)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84783_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Devolution Spray 113/124](https://www.tcgplayer.com/product/84783)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84783_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Devolution Spray 113/124](https://www.tcgplayer.com/product/84783)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+
+
+
+
 
 
 

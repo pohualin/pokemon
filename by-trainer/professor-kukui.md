@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-08 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/127000_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Kukui - 128/149 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/162818)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $79.95 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/127000_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Kukui 128/149](https://www.tcgplayer.com/product/127000)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/127000_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Kukui 128/149](https://www.tcgplayer.com/product/127000)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
 
 
 
@@ -127,6 +255,14 @@ Unique designs: **2**
 
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/127020_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Kukui (Full Art) 148/149](https://www.tcgplayer.com/product/127020)<br>**Set:** SM Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.97 |
+
+
+
+
+
+
+
+
 
 
 

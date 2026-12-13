@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -30,7 +54,23 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-06 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,11 +98,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88402_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Professor Oak's Research 149/165](https://www.tcgplayer.com/product/88402)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $2.01 |
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88404_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's Research 80/101](https://www.tcgplayer.com/product/88404)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88404_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Oak's Research 80/101](https://www.tcgplayer.com/product/88404)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.36 |
+
+
+
+
 
 
 

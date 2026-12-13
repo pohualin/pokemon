@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **14** across **4** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-11 01:59
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (#46 Pikachu Stamped)](https://www.tcgplayer.com/product/268176)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (#47 Cinderace Stamped)](https://www.tcgplayer.com/product/268082)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/268081_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bug Catcher - 226/264 (#34 Cinderace Stamped) 226/164](https://www.tcgplayer.com/product/268081)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.19 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +294,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bug Catcher - 189/236 (#51 Pikachu Stamped)](https://www.tcgplayer.com/product/219114)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.18 |
+
+
+
+
+
+
+
+
 
 
 
@@ -166,7 +326,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bug Catcher - 189/236 (#44 Pikachu Stamped)](https://www.tcgplayer.com/product/219112)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.17 |
+
+
+
+
+
+
+
+
 
 
 
@@ -182,7 +358,23 @@ Unique designs: **3**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bug Catcher - 189/236 (#47 Charizard Stamped)](https://www.tcgplayer.com/product/219057)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bug Catcher - 189/236 (#47 Charizard Stamped)](https://www.tcgplayer.com/product/219057)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
 
 
 
@@ -198,7 +390,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195219_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bug Catcher 189/236](https://www.tcgplayer.com/product/195219)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+
+
+
+
+
+
+
+
 
 
 
