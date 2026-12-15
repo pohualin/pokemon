@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **3** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,39 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197699_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blaine's Last Stand 52/68](https://www.tcgplayer.com/product/197699)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197699_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blaine's Last Stand 52/68](https://www.tcgplayer.com/product/197699)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -222,7 +430,39 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/175488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blaine's Last Stand 58/70](https://www.tcgplayer.com/product/175488)<br>**Set:** Dragon Majesty<br>**Rarity:** Holo Rare ★<br>**Market:** $0.26 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

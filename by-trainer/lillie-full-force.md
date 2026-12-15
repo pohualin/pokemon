@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201344_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Full Force (Full Art) 230/236](https://www.tcgplayer.com/product/201344)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $187.98 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201344_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lillie's Full Force (Full Art) 230/236](https://www.tcgplayer.com/product/201344)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $187.10 |
+
+
+
+
+
+
+
+
 
 
 
@@ -103,6 +207,14 @@ Unique designs: **2**
 
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201317_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lillie's Full Force 196/236](https://www.tcgplayer.com/product/201317)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
+
+
+
+
 
 
 

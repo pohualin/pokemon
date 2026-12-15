@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **1** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -126,7 +222,71 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-13 02:01
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,6 +334,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -190,7 +366,39 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Saffron City Gym 122/132](https://www.tcgplayer.com/product/88892)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $6.99 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Saffron City Gym 122/132](https://www.tcgplayer.com/product/88892)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $6.96 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

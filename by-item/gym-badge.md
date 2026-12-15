@@ -62,7 +62,135 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **8** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -190,6 +318,70 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -254,7 +446,135 @@ Unique designs: **8**
 
 
 
-**Last updated:** 2026-12-11 01:59
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-13 02:01
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -350,7 +670,71 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -414,6 +798,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/129719_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gym Badge (Giovanni) XY210](https://www.tcgplayer.com/product/129719)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $26.37 |
 
 
@@ -446,7 +862,71 @@ Unique designs: **8**
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/129718_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gym Badge (Blaine) XY209](https://www.tcgplayer.com/product/129718)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $16.36 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/129718_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gym Badge (Blaine) XY209](https://www.tcgplayer.com/product/129718)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $16.45 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -510,7 +990,71 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/127144_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gym Badge (Erika) XY206](https://www.tcgplayer.com/product/127144)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $35.04 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -574,6 +1118,38 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/127142_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gym Badge (Misty) XY204](https://www.tcgplayer.com/product/127142)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $71.10 |
 
 
@@ -606,7 +1182,71 @@ Unique designs: **8**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/127141_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gym Badge (Brock) XY203](https://www.tcgplayer.com/product/127141)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $22.19 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

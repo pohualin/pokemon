@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **7** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Mentor - 2007 (Jun Hasebe) 75/101](https://www.tcgplayer.com/product/479680)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.55 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Mentor - 2007 (Jun Hasebe) 75/101](https://www.tcgplayer.com/product/479680)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.74 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,7 +214,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Mentor - 2007 (Jeremy Scharff-Kim) 75/101](https://www.tcgplayer.com/product/479678)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.50 |
+
+
+
+
+
+
+
+
 
 
 
@@ -126,7 +246,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Mentor 75/101](https://www.tcgplayer.com/product/86148)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $6.00 |
+
+
+
+
+
+
+
+
 
 
 
@@ -142,7 +278,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/86147_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Holon Mentor 93/113](https://www.tcgplayer.com/product/86147)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $5.73 |
+
+
+
+
+
+
+
+
 
 
 

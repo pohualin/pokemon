@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **9** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-10 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138608_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Acerola - 2017 (Diego Cassiraga) 112/147](https://www.tcgplayer.com/product/481828)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.98 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **3**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138608_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Acerola 112/147](https://www.tcgplayer.com/product/138608)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138608_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Acerola 112/147](https://www.tcgplayer.com/product/138608)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/185133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Acerola - 112a/147 (League Challenge) [3rd Place]](https://www.tcgplayer.com/product/185135)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.17 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,6 +294,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/185133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Acerola - 112a/147 (League Challenge) [1st Place]](https://www.tcgplayer.com/product/185133)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $23.96 |
 
 
@@ -158,7 +310,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/138609_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Acerola (Full Art) 142/147](https://www.tcgplayer.com/product/138609)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $52.46 |
+
+
+
+
+
+
+
+
 
 
 

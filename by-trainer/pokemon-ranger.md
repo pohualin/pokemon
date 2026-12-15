@@ -30,7 +30,71 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **6** across **3** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -94,6 +158,38 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -126,7 +222,71 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-13 02:01
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -174,7 +334,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -206,7 +398,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/121228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Ranger - 2016 (Shunto Sadahiro) 104/114](https://www.tcgplayer.com/product/481786)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -238,7 +462,39 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/121228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Ranger - 104/114 (Regional Championships)](https://www.tcgplayer.com/product/174430)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.92 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -270,7 +526,39 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/121237_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Ranger (Full Art) 113/114](https://www.tcgplayer.com/product/121237)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.35 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/121237_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Ranger (Full Art) 113/114](https://www.tcgplayer.com/product/121237)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.34 |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,7 +6,55 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **5** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +70,30 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -30,7 +102,55 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +162,31 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -50,7 +194,31 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Virbank City Gym - 2014 (Haruto Kobayashi) 126/135](https://www.tcgplayer.com/product/481012)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.83 |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -58,11 +226,47 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Virbank City Gym - 2013 (Jason Klaczynski) 126/135](https://www.tcgplayer.com/product/480763)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Virbank City Gym 126/135](https://www.tcgplayer.com/product/90385)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $4.44 |
+
+
+
+
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Virbank City Gym 126/135](https://www.tcgplayer.com/product/90385)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $4.58 |
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

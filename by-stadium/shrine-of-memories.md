@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **2** across **2** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -30,7 +54,23 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-11 01:59
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-13 02:01
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **1**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/96037_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shrine of Memories 139/160](https://www.tcgplayer.com/product/96037)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/96037_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shrine of Memories 139/160](https://www.tcgplayer.com/product/96037)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
+
+
+
+
 
 
 

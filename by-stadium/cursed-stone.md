@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **4** across **2** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -62,7 +110,39 @@ Unique designs: **1**
 
 
 
-**Last updated:** 2026-12-12 02:14
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-13 02:01
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cursed Stone - 2007 (Akira Miyazaki) 72/92](https://www.tcgplayer.com/product/479533)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.91 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cursed Stone - 2007 (Akira Miyazaki) 72/92](https://www.tcgplayer.com/product/479533)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.89 |
+
+
+
+
+
+
+
+
 
 
 
@@ -110,6 +214,14 @@ Unique designs: **1**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cursed Stone - 2006 (Jason Klaczynski) 72/92](https://www.tcgplayer.com/product/477606)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.58 |
 
 
@@ -118,7 +230,23 @@ Unique designs: **1**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cursed Stone 72/92](https://www.tcgplayer.com/product/84538)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $6.70 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cursed Stone 72/92](https://www.tcgplayer.com/product/84538)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $6.68 |
+
+
+
+
+
+
+
+
 
 
 

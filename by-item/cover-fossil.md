@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **2** across **2** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-13 02:01
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **2**
 
 
 
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84449_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cover Fossil 90/101](https://www.tcgplayer.com/product/84449)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+
+
+
+
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84449_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cover Fossil 90/101](https://www.tcgplayer.com/product/84449)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+
+
+
+
 
 
 
