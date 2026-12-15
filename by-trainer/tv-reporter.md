@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **11** across **6** sets
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **7**
 
 
 
-**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-15 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,7 +166,23 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
+
+
+
+
+
+
+
+
 
 
 
@@ -102,7 +198,23 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90085_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [TV Reporter - 2007 (Jeremy Scharff-Kim) 82/101](https://www.tcgplayer.com/product/479738)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
+
+
+
+
+
+
+
+
 
 
 
@@ -118,7 +230,23 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/477972_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [TV Reporter - 2006 (Jason Klaczynski) 11/17](https://www.tcgplayer.com/product/477972)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.99 |
+
+
+
+
+
+
+
+
 
 
 
@@ -134,7 +262,23 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90083_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [TV Reporter - 2004 (Tsuguyoshi Yamato) 88/97](https://www.tcgplayer.com/product/477456)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.03 |
+
+
+
+
+
+
+
+
 
 
 
@@ -150,7 +294,23 @@ Unique designs: **7**
 
 
 
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/171019_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [TV Reporter (Full Art) 167/168](https://www.tcgplayer.com/product/171019)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $72.75 |
+
+
+
+
+
+
+
+
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/171019_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [TV Reporter (Full Art) 167/168](https://www.tcgplayer.com/product/171019)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $71.31 |
+
+
+
+
+
+
+
+
 
 
 
@@ -166,6 +326,14 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/125147_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [TV Reporter 88](https://www.tcgplayer.com/product/125147)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $1.30 |
 
 
@@ -174,7 +342,23 @@ Unique designs: **7**
 
 
 
+
+
+
+
+
+
+
+
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90084_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [TV Reporter 011/017](https://www.tcgplayer.com/product/90084)<br>**Set:** POP Series 2<br>**Rarity:** Uncommon ◆<br>**Market:** $8.21 |
+
+
+
+
+
+
+
+
 
 
 

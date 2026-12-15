@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **3** across **3** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **3**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **3**
 
 
 
-**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-15 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,11 +98,23 @@ Unique designs: **3**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84013_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Buffer Piece 72/101](https://www.tcgplayer.com/product/84013)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 
 
 
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Buffer Piece 83/97](https://www.tcgplayer.com/product/84012)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |
+
+
+
+
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Buffer Piece 83/97](https://www.tcgplayer.com/product/84012)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $0.63 |
+
+
+
+
 
 
 

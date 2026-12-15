@@ -14,7 +14,39 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 English products: **2** across **1** set
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -46,6 +78,22 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Card type:** Supporter
 
 
@@ -62,7 +110,39 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-15 02:00
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -86,6 +166,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 | --- | --- |
 
 
@@ -94,7 +182,23 @@ Unique designs: **2**
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Maniac (Full Art) 236/236](https://www.tcgplayer.com/product/195298)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.14 |
+
+
+
+
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195298_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Maniac (Full Art) 236/236](https://www.tcgplayer.com/product/195298)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $40.31 |
+
+
+
+
+
+
+
+
 
 
 
@@ -103,6 +207,14 @@ Unique designs: **2**
 
 
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/195259_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poke Maniac 204/236](https://www.tcgplayer.com/product/195259)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+
+
+
+
 
 
 

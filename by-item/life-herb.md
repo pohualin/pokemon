@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **5** across **4** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **5**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Item
 
 
@@ -30,7 +54,23 @@ Unique designs: **5**
 
 
 
-**Last updated:** 2026-12-14 02:03
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-15 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,7 +82,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | --- | --- |
+
+
+
+
 
 
 
@@ -50,7 +98,15 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170997_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Life Herb 136/168](https://www.tcgplayer.com/product/170997)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+
+
+
+
 
 
 
@@ -58,11 +114,23 @@ Unique designs: **5**
 
 
 
+
+
+
+
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86731_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Life Herb 93/112](https://www.tcgplayer.com/product/86731)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 
 
 
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86730_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Life Herb 90/101](https://www.tcgplayer.com/product/86730)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+
+
+
+
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86730_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Life Herb 90/101](https://www.tcgplayer.com/product/86730)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+
+
+
+
 
 
 

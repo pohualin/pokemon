@@ -6,7 +6,23 @@
 
 
 
+
+
+
+
+
+
+
+
 English products: **19** across **2** sets
+
+
+
+
+
+
+
+
 
 
 
@@ -22,6 +38,14 @@ Unique designs: **2**
 
 
 
+
+
+
+
+
+
+
+
 **Card type:** Stadium
 
 
@@ -30,7 +54,23 @@ Unique designs: **2**
 
 
 
-**Last updated:** 2026-12-09 01:58
+
+
+
+
+
+
+
+
+**Last updated:** 2026-12-15 02:00
+
+
+
+
+
+
+
+
 
 
 
@@ -42,11 +82,23 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | --- | --- |
 
 
 
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2014 (Trent Orndorff) BW50](https://www.tcgplayer.com/product/481005)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $46.40 |
+
+
+
+
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2014 (Trent Orndorff) BW50](https://www.tcgplayer.com/product/481005)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $47.95 |
+
+
+
+
 
 
 
@@ -54,7 +106,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - 2013 (Clement Lamberton) BW50](https://www.tcgplayer.com/product/480755)<br>**Set:** World Championship Decks<br>**Rarity:** Promo<br>**Market:** $51.05 |
+
+
+
+
 
 
 
@@ -62,7 +122,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12) [Staff]](https://www.tcgplayer.com/product/96880)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 
@@ -70,7 +138,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12) [Semi-Finalist]](https://www.tcgplayer.com/product/96878)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 
@@ -78,7 +154,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12) [Top 16]](https://www.tcgplayer.com/product/96876)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 
@@ -86,7 +170,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90049_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tropical Beach - BW50 (Worlds 12)](https://www.tcgplayer.com/product/90049)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $849.99 |
+
+
+
+
 
 
 
@@ -94,7 +186,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90048_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tropical Beach - BW28 (Worlds 11) [Staff]](https://www.tcgplayer.com/product/96874)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 
@@ -102,7 +202,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90048_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tropical Beach - BW28 (Worlds 11) [Semi Finalist]](https://www.tcgplayer.com/product/96872)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 
@@ -110,7 +218,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90048_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tropical Beach - BW28 (Worlds 11) [Top 16]](https://www.tcgplayer.com/product/96870)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 
@@ -118,7 +234,15 @@ Unique designs: **2**
 
 
 
+
+
+
+
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90048_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tropical Beach - BW28 (Worlds 11)](https://www.tcgplayer.com/product/90048)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
+
+
+
+
 
 
 

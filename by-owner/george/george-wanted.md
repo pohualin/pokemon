@@ -2,7 +2,7 @@
 
 **Owner:** George — [collection](george-collection.md)
 
-**Last updated:** 2026-12-14
+**Last updated:** 2026-12-15
 
 The buy list for George's single cards. **6 missing designs** cost
 **~$51.40**; buying **every printing** (6 products) costs **~$51.40**. Market is
@@ -15,16 +15,16 @@ Owned cards are tracked separately in [george-collection.md](george-collection.m
 
 | Card | New designs | Design cost | All products | Product cost |
 |---|---|---|---|---|
-| Greninja ex | 1 | $13.89 | 1 | $13.89 |
-| Greninja V-UNION | 4 | $29.35 | 4 | $29.35 |
-| M Gardevoir EX | 1 | $27.57 | 1 | $27.57 |
-| **Total** | **6** | **$70.81** | **6** | **$70.81** |
+| Greninja ex | 1 | $13.82 | 1 | $13.82 |
+| Greninja V-UNION | 4 | $29.44 | 4 | $29.44 |
+| M Gardevoir EX | 1 | $29.12 | 1 | $29.12 |
+| **Total** | **6** | **$72.38** | **6** | **$72.38** |
 
 ## Greninja ex — 1 design, 1 product
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg" width="55" alt="Greninja ex 148/128"></a> | A | 148/128 | Greninja ex | ME: 30th Celebration | Special Illustration Rare Gold | $13.89 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg" width="55" alt="Greninja ex 148/128"></a> | A | 148/128 | Greninja ex | ME: 30th Celebration | Special Illustration Rare Gold | $13.82 | New art |
 
 ## Greninja V-UNION — 4 designs, 4 products
 
@@ -33,7 +33,7 @@ Owned cards are tracked separately in [george-collection.md](george-collection.m
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/248887_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/248887_in_1000x1000.jpg" width="55" alt="Greninja V-UNION SWSH155"></a> | X | SWSH155 | Greninja V-UNION | SWSH: Sword & Shield Promo Cards | Promo | $5.57 | New art |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/248888_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/248888_in_1000x1000.jpg" width="55" alt="Greninja V-UNION SWSH156"></a> | W | SWSH156 | Greninja V-UNION | SWSH: Sword & Shield Promo Cards | Promo | $6.20 | New art |
 | <a href="https://tcgplayer-cdn.tcgplayer.com/product/248889_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/248889_in_1000x1000.jpg" width="55" alt="Greninja V-UNION SWSH157"></a> | V | SWSH157 | Greninja V-UNION | SWSH: Sword & Shield Promo Cards | Promo | $10.14 | New art |
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/248890_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/248890_in_1000x1000.jpg" width="55" alt="Greninja V-UNION SWSH158"></a> | U | SWSH158 | Greninja V-UNION | SWSH: Sword & Shield Promo Cards | Promo | $7.44 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/248890_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/248890_in_1000x1000.jpg" width="55" alt="Greninja V-UNION SWSH158"></a> | U | SWSH158 | Greninja V-UNION | SWSH: Sword & Shield Promo Cards | Promo | $7.53 | New art |
 
 Design letters follow the card reference note: [Greninja](../../by-pokemon/greninja.md).
 
@@ -41,7 +41,7 @@ Design letters follow the card reference note: [Greninja](../../by-pokemon/greni
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg" width="55" alt="M Gardevoir EX 106/160"></a> | A | 106/160 | M Gardevoir EX | ME: 30th Celebration Classic Collection | Classic Collection | $27.57 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg" width="55" alt="M Gardevoir EX 106/160"></a> | A | 106/160 | M Gardevoir EX | ME: 30th Celebration Classic Collection | Classic Collection | $29.12 | New art |
 
 Design A per the card reference note: [Gardevoir](../../by-pokemon/gardevoir.md).
 The same design is also printed as XY - Primal Clash 106/160 (product 96004,
