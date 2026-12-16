@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-03 17:14
+**Last updated:** 2026-12-16 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84181_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chaos Gym 102/132](https://www.tcgplayer.com/product/84181)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $12.50 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84181_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chaos Gym 102/132](https://www.tcgplayer.com/product/84181)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $12.45 |
