@@ -4,7 +4,7 @@ English products: **19** across **17** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **15**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 2011 (Ross Cawthon) 28/123](https://www.tcgplayer.com/product/480432)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.94 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 28/123 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213014)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $500.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 28/123 (Prerelease)](https://www.tcgplayer.com/product/213013)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $169.99 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu 28/123](https://www.tcgplayer.com/product/88022)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $11.74 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu 28/123](https://www.tcgplayer.com/product/88022)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $11.69 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/188126_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pichu - 45/106 [Platinum] 045/100](https://www.tcgplayer.com/product/188126)<br>**Set:** Burger King Promos<br>**Rarity:** Promo<br>**Market:** $33.36 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88023_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pichu (Delta Species) 76/110](https://www.tcgplayer.com/product/88023)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $11.72 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88021_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pichu 25/99](https://www.tcgplayer.com/product/88021)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $12.18 |

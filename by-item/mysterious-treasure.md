@@ -6,12 +6,12 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2019 (Henry Brand) 113/131](https://www.tcgplayer.com/product/482089)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2019 (Shintaro Ito) 113/131](https://www.tcgplayer.com/product/482088)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2019 (Henry Brand) 113/131](https://www.tcgplayer.com/product/482089)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2019 (Shintaro Ito) 113/131](https://www.tcgplayer.com/product/482088)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2018 (Robin Schulz) 113/131](https://www.tcgplayer.com/product/481995)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2018 (Magnus Pedersen) 113/131](https://www.tcgplayer.com/product/481993)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/165789_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mysterious Treasure - 2018 (Pedro Eugenio Torres) 113/131](https://www.tcgplayer.com/product/481992)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |

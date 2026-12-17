@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-13 02:01
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
@@ -21,4 +21,4 @@ Unique designs: **3**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victory Cup - BW31 (Battle Road Spring 2013) [1st Place]](https://www.tcgplayer.com/product/96866)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $214.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victory Cup - BW31 (Battle Road Spring 2012) [1st Place]](https://www.tcgplayer.com/product/96865)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victory Cup - BW31 (Battle Road Autumn 2012) [1st Place]](https://www.tcgplayer.com/product/96860)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $299.99 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victory Cup - BW31 (Battle Road Autumn 2011) [1st Place]](https://www.tcgplayer.com/product/90353)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $399.99 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victory Cup - BW31 (Battle Road Autumn 2011) [1st Place]](https://www.tcgplayer.com/product/90353)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $292.14 |

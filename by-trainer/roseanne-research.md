@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-15 02:00
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -21,6 +21,6 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2008 (Tristan Robinson) 125/132](https://www.tcgplayer.com/product/479816)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.17 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2008 (Dylan Lefavour) 125/132](https://www.tcgplayer.com/product/479815)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.65 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2008 (Paul Atanassov) 125/132](https://www.tcgplayer.com/product/479814)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $6.06 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 125/132 (League Promo)](https://www.tcgplayer.com/product/178011)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.12 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research 125/132](https://www.tcgplayer.com/product/88815)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $3.98 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88816_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roseanne's Research 011/017](https://www.tcgplayer.com/product/88816)<br>**Set:** POP Series 8<br>**Rarity:** Uncommon ◆<br>**Market:** $10.67 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 125/132 (League Promo)](https://www.tcgplayer.com/product/178011)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research 125/132](https://www.tcgplayer.com/product/88815)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $4.03 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88816_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roseanne's Research 011/017](https://www.tcgplayer.com/product/88816)<br>**Set:** POP Series 8<br>**Rarity:** Uncommon ◆<br>**Market:** $10.66 |

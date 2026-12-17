@@ -4,15 +4,15 @@ English products: **23** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion 054/086](https://www.tcgplayer.com/product/725086)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $29.99 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion (Poke Ball Pattern) 054/086](https://www.tcgplayer.com/product/642408)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion (Master Ball Pattern) 054/086](https://www.tcgplayer.com/product/642336)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $8.82 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion (Poke Ball Pattern) 054/086](https://www.tcgplayer.com/product/642408)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion (Master Ball Pattern) 054/086](https://www.tcgplayer.com/product/642336)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $8.77 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642166_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Terrakion 054/086](https://www.tcgplayer.com/product/642166)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642248_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Terrakion - 135/086](https://www.tcgplayer.com/product/642248)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.77 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642248_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Terrakion - 135/086](https://www.tcgplayer.com/product/642248)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.76 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Terrakion - 2012 (Shuto Itagaki) 73/101](https://www.tcgplayer.com/product/480640)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.01 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Terrakion - 2012 (Igor Costa) 73/101](https://www.tcgplayer.com/product/480639)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.98 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Terrakion - 2012 (Zachary Bokhari) 73/101](https://www.tcgplayer.com/product/480638)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.00 |

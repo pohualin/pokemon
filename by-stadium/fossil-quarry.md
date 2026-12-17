@@ -6,7 +6,7 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-15 02:00
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |

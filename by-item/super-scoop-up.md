@@ -6,7 +6,7 @@ Unique designs: **10**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
@@ -21,4 +21,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89641_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Super Scoop Up 103/114](https://www.tcgplayer.com/product/89641)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89637_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Super Scoop Up 100/113](https://www.tcgplayer.com/product/89637)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89636_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Super Scoop Up 99/112](https://www.tcgplayer.com/product/89636)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89635_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Super Scoop Up 151/165](https://www.tcgplayer.com/product/89635)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $2.27 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89635_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Super Scoop Up 151/165](https://www.tcgplayer.com/product/89635)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $2.28 |

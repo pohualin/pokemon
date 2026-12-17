@@ -4,16 +4,16 @@ English products: **14** across **9** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642761)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.36 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Master Ball Pattern) 069/086](https://www.tcgplayer.com/product/642688)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $12.86 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure 069/086](https://www.tcgplayer.com/product/642520)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642600_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fraxure - 146/086](https://www.tcgplayer.com/product/642600)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.16 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560388_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fraxure - 077/064](https://www.tcgplayer.com/product/560388)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.68 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560355_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fraxure - 045/064](https://www.tcgplayer.com/product/560355)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642761)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure (Master Ball Pattern) 069/086](https://www.tcgplayer.com/product/642688)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $12.73 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642520_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fraxure 069/086](https://www.tcgplayer.com/product/642520)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642600_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fraxure - 146/086](https://www.tcgplayer.com/product/642600)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.99 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560388_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fraxure - 077/064](https://www.tcgplayer.com/product/560388)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.92 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560355_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fraxure - 045/064](https://www.tcgplayer.com/product/560355)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263832_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fraxure 111/172](https://www.tcgplayer.com/product/263832)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195153_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fraxure 155/236](https://www.tcgplayer.com/product/195153)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/164164_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Fraxure - 87/101 (League Promo) 087/101](https://www.tcgplayer.com/product/164164)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.07 |

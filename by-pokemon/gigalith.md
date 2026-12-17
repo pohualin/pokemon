@@ -4,12 +4,12 @@ English products: **14** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642160_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gigalith (Poke Ball Pattern) 048/086](https://www.tcgplayer.com/product/642402)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642160_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gigalith (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642330)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $10.39 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642160_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gigalith (Poke Ball Pattern) 048/086](https://www.tcgplayer.com/product/642402)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642160_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gigalith (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642330)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $10.23 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642160_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gigalith 048/086](https://www.tcgplayer.com/product/642160)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642242_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gigalith - 129/086](https://www.tcgplayer.com/product/642242)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gigalith 088/203](https://www.tcgplayer.com/product/246887)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.15 |

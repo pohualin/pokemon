@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mallow & Lana (Full Art) 231/236](https://www.tcgplayer.com/product/201345)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $97.56 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201319_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mallow & Lana 198/236](https://www.tcgplayer.com/product/201319)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mallow & Lana (Full Art) 231/236](https://www.tcgplayer.com/product/201345)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $96.29 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201319_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mallow & Lana 198/236](https://www.tcgplayer.com/product/201319)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |

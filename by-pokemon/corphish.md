@@ -4,11 +4,11 @@ English products: **18** across **13** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654372_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Corphish 033/132](https://www.tcgplayer.com/product/654372)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654372_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Corphish 033/132](https://www.tcgplayer.com/product/654372)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550091_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Corphish 047/167](https://www.tcgplayer.com/product/550091)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478132_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Corphish 033/159](https://www.tcgplayer.com/product/478132)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263731_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Corphish 032/172](https://www.tcgplayer.com/product/263731)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.10 |
@@ -23,6 +23,6 @@ Unique designs: **18**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84434_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Corphish - 063/110](https://www.tcgplayer.com/product/84434)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84433_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Corphish - 062/110](https://www.tcgplayer.com/product/84433)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84432_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Corphish 57/107](https://www.tcgplayer.com/product/84432)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.74 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84431_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Corphish - 54/97](https://www.tcgplayer.com/product/84431)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.87 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84430_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Corphish - 53/97](https://www.tcgplayer.com/product/84430)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.76 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84431_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Corphish - 54/97](https://www.tcgplayer.com/product/84431)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.86 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84430_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Corphish - 53/97](https://www.tcgplayer.com/product/84430)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.77 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84429_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Corphish - 52/97](https://www.tcgplayer.com/product/84429)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.43 |

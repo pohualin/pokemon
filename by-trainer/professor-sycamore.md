@@ -6,7 +6,7 @@ Unique designs: **5**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -31,5 +31,5 @@ Unique designs: **5**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88409_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Sycamore (2015) 122/146](https://www.tcgplayer.com/product/176638)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $17.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88409_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Sycamore 122/146](https://www.tcgplayer.com/product/88409)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/133813_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Sycamore - 107a/122 (Non-Holo)](https://www.tcgplayer.com/product/133814)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $0.92 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/133813_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Sycamore - 107a/122 (Holofoil)](https://www.tcgplayer.com/product/133813)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $1.68 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121238_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Sycamore 114/114](https://www.tcgplayer.com/product/121238)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.81 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/133813_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Sycamore - 107a/122 (Holofoil)](https://www.tcgplayer.com/product/133813)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $1.70 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121238_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Sycamore 114/114](https://www.tcgplayer.com/product/121238)<br>**Set:** XY - Steam Siege<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.73 |

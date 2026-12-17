@@ -6,10 +6,10 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523936_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parasol Lady - 255/182](https://www.tcgplayer.com/product/523936)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.05 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523919_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Parasol Lady - 238/182](https://www.tcgplayer.com/product/523919)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523936_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parasol Lady - 255/182](https://www.tcgplayer.com/product/523936)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.06 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523919_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Parasol Lady - 238/182](https://www.tcgplayer.com/product/523919)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.20 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523850_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Parasol Lady 169/182](https://www.tcgplayer.com/product/523850)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.09 |

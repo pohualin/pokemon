@@ -4,11 +4,11 @@ English products: **20** across **17** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654346_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tangrowth 007/132](https://www.tcgplayer.com/product/654346)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654346_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tangrowth 007/132](https://www.tcgplayer.com/product/654346)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550046_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tangrowth 002/167](https://www.tcgplayer.com/product/550046)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478051_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tangrowth 005/159](https://www.tcgplayer.com/product/478051)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tangrowth 6/236](https://www.tcgplayer.com/product/201142)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

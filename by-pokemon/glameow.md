@@ -4,15 +4,15 @@ English products: **13** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567342_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glameow 116/142](https://www.tcgplayer.com/product/567342)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567342_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glameow 116/142](https://www.tcgplayer.com/product/567342)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Glameow 127/189](https://www.tcgplayer.com/product/272364)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234157_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Glameow 115/163](https://www.tcgplayer.com/product/234157)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189261_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glameow 159/214](https://www.tcgplayer.com/product/189261)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157725_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Glameow 108/156](https://www.tcgplayer.com/product/157725)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157725_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Glameow 108/156](https://www.tcgplayer.com/product/157725)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/153094_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Glameow 83/130 083/130](https://www.tcgplayer.com/product/153094)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $0.23 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/118799_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Glameow (27)](https://www.tcgplayer.com/product/118799)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/118798_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Glameow (1)](https://www.tcgplayer.com/product/118798)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.26 |

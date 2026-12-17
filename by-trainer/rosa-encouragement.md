@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -18,6 +18,6 @@ Unique designs: **3**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rosa's Encouragement - 084/088 [Top 8]](https://www.tcgplayer.com/product/717548)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rosa's Encouragement - 084/088](https://www.tcgplayer.com/product/717547)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $0.33 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rosa's Encouragement - 084/088 (Cosmos Holo)](https://www.tcgplayer.com/product/704459)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rosa's Encouragement - 084/088](https://www.tcgplayer.com/product/684390)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rosa's Encouragement - 123/088](https://www.tcgplayer.com/product/684392)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $30.31 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684391_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rosa's Encouragement - 114/088](https://www.tcgplayer.com/product/684391)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.70 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684390_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rosa's Encouragement - 084/088](https://www.tcgplayer.com/product/684390)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684392_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rosa's Encouragement - 123/088](https://www.tcgplayer.com/product/684392)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $29.69 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684391_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rosa's Encouragement - 114/088](https://www.tcgplayer.com/product/684391)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.77 |

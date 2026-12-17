@@ -4,14 +4,14 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisage (Poke Ball Pattern) 005/086](https://www.tcgplayer.com/product/642699)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisage (Master Ball Pattern) 005/086](https://www.tcgplayer.com/product/642627)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $14.07 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisage (Poke Ball Pattern) 005/086](https://www.tcgplayer.com/product/642699)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisage (Master Ball Pattern) 005/086](https://www.tcgplayer.com/product/642627)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $14.11 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642454_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simisage 005/086](https://www.tcgplayer.com/product/642454)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642539_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Simisage - 090/086](https://www.tcgplayer.com/product/642539)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642539_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Simisage - 090/086](https://www.tcgplayer.com/product/642539)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523604_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Simisage 005/182](https://www.tcgplayer.com/product/523604)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253078_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Simisage 008/264](https://www.tcgplayer.com/product/253078)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219075_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Simisage 007/189](https://www.tcgplayer.com/product/219075)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |

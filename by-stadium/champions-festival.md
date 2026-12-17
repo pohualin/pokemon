@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
@@ -50,7 +50,7 @@ Unique designs: **8**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Quarter-Finalist]](https://www.tcgplayer.com/product/179432)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Top Sixteen]](https://www.tcgplayer.com/product/179431)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Top Thirty-Two]](https://www.tcgplayer.com/product/179430)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017)](https://www.tcgplayer.com/product/179429)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $299.98 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017)](https://www.tcgplayer.com/product/179429)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Staff]](https://www.tcgplayer.com/product/179428)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Champion]](https://www.tcgplayer.com/product/97089)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Staff]](https://www.tcgplayer.com/product/96572)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $475.00 |

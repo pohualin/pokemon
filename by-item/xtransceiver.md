@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-13 02:01
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90674_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xtransceiver 96/101](https://www.tcgplayer.com/product/90674)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90674_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xtransceiver 96/101](https://www.tcgplayer.com/product/90674)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |

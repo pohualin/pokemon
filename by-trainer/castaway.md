@@ -6,7 +6,7 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
@@ -15,4 +15,4 @@ Unique designs: **1**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84125_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Castaway - 2008 (Paul Atanassov) 72/100](https://www.tcgplayer.com/product/479754)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84125_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Castaway - 2007 (Akira Miyazaki) 72/100](https://www.tcgplayer.com/product/479522)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84125_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Castaway - 2007 (Jeremy Scharff-Kim) 72/100](https://www.tcgplayer.com/product/479520)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.65 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84125_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Castaway 72/100](https://www.tcgplayer.com/product/84125)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $4.71 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84125_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Castaway 72/100](https://www.tcgplayer.com/product/84125)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $4.74 |

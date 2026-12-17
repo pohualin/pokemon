@@ -6,10 +6,10 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642198_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Harlequin (Poke Ball Pattern) 083/086](https://www.tcgplayer.com/product/645195)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642198_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Harlequin (Poke Ball Pattern) 083/086](https://www.tcgplayer.com/product/645195)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642198_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Harlequin 083/086](https://www.tcgplayer.com/product/642198)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642280_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Harlequin - 163/086](https://www.tcgplayer.com/product/642280)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.83 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642280_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Harlequin - 163/086](https://www.tcgplayer.com/product/642280)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.77 |

@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,6 +17,6 @@ Unique designs: **4**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal - 2005 (Curran Hill) 97/112](https://www.tcgplayer.com/product/477567)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal 97/112](https://www.tcgplayer.com/product/88239)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $7.04 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Reversal - 2004 (Kevin Nguyen) 87/109](https://www.tcgplayer.com/product/477416)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.03 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Reversal - 2004 (Tsuguyoshi Yamato) 87/109](https://www.tcgplayer.com/product/477415)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.33 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Reversal - 2004 (Tsuguyoshi Yamato) 87/109](https://www.tcgplayer.com/product/477415)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.73 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88237_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Reversal 87/109](https://www.tcgplayer.com/product/88237)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.75 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88238_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Reversal 146/165](https://www.tcgplayer.com/product/88238)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $3.67 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88238_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Reversal 146/165](https://www.tcgplayer.com/product/88238)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $3.71 |

@@ -6,7 +6,7 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-11 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |

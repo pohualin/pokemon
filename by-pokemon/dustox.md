@@ -4,14 +4,14 @@ English products: **13** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dustox - 015/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677004)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dustox - 015/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677004)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dustox - 015/217 (Love Ball)](https://www.tcgplayer.com/product/676864)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dustox - 015/217](https://www.tcgplayer.com/product/675827)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676032_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dustox - 220/217](https://www.tcgplayer.com/product/676032)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dustox - 015/217](https://www.tcgplayer.com/product/675827)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676032_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dustox - 220/217](https://www.tcgplayer.com/product/676032)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283874_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dustox 010/196](https://www.tcgplayer.com/product/283874)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178829_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dustox 28/214](https://www.tcgplayer.com/product/178829)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98044_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dustox (8 Delta) 8/108](https://www.tcgplayer.com/product/98044)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Rare ★<br>**Market:** $0.51 |

@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86151_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Ruins 96/113](https://www.tcgplayer.com/product/86151)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $1.61 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86151_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Ruins 96/113](https://www.tcgplayer.com/product/86151)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |

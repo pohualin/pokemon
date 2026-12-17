@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-13 02:01
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85541_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Guardian 123/147](https://www.tcgplayer.com/product/85541)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $1.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/85541_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forest Guardian 123/147](https://www.tcgplayer.com/product/85541)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $1.34 |

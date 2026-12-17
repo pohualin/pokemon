@@ -4,11 +4,11 @@ English products: **10** across **10** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567318_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swalot 092/142](https://www.tcgplayer.com/product/567318)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567318_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swalot 092/142](https://www.tcgplayer.com/product/567318)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89670_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swalot - 50/101 (Prerelease)](https://www.tcgplayer.com/product/220757)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $163.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89670_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swalot 50/101](https://www.tcgplayer.com/product/89670)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $10.84 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170879_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swalot 58/168](https://www.tcgplayer.com/product/170879)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.60 |

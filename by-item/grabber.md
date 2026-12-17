@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-15 02:00
+**Last updated:** 2026-12-17 02:03
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516724_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grabber 162/165](https://www.tcgplayer.com/product/516724)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516724_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grabber 162/165](https://www.tcgplayer.com/product/516724)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |

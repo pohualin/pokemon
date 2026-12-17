@@ -6,10 +6,10 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726576_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zinnia's Trust - 140/103](https://www.tcgplayer.com/product/726576)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.74 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726573_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zinnia's Trust - 131/103](https://www.tcgplayer.com/product/726573)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.89 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726556_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zinnia's Trust - 103/103](https://www.tcgplayer.com/product/726556)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726576_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zinnia's Trust - 140/103](https://www.tcgplayer.com/product/726576)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.39 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726573_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zinnia's Trust - 131/103](https://www.tcgplayer.com/product/726573)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.60 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726556_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zinnia's Trust - 103/103](https://www.tcgplayer.com/product/726556)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

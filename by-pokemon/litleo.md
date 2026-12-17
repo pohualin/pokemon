@@ -4,17 +4,17 @@ English products: **16** across **12** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693505_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Litleo 014/086](https://www.tcgplayer.com/product/693505)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654478_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litleo - 139/132](https://www.tcgplayer.com/product/654478)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.75 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litleo - 023/132](https://www.tcgplayer.com/product/654362)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654478_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Litleo - 139/132](https://www.tcgplayer.com/product/654478)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.65 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Litleo - 023/132](https://www.tcgplayer.com/product/654362)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610370_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litleo (Master Ball Pattern) 015/131](https://www.tcgplayer.com/product/610647)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610370_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litleo (Poke Ball Pattern) 015/131](https://www.tcgplayer.com/product/610546)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610370_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Litleo 015/131](https://www.tcgplayer.com/product/610370)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/498857_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Litleo 031/193](https://www.tcgplayer.com/product/498857)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/498857_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Litleo 031/193](https://www.tcgplayer.com/product/498857)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283899_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Litleo 028/196](https://www.tcgplayer.com/product/283899)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246838_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Litleo 022/203](https://www.tcgplayer.com/product/246838)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201213_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Litleo 36/236](https://www.tcgplayer.com/product/201213)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |

@@ -4,13 +4,13 @@ English products: **14** across **12** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654424_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crawdaunt 085/132](https://www.tcgplayer.com/product/654424)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.05 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550092_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Crawdaunt 048/167](https://www.tcgplayer.com/product/550092)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263732_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crawdaunt 033/172](https://www.tcgplayer.com/product/263732)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654424_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Crawdaunt 085/132](https://www.tcgplayer.com/product/654424)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550092_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Crawdaunt 048/167](https://www.tcgplayer.com/product/550092)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263732_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Crawdaunt 033/172](https://www.tcgplayer.com/product/263732)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234176_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Crawdaunt 039/163](https://www.tcgplayer.com/product/234176)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/149046_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Crawdaunt 25/111](https://www.tcgplayer.com/product/149046)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/95990_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Crawdaunt 92/160](https://www.tcgplayer.com/product/95990)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.75 |

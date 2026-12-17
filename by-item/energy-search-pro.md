@@ -6,9 +6,9 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589933_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Search Pro - 176/191](https://www.tcgplayer.com/product/671565)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.89 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589933_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Search Pro 176/191](https://www.tcgplayer.com/product/589933)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.40 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589933_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Search Pro - 176/191](https://www.tcgplayer.com/product/671565)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $4.88 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589933_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Search Pro 176/191](https://www.tcgplayer.com/product/589933)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.48 |

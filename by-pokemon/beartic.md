@@ -4,19 +4,19 @@ English products: **16** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-18 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Poke Ball Pattern) 026/086](https://www.tcgplayer.com/product/642723)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Poke Ball Pattern) 026/086](https://www.tcgplayer.com/product/642723)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Master Ball Pattern) 026/086](https://www.tcgplayer.com/product/642651)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.50 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic 026/086](https://www.tcgplayer.com/product/642478)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beartic - 110/086](https://www.tcgplayer.com/product/642563)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic 026/086](https://www.tcgplayer.com/product/642478)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beartic - 110/086](https://www.tcgplayer.com/product/642563)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509800_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beartic 054/197](https://www.tcgplayer.com/product/509800)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic - 049/189 (Holiday Calendar)](https://www.tcgplayer.com/product/283292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.64 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic 049/189](https://www.tcgplayer.com/product/219361)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263743_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beartic 043/172](https://www.tcgplayer.com/product/263743)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178871_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Beartic 62/214](https://www.tcgplayer.com/product/178871)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic - 049/189 (Holiday Calendar)](https://www.tcgplayer.com/product/283292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.65 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic 049/189](https://www.tcgplayer.com/product/219361)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263743_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beartic 043/172](https://www.tcgplayer.com/product/263743)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178871_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Beartic 62/214](https://www.tcgplayer.com/product/178871)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/173090_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beartic - 30/98 (Cracked Ice Holo) 030/098](https://www.tcgplayer.com/product/173091)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.44 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/173090_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Beartic - 30/98 (Cosmos Holo) 030/098](https://www.tcgplayer.com/product/173090)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.91 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92197_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Beartic 22/111](https://www.tcgplayer.com/product/92197)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
