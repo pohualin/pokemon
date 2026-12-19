@@ -4,12 +4,12 @@ English products: **8** across **8** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-17 02:03
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451694_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dewpider 047/195](https://www.tcgplayer.com/product/451694)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253102_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dewpider 019/264](https://www.tcgplayer.com/product/253102)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451694_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dewpider 047/195](https://www.tcgplayer.com/product/451694)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253102_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dewpider 019/264](https://www.tcgplayer.com/product/253102)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201239_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dewpider 64/236](https://www.tcgplayer.com/product/201239)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194971_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dewpider 48/236](https://www.tcgplayer.com/product/194971)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165683_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dewpider 32/131](https://www.tcgplayer.com/product/165683)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.24 |

@@ -4,7 +4,7 @@ English products: **18** across **14** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,7 +17,7 @@ Unique designs: **18**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85945_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grovyle 7/116](https://www.tcgplayer.com/product/85945)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85944_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grovyle (39)](https://www.tcgplayer.com/product/85944)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.74 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85943_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grovyle (38)](https://www.tcgplayer.com/product/85943)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85942_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grovyle 39/100](https://www.tcgplayer.com/product/85942)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $1.03 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85942_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grovyle 39/100](https://www.tcgplayer.com/product/85942)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85941_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grovyle 40/106](https://www.tcgplayer.com/product/85941)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $1.01 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85940_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Grovyle 007/017](https://www.tcgplayer.com/product/85940)<br>**Set:** POP Series 4<br>**Rarity:** Uncommon ◆<br>**Market:** $37.87 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85939_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Grovyle 32/100](https://www.tcgplayer.com/product/85939)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $1.24 |

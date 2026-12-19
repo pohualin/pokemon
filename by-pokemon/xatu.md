@@ -4,19 +4,19 @@ English products: **25** across **22** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu - 072/182](https://www.tcgplayer.com/product/577583)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu - 072/182 (Non-Holo)](https://www.tcgplayer.com/product/528428)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu 072/182](https://www.tcgplayer.com/product/523725)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523725_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xatu 072/182](https://www.tcgplayer.com/product/523725)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90666_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Xatu - 11/95 (Cracked Ice Holo)](https://www.tcgplayer.com/product/565598)<br>**Set:** Blister Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $16.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90666_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Xatu 11/95](https://www.tcgplayer.com/product/90666)<br>**Set:** Unleashed<br>**Rarity:** Holo Rare ★<br>**Market:** $12.33 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/526590_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xatu - 059 (Prerelease) [Staff]](https://www.tcgplayer.com/product/548554)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $33.84 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/526590_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xatu - 059 (Prerelease)](https://www.tcgplayer.com/product/526590)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534646_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Xatu - 152/091](https://www.tcgplayer.com/product/534646)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.58 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534171_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xatu - 026/091](https://www.tcgplayer.com/product/534171)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/526590_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xatu - 059 (Prerelease)](https://www.tcgplayer.com/product/526590)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Rare ★<br>**Market:** $1.27 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534646_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Xatu - 152/091](https://www.tcgplayer.com/product/534646)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.60 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534171_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xatu - 026/091](https://www.tcgplayer.com/product/534171)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276969_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Xatu 033/078](https://www.tcgplayer.com/product/276969)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213163_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Xatu 077/192](https://www.tcgplayer.com/product/213163)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201254_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Xatu 79/236](https://www.tcgplayer.com/product/201254)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.32 |

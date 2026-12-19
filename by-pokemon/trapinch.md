@@ -4,7 +4,7 @@ English products: **23** across **19** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **21**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90023_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trapinch 115/132](https://www.tcgplayer.com/product/90023)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.51 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90026_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trapinch (Delta Species) - 2007 (Jun Hasebe) 84/110](https://www.tcgplayer.com/product/479737)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.61 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90026_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trapinch (Delta Species) 84/110](https://www.tcgplayer.com/product/90026)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $1.02 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263790_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trapinch 074/172](https://www.tcgplayer.com/product/263790)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263790_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trapinch 074/172](https://www.tcgplayer.com/product/263790)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232490_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Trapinch 040/072](https://www.tcgplayer.com/product/232490)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219479_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Trapinch 089/189](https://www.tcgplayer.com/product/219479)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201137_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Trapinch - 108/236](https://www.tcgplayer.com/product/201137)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.17 |

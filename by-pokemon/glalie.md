@@ -4,7 +4,7 @@ English products: **14** across **11** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -21,4 +21,4 @@ Unique designs: **14**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85755_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Glalie 25/123](https://www.tcgplayer.com/product/85755)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $1.18 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85754_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Glalie 30/108](https://www.tcgplayer.com/product/85754)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.19 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85753_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Glalie 13/106](https://www.tcgplayer.com/product/85753)<br>**Set:** EX Emerald<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85752_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Glalie 34/101](https://www.tcgplayer.com/product/85752)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85752_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Glalie 34/101](https://www.tcgplayer.com/product/85752)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.06 |

@@ -6,11 +6,11 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2010 (Yuka Furusawa) 125/132](https://www.tcgplayer.com/product/480109)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2010 (Yuka Furusawa) 125/132](https://www.tcgplayer.com/product/480109)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.80 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2010 (Yuta Komatsuda) 125/132](https://www.tcgplayer.com/product/480108)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.83 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2010 (Michael Pramawat) 125/132](https://www.tcgplayer.com/product/480107)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roseanne's Research - 2009 (David Cohen) 125/132](https://www.tcgplayer.com/product/479951)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |

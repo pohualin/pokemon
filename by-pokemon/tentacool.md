@@ -4,11 +4,11 @@ English products: **16** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tentacool 072/165](https://www.tcgplayer.com/product/516565)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516565_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tentacool 072/165](https://www.tcgplayer.com/product/516565)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tentacool 026/203](https://www.tcgplayer.com/product/246819)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189116_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tentacool 40/214](https://www.tcgplayer.com/product/189116)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183838_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tentacool 60/181](https://www.tcgplayer.com/product/183838)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.18 |

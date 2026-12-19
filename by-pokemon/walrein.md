@@ -4,7 +4,7 @@ English products: **13** across **13** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -20,4 +20,4 @@ Unique designs: **13**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90468_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Walrein 36/111](https://www.tcgplayer.com/product/90468)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $1.99 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90467_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Walrein 39/123](https://www.tcgplayer.com/product/90467)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90466_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Walrein 15/101](https://www.tcgplayer.com/product/90466)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $26.08 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89803_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Aqua's Walrein 6/95](https://www.tcgplayer.com/product/89803)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $12.08 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89803_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Aqua's Walrein 6/95](https://www.tcgplayer.com/product/89803)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Holo Rare ★<br>**Market:** $12.55 |

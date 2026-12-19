@@ -4,12 +4,12 @@ English products: **27** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Energy Symbol Pattern) 023/217](https://www.tcgplayer.com/product/677011)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Poke Ball) 023/217](https://www.tcgplayer.com/product/676871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Poke Ball) 023/217](https://www.tcgplayer.com/product/676871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma 023/217](https://www.tcgplayer.com/product/675835)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630810_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Slugma 035/182](https://www.tcgplayer.com/product/630810)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slugma 028/167](https://www.tcgplayer.com/product/550072)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
@@ -17,11 +17,11 @@ Unique designs: **24**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89342_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slugma - 2005 (Michael Gonzalez) 74/107](https://www.tcgplayer.com/product/477585)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $9.99 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89342_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slugma - 074/107](https://www.tcgplayer.com/product/89342)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $3.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283892_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slugma 021/196](https://www.tcgplayer.com/product/283892)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253131_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slugma 034/264](https://www.tcgplayer.com/product/253131)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253131_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slugma 034/264](https://www.tcgplayer.com/product/253131)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226398_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slugma 027/185](https://www.tcgplayer.com/product/226398)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201198_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slugma 26/236](https://www.tcgplayer.com/product/201198)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178846_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Slugma 43/214](https://www.tcgplayer.com/product/178846)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/170834_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Slugma 23/168](https://www.tcgplayer.com/product/170834)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/170834_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Slugma 23/168](https://www.tcgplayer.com/product/170834)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/95906_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Slugma 22/160](https://www.tcgplayer.com/product/95906)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89348_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Slugma 6/39](https://www.tcgplayer.com/product/89348)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $1.00 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89347_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Slugma 20/146](https://www.tcgplayer.com/product/89347)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.24 |

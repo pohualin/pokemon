@@ -4,7 +4,7 @@ English products: **9** across **7** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,5 +15,5 @@ Unique designs: **9**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/178878_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Toxapex 69/214](https://www.tcgplayer.com/product/178878)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.52 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/130965_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Toxapex GX (Secret) 154/145](https://www.tcgplayer.com/product/130965)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.78 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/130964_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Toxapex GX (Full Art) 136/145](https://www.tcgplayer.com/product/130964)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.26 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/130963_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Toxapex GX 57/145](https://www.tcgplayer.com/product/130963)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.72 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/130963_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Toxapex GX 57/145](https://www.tcgplayer.com/product/130963)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.60 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126934_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Toxapex 63/149](https://www.tcgplayer.com/product/126934)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.41 |

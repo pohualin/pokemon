@@ -4,18 +4,18 @@ English products: **17** across **15** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phantump 038/086](https://www.tcgplayer.com/product/693531)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phantump 038/086](https://www.tcgplayer.com/product/693531)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Energy Symbol Pattern) 095/217](https://www.tcgplayer.com/product/677067)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Poke Ball) 095/217](https://www.tcgplayer.com/product/676927)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump 095/217](https://www.tcgplayer.com/product/675907)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phantump 012/167](https://www.tcgplayer.com/product/570363)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phantump 012/167](https://www.tcgplayer.com/product/550056)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283883_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Phantump 016/196](https://www.tcgplayer.com/product/515647)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283883_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Phantump 016/196](https://www.tcgplayer.com/product/283883)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283883_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Phantump 016/196](https://www.tcgplayer.com/product/515647)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283883_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Phantump 016/196](https://www.tcgplayer.com/product/283883)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509671_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Phantump 011/197](https://www.tcgplayer.com/product/509671)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88006_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Phantump - 2014 (Trent Orndorff) 54/146](https://www.tcgplayer.com/product/480926)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.95 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88006_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Phantump 54/146](https://www.tcgplayer.com/product/88006)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.30 |

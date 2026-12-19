@@ -4,7 +4,7 @@ English products: **11** across **7** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -18,4 +18,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/107130_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chesnaught 11/162](https://www.tcgplayer.com/product/107130)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Holo Rare ★<br>**Market:** $1.27 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96380_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chesnaught EX - XY18](https://www.tcgplayer.com/product/96380)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $17.57 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84268_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chesnaught 5/39](https://www.tcgplayer.com/product/84268)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $2.86 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84267_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chesnaught 14/146](https://www.tcgplayer.com/product/84267)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $2.36 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84267_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chesnaught 14/146](https://www.tcgplayer.com/product/84267)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $2.32 |

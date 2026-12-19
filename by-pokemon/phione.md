@@ -4,12 +4,12 @@ English products: **10** across **7** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550219_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phione - 175/167](https://www.tcgplayer.com/product/550219)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550099_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Phione - 055/167](https://www.tcgplayer.com/product/550099)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550219_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phione - 175/167](https://www.tcgplayer.com/product/550219)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.08 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550099_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Phione - 055/167](https://www.tcgplayer.com/product/550099)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451687_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phione 045/195](https://www.tcgplayer.com/product/451687)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201938_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Phione - SM220 (Prerelease) [Staff]](https://www.tcgplayer.com/product/201939)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $66.49 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201938_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Phione - SM220 (Prerelease)](https://www.tcgplayer.com/product/201938)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $14.79 |

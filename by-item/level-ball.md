@@ -6,7 +6,7 @@ Unique designs: **5**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -22,6 +22,6 @@ Unique designs: **5**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86710_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Level Ball - 2013 (Ian Whiton) 89/99](https://www.tcgplayer.com/product/480706)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.04 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86710_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Level Ball - 2012 (Chase Moloney) 89/99](https://www.tcgplayer.com/product/480572)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.64 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86710_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Level Ball 89/99](https://www.tcgplayer.com/product/86710)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234123_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Level Ball - 129/163](https://www.tcgplayer.com/product/476079)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234123_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Level Ball 129/163](https://www.tcgplayer.com/product/234123)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234106_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Level Ball (Secret) 181/163](https://www.tcgplayer.com/product/234106)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.77 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234123_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Level Ball - 129/163](https://www.tcgplayer.com/product/476079)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234123_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Level Ball 129/163](https://www.tcgplayer.com/product/234123)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234106_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Level Ball (Secret) 181/163](https://www.tcgplayer.com/product/234106)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.83 |

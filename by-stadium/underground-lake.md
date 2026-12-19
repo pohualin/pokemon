@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90157_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Lake 141/144](https://www.tcgplayer.com/product/90157)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $10.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90157_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Lake 141/144](https://www.tcgplayer.com/product/90157)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $10.26 |

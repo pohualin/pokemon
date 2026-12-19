@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-15 02:00
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157737_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cyrus Prism Star 120/156](https://www.tcgplayer.com/product/157737)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Prism Rare ★<br>**Market:** $2.70 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157737_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cyrus Prism Star 120/156](https://www.tcgplayer.com/product/157737)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Prism Rare ★<br>**Market:** $2.59 |

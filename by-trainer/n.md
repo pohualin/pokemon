@@ -6,11 +6,11 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87678_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N (Supporter) 101/101](https://www.tcgplayer.com/product/716202)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $7.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87678_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N (Supporter) 101/101](https://www.tcgplayer.com/product/716202)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $7.58 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87678_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N (Supporter) (Full Art) 101/101](https://www.tcgplayer.com/product/87678)<br>**Set:** Noble Victories<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $236.35 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/117878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [N - 2018 (Robin Schulz) 105/124](https://www.tcgplayer.com/product/481998)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.41 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/117878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [N - 2018 (Magnus Pedersen) 105/124](https://www.tcgplayer.com/product/481997)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.08 |
@@ -41,7 +41,7 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87676_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N - 2012 (Chase Moloney) 96/108](https://www.tcgplayer.com/product/480587)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.04 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87676_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N - 2012 (Zachary Bokhari) 96/108](https://www.tcgplayer.com/product/480586)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87676_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N (Supporter) 96/108](https://www.tcgplayer.com/product/87676)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.60 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/148347_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N (Supporter) - 105a/124](https://www.tcgplayer.com/product/148347)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $146.46 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/148347_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [N (Supporter) - 105a/124](https://www.tcgplayer.com/product/148347)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $146.88 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87677_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N (Supporter) - BW100](https://www.tcgplayer.com/product/123622)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.78 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87677_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N (Supporter) - BW100](https://www.tcgplayer.com/product/87677)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $14.31 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87675_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [N (Supporter) 92/101](https://www.tcgplayer.com/product/87675)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.70 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87675_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [N (Supporter) 92/101](https://www.tcgplayer.com/product/87675)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.68 |

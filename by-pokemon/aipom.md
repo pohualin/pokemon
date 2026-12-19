@@ -4,7 +4,7 @@ English products: **20** across **18** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -12,7 +12,7 @@ Unique designs: **19**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83492_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aipom (San Diego Comic Con) 43/95](https://www.tcgplayer.com/product/647537)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $100.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83492_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aipom 43/95](https://www.tcgplayer.com/product/83492)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550181_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Aipom 137/167](https://www.tcgplayer.com/product/550181)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523892_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aipom - 211/182](https://www.tcgplayer.com/product/523892)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.62 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523892_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aipom - 211/182](https://www.tcgplayer.com/product/523892)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $28.07 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523826_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aipom - 145/182](https://www.tcgplayer.com/product/523826)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284070_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Aipom 144/196](https://www.tcgplayer.com/product/284070)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276975_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Aipom 056/078](https://www.tcgplayer.com/product/276975)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.14 |

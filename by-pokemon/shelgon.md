@@ -4,11 +4,11 @@ English products: **20** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shelgon 113/159](https://www.tcgplayer.com/product/623540)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shelgon 113/159](https://www.tcgplayer.com/product/623540)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/251200_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shelgon - 7/20 (Regional Championships) [Staff] 007/020](https://www.tcgplayer.com/product/251201)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $64.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/251200_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shelgon - 7/20 (Regional Championships) 007/020](https://www.tcgplayer.com/product/251200)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $37.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246908_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shelgon 108/203](https://www.tcgplayer.com/product/246908)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
@@ -23,8 +23,8 @@ Unique designs: **19**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89129_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Shelgon 48/99](https://www.tcgplayer.com/product/89129)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89128_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Shelgon 50/100](https://www.tcgplayer.com/product/89128)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $2.98 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89127_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shelgon 64/132](https://www.tcgplayer.com/product/89127)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89126_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shelgon 39/108](https://www.tcgplayer.com/product/89126)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.81 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89125_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shelgon 45/107](https://www.tcgplayer.com/product/89125)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.49 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89126_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shelgon 39/108](https://www.tcgplayer.com/product/89126)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89125_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shelgon 45/107](https://www.tcgplayer.com/product/89125)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89124_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shelgon - 42/97](https://www.tcgplayer.com/product/89124)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $1.93 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89123_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Shelgon - 41/97](https://www.tcgplayer.com/product/89123)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $4.90 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89122_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shelgon - 20/97](https://www.tcgplayer.com/product/89122)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89122_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shelgon - 20/97](https://www.tcgplayer.com/product/89122)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.42 |

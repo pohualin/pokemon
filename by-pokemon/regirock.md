@@ -4,13 +4,13 @@ English products: **26** across **22** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675919_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regirock ex 107/217](https://www.tcgplayer.com/product/675919)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.49 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633014_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regirock ex - 214/182](https://www.tcgplayer.com/product/633014)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.01 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632909_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regirock ex - 101/182](https://www.tcgplayer.com/product/632909)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675919_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Regirock ex 107/217](https://www.tcgplayer.com/product/675919)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633014_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Regirock ex - 214/182](https://www.tcgplayer.com/product/633014)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.04 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632909_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Regirock ex - 101/182](https://www.tcgplayer.com/product/632909)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623509_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Regirock 082/159](https://www.tcgplayer.com/product/623509)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272276_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regirock - 075/189](https://www.tcgplayer.com/product/515446)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272276_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Regirock 075/189](https://www.tcgplayer.com/product/272276)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
@@ -22,12 +22,12 @@ Unique designs: **21**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149076_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Regirock 53/111](https://www.tcgplayer.com/product/149076)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226522_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Regirock 089/185](https://www.tcgplayer.com/product/226522)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/206053_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Regirock V 104/202](https://www.tcgplayer.com/product/206053)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/155563_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Regirock - 53/111 (Pokemon League) 053/111](https://www.tcgplayer.com/product/155563)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.69 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/155563_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Regirock - 53/111 (Pokemon League) 053/111](https://www.tcgplayer.com/product/155563)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.66 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/151703_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Regirock - SM74 (Prerelease) [Staff]](https://www.tcgplayer.com/product/151707)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/151703_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Regirock - SM74 (Prerelease)](https://www.tcgplayer.com/product/151703)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $7.77 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/148348_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Regirock EX - 43a/124 043a/124](https://www.tcgplayer.com/product/148348)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $22.41 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131311_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Regirock - 40/98 (XY Ancient Origins) 040/098](https://www.tcgplayer.com/product/131311)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.40 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/117803_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Regirock EX 43/124](https://www.tcgplayer.com/product/117803)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.36 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/117803_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Regirock EX 43/124](https://www.tcgplayer.com/product/117803)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.33 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/101462_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Regirock 40/98](https://www.tcgplayer.com/product/101462)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/100507_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Regirock - XY49](https://www.tcgplayer.com/product/100507)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $8.18 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88675_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Regirock ex 99/106](https://www.tcgplayer.com/product/88675)<br>**Set:** EX Emerald<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $109.90 |

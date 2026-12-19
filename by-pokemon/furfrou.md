@@ -4,16 +4,16 @@ English products: **18** across **13** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684443_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Furfrou 067/088](https://www.tcgplayer.com/product/684443)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Master Ball Pattern) 088/131](https://www.tcgplayer.com/product/610702)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $7.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Master Ball Pattern) 088/131](https://www.tcgplayer.com/product/610702)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $7.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou (Poke Ball Pattern) 088/131](https://www.tcgplayer.com/product/610601)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610443_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Furfrou 088/131](https://www.tcgplayer.com/product/610443)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.06 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560362_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Furfrou 051/064](https://www.tcgplayer.com/product/560362)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241808_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Furfrou 126/198](https://www.tcgplayer.com/product/241808)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241808_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Furfrou 126/198](https://www.tcgplayer.com/product/241808)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165761_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Furfrou 99/131](https://www.tcgplayer.com/product/165761)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/164178_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Furfrou - 114/146 (Cosmos Holo) 114/116](https://www.tcgplayer.com/product/164178)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.89 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111628_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Furfrou 95/122](https://www.tcgplayer.com/product/111628)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.11 |

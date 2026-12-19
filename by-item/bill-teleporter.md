@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83841_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill's Teleporter 091/111](https://www.tcgplayer.com/product/83841)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $1.50 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83841_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill's Teleporter 091/111](https://www.tcgplayer.com/product/83841)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $1.48 |

@@ -4,14 +4,14 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tympole (Poke Ball Pattern) 019/086](https://www.tcgplayer.com/product/642716)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tympole (Master Ball Pattern) 019/086](https://www.tcgplayer.com/product/642644)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tympole 019/086](https://www.tcgplayer.com/product/642471)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642556_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tympole - 103/086](https://www.tcgplayer.com/product/642556)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.91 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tympole (Master Ball Pattern) 019/086](https://www.tcgplayer.com/product/642644)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642471_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tympole 019/086](https://www.tcgplayer.com/product/642471)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642556_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tympole - 103/086](https://www.tcgplayer.com/product/642556)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.73 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509775_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tympole 050/197](https://www.tcgplayer.com/product/509775)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246858_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tympole 042/203](https://www.tcgplayer.com/product/246858)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213123_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tympole 044/192](https://www.tcgplayer.com/product/213123)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.15 |

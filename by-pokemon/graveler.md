@@ -4,18 +4,18 @@ English products: **23** across **22** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623472_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Graveler 045/159](https://www.tcgplayer.com/product/623472)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516572_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Graveler 075/165](https://www.tcgplayer.com/product/516572)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Graveler 068/159](https://www.tcgplayer.com/product/478193)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516572_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Graveler 075/165](https://www.tcgplayer.com/product/516572)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Graveler 068/159](https://www.tcgplayer.com/product/478193)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253341_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Graveler 136/264](https://www.tcgplayer.com/product/253341)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197678_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Graveler 34/68](https://www.tcgplayer.com/product/197678)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189187_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Graveler 88/214](https://www.tcgplayer.com/product/189187)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183809_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Graveler 36/181](https://www.tcgplayer.com/product/183809)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149056_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Graveler 33/111](https://www.tcgplayer.com/product/149056)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149056_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Graveler 33/111](https://www.tcgplayer.com/product/149056)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/130943_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Graveler 41/145](https://www.tcgplayer.com/product/130943)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/113702_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Graveler 44/83](https://www.tcgplayer.com/product/113702)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/91179_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Graveler 46/106](https://www.tcgplayer.com/product/91179)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |

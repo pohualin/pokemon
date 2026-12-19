@@ -4,11 +4,11 @@ English products: **11** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451750_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armaldo 096/195](https://www.tcgplayer.com/product/451750)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451750_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Armaldo 096/195](https://www.tcgplayer.com/product/451750)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/282797_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Armaldo - 1/100 (Prerelease) 001/100](https://www.tcgplayer.com/product/282797)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $106.28 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201144_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Armaldo 112/236](https://www.tcgplayer.com/product/201144)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/121187_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Armaldo 57/114](https://www.tcgplayer.com/product/121187)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
@@ -18,4 +18,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83622_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Armaldo (Delta Species) 1/110](https://www.tcgplayer.com/product/83622)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $42.09 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83621_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Armaldo 18/146](https://www.tcgplayer.com/product/83621)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $4.67 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83620_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Armaldo 3/108](https://www.tcgplayer.com/product/83620)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $15.57 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83619_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armaldo 1/100](https://www.tcgplayer.com/product/83619)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $29.06 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83619_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armaldo 1/100](https://www.tcgplayer.com/product/83619)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $29.60 |

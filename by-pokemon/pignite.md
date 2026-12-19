@@ -4,17 +4,17 @@ English products: **16** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675842_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pignite (Energy Symbol Pattern) 030/217](https://www.tcgplayer.com/product/677017)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675842_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pignite (Friend Ball) 030/217](https://www.tcgplayer.com/product/676877)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675842_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pignite 030/217](https://www.tcgplayer.com/product/675842)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pignite (Poke Ball Pattern) 012/086](https://www.tcgplayer.com/product/642372)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675842_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pignite (Friend Ball) 030/217](https://www.tcgplayer.com/product/676877)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675842_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pignite 030/217](https://www.tcgplayer.com/product/675842)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pignite (Poke Ball Pattern) 012/086](https://www.tcgplayer.com/product/642372)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pignite (Master Ball Pattern) 012/086](https://www.tcgplayer.com/product/642300)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $12.70 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pignite 012/086](https://www.tcgplayer.com/product/642127)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642212_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pignite - 097/086](https://www.tcgplayer.com/product/642212)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.35 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pignite 012/086](https://www.tcgplayer.com/product/642127)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642212_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pignite - 097/086](https://www.tcgplayer.com/product/642212)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.44 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88061_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pignite - 2011 (David Cohen) 18/114](https://www.tcgplayer.com/product/480433)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $12.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88061_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pignite (18)](https://www.tcgplayer.com/product/88061)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.73 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234126_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pignite 024/163](https://www.tcgplayer.com/product/234126)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

@@ -4,14 +4,14 @@ English products: **18** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pelipper 039/159](https://www.tcgplayer.com/product/623466)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pelipper 039/159](https://www.tcgplayer.com/product/623466)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497577_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pelipper - 159/193](https://www.tcgplayer.com/product/538736)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497577_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pelipper 159/193](https://www.tcgplayer.com/product/497577)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/535200_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pelipper 204/091](https://www.tcgplayer.com/product/535200)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.73 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/535200_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pelipper 204/091](https://www.tcgplayer.com/product/535200)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.83 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/501896_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pelipper - 022 (Prerelease) [Staff]](https://www.tcgplayer.com/product/527564)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $35.59 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/501896_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pelipper - 022 (Prerelease)](https://www.tcgplayer.com/product/501896)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.91 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213120_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pelipper 042/192](https://www.tcgplayer.com/product/213120)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
@@ -23,6 +23,6 @@ Unique designs: **16**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87979_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pelipper (45)](https://www.tcgplayer.com/product/87979)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87978_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pelipper (24)](https://www.tcgplayer.com/product/87978)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $0.85 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87977_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pelipper 48/106](https://www.tcgplayer.com/product/87977)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87976_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pelipper 21/107](https://www.tcgplayer.com/product/87976)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $9.94 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87976_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pelipper 21/107](https://www.tcgplayer.com/product/87976)<br>**Set:** EX Deoxys<br>**Rarity:** Rare ★<br>**Market:** $10.30 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87975_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pelipper 50/100](https://www.tcgplayer.com/product/87975)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.61 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87974_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pelipper 19/109](https://www.tcgplayer.com/product/87974)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Rare ★<br>**Market:** $1.74 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87974_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pelipper 19/109](https://www.tcgplayer.com/product/87974)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Rare ★<br>**Market:** $1.75 |

@@ -4,14 +4,14 @@ English products: **34** across **26** sets
 
 Unique designs: **33**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632932_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Muk 124/182](https://www.tcgplayer.com/product/632932)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516658_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Muk 089/165](https://www.tcgplayer.com/product/516658)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632932_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Muk 124/182](https://www.tcgplayer.com/product/632932)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516658_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Muk 089/165](https://www.tcgplayer.com/product/516658)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488015_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Muk - 127/198](https://www.tcgplayer.com/product/515431)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488015_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Muk 127/198](https://www.tcgplayer.com/product/488015)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488015_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Muk 127/198](https://www.tcgplayer.com/product/488015)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263801_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Muk 085/172](https://www.tcgplayer.com/product/263801)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219402_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Muk 101/189](https://www.tcgplayer.com/product/219402)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201174_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Alolan Muk 131/236](https://www.tcgplayer.com/product/201174)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.84 |

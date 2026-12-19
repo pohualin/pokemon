@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/219286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spikemuth 170/189](https://www.tcgplayer.com/product/219286)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/219286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spikemuth 170/189](https://www.tcgplayer.com/product/219286)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |

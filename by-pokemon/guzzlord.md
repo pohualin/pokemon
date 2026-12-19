@@ -4,11 +4,11 @@ English products: **13** across **6** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201622_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Naganadel & Guzzlord GX (Secret) 260/236](https://www.tcgplayer.com/product/201622)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $37.46 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201622_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Naganadel & Guzzlord GX (Secret) 260/236](https://www.tcgplayer.com/product/201622)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $37.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201341_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel & Guzzlord GX (Alternate Full Art) 224/236](https://www.tcgplayer.com/product/201341)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $105.77 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Naganadel & Guzzlord GX (Full Art) 223/236](https://www.tcgplayer.com/product/201340)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.76 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201208_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Naganadel & Guzzlord GX 158/236](https://www.tcgplayer.com/product/201208)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.73 |
@@ -20,4 +20,4 @@ Unique designs: **13**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/155599_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Guzzlord GX - 63a/111 063a/111](https://www.tcgplayer.com/product/155599)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $19.23 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/149135_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Guzzlord GX (Secret) 116/111](https://www.tcgplayer.com/product/149135)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.22 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149134_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Guzzlord GX (Full Art) 105/111](https://www.tcgplayer.com/product/149134)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.03 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149086_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Guzzlord GX 63/111](https://www.tcgplayer.com/product/149086)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.32 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149086_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Guzzlord GX 63/111](https://www.tcgplayer.com/product/149086)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.31 |

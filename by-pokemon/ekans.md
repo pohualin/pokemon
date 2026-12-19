@@ -4,7 +4,7 @@ English products: **18** across **17** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -13,7 +13,7 @@ Unique designs: **18**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/515955_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ekans 023/165](https://www.tcgplayer.com/product/515955)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/223025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ekans 33/73](https://www.tcgplayer.com/product/223025)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197670_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ekans (26)](https://www.tcgplayer.com/product/197670)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197669_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ekans (25)](https://www.tcgplayer.com/product/197669)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197669_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ekans (25)](https://www.tcgplayer.com/product/197669)<br>**Set:** Hidden Fates<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ekans 62/214](https://www.tcgplayer.com/product/189162)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146703_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ekans 36/73](https://www.tcgplayer.com/product/146703)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98011_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ekans 16/30](https://www.tcgplayer.com/product/98011)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.62 |

@@ -4,12 +4,12 @@ English products: **10** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shiinotic - 194/191](https://www.tcgplayer.com/product/590046)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.95 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590045_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shiinotic - 009/191](https://www.tcgplayer.com/product/590045)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shiinotic - 194/191](https://www.tcgplayer.com/product/590046)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.96 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590045_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shiinotic - 009/191](https://www.tcgplayer.com/product/590045)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219465_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shiinotic 080/189](https://www.tcgplayer.com/product/219465)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178967_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shiinotic 148/214](https://www.tcgplayer.com/product/178967)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157710_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shiinotic 93/156](https://www.tcgplayer.com/product/157710)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Rare ★<br>**Market:** $0.89 |

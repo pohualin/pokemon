@@ -4,14 +4,14 @@ English products: **14** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unfezant (Poke Ball Pattern) 073/086](https://www.tcgplayer.com/product/642765)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unfezant (Master Ball Pattern) 073/086](https://www.tcgplayer.com/product/642692)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $9.73 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unfezant (Poke Ball Pattern) 073/086](https://www.tcgplayer.com/product/642765)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unfezant (Master Ball Pattern) 073/086](https://www.tcgplayer.com/product/642692)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $9.74 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unfezant 073/086](https://www.tcgplayer.com/product/642524)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642604_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Unfezant - 150/086](https://www.tcgplayer.com/product/642604)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $22.25 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642604_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Unfezant - 150/086](https://www.tcgplayer.com/product/642604)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $22.27 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542879_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Unfezant 135/162](https://www.tcgplayer.com/product/542879)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276989_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Unfezant 063/078](https://www.tcgplayer.com/product/276989)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213245_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Unfezant 145/192](https://www.tcgplayer.com/product/213245)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.15 |

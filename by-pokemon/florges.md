@@ -4,7 +4,7 @@ English products: **11** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -16,6 +16,6 @@ Unique designs: **10**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107222_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Florges - 103/162 (Pokemon League)](https://www.tcgplayer.com/product/153307)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.69 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107222_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Florges 103/162](https://www.tcgplayer.com/product/107222)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/107223_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Florges BREAK 104/162](https://www.tcgplayer.com/product/107223)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $4.92 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/94685_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Florges EX (116 Full Art) 116/119](https://www.tcgplayer.com/product/94685)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.51 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/94685_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Florges EX (116 Full Art) 116/119](https://www.tcgplayer.com/product/94685)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.65 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94635_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Florges EX 67/119](https://www.tcgplayer.com/product/94635)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.10 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91203_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Florges 66/106](https://www.tcgplayer.com/product/91203)<br>**Set:** XY - Flashfire<br>**Rarity:** Holo Rare ★<br>**Market:** $1.37 |

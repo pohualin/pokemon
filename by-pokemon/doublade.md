@@ -4,13 +4,13 @@ English products: **19** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/685497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Doublade - 067 [Staff]](https://www.tcgplayer.com/product/685501)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $22.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/685497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Doublade - 067 [Staff]](https://www.tcgplayer.com/product/685501)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $21.77 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/685497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Doublade - 067](https://www.tcgplayer.com/product/685497)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.92 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684380_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Doublade - 098/088](https://www.tcgplayer.com/product/684380)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684380_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Doublade - 098/088](https://www.tcgplayer.com/product/684380)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684379_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Doublade - 057/088](https://www.tcgplayer.com/product/684379)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523809_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Doublade - 132/182 (Cosmos Holo)](https://www.tcgplayer.com/product/643131)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $65.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523809_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Doublade - 132/182](https://www.tcgplayer.com/product/523809)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
@@ -24,6 +24,6 @@ Unique designs: **16**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/165699_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Doublade 48/131](https://www.tcgplayer.com/product/165699)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/111602_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Doublade 61/122](https://www.tcgplayer.com/product/111602)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/98170_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Doublade (#23) 23/30](https://www.tcgplayer.com/product/98170)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98163_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Doublade (#14) 14/30](https://www.tcgplayer.com/product/98163)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $2.00 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98163_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Doublade (#14) 14/30](https://www.tcgplayer.com/product/98163)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $1.95 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/95997_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Doublade 99/160](https://www.tcgplayer.com/product/95997)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84881_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Doublade 84/146](https://www.tcgplayer.com/product/84881)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |

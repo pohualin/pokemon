@@ -4,14 +4,14 @@ English products: **14** across **8** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle (Poke Ball Pattern) 001/086](https://www.tcgplayer.com/product/642362)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle (Master Ball Pattern) 001/086](https://www.tcgplayer.com/product/642290)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.27 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642116_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sewaddle 001/086](https://www.tcgplayer.com/product/642116)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642202_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sewaddle - 087/086](https://www.tcgplayer.com/product/642202)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.00 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642202_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sewaddle - 087/086](https://www.tcgplayer.com/product/642202)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.05 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253079_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sewaddle 009/264](https://www.tcgplayer.com/product/253079)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194923_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sewaddle (7)](https://www.tcgplayer.com/product/194923)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/194922_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sewaddle (6)](https://www.tcgplayer.com/product/194922)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.25 |

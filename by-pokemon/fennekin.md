@@ -4,21 +4,21 @@ English products: **20** across **16** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin - 011/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729911)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin 011/086](https://www.tcgplayer.com/product/693484)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/709973_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fennekin -  059](https://www.tcgplayer.com/product/709973)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.32 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/694695)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.67 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080](https://www.tcgplayer.com/product/694694)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.37 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin - 011/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729911)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin 011/086](https://www.tcgplayer.com/product/693484)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/709973_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fennekin -  059](https://www.tcgplayer.com/product/709973)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.18 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/694695)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.56 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080](https://www.tcgplayer.com/product/694694)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165662_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fennekin - 15/131 (Toys R' Us Promo)](https://www.tcgplayer.com/product/558745)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $50.03 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165662_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fennekin (15)](https://www.tcgplayer.com/product/165662)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fennekin 025/195](https://www.tcgplayer.com/product/451656)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/110408_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fennekin - 3/12 003/012](https://www.tcgplayer.com/product/275059)<br>**Set:** McDonald's Promos 2016<br>**Rarity:** Promo<br>**Market:** $27.71 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/110408_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fennekin - 3/12 003/012](https://www.tcgplayer.com/product/110408)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $16.34 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232329_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Fennekin - 14/25 014/025](https://www.tcgplayer.com/product/232329)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.35 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/110408_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fennekin - 3/12 003/012](https://www.tcgplayer.com/product/110408)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $16.60 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232329_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Fennekin - 14/25 014/025](https://www.tcgplayer.com/product/232329)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.36 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85410_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fennekin XY02](https://www.tcgplayer.com/product/231456)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.32 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85410_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fennekin XY02](https://www.tcgplayer.com/product/85410)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $11.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/165661_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Fennekin (14)](https://www.tcgplayer.com/product/165661)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.34 |

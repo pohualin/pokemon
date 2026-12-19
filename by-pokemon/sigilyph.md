@@ -4,7 +4,7 @@ English products: **22** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -19,7 +19,7 @@ Unique designs: **19**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253303_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sigilyph 123/264](https://www.tcgplayer.com/product/253303)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/133796_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sigilyph - 52/124 (Cosmos Holo) 052/124](https://www.tcgplayer.com/product/234366)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $6.97 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/133796_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sigilyph - 52/124 052/124](https://www.tcgplayer.com/product/133796)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213166_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sigilyph 080/192](https://www.tcgplayer.com/product/213166)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/213166_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sigilyph 080/192](https://www.tcgplayer.com/product/213166)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178911_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sigilyph GX (Secret) 222/214](https://www.tcgplayer.com/product/178911)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.10 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/178910_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sigilyph GX (Full Art) 202/214](https://www.tcgplayer.com/product/178910)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.48 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/178909_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sigilyph GX 98/214](https://www.tcgplayer.com/product/178909)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.29 |

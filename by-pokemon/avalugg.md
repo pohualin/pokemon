@@ -4,11 +4,11 @@ English products: **10** across **7** sets
 
 Unique designs: **7**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Avalugg 024/086](https://www.tcgplayer.com/product/693448)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693448_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Avalugg 024/086](https://www.tcgplayer.com/product/693448)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272248_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hisuian Avalugg 048/189](https://www.tcgplayer.com/product/272248)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246870_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Avalugg 045/203](https://www.tcgplayer.com/product/246870)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/227707_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Avalugg - 31/106 (Pokemon League) [2nd Place] 031/106](https://www.tcgplayer.com/product/227712)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $11.19 |

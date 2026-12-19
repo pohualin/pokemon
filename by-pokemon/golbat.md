@@ -4,12 +4,12 @@ English products: **29** across **27** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Golbat - 050/086 (Pokeween 2026)](https://www.tcgplayer.com/product/722837)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.94 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Golbat 050/086](https://www.tcgplayer.com/product/693493)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Golbat - 050/086 (Pokeween 2026)](https://www.tcgplayer.com/product/722837)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.93 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693493_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Golbat 050/086](https://www.tcgplayer.com/product/693493)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632929_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Golbat 121/182](https://www.tcgplayer.com/product/632929)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560338_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golbat 028/064](https://www.tcgplayer.com/product/560338)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523784_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golbat 111/182](https://www.tcgplayer.com/product/523784)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.18 |
@@ -23,17 +23,17 @@ Unique designs: **26**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/152863_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Golbat 6/30](https://www.tcgplayer.com/product/152863)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126926_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Golbat 55/149](https://www.tcgplayer.com/product/126926)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/113689_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Golbat 31/83](https://www.tcgplayer.com/product/113689)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86508_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Koga's Golbat 046/132](https://www.tcgplayer.com/product/86508)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $5.03 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85798_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Golbat 54/135](https://www.tcgplayer.com/product/85798)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86508_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Koga's Golbat 046/132](https://www.tcgplayer.com/product/86508)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $5.06 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85798_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Golbat 54/135](https://www.tcgplayer.com/product/85798)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85797_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Golbat 30/95](https://www.tcgplayer.com/product/85797)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85796_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Golbat 50/123](https://www.tcgplayer.com/product/85796)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85796_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Golbat 50/123](https://www.tcgplayer.com/product/85796)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.49 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85795_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golbat 43/113](https://www.tcgplayer.com/product/85795)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $1.29 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85794_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Golbat 31/107](https://www.tcgplayer.com/product/85794)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $3.98 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85793_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Golbat 36/101](https://www.tcgplayer.com/product/85793)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.18 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85793_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Golbat 36/101](https://www.tcgplayer.com/product/85793)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.19 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85792_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Golbat 060/144](https://www.tcgplayer.com/product/85792)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $87.49 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85790_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Golbat 29/64](https://www.tcgplayer.com/product/85790)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $3.15 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84603_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Golbat 34/109](https://www.tcgplayer.com/product/84603)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $5.06 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84602_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dark Golbat (24)](https://www.tcgplayer.com/product/84602)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $13.60 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84601_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dark Golbat (7) 07/82](https://www.tcgplayer.com/product/84601)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $87.04 |
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83966_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Brock's Golbat 039/132](https://www.tcgplayer.com/product/83966)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $5.90 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/83966_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Brock's Golbat 039/132](https://www.tcgplayer.com/product/83966)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $6.05 |
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/44436_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Golbat 34/62](https://www.tcgplayer.com/product/44436)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $5.95 |

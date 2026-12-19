@@ -4,14 +4,14 @@ English products: **15** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Karrablast (Poke Ball Pattern) 009/086](https://www.tcgplayer.com/product/642703)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.27 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Karrablast (Master Ball Pattern) 009/086](https://www.tcgplayer.com/product/642631)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.41 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Karrablast 009/086](https://www.tcgplayer.com/product/642458)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642543_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Karrablast - 094/086](https://www.tcgplayer.com/product/642543)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.52 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Karrablast (Master Ball Pattern) 009/086](https://www.tcgplayer.com/product/642631)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.46 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642458_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Karrablast 009/086](https://www.tcgplayer.com/product/642458)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642543_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Karrablast - 094/086](https://www.tcgplayer.com/product/642543)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.42 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623436_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Karrablast 009/159](https://www.tcgplayer.com/product/623436)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263703_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Karrablast 015/172](https://www.tcgplayer.com/product/263703)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219080_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Karrablast 008/189](https://www.tcgplayer.com/product/219080)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.11 |

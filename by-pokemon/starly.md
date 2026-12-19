@@ -4,17 +4,17 @@ English products: **18** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Energy Symbol Pattern) 168/217](https://www.tcgplayer.com/product/677122)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Poke Ball) 168/217](https://www.tcgplayer.com/product/676982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly 168/217](https://www.tcgplayer.com/product/675980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Starly - 221/198](https://www.tcgplayer.com/product/490079)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Energy Symbol Pattern) 168/217](https://www.tcgplayer.com/product/677122)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Poke Ball) 168/217](https://www.tcgplayer.com/product/676982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly 168/217](https://www.tcgplayer.com/product/675980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Starly - 221/198](https://www.tcgplayer.com/product/490079)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.41 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488037_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Starly - 148/198](https://www.tcgplayer.com/product/488037)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478137_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Starly 110/159](https://www.tcgplayer.com/product/478137)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starly 117/172](https://www.tcgplayer.com/product/263842)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starly 117/172](https://www.tcgplayer.com/product/263842)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219352_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Starly 145/189](https://www.tcgplayer.com/product/219352)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149107_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Starly (15) 81/111](https://www.tcgplayer.com/product/168210)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149107_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Starly 81/111](https://www.tcgplayer.com/product/149107)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |

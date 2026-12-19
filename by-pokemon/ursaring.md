@@ -4,7 +4,7 @@ English products: **16** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -14,10 +14,10 @@ Unique designs: **16**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201294_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ursaring 172/236](https://www.tcgplayer.com/product/201294)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/107241_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ursaring 122/162](https://www.tcgplayer.com/product/107241)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90258_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ursaring (Team Plasma) 76/101](https://www.tcgplayer.com/product/90258)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90257_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ursaring RC16/RC25](https://www.tcgplayer.com/product/90257)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $9.73 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90257_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ursaring RC16/RC25](https://www.tcgplayer.com/product/90257)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $9.82 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90256_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ursaring 37/95](https://www.tcgplayer.com/product/90256)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $1.58 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/90255_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Ursaring (Prime) 89/95](https://www.tcgplayer.com/product/90255)<br>**Set:** Unleashed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $64.76 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90254_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ursaring 27/95](https://www.tcgplayer.com/product/90254)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90254_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Ursaring 27/95](https://www.tcgplayer.com/product/90254)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $1.39 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90253_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Ursaring 38/123](https://www.tcgplayer.com/product/90253)<br>**Set:** Mysterious Treasures<br>**Rarity:** Rare ★<br>**Market:** $1.60 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90252_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Ursaring 18/115](https://www.tcgplayer.com/product/90252)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $32.62 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90251_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Ursaring 110/144](https://www.tcgplayer.com/product/90251)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $28.60 |

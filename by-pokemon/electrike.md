@@ -4,13 +4,13 @@ English products: **37** across **25** sets
 
 Unique designs: **35**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704780_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electrike 023/084](https://www.tcgplayer.com/product/704780)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.60 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.55 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632885_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electrike - 075/182](https://www.tcgplayer.com/product/632885)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 2006 (Jason Klaczynski) 60/107](https://www.tcgplayer.com/product/477612)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 060/107](https://www.tcgplayer.com/product/85133)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.49 |
@@ -31,7 +31,7 @@ Unique designs: **35**
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85145_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Electrike (42)](https://www.tcgplayer.com/product/85145)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85144_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Electrike (41)](https://www.tcgplayer.com/product/85144)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85143_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Electrike (63)](https://www.tcgplayer.com/product/85143)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85142_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Electrike (62)](https://www.tcgplayer.com/product/85142)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85142_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Electrike (62)](https://www.tcgplayer.com/product/85142)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85141_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Electrike 74/127](https://www.tcgplayer.com/product/85141)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85140_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Electrike 64/100](https://www.tcgplayer.com/product/85140)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85139_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Electrike 81/123](https://www.tcgplayer.com/product/85139)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.26 |
@@ -41,7 +41,7 @@ Unique designs: **35**
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/85135_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Electrike - 048/106](https://www.tcgplayer.com/product/85135)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.86 |
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85134_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Electrike - 047/106](https://www.tcgplayer.com/product/85134)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85132_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electrike - 059/107](https://www.tcgplayer.com/product/85132)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.74 |
-| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85131_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Electrike 1/10](https://www.tcgplayer.com/product/85131)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+| ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85131_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Electrike 1/10](https://www.tcgplayer.com/product/85131)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85130_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electrike - 53/109](https://www.tcgplayer.com/product/85130)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85129_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Electrike - 52/109](https://www.tcgplayer.com/product/85129)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85128_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Electrike - 30/109](https://www.tcgplayer.com/product/85128)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $1.71 |

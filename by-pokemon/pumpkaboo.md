@@ -4,7 +4,7 @@ English products: **18** across **12** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **9**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo - 2023 (Gabriel Fernandez) 076/203](https://www.tcgplayer.com/product/541772)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.96 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo - 2022 (Andre Chiasson) 076/203](https://www.tcgplayer.com/product/485071)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $7.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo - 2022 (Ondrej Skubal) 076/203](https://www.tcgplayer.com/product/485053)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $4.27 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo - 076/203](https://www.tcgplayer.com/product/476029)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $41.91 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo - 076/203](https://www.tcgplayer.com/product/476029)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $43.01 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo 076/203](https://www.tcgplayer.com/product/283828)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.26 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246857_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pumpkaboo 076/203](https://www.tcgplayer.com/product/246857)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/230926_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pumpkaboo - 56/146 (Pokemon League) [4th Place] 056/146](https://www.tcgplayer.com/product/230930)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $8.48 |

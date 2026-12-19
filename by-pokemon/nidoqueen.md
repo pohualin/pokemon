@@ -4,13 +4,13 @@ English products: **24** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728032_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoqueen 057/103](https://www.tcgplayer.com/product/728032)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632924_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoqueen 116/182](https://www.tcgplayer.com/product/632924)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516004_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidoqueen 031/165](https://www.tcgplayer.com/product/516004)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728032_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoqueen 057/103](https://www.tcgplayer.com/product/728032)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632924_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoqueen 116/182](https://www.tcgplayer.com/product/632924)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516004_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidoqueen 031/165](https://www.tcgplayer.com/product/516004)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/87709_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoqueen - 2009 (David Cohen) 30/111](https://www.tcgplayer.com/product/479929)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.99 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/87709_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoqueen - 2009 (Jason Martinez) 30/111](https://www.tcgplayer.com/product/479927)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/87709_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoqueen 30/111](https://www.tcgplayer.com/product/87709)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $4.83 |

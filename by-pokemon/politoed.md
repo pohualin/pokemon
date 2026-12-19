@@ -4,7 +4,7 @@ English products: **13** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -18,6 +18,6 @@ Unique designs: **12**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88251_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Politoed 7/95](https://www.tcgplayer.com/product/88251)<br>**Set:** Unleashed<br>**Rarity:** Holo Rare ★<br>**Market:** $35.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88250_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Politoed 12/146](https://www.tcgplayer.com/product/88250)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $36.55 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88249_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Politoed (27)](https://www.tcgplayer.com/product/88249)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $37.97 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88248_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Politoed (25) 025/144](https://www.tcgplayer.com/product/88248)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $63.28 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88248_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Politoed (25) 025/144](https://www.tcgplayer.com/product/88248)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $67.93 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88247_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Politoed (H23)](https://www.tcgplayer.com/product/88247)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $250.00 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88246_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Politoed (8) 08/75](https://www.tcgplayer.com/product/88246)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $195.95 |

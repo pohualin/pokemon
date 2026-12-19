@@ -4,7 +4,7 @@ English products: **11** across **11** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -13,8 +13,8 @@ Unique designs: **10**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523794_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nickit 119/182](https://www.tcgplayer.com/product/523794)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272304_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nickit 103/189](https://www.tcgplayer.com/product/283831)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272304_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nickit 103/189](https://www.tcgplayer.com/product/272304)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246903_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nickit 104/203](https://www.tcgplayer.com/product/246903)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232520_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nickit 047/072](https://www.tcgplayer.com/product/232520)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246903_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nickit 104/203](https://www.tcgplayer.com/product/246903)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232520_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nickit 047/072](https://www.tcgplayer.com/product/232520)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232460_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nickit SV081/SV122](https://www.tcgplayer.com/product/232460)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.69 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/223046_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nickit 46/73](https://www.tcgplayer.com/product/223046)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219426_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nickit 112/189](https://www.tcgplayer.com/product/219426)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.18 |

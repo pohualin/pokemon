@@ -4,22 +4,22 @@ English products: **20** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dhelmise - 084 [Staff]](https://www.tcgplayer.com/product/707703)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.32 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dhelmise - 084 (Prerelease)](https://www.tcgplayer.com/product/706137)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $11.46 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704848_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dhelmise - 091/084](https://www.tcgplayer.com/product/704848)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.53 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dhelmise - 084 (Prerelease)](https://www.tcgplayer.com/product/706137)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $11.35 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704848_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dhelmise - 091/084](https://www.tcgplayer.com/product/704848)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.42 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704796_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dhelmise - 039/084](https://www.tcgplayer.com/product/704796)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654357_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dhelmise 018/132](https://www.tcgplayer.com/product/654357)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654357_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dhelmise 018/132](https://www.tcgplayer.com/product/654357)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623497_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dhelmise 070/159](https://www.tcgplayer.com/product/623497)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589917_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dhelmise 010/191](https://www.tcgplayer.com/product/589917)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542764_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dhelmise 019/162](https://www.tcgplayer.com/product/542764)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542764_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dhelmise 019/162](https://www.tcgplayer.com/product/542764)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226383_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dhelmise 019/185](https://www.tcgplayer.com/product/515649)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226383_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dhelmise 019/185](https://www.tcgplayer.com/product/226383)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dhelmise VMAX 010/072](https://www.tcgplayer.com/product/232380)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.22 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232376_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dhelmise V 009/072](https://www.tcgplayer.com/product/232376)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.66 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dhelmise VMAX 010/072](https://www.tcgplayer.com/product/232380)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.24 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232376_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dhelmise V 009/072](https://www.tcgplayer.com/product/232376)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.64 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208385_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dhelmise V (Full Art) 187/202](https://www.tcgplayer.com/product/208385)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.96 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208281_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dhelmise V 009/202](https://www.tcgplayer.com/product/208281)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/201273_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Dhelmise 98/236](https://www.tcgplayer.com/product/201273)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

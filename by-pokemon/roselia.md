@@ -4,7 +4,7 @@ English products: **17** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -13,8 +13,8 @@ Unique designs: **16**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia - 2006 (Jason Klaczynski) 42/92](https://www.tcgplayer.com/product/477928)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia 42/92](https://www.tcgplayer.com/product/88818)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roselia 014/196](https://www.tcgplayer.com/product/283881)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208269_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Roselia (003) 003/202](https://www.tcgplayer.com/product/208269)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208268_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roselia (002) 002/202](https://www.tcgplayer.com/product/208268)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208269_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Roselia (003) 003/202](https://www.tcgplayer.com/product/208269)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208268_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roselia (002) 002/202](https://www.tcgplayer.com/product/208268)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157621_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Roselia 4/156](https://www.tcgplayer.com/product/157621)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/91141_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Roselia 8/106](https://www.tcgplayer.com/product/91141)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88825_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Roselia (13)](https://www.tcgplayer.com/product/88825)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.29 |
@@ -24,4 +24,4 @@ Unique designs: **16**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88821_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Roselia 72/100](https://www.tcgplayer.com/product/88821)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88820_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Roselia 62/132](https://www.tcgplayer.com/product/88820)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.61 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88819_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Roselia 96/130](https://www.tcgplayer.com/product/88819)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.52 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88817_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Roselia 9/97](https://www.tcgplayer.com/product/88817)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $22.16 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88817_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Roselia 9/97](https://www.tcgplayer.com/product/88817)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $22.78 |

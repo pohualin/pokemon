@@ -4,12 +4,12 @@ English products: **20** across **15** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lotad 005/094](https://www.tcgplayer.com/product/662178)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lotad 035/159](https://www.tcgplayer.com/product/623462)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lotad 005/094](https://www.tcgplayer.com/product/662178)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lotad 035/159](https://www.tcgplayer.com/product/623462)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86831_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lotad (66) - 2005 (Michael Gonzalez)](https://www.tcgplayer.com/product/477547)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $22.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86831_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lotad - 66/100](https://www.tcgplayer.com/product/86831)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $2.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86834_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lotad (63) - 2005 (Michael Gonzalez)](https://www.tcgplayer.com/product/477546)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $17.93 |
@@ -21,7 +21,7 @@ Unique designs: **18**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98340_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lotad (#23) 23/30](https://www.tcgplayer.com/product/98340)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.17 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98332_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lotad (#11) 11/30](https://www.tcgplayer.com/product/98332)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.70 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/95894_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lotad 10/160](https://www.tcgplayer.com/product/95894)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.24 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86839_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lotad 29/135](https://www.tcgplayer.com/product/86839)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86839_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lotad 29/135](https://www.tcgplayer.com/product/86839)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86838_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lotad (Shiny) SH4](https://www.tcgplayer.com/product/86838)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $141.33 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86837_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lotad 81/127](https://www.tcgplayer.com/product/86837)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86836_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lotad 92/132](https://www.tcgplayer.com/product/86836)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.47 |

@@ -4,11 +4,11 @@ English products: **18** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675957_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Registeel ex 145/217](https://www.tcgplayer.com/product/675957)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675957_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Registeel ex 145/217](https://www.tcgplayer.com/product/675957)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Registeel 125/191](https://www.tcgplayer.com/product/590034)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272708_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Registeel - 108/189](https://www.tcgplayer.com/product/515448)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272708_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Registeel 108/189](https://www.tcgplayer.com/product/272708)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
@@ -18,7 +18,7 @@ Unique designs: **15**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/158032_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Registeel - 68/111 (Pokemon League) 068/111](https://www.tcgplayer.com/product/158032)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.23 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/151704_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Registeel - SM75 (Prerelease) [Staff]](https://www.tcgplayer.com/product/151705)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $74.99 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/151704_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Registeel - SM75 (Prerelease)](https://www.tcgplayer.com/product/151704)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $15.14 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/101473_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Registeel 51/98](https://www.tcgplayer.com/product/101473)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/101473_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Registeel 51/98](https://www.tcgplayer.com/product/101473)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88682_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Registeel EX (122 Full Art) 122/124](https://www.tcgplayer.com/product/88682)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $151.93 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88681_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Registeel EX 81/124](https://www.tcgplayer.com/product/88681)<br>**Set:** Dragons Exalted<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $18.41 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88680_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Registeel ex 100/106](https://www.tcgplayer.com/product/88680)<br>**Set:** EX Emerald<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $165.94 |

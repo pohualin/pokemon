@@ -4,12 +4,12 @@ English products: **10** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-19 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716437_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Volbeat 003/128](https://www.tcgplayer.com/product/716437)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volbeat 009/167](https://www.tcgplayer.com/product/550053)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716437_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Volbeat 003/128](https://www.tcgplayer.com/product/716437)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volbeat 009/167](https://www.tcgplayer.com/product/550053)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170827_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Volbeat 17/168](https://www.tcgplayer.com/product/170827)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/95901_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Volbeat 17/160](https://www.tcgplayer.com/product/95901)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90401_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Volbeat 8/146](https://www.tcgplayer.com/product/90401)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
