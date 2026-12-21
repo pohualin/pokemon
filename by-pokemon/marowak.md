@@ -4,7 +4,7 @@ English products: **27** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -17,14 +17,14 @@ Unique designs: **24**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/185987_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Marowak GX - SM187](https://www.tcgplayer.com/product/185987)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $24.93 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183842_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Marowak 64/181](https://www.tcgplayer.com/product/183842)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.39 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/165659_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Marowak 12/131](https://www.tcgplayer.com/product/165659)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $0.79 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149033_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Marowak 12/111](https://www.tcgplayer.com/product/149033)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.89 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149033_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Marowak 12/111](https://www.tcgplayer.com/product/149033)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.90 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126188_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marowak - 78/162 (Pokemon League) [4th Place] 078/162](https://www.tcgplayer.com/product/126191)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $34.40 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126188_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marowak - 78/162 (Pokemon League) [3rd Place] 078/162](https://www.tcgplayer.com/product/126190)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $18.35 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126188_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marowak - 78/162 (Pokemon League) [2nd Place] 078/162](https://www.tcgplayer.com/product/126189)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $18.55 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126188_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marowak - 78/162 (Pokemon League) [1st Place] 078/162](https://www.tcgplayer.com/product/126188)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $40.59 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/125065_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Dark Marowak - 7/109 (EX Team Rocket Returns) 007/109](https://www.tcgplayer.com/product/125065)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $14.77 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/117797_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marowak 37/124](https://www.tcgplayer.com/product/117797)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/107198_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Marowak BREAK 79/162](https://www.tcgplayer.com/product/107198)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $6.21 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/117797_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marowak 37/124](https://www.tcgplayer.com/product/117797)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/107198_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Marowak BREAK 79/162](https://www.tcgplayer.com/product/107198)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $6.18 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/107197_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Marowak 78/162](https://www.tcgplayer.com/product/107197)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87230_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Marowak (Delta Species) 10/113](https://www.tcgplayer.com/product/87230)<br>**Set:** EX Delta Species<br>**Rarity:** Holo Rare ★<br>**Market:** $54.42 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87229_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Marowak 61/124](https://www.tcgplayer.com/product/87229)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $3.47 |

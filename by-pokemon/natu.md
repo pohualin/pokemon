@@ -4,16 +4,16 @@ English products: **20** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/535993_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Natu - 025/091](https://www.tcgplayer.com/product/535993)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534642_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Natu - 151/091](https://www.tcgplayer.com/product/534642)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.75 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534642_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Natu - 151/091](https://www.tcgplayer.com/product/534642)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.79 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523707_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Natu 071/182](https://www.tcgplayer.com/product/523707)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Natu 032/078](https://www.tcgplayer.com/product/276966)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Natu 032/078](https://www.tcgplayer.com/product/276966)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213162_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Natu 076/192](https://www.tcgplayer.com/product/213162)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201253_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Natu 78/236](https://www.tcgplayer.com/product/201253)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201253_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Natu 78/236](https://www.tcgplayer.com/product/201253)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178898_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Natu 87/214](https://www.tcgplayer.com/product/178898)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/125152_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Natu 69](https://www.tcgplayer.com/product/125152)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98064_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Natu (28 Delta) 28/108](https://www.tcgplayer.com/product/98064)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.39 |

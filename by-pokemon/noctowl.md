@@ -4,21 +4,21 @@ English products: **25** across **21** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567341_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noctowl - 115/142 (Cosmos Holo)](https://www.tcgplayer.com/product/703838)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567341_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noctowl - 115/142 (Cosmos Holo)](https://www.tcgplayer.com/product/703838)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567341_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noctowl - 115/142](https://www.tcgplayer.com/product/619149)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567341_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noctowl 115/142](https://www.tcgplayer.com/product/567341)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567341_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Noctowl 115/142](https://www.tcgplayer.com/product/567341)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610433_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noctowl (Master Ball Pattern) 078/131](https://www.tcgplayer.com/product/610693)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $7.92 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610433_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noctowl (Poke Ball Pattern) 078/131](https://www.tcgplayer.com/product/610592)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610433_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noctowl 078/131](https://www.tcgplayer.com/product/610433)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610433_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noctowl (Poke Ball Pattern) 078/131](https://www.tcgplayer.com/product/610592)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610433_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Noctowl 078/131](https://www.tcgplayer.com/product/610433)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542871_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Noctowl - 127 (Cosmos Holo) 127/162](https://www.tcgplayer.com/product/595476)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.62 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542871_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Noctowl 127/162](https://www.tcgplayer.com/product/542871)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/578811_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noctowl - 141 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/578812)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $20.24 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/578811_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noctowl - 141](https://www.tcgplayer.com/product/578811)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.20 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272356_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Noctowl 121/189](https://www.tcgplayer.com/product/272356)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/578811_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noctowl - 141 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/578812)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $20.22 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/578811_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Noctowl - 141](https://www.tcgplayer.com/product/578811)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.17 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272356_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Noctowl 121/189](https://www.tcgplayer.com/product/272356)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/214238_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Noctowl - SWSH027](https://www.tcgplayer.com/product/214238)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.53 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208463_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Noctowl 144/202](https://www.tcgplayer.com/product/208463)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/195166_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Noctowl 166/236](https://www.tcgplayer.com/product/195166)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |

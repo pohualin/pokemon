@@ -4,7 +4,7 @@ English products: **15** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -22,4 +22,4 @@ Unique designs: **11**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232366_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sizzlipede SV018/SV122](https://www.tcgplayer.com/product/232366)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.18 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/223004_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sizzlipede 09/73](https://www.tcgplayer.com/product/223004)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/208316_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sizzlipede (038) 038/202](https://www.tcgplayer.com/product/208316)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208315_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sizzlipede (037) 037/202](https://www.tcgplayer.com/product/208315)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/208315_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sizzlipede (037) 037/202](https://www.tcgplayer.com/product/208315)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |

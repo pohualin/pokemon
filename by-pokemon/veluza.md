@@ -4,7 +4,7 @@ English products: **6** across **5** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -13,4 +13,4 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534516_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Veluza - 125/091](https://www.tcgplayer.com/product/534516)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.36 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523873_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Veluza - 192/182](https://www.tcgplayer.com/product/523873)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523664_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Veluza - 054/182](https://www.tcgplayer.com/product/523664)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497467_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Veluza - 056/193](https://www.tcgplayer.com/product/497467)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497467_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Veluza - 056/193](https://www.tcgplayer.com/product/497467)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.23 |

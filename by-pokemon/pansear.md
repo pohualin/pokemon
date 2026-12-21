@@ -4,7 +4,7 @@ English products: **20** across **17** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -27,4 +27,4 @@ Unique designs: **18**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87943_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pansear 15/99](https://www.tcgplayer.com/product/87943)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87942_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pansear 16/101](https://www.tcgplayer.com/product/87942)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87941_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Pansear 18/98](https://www.tcgplayer.com/product/87941)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87940_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pansear 21/114](https://www.tcgplayer.com/product/87940)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87940_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Pansear 21/114](https://www.tcgplayer.com/product/87940)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.27 |

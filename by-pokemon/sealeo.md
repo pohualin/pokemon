@@ -4,7 +4,7 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -17,7 +17,7 @@ Unique designs: **14**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89797_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Aqua's Sealeo - 31/95](https://www.tcgplayer.com/product/89797)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89796_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Aqua's Sealeo - 16/95](https://www.tcgplayer.com/product/89796)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $1.73 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89034_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sealeo 30/124](https://www.tcgplayer.com/product/89034)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89033_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sealeo 77/111](https://www.tcgplayer.com/product/89033)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.52 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89033_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sealeo 77/111](https://www.tcgplayer.com/product/89033)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.53 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89032_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sealeo 62/123](https://www.tcgplayer.com/product/89032)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89031_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sealeo 37/108](https://www.tcgplayer.com/product/89031)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.66 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89030_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sealeo 43/92](https://www.tcgplayer.com/product/89030)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |

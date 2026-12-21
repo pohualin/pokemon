@@ -4,13 +4,13 @@ English products: **16** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632959_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swellow 157/182](https://www.tcgplayer.com/product/632959)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226590_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swellow 134/185](https://www.tcgplayer.com/product/226590)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131317_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swellow - 72/108 (XY Roaring Skies) 072/108](https://www.tcgplayer.com/product/131317)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.05 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131317_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swellow - 72/108 (XY Roaring Skies) 072/108](https://www.tcgplayer.com/product/131317)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131022_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swellow 104/145](https://www.tcgplayer.com/product/131022)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/125156_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swellow 46](https://www.tcgplayer.com/product/125156)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $0.85 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98108_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swellow (72 Delta) 72/108](https://www.tcgplayer.com/product/98108)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $2.33 |

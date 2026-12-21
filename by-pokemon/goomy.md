@@ -4,11 +4,11 @@ English products: **9** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693496_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goomy 066/086](https://www.tcgplayer.com/product/693496)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693496_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goomy 066/086](https://www.tcgplayer.com/product/693496)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284053_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Goomy 132/196](https://www.tcgplayer.com/product/284053)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253353_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goomy 195/264](https://www.tcgplayer.com/product/253353)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165752_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goomy (92)](https://www.tcgplayer.com/product/165752)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.27 |

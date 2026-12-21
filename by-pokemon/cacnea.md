@@ -4,7 +4,7 @@ English products: **18** across **17** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -15,8 +15,8 @@ Unique designs: **18**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232355_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cacnea 004/072](https://www.tcgplayer.com/product/232355)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170829_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cacnea 19/168](https://www.tcgplayer.com/product/170829)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149026_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cacnea 5/111](https://www.tcgplayer.com/product/149026)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107123_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cacnea 4/162](https://www.tcgplayer.com/product/107123)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.71 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89774_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Aqua's Cacnea - 24/95](https://www.tcgplayer.com/product/89774)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $3.06 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107123_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cacnea 4/162](https://www.tcgplayer.com/product/107123)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.70 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89774_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Team Aqua's Cacnea - 24/95](https://www.tcgplayer.com/product/89774)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $3.07 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84077_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cacnea 9/116](https://www.tcgplayer.com/product/84077)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84076_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cacnea 67/127](https://www.tcgplayer.com/product/84076)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84075_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cacnea 62/106](https://www.tcgplayer.com/product/84075)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.34 |

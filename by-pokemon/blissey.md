@@ -4,16 +4,16 @@ English products: **32** across **22** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blissey ex (Twilight Masquerade Stamped) 134/167](https://www.tcgplayer.com/product/664088)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.89 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blissey ex - 134/167](https://www.tcgplayer.com/product/648323)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.42 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blissey ex - 134/167](https://www.tcgplayer.com/product/550178)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550245_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blissey ex - 201/167](https://www.tcgplayer.com/product/550245)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.03 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516523_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blissey 012/015](https://www.tcgplayer.com/product/516523)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.32 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488033_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blissey 145/198](https://www.tcgplayer.com/product/488033)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blissey ex - 134/167](https://www.tcgplayer.com/product/648323)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.41 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Blissey ex - 134/167](https://www.tcgplayer.com/product/550178)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550245_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Blissey ex - 201/167](https://www.tcgplayer.com/product/550245)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.97 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516523_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Blissey 012/015](https://www.tcgplayer.com/product/516523)<br>**Set:** McDonald's Promos 2023<br>**Rarity:** Promo<br>**Market:** $0.34 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488033_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Blissey 145/198](https://www.tcgplayer.com/product/488033)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83924_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blissey - 2011 (Ross Cawthon) 106/123](https://www.tcgplayer.com/product/480357)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $16.50 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83924_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Blissey (Prime) 106/123](https://www.tcgplayer.com/product/83924)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $85.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Blissey - 2008 (Paul Atanassov) 5/123](https://www.tcgplayer.com/product/479751)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.77 |
@@ -23,7 +23,7 @@ Unique designs: **25**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/452037_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Blissey V TG22/TG30](https://www.tcgplayer.com/product/452037)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.46 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276967_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Blissey - 052/078 (Cosmos Holo)](https://www.tcgplayer.com/product/279928)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.59 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/276967_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Blissey 052/078](https://www.tcgplayer.com/product/276967)<br>**Set:** Pokemon GO<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253297_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Blissey 203/264](https://www.tcgplayer.com/product/253297)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253297_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Blissey 203/264](https://www.tcgplayer.com/product/253297)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241798_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Blissey V (Alternate Full Art) 183/198](https://www.tcgplayer.com/product/241798)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.22 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/241797_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Blissey V (Full Art) 182/198](https://www.tcgplayer.com/product/241797)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.94 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178974_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Blissey - 153/214 (Cosmos Holo)](https://www.tcgplayer.com/product/220115)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.05 |

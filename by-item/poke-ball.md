@@ -6,11 +6,11 @@ Unique designs: **19**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Ball 080/088](https://www.tcgplayer.com/product/684321)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Ball 080/088](https://www.tcgplayer.com/product/684321)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/528018_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poke Ball (CLB) 023/034](https://www.tcgplayer.com/product/528018)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.26 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poke Ball (CLC) 021/034](https://www.tcgplayer.com/product/527958)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poke Ball (CLV) 021/034](https://www.tcgplayer.com/product/527910)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.27 |

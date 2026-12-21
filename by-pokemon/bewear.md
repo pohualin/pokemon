@@ -4,12 +4,12 @@ English products: **16** across **13** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bewear 112/132](https://www.tcgplayer.com/product/654451)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560390_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bewear - 079/064](https://www.tcgplayer.com/product/560390)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.44 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bewear 112/132](https://www.tcgplayer.com/product/654451)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560390_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bewear - 079/064](https://www.tcgplayer.com/product/560390)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.63 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560364_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bewear - 053/064](https://www.tcgplayer.com/product/560364)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/281504_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bewear - 12/15 012/015](https://www.tcgplayer.com/product/281504)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253365_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bewear 151/264](https://www.tcgplayer.com/product/253365)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
@@ -20,7 +20,7 @@ Unique designs: **15**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149079_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bewear 56/111](https://www.tcgplayer.com/product/149079)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.46 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/139090_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bewear - SM49 (Prerelease) [Staff]](https://www.tcgplayer.com/product/139091)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $31.85 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/139090_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bewear - SM49 (Prerelease)](https://www.tcgplayer.com/product/139090)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $16.74 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/138607_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bewear 111/147](https://www.tcgplayer.com/product/138607)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/138607_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bewear 111/147](https://www.tcgplayer.com/product/138607)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/132240_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bewear GX - SM34](https://www.tcgplayer.com/product/132240)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.75 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/131031_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bewear 113/145](https://www.tcgplayer.com/product/131031)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/126984_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Bewear 112/149](https://www.tcgplayer.com/product/126984)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/126984_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Bewear 112/149](https://www.tcgplayer.com/product/126984)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.18 |

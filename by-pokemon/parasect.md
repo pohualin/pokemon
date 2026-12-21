@@ -4,11 +4,11 @@ English products: **18** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parasect 005/159](https://www.tcgplayer.com/product/623432)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parasect 005/159](https://www.tcgplayer.com/product/623432)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/527887_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Parasect 005/034](https://www.tcgplayer.com/product/527887)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.05 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516170_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Parasect 047/165](https://www.tcgplayer.com/product/516170)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284253_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Parasect TG01/TG30](https://www.tcgplayer.com/product/284253)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.28 |
@@ -19,7 +19,7 @@ Unique designs: **18**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113665_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Parasect 7/83](https://www.tcgplayer.com/product/113665)<br>**Set:** Generations<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/107121_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Parasect 2/162](https://www.tcgplayer.com/product/107121)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87960_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Parasect 48/123](https://www.tcgplayer.com/product/87960)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $1.94 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87959_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Parasect 38](https://www.tcgplayer.com/product/87959)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.59 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87959_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Parasect 38](https://www.tcgplayer.com/product/87959)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.58 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87958_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Parasect 58/123](https://www.tcgplayer.com/product/87958)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87957_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Parasect 43/112](https://www.tcgplayer.com/product/87957)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $15.41 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87955_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Parasect 35/64](https://www.tcgplayer.com/product/87955)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $5.01 |

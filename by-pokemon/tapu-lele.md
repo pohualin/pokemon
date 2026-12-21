@@ -4,11 +4,11 @@ English products: **20** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590072_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Lele 092/191](https://www.tcgplayer.com/product/590072)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590072_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Lele 092/191](https://www.tcgplayer.com/product/590072)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX - 2018 (Robin Schulz) 60/145](https://www.tcgplayer.com/product/482024)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX - 2018 (Magnus Pedersen) 60/145](https://www.tcgplayer.com/product/482023)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX - 2018 (Pedro Eugenio Torres) 60/145](https://www.tcgplayer.com/product/482022)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.24 |
@@ -16,9 +16,9 @@ Unique designs: **11**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX - 2017 (Diego Cassiraga) 60/145](https://www.tcgplayer.com/product/481916)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.49 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX - 2017 (Zachary Bokhari) 60/145](https://www.tcgplayer.com/product/481915)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.43 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX - 2017 (Naoto Suzuki) 60/145](https://www.tcgplayer.com/product/481914)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.62 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX 60/145](https://www.tcgplayer.com/product/250342)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.77 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX 60/145](https://www.tcgplayer.com/product/130968)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Lele 064/159](https://www.tcgplayer.com/product/478183)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.39 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX 60/145](https://www.tcgplayer.com/product/250342)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $4.72 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/130968_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Lele GX 60/145](https://www.tcgplayer.com/product/130968)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.24 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Lele 064/159](https://www.tcgplayer.com/product/478183)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.45 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197848_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tapu Lele GX SV94/SV94](https://www.tcgplayer.com/product/197848)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $20.32 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/179367_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tapu Lele GX - 60a/145 060a/145](https://www.tcgplayer.com/product/179367)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $7.34 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178971_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tapu Lele 150/214](https://www.tcgplayer.com/product/178971)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $2.27 |

@@ -6,11 +6,11 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bianca - 2014 (Michikazu Tsuda) 109/113](https://www.tcgplayer.com/product/480819)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.96 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bianca - 2014 (Michikazu Tsuda) 109/113](https://www.tcgplayer.com/product/480819)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bianca - 109/113 (Pokemon League)](https://www.tcgplayer.com/product/126175)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.09 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83815_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bianca 109/113](https://www.tcgplayer.com/product/83815)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83814_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bianca - 2013 (Yugo Sato) 90/98](https://www.tcgplayer.com/product/480666)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |

@@ -4,14 +4,14 @@ English products: **18** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662165_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Granbull 038/094](https://www.tcgplayer.com/product/662165)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509860_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Granbull 088/197](https://www.tcgplayer.com/product/509860)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263878_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Granbull V (Full Art) 159/172](https://www.tcgplayer.com/product/263878)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.53 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263773_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Granbull V 057/172](https://www.tcgplayer.com/product/263773)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.89 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263878_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Granbull V (Full Art) 159/172](https://www.tcgplayer.com/product/263878)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.56 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263773_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Granbull V 057/172](https://www.tcgplayer.com/product/263773)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.88 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253282_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Granbull 116/264](https://www.tcgplayer.com/product/253282)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219446_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Granbull 071/189](https://www.tcgplayer.com/product/219446)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178957_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Granbull 138/214](https://www.tcgplayer.com/product/178957)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.57 |

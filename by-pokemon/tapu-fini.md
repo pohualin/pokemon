@@ -4,13 +4,13 @@ English products: **12** across **8** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/194976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Fini - 2019 (Haruki Miyamoto) 53/236](https://www.tcgplayer.com/product/482114)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.69 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/194976_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tapu Fini 53/236](https://www.tcgplayer.com/product/194976)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.82 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241693_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Fini 040/198](https://www.tcgplayer.com/product/241693)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.44 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241693_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tapu Fini 040/198](https://www.tcgplayer.com/product/241693)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.43 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/196718_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Fini - SM203 (Prerelease) [Staff]](https://www.tcgplayer.com/product/199611)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $49.44 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/196718_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tapu Fini - SM203 (Prerelease)](https://www.tcgplayer.com/product/196718)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.57 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197846_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tapu Fini GX SV92/SV94](https://www.tcgplayer.com/product/197846)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $20.85 |

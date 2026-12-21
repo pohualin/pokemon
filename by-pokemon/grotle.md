@@ -4,14 +4,14 @@ English products: **11** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542885_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grotle - 164/162](https://www.tcgplayer.com/product/542885)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.80 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542669_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grotle - 011/162](https://www.tcgplayer.com/product/542669)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542669_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grotle - 011/162](https://www.tcgplayer.com/product/542669)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grotle - 007/172](https://www.tcgplayer.com/product/489316)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grotle 007/172](https://www.tcgplayer.com/product/263592)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grotle 007/172](https://www.tcgplayer.com/product/263592)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157625_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grotle 8/156](https://www.tcgplayer.com/product/157625)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/155608_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grotle - 49/130 [Diamond & Pearl] 049/130](https://www.tcgplayer.com/product/155608)<br>**Set:** Burger King Promos<br>**Rarity:** Promo<br>**Market:** $22.90 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85920_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Grotle 2/135](https://www.tcgplayer.com/product/85920)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |

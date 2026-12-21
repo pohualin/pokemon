@@ -4,19 +4,19 @@ English products: **18** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Piloswine 024/094](https://www.tcgplayer.com/product/662213)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623505_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Piloswine 078/159](https://www.tcgplayer.com/product/623505)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Piloswine 024/094](https://www.tcgplayer.com/product/662213)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623505_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Piloswine 078/159](https://www.tcgplayer.com/product/623505)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272232_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Piloswine 032/189](https://www.tcgplayer.com/product/272232)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213016)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease)](https://www.tcgplayer.com/product/213015)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $16.74 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine 46/100](https://www.tcgplayer.com/product/88119)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/149041_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Piloswine 20/111](https://www.tcgplayer.com/product/149041)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107200_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Piloswine 81/162](https://www.tcgplayer.com/product/107200)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88121_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Piloswine 27/135](https://www.tcgplayer.com/product/88121)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88121_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Piloswine 27/135](https://www.tcgplayer.com/product/88121)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88120_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Piloswine 48/102](https://www.tcgplayer.com/product/88120)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88118_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Piloswine 69/146](https://www.tcgplayer.com/product/88118)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Piloswine 13/109](https://www.tcgplayer.com/product/88117)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $34.33 |

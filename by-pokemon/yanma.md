@@ -4,13 +4,13 @@ English products: **23** across **19** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632983_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanma - 183/182](https://www.tcgplayer.com/product/632983)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.48 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632983_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanma - 183/182](https://www.tcgplayer.com/product/632983)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.68 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632830_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanma - 002/182](https://www.tcgplayer.com/product/632830)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/627706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanma - 185 (Cosmos Holo)](https://www.tcgplayer.com/product/627706)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.35 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/627706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanma - 185 (Cosmos Holo)](https://www.tcgplayer.com/product/627706)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.36 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94136_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanma - 2016 (Jesper Eriksen) 3/119](https://www.tcgplayer.com/product/481821)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94136_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanma 3/119](https://www.tcgplayer.com/product/94136)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanma - 2011 (Gustavo Wada) 84/102](https://www.tcgplayer.com/product/480524)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.43 |
@@ -27,7 +27,7 @@ Unique designs: **21**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90686_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Yanma 88](https://www.tcgplayer.com/product/90686)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/90685_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Yanma 128/146](https://www.tcgplayer.com/product/90685)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90684_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Yanma 50/115](https://www.tcgplayer.com/product/90684)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90683_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Yanma 28/109](https://www.tcgplayer.com/product/90683)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $18.68 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90682_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Yanma 116/144](https://www.tcgplayer.com/product/90682)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $17.79 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90683_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Yanma 28/109](https://www.tcgplayer.com/product/90683)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $20.02 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90682_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Yanma 116/144](https://www.tcgplayer.com/product/90682)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $18.62 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90681_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Yanma (36)](https://www.tcgplayer.com/product/90681)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $14.72 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90680_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Yanma (17)](https://www.tcgplayer.com/product/90680)<br>**Set:** Neo Discovery<br>**Rarity:** Holo Rare ★<br>**Market:** $169.99 |

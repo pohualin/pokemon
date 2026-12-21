@@ -4,17 +4,17 @@ English products: **18** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451645_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Radiant Tsareena - 2023 (Gabriel Fernandez) 016/195](https://www.tcgplayer.com/product/541773)<br>**Set:** World Championship Decks<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.95 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451645_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Radiant Tsareena - 2023 (Gabriel Fernandez) 016/195](https://www.tcgplayer.com/product/541773)<br>**Set:** World Championship Decks<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.92 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451645_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Radiant Tsareena - 016/195](https://www.tcgplayer.com/product/513811)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Radiant Rare ★<br>**Market:** $19.31 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451645_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Radiant Tsareena 016/195](https://www.tcgplayer.com/product/451645)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.58 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523901_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tsareena ex - 220/182](https://www.tcgplayer.com/product/523901)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.71 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451645_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Radiant Tsareena 016/195](https://www.tcgplayer.com/product/451645)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Radiant Rare ★<br>**Market:** $0.59 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523901_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tsareena ex - 220/182](https://www.tcgplayer.com/product/523901)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.86 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523655_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tsareena ex - 046/182](https://www.tcgplayer.com/product/523655)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509751_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tsareena 018/197](https://www.tcgplayer.com/product/509751)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253139_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tsareena V (Full Art) 246/264](https://www.tcgplayer.com/product/253139)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.60 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253139_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tsareena V (Full Art) 246/264](https://www.tcgplayer.com/product/253139)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.61 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253109_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tsareena V 021/264](https://www.tcgplayer.com/product/253109)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241664_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tsareena 015/198](https://www.tcgplayer.com/product/241664)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219229_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tsareena 016/189](https://www.tcgplayer.com/product/219229)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.25 |

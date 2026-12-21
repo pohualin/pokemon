@@ -4,13 +4,13 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716509_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Igglybuff 120/128](https://www.tcgplayer.com/product/716509)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716509_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Igglybuff 120/128](https://www.tcgplayer.com/product/716509)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226129_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togepi & Cleffa & Igglybuff GX - 143a/236](https://www.tcgplayer.com/product/226129)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $293.37 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201290_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Igglybuff 168/236](https://www.tcgplayer.com/product/201290)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $2.32 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201290_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Igglybuff 168/236](https://www.tcgplayer.com/product/201290)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $2.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/200353_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togepi & Cleffa & Igglybuff GX 143/236](https://www.tcgplayer.com/product/200353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86263_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Igglybuff 44/123](https://www.tcgplayer.com/product/86263)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $8.66 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/86262_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Igglybuff 70/106](https://www.tcgplayer.com/product/86262)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $11.55 |

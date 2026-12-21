@@ -4,11 +4,11 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516660_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cloyster 091/165](https://www.tcgplayer.com/product/516660)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516660_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cloyster 091/165](https://www.tcgplayer.com/product/516660)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253182_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cloyster 051/264](https://www.tcgplayer.com/product/253182)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cloyster 041/202](https://www.tcgplayer.com/product/208340)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126905_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cloyster 34/149](https://www.tcgplayer.com/product/126905)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.20 |

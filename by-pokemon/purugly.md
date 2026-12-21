@@ -4,7 +4,7 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,6 +16,6 @@ Unique designs: **11**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/118825_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Purugly (24)](https://www.tcgplayer.com/product/118825)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/118824_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Purugly (19)](https://www.tcgplayer.com/product/118824)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/111627_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Purugly 94/122](https://www.tcgplayer.com/product/111627)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88466_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Purugly G 88/127](https://www.tcgplayer.com/product/88466)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.78 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88466_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Purugly G 88/127](https://www.tcgplayer.com/product/88466)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.79 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88465_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Purugly 50/106](https://www.tcgplayer.com/product/88465)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.49 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88464_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Purugly 36/130](https://www.tcgplayer.com/product/88464)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $3.41 |

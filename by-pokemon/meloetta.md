@@ -4,14 +4,14 @@ English products: **22** across **15** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662194_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meloetta 040/094](https://www.tcgplayer.com/product/662194)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662194_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Meloetta 040/094](https://www.tcgplayer.com/product/662194)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/659231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Meloetta - 026](https://www.tcgplayer.com/product/659231)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.60 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642619_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Meloetta ex - 167/086](https://www.tcgplayer.com/product/642619)<br>**Set:** SV: Black Bolt<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $27.62 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642611_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Meloetta ex - 159/086](https://www.tcgplayer.com/product/642611)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.20 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642611_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Meloetta ex - 159/086](https://www.tcgplayer.com/product/642611)<br>**Set:** SV: Black Bolt<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642496_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Meloetta ex 044/086](https://www.tcgplayer.com/product/642496)<br>**Set:** SV: Black Bolt<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253308_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Meloetta - 2023 (Vance Kelley) 124/264](https://www.tcgplayer.com/product/541812)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.82 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253308_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Meloetta - 124/264](https://www.tcgplayer.com/product/489323)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.55 |

@@ -4,7 +4,7 @@ English products: **7** across **5** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -13,5 +13,5 @@ Unique designs: **6**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567292_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fidough 066/142](https://www.tcgplayer.com/product/567292)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/536070_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fidough - 069](https://www.tcgplayer.com/product/536070)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.72 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487969_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fidough - 098/198](https://www.tcgplayer.com/product/487969)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487968_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fidough - 097/198](https://www.tcgplayer.com/product/487968)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487086_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fidough - 213/198](https://www.tcgplayer.com/product/487086)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.43 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487968_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fidough - 097/198](https://www.tcgplayer.com/product/487968)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487086_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fidough - 213/198](https://www.tcgplayer.com/product/487086)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $24.62 |

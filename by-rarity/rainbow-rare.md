@@ -4,14 +4,14 @@ English products: **36** across **3** sets
 
 Unique designs: **36**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/201641_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Volcarona GX (Secret)](https://www.tcgplayer.com/product/201641)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $21.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/201623_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silvally GX (Secret)](https://www.tcgplayer.com/product/201623)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $29.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201622_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Naganadel & Guzzlord GX (Secret)](https://www.tcgplayer.com/product/201622)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $37.19 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201620_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram & Zekrom GX (Secret)](https://www.tcgplayer.com/product/201620)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $225.26 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201620_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Reshiram & Zekrom GX (Secret)](https://www.tcgplayer.com/product/201620)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $222.33 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201619_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Persian GX (Secret)](https://www.tcgplayer.com/product/201619)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $14.22 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201617_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Flygon GX (Secret)](https://www.tcgplayer.com/product/201617)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $37.29 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201615_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Oricorio GX (Secret)](https://www.tcgplayer.com/product/201615)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $22.06 |
@@ -22,7 +22,7 @@ Unique designs: **36**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/201609_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Venusaur & Snivy GX (Secret)](https://www.tcgplayer.com/product/201609)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $83.99 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/201360_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Arceus & Dialga & Palkia GX (Secret)](https://www.tcgplayer.com/product/201360)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $112.10 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/201287_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Mega Lopunny & Jigglypuff GX (Secret)](https://www.tcgplayer.com/product/201287)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $95.55 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/170938_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rayquaza GX (Secret)](https://www.tcgplayer.com/product/170938)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $381.57 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/170938_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rayquaza GX (Secret)](https://www.tcgplayer.com/product/170938)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $328.50 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/170929_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Stakataka GX (Secret)](https://www.tcgplayer.com/product/170929)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $23.64 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/170915_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Banette GX (Secret)](https://www.tcgplayer.com/product/170915)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $52.98 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/170914_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Scizor GX (Secret)](https://www.tcgplayer.com/product/170914)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $93.00 |

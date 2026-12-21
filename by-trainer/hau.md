@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -28,6 +28,6 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/152841_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hau (#23) (Alolan Raichu Half-Deck) 23/30](https://www.tcgplayer.com/product/152843)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/152841_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hau (#23) (Lycanroc Half-Deck) 23/30](https://www.tcgplayer.com/product/152841)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/152840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hau (#19) (Alolan Raichu Half-Deck) 19/30](https://www.tcgplayer.com/product/152842)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/152840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hau (#19) (Lycanroc Half-Deck) 19/30](https://www.tcgplayer.com/product/152840)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.04 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/152840_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hau (#19) (Lycanroc Half-Deck) 19/30](https://www.tcgplayer.com/product/152840)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/146728_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hau 61/73](https://www.tcgplayer.com/product/146728)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hau (Full Art) 144/145](https://www.tcgplayer.com/product/131052)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.07 |

@@ -4,7 +4,7 @@ English products: **19** across **18** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,10 +16,10 @@ Unique designs: **17**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88326_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon2 - 49/106 (Prerelease) [Staff]](https://www.tcgplayer.com/product/232871)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $252.45 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88326_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon2 - 49/106 (Prerelease)](https://www.tcgplayer.com/product/232870)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $47.84 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88326_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon2 49/106](https://www.tcgplayer.com/product/88326)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $2.33 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189258_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon2 156/214](https://www.tcgplayer.com/product/189258)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189258_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon2 156/214](https://www.tcgplayer.com/product/189258)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138600_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Porygon2 104/147](https://www.tcgplayer.com/product/138600)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/101487_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Porygon2 65/98](https://www.tcgplayer.com/product/101487)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88329_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Porygon2 73/101](https://www.tcgplayer.com/product/88329)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88329_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Porygon2 73/101](https://www.tcgplayer.com/product/88329)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88328_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon2 - HGSS23](https://www.tcgplayer.com/product/88328)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $21.90 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88327_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Porygon2 49/102](https://www.tcgplayer.com/product/88327)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $0.88 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88325_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Porygon2 25/113](https://www.tcgplayer.com/product/88325)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $3.62 |

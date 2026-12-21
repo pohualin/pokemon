@@ -4,15 +4,15 @@ English products: **11** across **7** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roggenrola (Poke Ball Pattern) 046/086](https://www.tcgplayer.com/product/642400)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roggenrola (Master Ball Pattern) 046/086](https://www.tcgplayer.com/product/642328)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roggenrola (Poke Ball Pattern) 046/086](https://www.tcgplayer.com/product/642400)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roggenrola (Master Ball Pattern) 046/086](https://www.tcgplayer.com/product/642328)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.10 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roggenrola 046/086](https://www.tcgplayer.com/product/642158)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642240_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roggenrola - 127/086](https://www.tcgplayer.com/product/642240)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.80 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246883_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roggenrola 086/203](https://www.tcgplayer.com/product/246883)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642240_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roggenrola - 127/086](https://www.tcgplayer.com/product/642240)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.64 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246883_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roggenrola 086/203](https://www.tcgplayer.com/product/246883)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/173092_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roggenrola - 49/98 (Cracked Ice Holo) 049/098](https://www.tcgplayer.com/product/173092)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $9.03 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/126940_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Roggenrola 69/149](https://www.tcgplayer.com/product/126940)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94506_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roggenrola 48/119](https://www.tcgplayer.com/product/94506)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.29 |

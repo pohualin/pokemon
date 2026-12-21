@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-17 02:03
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -34,7 +34,7 @@ Unique designs: **8**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/199311_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Champions Festival (2015 Quarter Finalist) XY91](https://www.tcgplayer.com/product/199317)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/199311_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Champions Festival (2015 Top Sixteen) XY91](https://www.tcgplayer.com/product/199315)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/199311_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Champions Festival (2015 Top Thirty-Two) XY91](https://www.tcgplayer.com/product/199314)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/199311_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Champions Festival (2015) [Staff] XY91](https://www.tcgplayer.com/product/199312)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $422.50 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/199311_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Champions Festival (2015) [Staff] XY91](https://www.tcgplayer.com/product/199312)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $370.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/199311_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Champions Festival (2015) XY91](https://www.tcgplayer.com/product/199311)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019) [Champion]](https://www.tcgplayer.com/product/198367)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/198360_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Champions Festival - SM231 (World Championships 2019) [Finalist]](https://www.tcgplayer.com/product/198366)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
@@ -53,7 +53,7 @@ Unique designs: **8**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017)](https://www.tcgplayer.com/product/179429)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/179428_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Champions Festival - SM78 (World Championships 2017) [Staff]](https://www.tcgplayer.com/product/179428)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Champion]](https://www.tcgplayer.com/product/97089)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Staff]](https://www.tcgplayer.com/product/96572)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $475.00 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Staff]](https://www.tcgplayer.com/product/96572)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Finalist]](https://www.tcgplayer.com/product/96571)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Semi-Finalist]](https://www.tcgplayer.com/product/96570)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84162_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Champions Festival - BW95 (Worlds 13) [Quarter-Finalist]](https://www.tcgplayer.com/product/96569)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** — |
@@ -65,6 +65,6 @@ Unique designs: **8**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Finalist)](https://www.tcgplayer.com/product/96483)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Semi-Finalist)](https://www.tcgplayer.com/product/96482)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Quarter Finalist)](https://www.tcgplayer.com/product/96481)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Top Sixteen)](https://www.tcgplayer.com/product/96480)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $0.22 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Top Sixteen)](https://www.tcgplayer.com/product/96480)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $0.25 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Top Thirty-Two)](https://www.tcgplayer.com/product/96479)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014)](https://www.tcgplayer.com/product/96390)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $200.00 |

@@ -4,12 +4,12 @@ English products: **20** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/686275_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Makuhita - 068](https://www.tcgplayer.com/product/686275)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654411_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Makuhita 072/132](https://www.tcgplayer.com/product/654411)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/686275_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Makuhita - 068](https://www.tcgplayer.com/product/686275)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.27 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654411_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Makuhita 072/132](https://www.tcgplayer.com/product/654411)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497527_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Makuhita 112/193](https://www.tcgplayer.com/product/497527)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283987_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Makuhita 097/196](https://www.tcgplayer.com/product/283987)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253352_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Makuhita 142/264](https://www.tcgplayer.com/product/253352)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.17 |
@@ -27,4 +27,4 @@ Unique designs: **20**
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87128_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Makuhita 65/107](https://www.tcgplayer.com/product/87128)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87127_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Makuhita - 58/109](https://www.tcgplayer.com/product/87127)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87126_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Makuhita - 57/109](https://www.tcgplayer.com/product/87126)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.55 |
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87125_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Makuhita - 56109 56/109](https://www.tcgplayer.com/product/87125)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87125_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Makuhita - 56109 56/109](https://www.tcgplayer.com/product/87125)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.39 |

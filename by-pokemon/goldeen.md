@@ -4,23 +4,23 @@ English products: **26** across **20** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goldeen - 087/084](https://www.tcgplayer.com/product/704844)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Goldeen - 087/084](https://www.tcgplayer.com/product/704844)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.92 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704770_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Goldeen - 013/084](https://www.tcgplayer.com/product/704770)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen (Master Ball Pattern) 020/131](https://www.tcgplayer.com/product/610651)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.60 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen (Master Ball Pattern) 020/131](https://www.tcgplayer.com/product/610651)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $2.52 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen (Poke Ball Pattern) 020/131](https://www.tcgplayer.com/product/610550)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.34 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen 020/131](https://www.tcgplayer.com/product/610375)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550088_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goldeen 044/167](https://www.tcgplayer.com/product/550088)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516681_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Goldeen 118/165](https://www.tcgplayer.com/product/516681)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610375_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Goldeen 020/131](https://www.tcgplayer.com/product/610375)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550088_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Goldeen 044/167](https://www.tcgplayer.com/product/550088)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516681_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Goldeen 118/165](https://www.tcgplayer.com/product/516681)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208345_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Goldeen (046) 046/202](https://www.tcgplayer.com/product/208345)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208344_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Goldeen (045) 045/202](https://www.tcgplayer.com/product/208344)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208344_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Goldeen (045) 045/202](https://www.tcgplayer.com/product/208344)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189147_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Goldeen 48/214](https://www.tcgplayer.com/product/189147)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/125116_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Goldeen 55](https://www.tcgplayer.com/product/125116)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.86 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/118849_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Goldeen (26)](https://www.tcgplayer.com/product/118849)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.38 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/118848_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Goldeen (13)](https://www.tcgplayer.com/product/118848)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/118848_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Goldeen (13)](https://www.tcgplayer.com/product/118848)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107146_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Goldeen 27/162](https://www.tcgplayer.com/product/107146)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87529_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Misty's Goldeen (85) 085/132](https://www.tcgplayer.com/product/87529)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.03 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87528_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Misty's Goldeen (30) 030/132](https://www.tcgplayer.com/product/87528)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $15.36 |

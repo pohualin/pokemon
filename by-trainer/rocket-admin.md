@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -21,5 +21,5 @@ Unique designs: **4**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88767_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rocket's Admin. - 2005 (Michael Gonzalez) 86/109](https://www.tcgplayer.com/product/477579)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.93 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88767_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rocket's Admin. - 2005 (Takashi Yoneda) 86/109](https://www.tcgplayer.com/product/477578)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.54 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88767_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rocket's Admin. - 2005 (Curran Hill) 86/109](https://www.tcgplayer.com/product/477577)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.05 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88767_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rocket's Admin. 86/109](https://www.tcgplayer.com/product/250329)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $0.49 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88767_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rocket's Admin. 86/109](https://www.tcgplayer.com/product/250329)<br>**Set:** Celebrations: Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $0.51 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88767_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rocket's Admin. 86/109](https://www.tcgplayer.com/product/88767)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $21.95 |

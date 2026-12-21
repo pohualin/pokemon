@@ -4,16 +4,16 @@ English products: **28** across **22** sets
 
 Unique designs: **28**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623473_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Golem 046/159](https://www.tcgplayer.com/product/623473)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517021_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golem ex - 189/165](https://www.tcgplayer.com/product/517021)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.72 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517021_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golem ex - 189/165](https://www.tcgplayer.com/product/517021)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516574_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golem ex - 076/165](https://www.tcgplayer.com/product/516574)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253342_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golem 137/264](https://www.tcgplayer.com/product/253342)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253342_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golem 137/264](https://www.tcgplayer.com/product/253342)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/251240_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Golem - 6/92 (Regional Championships) 006/092](https://www.tcgplayer.com/product/251240)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.50 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197679_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golem 35/68](https://www.tcgplayer.com/product/197679)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197679_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golem 35/68](https://www.tcgplayer.com/product/197679)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189188_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Golem 89/214](https://www.tcgplayer.com/product/189188)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.65 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183810_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Golem 37/181](https://www.tcgplayer.com/product/183810)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/173100_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Golem - 42/145 (Cosmos Holo) 042/145](https://www.tcgplayer.com/product/173100)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.78 |
@@ -26,7 +26,7 @@ Unique designs: **28**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/91180_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Golem 47/106](https://www.tcgplayer.com/product/91180)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85831_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golem ex 91/97](https://www.tcgplayer.com/product/85831)<br>**Set:** EX Dragon<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $77.73 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85830_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Golem E4 23/111](https://www.tcgplayer.com/product/85830)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $2.22 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85829_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Golem 19/99](https://www.tcgplayer.com/product/85829)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $1.77 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85829_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Golem 19/99](https://www.tcgplayer.com/product/85829)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $1.83 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85828_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Golem 29/132](https://www.tcgplayer.com/product/85828)<br>**Set:** Secret Wonders<br>**Rarity:** Rare ★<br>**Market:** $2.13 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85827_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Golem 6/92](https://www.tcgplayer.com/product/85827)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $14.51 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85826_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Golem 5/97](https://www.tcgplayer.com/product/85826)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $54.63 |

@@ -4,7 +4,7 @@ English products: **15** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -18,7 +18,7 @@ Unique designs: **15**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89737_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Taillow 102/146](https://www.tcgplayer.com/product/89737)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89736_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Taillow 112/149](https://www.tcgplayer.com/product/89736)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89735_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Taillow 124/146](https://www.tcgplayer.com/product/89735)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89734_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Taillow 86/113](https://www.tcgplayer.com/product/89734)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89734_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Taillow 86/113](https://www.tcgplayer.com/product/89734)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.61 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89733_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Taillow 68/106](https://www.tcgplayer.com/product/89733)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89732_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Taillow 80/107](https://www.tcgplayer.com/product/89732)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89731_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Taillow 76/97](https://www.tcgplayer.com/product/89731)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.62 |

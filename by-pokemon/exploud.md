@@ -4,7 +4,7 @@ English products: **12** across **12** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -15,8 +15,8 @@ Unique designs: **12**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117857_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Exploud 82/124](https://www.tcgplayer.com/product/117857)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94653_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Exploud 85/119](https://www.tcgplayer.com/product/94653)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85375_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Exploud ex 92/100](https://www.tcgplayer.com/product/85375)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $78.77 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85374_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Exploud 107/135](https://www.tcgplayer.com/product/85374)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.83 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85373_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Exploud 28](https://www.tcgplayer.com/product/85373)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.35 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85372_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Exploud 17/106](https://www.tcgplayer.com/product/85372)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $1.35 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85374_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Exploud 107/135](https://www.tcgplayer.com/product/85374)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.82 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85373_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Exploud 28](https://www.tcgplayer.com/product/85373)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $1.36 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85372_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Exploud 17/106](https://www.tcgplayer.com/product/85372)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $1.34 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85371_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Exploud 3/106](https://www.tcgplayer.com/product/85371)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $19.00 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85370_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Exploud 6/101](https://www.tcgplayer.com/product/85370)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $27.42 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85370_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Exploud 6/101](https://www.tcgplayer.com/product/85370)<br>**Set:** EX Hidden Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $27.48 |

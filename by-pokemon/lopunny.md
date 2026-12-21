@@ -4,16 +4,16 @@ English products: **21** across **14** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Lopunny ex - 128/094](https://www.tcgplayer.com/product/662190)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.29 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662189_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Lopunny ex - 115/094](https://www.tcgplayer.com/product/662189)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.64 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662188_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Lopunny ex - 084/094](https://www.tcgplayer.com/product/662188)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662190_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Lopunny ex - 128/094](https://www.tcgplayer.com/product/662190)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.31 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662189_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Lopunny ex - 115/094](https://www.tcgplayer.com/product/662189)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.62 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662188_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Lopunny ex - 084/094](https://www.tcgplayer.com/product/662188)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654447_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lopunny 108/132](https://www.tcgplayer.com/product/654447)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny (Master Ball Pattern) 084/131](https://www.tcgplayer.com/product/610698)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $7.33 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny (Poke Ball Pattern) 084/131](https://www.tcgplayer.com/product/610597)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny (Master Ball Pattern) 084/131](https://www.tcgplayer.com/product/610698)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $7.26 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny (Poke Ball Pattern) 084/131](https://www.tcgplayer.com/product/610597)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/610439_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lopunny 084/131](https://www.tcgplayer.com/product/610439)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451795_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lopunny 145/195](https://www.tcgplayer.com/product/451795)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253310_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lopunny 213/264](https://www.tcgplayer.com/product/253310)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |

@@ -4,13 +4,13 @@ English products: **37** across **25** sets
 
 Unique designs: **35**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704780_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electrike 023/084](https://www.tcgplayer.com/product/704780)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.48 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.46 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632885_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electrike - 075/182](https://www.tcgplayer.com/product/632885)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 2006 (Jason Klaczynski) 60/107](https://www.tcgplayer.com/product/477612)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 060/107](https://www.tcgplayer.com/product/85133)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.49 |
@@ -42,6 +42,6 @@ Unique designs: **35**
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/85134_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Electrike - 047/106](https://www.tcgplayer.com/product/85134)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 | ![Design AE\|300](https://tcgplayer-cdn.tcgplayer.com/product/85132_in_1000x1000.jpg) | **Design:** AE<br>**Card #:** [Electrike - 059/107](https://www.tcgplayer.com/product/85132)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 | ![Design AF\|300](https://tcgplayer-cdn.tcgplayer.com/product/85131_in_1000x1000.jpg) | **Design:** AF<br>**Card #:** [Electrike 1/10](https://www.tcgplayer.com/product/85131)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.31 |
-| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85130_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electrike - 53/109](https://www.tcgplayer.com/product/85130)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.69 |
+| ![Design AG\|300](https://tcgplayer-cdn.tcgplayer.com/product/85130_in_1000x1000.jpg) | **Design:** AG<br>**Card #:** [Electrike - 53/109](https://www.tcgplayer.com/product/85130)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.70 |
 | ![Design AH\|300](https://tcgplayer-cdn.tcgplayer.com/product/85129_in_1000x1000.jpg) | **Design:** AH<br>**Card #:** [Electrike - 52/109](https://www.tcgplayer.com/product/85129)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 | ![Design AI\|300](https://tcgplayer-cdn.tcgplayer.com/product/85128_in_1000x1000.jpg) | **Design:** AI<br>**Card #:** [Electrike - 30/109](https://www.tcgplayer.com/product/85128)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $1.71 |

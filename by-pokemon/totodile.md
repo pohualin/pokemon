@@ -4,23 +4,23 @@ English products: **27** across **22** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699872_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Totodile - 048](https://www.tcgplayer.com/product/699872)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.82 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Cosmos Holo) 041/217](https://www.tcgplayer.com/product/680710)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Energy Symbol Pattern) 041/217](https://www.tcgplayer.com/product/677026)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Friend Ball) 041/217](https://www.tcgplayer.com/product/676886)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile 041/217](https://www.tcgplayer.com/product/675853)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699872_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Totodile - 048](https://www.tcgplayer.com/product/699872)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $7.09 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Cosmos Holo) 041/217](https://www.tcgplayer.com/product/680710)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Energy Symbol Pattern) 041/217](https://www.tcgplayer.com/product/677026)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile (Friend Ball) 041/217](https://www.tcgplayer.com/product/676886)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675853_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Totodile 041/217](https://www.tcgplayer.com/product/675853)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542783_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Totodile 039/162](https://www.tcgplayer.com/product/542783)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/275061_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Totodile - 5/12 005/012](https://www.tcgplayer.com/product/275061)<br>**Set:** McDonald's Promos 2016<br>**Rarity:** Promo<br>**Market:** $145.00 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253186_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Totodile 055/264](https://www.tcgplayer.com/product/253186)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232332_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Totodile - 18/25 018/025](https://www.tcgplayer.com/product/232332)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.62 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253186_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Totodile 055/264](https://www.tcgplayer.com/product/253186)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232332_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Totodile - 18/25 018/025](https://www.tcgplayer.com/product/232332)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.61 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89992_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Totodile 081/111](https://www.tcgplayer.com/product/231472)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.37 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89992_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Totodile (81) 081/111](https://www.tcgplayer.com/product/89992)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $9.75 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/175384_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Totodile 22/70](https://www.tcgplayer.com/product/175384)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.54 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/146671_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Totodile 18/73](https://www.tcgplayer.com/product/146671)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/146671_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Totodile 18/73](https://www.tcgplayer.com/product/146671)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/94148_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Totodile 15/119](https://www.tcgplayer.com/product/94148)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90004_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Totodile (Delta Species) 67/101](https://www.tcgplayer.com/product/90004)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $3.98 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90003_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Totodile 74/95](https://www.tcgplayer.com/product/90003)<br>**Set:** Call of Legends<br>**Rarity:** Common ●<br>**Market:** $2.24 |

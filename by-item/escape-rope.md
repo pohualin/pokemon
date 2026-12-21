@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -21,7 +21,7 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/138625_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Escape Rope 114/147](https://www.tcgplayer.com/product/138625)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/96025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escape Rope - 2016 (Shintaro Ito) 127/160](https://www.tcgplayer.com/product/481743)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/96025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escape Rope - 2015 (Alejandro Ng-Guzman) 127/160](https://www.tcgplayer.com/product/481175)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/96025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escape Rope 127/160](https://www.tcgplayer.com/product/96025)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/96025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escape Rope 127/160](https://www.tcgplayer.com/product/96025)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/138624_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Escape Rope (Secret) 163/147](https://www.tcgplayer.com/product/138624)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $15.65 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85312_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Escape Rope - 120/135 (Pokemon League)](https://www.tcgplayer.com/product/126178)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.89 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85312_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Escape Rope 120/135](https://www.tcgplayer.com/product/85312)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |

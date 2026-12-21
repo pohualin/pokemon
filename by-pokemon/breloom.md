@@ -4,7 +4,7 @@ English products: **16** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -15,7 +15,7 @@ Unique designs: **16**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253076_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Breloom V 006/264](https://www.tcgplayer.com/product/253076)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.79 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253075_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Breloom 005/264](https://www.tcgplayer.com/product/253075)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195061_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Breloom 108/236](https://www.tcgplayer.com/product/195061)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146657_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Breloom 5/73](https://www.tcgplayer.com/product/146657)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146657_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Breloom 5/73](https://www.tcgplayer.com/product/146657)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/95900_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Breloom 16/160](https://www.tcgplayer.com/product/95900)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92227_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Breloom 50/111](https://www.tcgplayer.com/product/92227)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $0.47 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83958_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Breloom 52](https://www.tcgplayer.com/product/83958)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |

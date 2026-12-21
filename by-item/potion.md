@@ -6,7 +6,7 @@ Unique designs: **30**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -35,10 +35,10 @@ Unique designs: **30**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion (15) 127/149](https://www.tcgplayer.com/product/168243)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion 127/149](https://www.tcgplayer.com/product/126999)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion 15/30](https://www.tcgplayer.com/product/152870)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (15 - Suicune Deck) 15/30](https://www.tcgplayer.com/product/118852)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (15 - Suicune Deck) 15/30](https://www.tcgplayer.com/product/118852)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (#15) 15/30](https://www.tcgplayer.com/product/98692)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (Latias) 15/30](https://www.tcgplayer.com/product/98400)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (#15 - Wigglytuff) 15/30](https://www.tcgplayer.com/product/98196)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.79 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (#15 - Wigglytuff) 15/30](https://www.tcgplayer.com/product/98196)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** — |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Potion (#15 - Noivern) 15/30](https://www.tcgplayer.com/product/98010)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/125135_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Potion 91](https://www.tcgplayer.com/product/125135)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124096_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Potion 83/108](https://www.tcgplayer.com/product/124096)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

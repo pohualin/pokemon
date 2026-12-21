@@ -4,16 +4,16 @@ English products: **16** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frogadier - 089/086](https://www.tcgplayer.com/product/693491)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.06 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693490_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frogadier - 021/086](https://www.tcgplayer.com/product/693490)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567266_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Frogadier 040/142](https://www.tcgplayer.com/product/567266)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier - 057/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562170)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.45 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693491_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Frogadier - 089/086](https://www.tcgplayer.com/product/693491)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.07 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693490_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Frogadier - 021/086](https://www.tcgplayer.com/product/693490)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567266_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Frogadier 040/142](https://www.tcgplayer.com/product/567266)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier - 057/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562170)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.47 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509805_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Frogadier 057/197](https://www.tcgplayer.com/product/509805)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550101_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frogadier 057/167](https://www.tcgplayer.com/product/550101)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550101_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Frogadier 057/167](https://www.tcgplayer.com/product/550101)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111546_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Frogadier - 2016 (Cody Walinski) 39/122](https://www.tcgplayer.com/product/481753)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111546_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Frogadier 39/122](https://www.tcgplayer.com/product/111546)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197766_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Frogadier SV12/SV94](https://www.tcgplayer.com/product/197766)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.19 |

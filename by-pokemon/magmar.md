@@ -4,25 +4,25 @@ English products: **32** across **32** sets
 
 Unique designs: **31**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727574_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magmar 020/103](https://www.tcgplayer.com/product/727574)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623447_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmar 020/159](https://www.tcgplayer.com/product/623447)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534149_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magmar 009/091](https://www.tcgplayer.com/product/534149)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527941_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magmar 006/034](https://www.tcgplayer.com/product/527941)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516689_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmar 126/165](https://www.tcgplayer.com/product/516689)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263705_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magmar 019/172](https://www.tcgplayer.com/product/263705)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527941_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magmar 006/034](https://www.tcgplayer.com/product/527941)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $3.05 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516689_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmar 126/165](https://www.tcgplayer.com/product/516689)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263705_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magmar 019/172](https://www.tcgplayer.com/product/263705)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213105_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magmar 029/192](https://www.tcgplayer.com/product/213105)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/200963_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magmar - 3/12 003/012](https://www.tcgplayer.com/product/200963)<br>**Set:** McDonald's Promos 2019<br>**Rarity:** Promo<br>**Market:** $11.80 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197652_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magmar 10/68](https://www.tcgplayer.com/product/197652)<br>**Set:** Hidden Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194937_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magmar 21/236](https://www.tcgplayer.com/product/194937)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.26 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157635_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magmar 18/156](https://www.tcgplayer.com/product/157635)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157635_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Magmar 18/156](https://www.tcgplayer.com/product/157635)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/124033_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Magmar 20/108](https://www.tcgplayer.com/product/124033)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/113674_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Magmar 16/83](https://www.tcgplayer.com/product/113674)<br>**Set:** Generations<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42378_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magmar 036/102](https://www.tcgplayer.com/product/107033)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $33.48 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42378_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magmar 036/102](https://www.tcgplayer.com/product/42378)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.63 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/42378_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Magmar 036/102](https://www.tcgplayer.com/product/42378)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.55 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/92179_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Magmar 10/111](https://www.tcgplayer.com/product/92179)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87054_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Magmar ex 100/109](https://www.tcgplayer.com/product/87054)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $88.53 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87053_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Magmar 20/124](https://www.tcgplayer.com/product/87053)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.29 |

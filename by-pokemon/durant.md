@@ -4,17 +4,17 @@ English products: **21** across **15** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Durant (Poke Ball Pattern) 070/086](https://www.tcgplayer.com/product/642424)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Durant (Master Ball Pattern) 070/086](https://www.tcgplayer.com/product/642352)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $22.62 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642183_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Durant 070/086](https://www.tcgplayer.com/product/642183)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642264_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Durant - 150/086](https://www.tcgplayer.com/product/642264)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.07 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642264_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Durant - 150/086](https://www.tcgplayer.com/product/642264)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623441_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Durant 014/159](https://www.tcgplayer.com/product/623441)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589930_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Durant ex - 236/191](https://www.tcgplayer.com/product/589930)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.32 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589929_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Durant ex - 215/191](https://www.tcgplayer.com/product/589929)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589929_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Durant ex - 215/191](https://www.tcgplayer.com/product/589929)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.77 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/589928_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Durant ex - 004/191](https://www.tcgplayer.com/product/589928)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.47 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523806_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Durant 129/182](https://www.tcgplayer.com/product/523806)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/451641_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Durant 013/195](https://www.tcgplayer.com/product/451641)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.14 |

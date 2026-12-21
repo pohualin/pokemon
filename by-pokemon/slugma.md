@@ -4,13 +4,13 @@ English products: **27** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Energy Symbol Pattern) 023/217](https://www.tcgplayer.com/product/677011)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Poke Ball) 023/217](https://www.tcgplayer.com/product/676871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma 023/217](https://www.tcgplayer.com/product/675835)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Energy Symbol Pattern) 023/217](https://www.tcgplayer.com/product/677011)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Poke Ball) 023/217](https://www.tcgplayer.com/product/676871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma 023/217](https://www.tcgplayer.com/product/675835)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630810_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Slugma 035/182](https://www.tcgplayer.com/product/630810)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slugma 028/167](https://www.tcgplayer.com/product/550072)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542772_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slugma 028/162](https://www.tcgplayer.com/product/542772)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |

@@ -4,11 +4,11 @@ English products: **17** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630803_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roselia 007/182](https://www.tcgplayer.com/product/630803)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630803_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roselia 007/182](https://www.tcgplayer.com/product/630803)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542655_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roselia 008/162](https://www.tcgplayer.com/product/542655)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia - 2006 (Jason Klaczynski) 42/92](https://www.tcgplayer.com/product/477928)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia 42/92](https://www.tcgplayer.com/product/88818)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |

@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,7 +16,7 @@ Unique designs: **8**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#59 Pikachu Stamped)](https://www.tcgplayer.com/product/268222)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#50 Pikachu Stamped)](https://www.tcgplayer.com/product/268221)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#24 Pikachu Stamped)](https://www.tcgplayer.com/product/268220)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#59 Cinderace Stamped)](https://www.tcgplayer.com/product/268157)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#59 Cinderace Stamped)](https://www.tcgplayer.com/product/268157)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#50 Cinderace Stamped)](https://www.tcgplayer.com/product/268156)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#21 Cinderace Stamped)](https://www.tcgplayer.com/product/268155)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna 240/264](https://www.tcgplayer.com/product/253117)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

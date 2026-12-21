@@ -4,7 +4,7 @@ English products: **25** across **22** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,8 +16,8 @@ Unique designs: **21**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/526590_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xatu - 059 (Prerelease) [Staff]](https://www.tcgplayer.com/product/548554)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $33.84 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/526590_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xatu - 059 (Prerelease)](https://www.tcgplayer.com/product/526590)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Rare ★<br>**Market:** $1.29 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534646_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Xatu - 152/091](https://www.tcgplayer.com/product/534646)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.69 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534171_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xatu - 026/091](https://www.tcgplayer.com/product/534171)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276969_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Xatu 033/078](https://www.tcgplayer.com/product/276969)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534171_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xatu - 026/091](https://www.tcgplayer.com/product/534171)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276969_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Xatu 033/078](https://www.tcgplayer.com/product/276969)<br>**Set:** Pokemon GO<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213163_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Xatu 077/192](https://www.tcgplayer.com/product/213163)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201254_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Xatu 79/236](https://www.tcgplayer.com/product/201254)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178899_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Xatu 88/214](https://www.tcgplayer.com/product/178899)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |

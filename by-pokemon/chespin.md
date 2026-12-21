@@ -4,14 +4,14 @@ English products: **13** across **9** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709972_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chespin -  058](https://www.tcgplayer.com/product/709972)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.86 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chespin - 087/086](https://www.tcgplayer.com/product/693462)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709972_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chespin -  058](https://www.tcgplayer.com/product/709972)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.99 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chespin - 087/086](https://www.tcgplayer.com/product/693462)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693461_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chespin - 005/086](https://www.tcgplayer.com/product/693461)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232321_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chespin - 6/25 006/025](https://www.tcgplayer.com/product/232321)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.34 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232321_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chespin - 6/25 006/025](https://www.tcgplayer.com/product/232321)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.35 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84270_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chespin XY01](https://www.tcgplayer.com/product/231452)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.85 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84270_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chespin - XY01](https://www.tcgplayer.com/product/84270)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $10.43 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/110407_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chespin - 2/12 002/012](https://www.tcgplayer.com/product/110407)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $13.00 |

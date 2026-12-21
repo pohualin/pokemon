@@ -4,7 +4,7 @@ English products: **24** across **20** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -12,9 +12,9 @@ Unique designs: **19**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet (Energy Symbol Pattern) 090/217](https://www.tcgplayer.com/product/677062)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet (Dusk Ball) 090/217](https://www.tcgplayer.com/product/676922)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet 090/217](https://www.tcgplayer.com/product/675902)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shuppet 059/159](https://www.tcgplayer.com/product/623486)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shuppet 059/159](https://www.tcgplayer.com/product/623486)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shuppet 087/198](https://www.tcgplayer.com/product/515665)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shuppet 087/198](https://www.tcgplayer.com/product/487952)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shuppet 087/198](https://www.tcgplayer.com/product/487952)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shuppet - 2018 (Magnus Pedersen) 63/168](https://www.tcgplayer.com/product/482018)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shuppet (63)](https://www.tcgplayer.com/product/170884)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89198_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shuppet - 2007 (Jeremy Scharff-Kim) 40/100](https://www.tcgplayer.com/product/479730)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.17 |

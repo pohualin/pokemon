@@ -4,18 +4,18 @@ English products: **16** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704806_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vullaby 049/084](https://www.tcgplayer.com/product/704806)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby (Energy Symbol Pattern) 138/217](https://www.tcgplayer.com/product/677101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby (Dusk Ball) 138/217](https://www.tcgplayer.com/product/676961)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby 138/217](https://www.tcgplayer.com/product/675950)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642754)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.32 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642681)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.20 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby 063/086](https://www.tcgplayer.com/product/642512)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642593_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vullaby - 144/086](https://www.tcgplayer.com/product/642593)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.87 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby (Energy Symbol Pattern) 138/217](https://www.tcgplayer.com/product/677101)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby (Dusk Ball) 138/217](https://www.tcgplayer.com/product/676961)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675950_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vullaby 138/217](https://www.tcgplayer.com/product/675950)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Poke Ball Pattern) 063/086](https://www.tcgplayer.com/product/642754)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby (Master Ball Pattern) 063/086](https://www.tcgplayer.com/product/642681)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.21 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642512_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vullaby 063/086](https://www.tcgplayer.com/product/642512)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642593_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vullaby - 144/086](https://www.tcgplayer.com/product/642593)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.00 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253386_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vullaby 172/264](https://www.tcgplayer.com/product/253386)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213213_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vullaby 119/192](https://www.tcgplayer.com/product/213213)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183870_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Vullaby 92/181](https://www.tcgplayer.com/product/183870)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.13 |

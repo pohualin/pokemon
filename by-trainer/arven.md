@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -21,6 +21,6 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509778_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arven - 2024 (Fernando Cifuentes) 186/197](https://www.tcgplayer.com/product/637597)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509778_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arven - 2024 (Jesse Parker) 186/197](https://www.tcgplayer.com/product/637596)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509778_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Arven 186/197](https://www.tcgplayer.com/product/509778)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535095_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arven 235/091](https://www.tcgplayer.com/product/535095)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.40 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/490292_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Arven - 249/198](https://www.tcgplayer.com/product/490292)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.04 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490093_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Arven - 235/198](https://www.tcgplayer.com/product/490093)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.84 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535095_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Arven 235/091](https://www.tcgplayer.com/product/535095)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $7.41 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/490292_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Arven - 249/198](https://www.tcgplayer.com/product/490292)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.16 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/490093_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Arven - 235/198](https://www.tcgplayer.com/product/490093)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.82 |

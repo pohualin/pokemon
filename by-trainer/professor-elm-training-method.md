@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -25,6 +25,6 @@ Unique designs: **6**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88389_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Elm's Training Method - 2004 (Kevin Nguyen) 148/165](https://www.tcgplayer.com/product/477420)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.59 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88389_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Elm's Training Method - 2004 (Reed Weichler) 148/165](https://www.tcgplayer.com/product/477419)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $8.89 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88389_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Elm's Training Method - 2004 (Chris Fulop) 148/165](https://www.tcgplayer.com/product/477418)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $6.96 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88389_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Elm's Training Method 148/165](https://www.tcgplayer.com/product/88389)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $2.33 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88389_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Elm's Training Method 148/165](https://www.tcgplayer.com/product/88389)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $2.31 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88394_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Elm's Training Method 82/95](https://www.tcgplayer.com/product/88394)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88393_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Professor Elm's Training Method 25/30](https://www.tcgplayer.com/product/88393)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.37 |

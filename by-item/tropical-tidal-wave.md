@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -25,7 +25,7 @@ Unique designs: **3**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90050_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tropical Tidal Wave - 027 (2005 World Championships) [Top 32]](https://www.tcgplayer.com/product/224547)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90050_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tropical Tidal Wave - 027 (2005 World Championships) [Participation]](https://www.tcgplayer.com/product/90050)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropical Tidal Wave - HGSS18 (Worlds 10) [Finalist]](https://www.tcgplayer.com/product/97704)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropical Tidal Wave - HGSS18 (Worlds 10) [Staff]](https://www.tcgplayer.com/product/97703)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $1,387.50 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropical Tidal Wave - HGSS18 (Worlds 10) [Staff]](https://www.tcgplayer.com/product/97703)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $1,400.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropical Tidal Wave - HGSS18 (Worlds 10) [Semi-Finalist]](https://www.tcgplayer.com/product/97702)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropical Tidal Wave - HGSS18 (Worlds 10) [Quarter-Finalist]](https://www.tcgplayer.com/product/97701)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/90052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tropical Tidal Wave - HGSS18 (Worlds 10) [Top 16]](https://www.tcgplayer.com/product/97700)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** — |

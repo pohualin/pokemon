@@ -4,20 +4,20 @@ English products: **25** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon 153/182](https://www.tcgplayer.com/product/630826)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Porygon 153/182](https://www.tcgplayer.com/product/630826)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523823_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Porygon 142/182](https://www.tcgplayer.com/product/523823)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516700_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon 137/165](https://www.tcgplayer.com/product/516700)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284063_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Porygon 140/196](https://www.tcgplayer.com/product/284063)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241793_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Porygon 116/198](https://www.tcgplayer.com/product/241793)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516700_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Porygon 137/165](https://www.tcgplayer.com/product/516700)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284063_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Porygon 140/196](https://www.tcgplayer.com/product/284063)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241793_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Porygon 116/198](https://www.tcgplayer.com/product/241793)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189257_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Porygon (155)](https://www.tcgplayer.com/product/189257)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189256_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Porygon (154)](https://www.tcgplayer.com/product/189256)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/180460_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Porygon - 12/12 012/012](https://www.tcgplayer.com/product/180460)<br>**Set:** McDonald's Promos 2018<br>**Rarity:** Promo<br>**Market:** $13.73 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138599_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Porygon 103/147](https://www.tcgplayer.com/product/138599)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124084_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Porygon 71/108](https://www.tcgplayer.com/product/124084)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/124084_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Porygon 71/108](https://www.tcgplayer.com/product/124084)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42381_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon 039/102](https://www.tcgplayer.com/product/107036)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $43.26 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/42381_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Porygon 039/102](https://www.tcgplayer.com/product/42381)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.70 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/101486_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Porygon 64/98](https://www.tcgplayer.com/product/101486)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.23 |

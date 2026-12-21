@@ -4,7 +4,7 @@ English products: **16** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -21,6 +21,6 @@ Unique designs: **14**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85732_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Girafarig 64/123](https://www.tcgplayer.com/product/85732)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $1.23 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85731_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Girafarig 49/123](https://www.tcgplayer.com/product/85731)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85729_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Girafarig 16/97](https://www.tcgplayer.com/product/85729)<br>**Set:** EX Dragon<br>**Rarity:** Rare ★<br>**Market:** $1.74 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85728_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Girafarig 066/105](https://www.tcgplayer.com/product/85728)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $17.64 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85728_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Girafarig 066/105](https://www.tcgplayer.com/product/85728)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $16.46 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85727_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Girafarig 058/144](https://www.tcgplayer.com/product/85727)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $13.69 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85726_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Girafarig 058/111](https://www.tcgplayer.com/product/85726)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.29 |

@@ -4,18 +4,18 @@ English products: **28** across **24** sets
 
 Unique designs: **28**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swablu 081/103](https://www.tcgplayer.com/product/728046)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590068_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swablu 148/191](https://www.tcgplayer.com/product/590068)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swablu 081/103](https://www.tcgplayer.com/product/728046)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590068_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swablu 148/191](https://www.tcgplayer.com/product/590068)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523894_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swablu - 213/182](https://www.tcgplayer.com/product/523894)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.49 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swablu - 152/182](https://www.tcgplayer.com/product/523833)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509698_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swablu 169/197](https://www.tcgplayer.com/product/509698)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478046_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swablu GG27/GG70](https://www.tcgplayer.com/product/478046)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.81 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swablu - 152/182](https://www.tcgplayer.com/product/523833)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509698_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swablu 169/197](https://www.tcgplayer.com/product/509698)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478046_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swablu GG27/GG70](https://www.tcgplayer.com/product/478046)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.97 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451792_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Swablu 142/195](https://www.tcgplayer.com/product/451792)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246863_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swablu 132/203](https://www.tcgplayer.com/product/246863)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246863_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Swablu 132/203](https://www.tcgplayer.com/product/246863)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/223048_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swablu 48/73](https://www.tcgplayer.com/product/223048)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197813_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Swablu SV42/SV94](https://www.tcgplayer.com/product/197813)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.03 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/175487_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Swablu (57)](https://www.tcgplayer.com/product/175487)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.73 |

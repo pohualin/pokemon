@@ -4,12 +4,12 @@ English products: **11** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Energy Symbol Pattern) 012/217](https://www.tcgplayer.com/product/677001)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Love Ball) 012/217](https://www.tcgplayer.com/product/676861)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Energy Symbol Pattern) 012/217](https://www.tcgplayer.com/product/677001)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Love Ball) 012/217](https://www.tcgplayer.com/product/676861)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon 012/217](https://www.tcgplayer.com/product/675824)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283871_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silcoon 007/196](https://www.tcgplayer.com/product/283871)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178826_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silcoon 25/214](https://www.tcgplayer.com/product/178826)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |

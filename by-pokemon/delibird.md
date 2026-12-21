@@ -4,18 +4,18 @@ English products: **22** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delibird 079/103](https://www.tcgplayer.com/product/726540)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delibird 079/103](https://www.tcgplayer.com/product/726540)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693472_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delibird 018/086](https://www.tcgplayer.com/product/693472)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delibird - 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.50 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654444_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delibird - 105/132](https://www.tcgplayer.com/product/654444)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird (Holiday Calendar) 046/193](https://www.tcgplayer.com/product/650941)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.33 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delibird - 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.35 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654444_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delibird - 105/132](https://www.tcgplayer.com/product/654444)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird (Holiday Calendar) 046/193](https://www.tcgplayer.com/product/650941)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird 046/193](https://www.tcgplayer.com/product/497457)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Delibird - 032/198 (Holiday Calendar)](https://www.tcgplayer.com/product/283287)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.74 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Delibird 032/198](https://www.tcgplayer.com/product/241685)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Delibird - 032/198 (Holiday Calendar)](https://www.tcgplayer.com/product/283287)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.77 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Delibird 032/198](https://www.tcgplayer.com/product/241685)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178864_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Delibird 57/214](https://www.tcgplayer.com/product/178864)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/177131_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Delibird - 39/123 (League Promo) 039/123](https://www.tcgplayer.com/product/177131)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.79 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/166530_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Delibird - 38/149 (Pokemon League) [4th Place] 038/149](https://www.tcgplayer.com/product/166533)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $26.21 |

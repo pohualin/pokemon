@@ -6,11 +6,11 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268250)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268250)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (#46 Pikachu Stamped)](https://www.tcgplayer.com/product/268176)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (#26 Pikachu Stamped)](https://www.tcgplayer.com/product/268175)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/253093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bug Catcher - 226/264 (#47 Cinderace Stamped)](https://www.tcgplayer.com/product/268082)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |

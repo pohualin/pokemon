@@ -4,22 +4,22 @@ English products: **24** across **24** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693502_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kakuna 002/086](https://www.tcgplayer.com/product/693502)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693502_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kakuna 002/086](https://www.tcgplayer.com/product/693502)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kakuna 014/165](https://www.tcgplayer.com/product/502563)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kakuna - 2009 (Stephen Silvestro) 66/111](https://www.tcgplayer.com/product/479906)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.79 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kakuna 66/111](https://www.tcgplayer.com/product/86414)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kakuna 66/111](https://www.tcgplayer.com/product/86414)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241649_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kakuna 002/198](https://www.tcgplayer.com/product/241649)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226361_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kakuna 002/185](https://www.tcgplayer.com/product/226361)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/222997_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kakuna 03/73](https://www.tcgplayer.com/product/222997)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183775_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kakuna 4/181](https://www.tcgplayer.com/product/183775)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183775_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kakuna 4/181](https://www.tcgplayer.com/product/183775)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149023_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kakuna 2/111](https://www.tcgplayer.com/product/149023)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/124019_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kakuna 6/108](https://www.tcgplayer.com/product/124019)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42375_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kakuna 033/102](https://www.tcgplayer.com/product/107030)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $22.35 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42375_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kakuna 033/102](https://www.tcgplayer.com/product/42375)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.14 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/42375_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kakuna 033/102](https://www.tcgplayer.com/product/42375)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/95886_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kakuna 2/160](https://www.tcgplayer.com/product/95886)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86510_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Koga's Kakuna 047/132](https://www.tcgplayer.com/product/86510)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $6.31 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86417_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kakuna 4/146](https://www.tcgplayer.com/product/86417)<br>**Set:** XY Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |

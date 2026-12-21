@@ -4,16 +4,16 @@ English products: **28** across **20** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/671694)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $4.92 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/632927)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.66 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/653258_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoking ex - 217](https://www.tcgplayer.com/product/653258)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633033_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Nidoking ex - 233/182](https://www.tcgplayer.com/product/633033)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $66.27 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Nidoking ex - 216/182](https://www.tcgplayer.com/product/633016)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.12 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517029_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoking - 174/165](https://www.tcgplayer.com/product/517029)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.69 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632927_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoking ex - 119/182](https://www.tcgplayer.com/product/632927)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/653258_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoking ex - 217](https://www.tcgplayer.com/product/653258)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.08 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633033_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Team Rocket's Nidoking ex - 233/182](https://www.tcgplayer.com/product/633033)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $66.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/633016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Rocket's Nidoking ex - 216/182](https://www.tcgplayer.com/product/633016)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.23 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/517029_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoking - 174/165](https://www.tcgplayer.com/product/517029)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.86 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516024_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoking - 034/165](https://www.tcgplayer.com/product/516024)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183837_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nidoking 59/181](https://www.tcgplayer.com/product/183837)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.07 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/131306_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nidoking - 45/108 (XY Evolutions) 045/108](https://www.tcgplayer.com/product/131306)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.80 |

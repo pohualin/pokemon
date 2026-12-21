@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLC) 031/034](https://www.tcgplayer.com/product/528207)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528200_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [VS Seeker (CLB) 031/034](https://www.tcgplayer.com/product/528200)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Holo Rare ★<br>**Market:** $2.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Kabu Fukase) 109/119](https://www.tcgplayer.com/product/481927)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Diego Cassiraga) 109/119](https://www.tcgplayer.com/product/481926)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Diego Cassiraga) 109/119](https://www.tcgplayer.com/product/481926)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Zachary Bokhari) 109/119](https://www.tcgplayer.com/product/481925)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2017 (Naoto Suzuki) 109/119](https://www.tcgplayer.com/product/481924)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.46 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/94677_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [VS Seeker - 2016 (Cody Walinski) 109/119](https://www.tcgplayer.com/product/481816)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.28 |

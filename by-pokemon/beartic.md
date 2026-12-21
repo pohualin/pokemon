@@ -4,15 +4,15 @@ English products: **16** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Poke Ball Pattern) 026/086](https://www.tcgplayer.com/product/642723)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic (Master Ball Pattern) 026/086](https://www.tcgplayer.com/product/642651)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.50 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642478_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beartic 026/086](https://www.tcgplayer.com/product/642478)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beartic - 110/086](https://www.tcgplayer.com/product/642563)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.94 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509800_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beartic 054/197](https://www.tcgplayer.com/product/509800)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beartic - 110/086](https://www.tcgplayer.com/product/642563)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.99 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509800_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beartic 054/197](https://www.tcgplayer.com/product/509800)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic - 049/189 (Holiday Calendar)](https://www.tcgplayer.com/product/283292)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.65 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219361_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beartic 049/189](https://www.tcgplayer.com/product/219361)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263743_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beartic 043/172](https://www.tcgplayer.com/product/263743)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
@@ -23,4 +23,4 @@ Unique designs: **12**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83754_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Beartic (Team Plasma) 41/135](https://www.tcgplayer.com/product/83754)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $1.52 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83753_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Beartic 37/99](https://www.tcgplayer.com/product/83753)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $0.90 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83752_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Beartic (31)](https://www.tcgplayer.com/product/83752)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.64 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83751_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Beartic (30)](https://www.tcgplayer.com/product/83751)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.03 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83751_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Beartic (30)](https://www.tcgplayer.com/product/83751)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $1.04 |

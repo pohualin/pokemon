@@ -4,7 +4,7 @@ English products: **26** across **22** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -28,7 +28,7 @@ Unique designs: **26**
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86607_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lanturn 15/108](https://www.tcgplayer.com/product/86607)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $1.34 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86606_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lanturn 19/92](https://www.tcgplayer.com/product/86606)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86605_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lanturn 40/115](https://www.tcgplayer.com/product/86605)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.09 |
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86604_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lanturn 38/101](https://www.tcgplayer.com/product/86604)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.75 |
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86604_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lanturn 38/101](https://www.tcgplayer.com/product/86604)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.76 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86603_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lanturn 038/111](https://www.tcgplayer.com/product/86603)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.95 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86602_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Lanturn 32/64](https://www.tcgplayer.com/product/86602)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $5.12 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86601_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lanturn (21) 021/147](https://www.tcgplayer.com/product/86601)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $35.00 |

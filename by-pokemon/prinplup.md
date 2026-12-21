@@ -4,11 +4,11 @@ English products: **16** across **14** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662216_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Prinplup 028/094](https://www.tcgplayer.com/product/662216)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662216_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Prinplup 028/094](https://www.tcgplayer.com/product/662216)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup (58) - 2008 (Dylan Lefavour)](https://www.tcgplayer.com/product/479807)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.05 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup - 2007 (Akira Miyazaki) 58/130](https://www.tcgplayer.com/product/479716)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Prinplup 58/130](https://www.tcgplayer.com/product/88368)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.98 |

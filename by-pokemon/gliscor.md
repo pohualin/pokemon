@@ -4,7 +4,7 @@ English products: **19** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -20,8 +20,8 @@ Unique designs: **19**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123630_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gliscor - 5/146 (DP Legends Awakened) 005/146](https://www.tcgplayer.com/product/123630)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.90 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98073_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gliscor 37/108](https://www.tcgplayer.com/product/98073)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94505_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gliscor 47/119](https://www.tcgplayer.com/product/94505)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85777_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gliscor LV.X 141/146](https://www.tcgplayer.com/product/85777)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $91.83 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85776_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gliscor E4 62/111](https://www.tcgplayer.com/product/85776)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85777_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gliscor LV.X 141/146](https://www.tcgplayer.com/product/85777)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $92.44 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85776_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gliscor E4 62/111](https://www.tcgplayer.com/product/85776)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85775_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gliscor 81/149](https://www.tcgplayer.com/product/85775)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $2.48 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85774_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gliscor 4/90](https://www.tcgplayer.com/product/85774)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $33.12 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85773_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gliscor - DP36](https://www.tcgplayer.com/product/85773)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $12.42 |

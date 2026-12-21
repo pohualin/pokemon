@@ -4,13 +4,13 @@ English products: **14** across **14** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516703_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kabuto 140/165](https://www.tcgplayer.com/product/516703)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183855_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kabuto 77/181](https://www.tcgplayer.com/product/183855)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/44452_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kabuto [W Stamped] 50/62](https://www.tcgplayer.com/product/123631)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $60.28 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/44452_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kabuto [W Stamped] 50/62](https://www.tcgplayer.com/product/123631)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $60.43 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/44452_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kabuto 50/62](https://www.tcgplayer.com/product/44452)<br>**Set:** Fossil<br>**Rarity:** Common ●<br>**Market:** $18.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/117798_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kabuto 38/124](https://www.tcgplayer.com/product/117798)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86388_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kabuto (Delta Species) 67/110](https://www.tcgplayer.com/product/86388)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $3.94 |

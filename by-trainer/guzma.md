@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -20,7 +20,7 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 2017 (Naoto Suzuki) 115/147](https://www.tcgplayer.com/product/481877)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.82 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 115/147 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/273901)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $30.12 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma - 115/147 (Regional Championships)](https://www.tcgplayer.com/product/145259)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $11.12 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma 115/147](https://www.tcgplayer.com/product/138611)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $3.05 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/138611_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Guzma 115/147](https://www.tcgplayer.com/product/138611)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $3.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/197838_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Guzma SV84/SV94](https://www.tcgplayer.com/product/197838)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $22.07 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/188355_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Guzma - 115a/147 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/188634)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $41.60 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/188355_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Guzma - 115a/147 (Regional Championships)](https://www.tcgplayer.com/product/188355)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $17.04 |

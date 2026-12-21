@@ -4,17 +4,17 @@ English products: **14** across **11** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.37 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693512_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Floette ex - 101/086](https://www.tcgplayer.com/product/693512)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Floette ex - 035/086](https://www.tcgplayer.com/product/693511)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693513_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Floette ex - 117/086](https://www.tcgplayer.com/product/693513)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $17.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693512_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Floette ex - 101/086](https://www.tcgplayer.com/product/693512)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.31 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Floette ex - 035/086](https://www.tcgplayer.com/product/693511)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550131_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Floette 087/167](https://www.tcgplayer.com/product/550131)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487959_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Floette 092/198](https://www.tcgplayer.com/product/487959)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/487959_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Floette 092/198](https://www.tcgplayer.com/product/487959)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Floette 072/203](https://www.tcgplayer.com/product/246852)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201196_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floette 151/236](https://www.tcgplayer.com/product/201196)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.56 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201196_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floette 151/236](https://www.tcgplayer.com/product/201196)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $1.51 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/165743_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Floette 85/131](https://www.tcgplayer.com/product/165743)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floette - 102/162 (Pokemon League)](https://www.tcgplayer.com/product/153306)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $13.08 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floette 102/162](https://www.tcgplayer.com/product/107221)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |

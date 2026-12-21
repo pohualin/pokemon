@@ -4,21 +4,21 @@ English products: **36** across **30** sets
 
 Unique designs: **35**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704817_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skarmory 060/084](https://www.tcgplayer.com/product/704817)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Skarmory ex - 055/088](https://www.tcgplayer.com/product/704436)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $5.60 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Skarmory ex - 055/088](https://www.tcgplayer.com/product/684351)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.57 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684352_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Skarmory ex - 106/088](https://www.tcgplayer.com/product/684352)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704817_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skarmory 060/084](https://www.tcgplayer.com/product/704817)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Skarmory ex - 055/088](https://www.tcgplayer.com/product/704436)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $5.55 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684351_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Skarmory ex - 055/088](https://www.tcgplayer.com/product/684351)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.69 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/684352_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mega Skarmory ex - 106/088](https://www.tcgplayer.com/product/684352)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.94 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632949_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Steven's Skarmory 142/182](https://www.tcgplayer.com/product/632949)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/632948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skarmory 141/182](https://www.tcgplayer.com/product/632948)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skarmory - 209/191](https://www.tcgplayer.com/product/590052)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.60 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/590051_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skarmory - 124/191](https://www.tcgplayer.com/product/590051)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550163_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skarmory 119/167](https://www.tcgplayer.com/product/550163)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/590052_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skarmory - 209/191](https://www.tcgplayer.com/product/590052)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.42 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/590051_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Skarmory - 124/191](https://www.tcgplayer.com/product/590051)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/550163_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Skarmory 119/167](https://www.tcgplayer.com/product/550163)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509920_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skarmory 142/197](https://www.tcgplayer.com/product/509920)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253329_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skarmory 182/264](https://www.tcgplayer.com/product/253329)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/253329_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skarmory 182/264](https://www.tcgplayer.com/product/253329)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/219376_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Skarmory 120/189](https://www.tcgplayer.com/product/219376)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/183880_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skarmory 98/181](https://www.tcgplayer.com/product/183880)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/178010_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Skarmory FB - 83/147 (League Promo) 083/147](https://www.tcgplayer.com/product/178010)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $8.98 |

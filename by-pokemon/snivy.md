@@ -4,20 +4,20 @@ English products: **24** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699873_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Snivy - 049](https://www.tcgplayer.com/product/699873)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684400_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Snivy 004/088](https://www.tcgplayer.com/product/684400)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snivy - 001/086 (Unova Poster Collection)](https://www.tcgplayer.com/product/645571)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snivy (Poke Ball Pattern) 001/086](https://www.tcgplayer.com/product/642696)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699873_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Snivy - 049](https://www.tcgplayer.com/product/699873)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.29 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684400_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Snivy 004/088](https://www.tcgplayer.com/product/684400)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snivy - 001/086 (Unova Poster Collection)](https://www.tcgplayer.com/product/645571)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snivy (Poke Ball Pattern) 001/086](https://www.tcgplayer.com/product/642696)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.63 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snivy (Master Ball Pattern) 001/086](https://www.tcgplayer.com/product/642624)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $6.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642450_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snivy 001/086](https://www.tcgplayer.com/product/642450)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642536_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Snivy - 087/086](https://www.tcgplayer.com/product/642536)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $19.43 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642536_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Snivy - 087/086](https://www.tcgplayer.com/product/642536)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $19.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/164280_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Snivy - 1/114 (Cosmos Holo) 001/114](https://www.tcgplayer.com/product/281967)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $76.89 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/164280_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Snivy - 1/114 (League Promo) 001/114](https://www.tcgplayer.com/product/164280)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.03 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232320_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Snivy - 5/25 005/025](https://www.tcgplayer.com/product/232320)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.32 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232320_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Snivy - 5/25 005/025](https://www.tcgplayer.com/product/232320)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.33 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89377_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Snivy BW01](https://www.tcgplayer.com/product/231467)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.00 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89377_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Snivy - BW01](https://www.tcgplayer.com/product/89377)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $3.61 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/205162_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Venusaur & Snivy GX - SM229](https://www.tcgplayer.com/product/205162)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $159.21 |
@@ -29,6 +29,6 @@ Unique designs: **19**
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89381_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Snivy 6/113](https://www.tcgplayer.com/product/89381)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89380_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Snivy 11/149](https://www.tcgplayer.com/product/89380)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89379_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Snivy - BW06](https://www.tcgplayer.com/product/89379)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $5.09 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89378_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Snivy - 1/12 001/012](https://www.tcgplayer.com/product/89378)<br>**Set:** McDonald's Promos 2011<br>**Rarity:** Promo<br>**Market:** $8.95 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89378_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Snivy - 1/12 001/012](https://www.tcgplayer.com/product/89378)<br>**Set:** McDonald's Promos 2011<br>**Rarity:** Promo<br>**Market:** $8.75 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89376_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Snivy (2)](https://www.tcgplayer.com/product/89376)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89375_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Snivy (1)](https://www.tcgplayer.com/product/89375)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.35 |

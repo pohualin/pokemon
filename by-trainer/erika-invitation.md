@@ -6,10 +6,10 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517176_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Invitation - 196/165](https://www.tcgplayer.com/product/517176)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517049_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Erika's Invitation - 203/165](https://www.tcgplayer.com/product/517049)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516722_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Erika's Invitation - 160/165](https://www.tcgplayer.com/product/516722)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517176_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Invitation - 196/165](https://www.tcgplayer.com/product/517176)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.37 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517049_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Erika's Invitation - 203/165](https://www.tcgplayer.com/product/517049)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $11.63 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516722_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Erika's Invitation - 160/165](https://www.tcgplayer.com/product/516722)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |

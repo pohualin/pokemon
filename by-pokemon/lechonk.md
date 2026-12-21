@@ -4,7 +4,7 @@ English products: **18** across **7** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -12,15 +12,15 @@ Unique designs: **11**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198 (Holo)](https://www.tcgplayer.com/product/505057)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $6.77 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198 (EB Games Promo)](https://www.tcgplayer.com/product/499365)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $64.54 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198 (GameStop Promo)](https://www.tcgplayer.com/product/492049)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.12 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198 (Store Promo)](https://www.tcgplayer.com/product/490301)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $10.79 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198](https://www.tcgplayer.com/product/488048)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623566_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lechonk 139/159](https://www.tcgplayer.com/product/623566)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198 (Store Promo)](https://www.tcgplayer.com/product/490301)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $10.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lechonk - 154/198](https://www.tcgplayer.com/product/488048)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623566_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lechonk 139/159](https://www.tcgplayer.com/product/623566)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567369_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lechonk 126/142](https://www.tcgplayer.com/product/567369)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535213_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lechonk - 207/091](https://www.tcgplayer.com/product/535213)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $12.33 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534433_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lechonk - 071/091](https://www.tcgplayer.com/product/534433)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509957_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lechonk - 209/197](https://www.tcgplayer.com/product/509957)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.67 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509957_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lechonk - 209/197](https://www.tcgplayer.com/product/509957)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.89 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509766_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lechonk - 182/197](https://www.tcgplayer.com/product/509766)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509764_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lechonk - 181/197](https://www.tcgplayer.com/product/509764)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/509764_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lechonk - 181/197](https://www.tcgplayer.com/product/509764)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/509760_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lechonk - 180/197](https://www.tcgplayer.com/product/509760)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488050_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lechonk - 156/198 (Best Buy Exclusive)](https://www.tcgplayer.com/product/497411)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $5.00 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/488050_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lechonk - 156/198](https://www.tcgplayer.com/product/488050)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |

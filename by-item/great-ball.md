@@ -6,7 +6,7 @@ Unique designs: **14**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -48,7 +48,7 @@ Unique designs: **14**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball - 119/149 (#33 Charizard Stamped)](https://www.tcgplayer.com/product/219070)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.22 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball (25) (Alolan Ninetales Half-Deck) 119/149](https://www.tcgplayer.com/product/168221)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball (25) (Alolan Sandslash Half-Deck) 119/149](https://www.tcgplayer.com/product/168220)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball 119/149](https://www.tcgplayer.com/product/126991)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126991_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Great Ball 119/149](https://www.tcgplayer.com/product/126991)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/152844_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Great Ball (#21, Alolan Ninetales Half-Deck) 21/30](https://www.tcgplayer.com/product/168222)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/152844_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Great Ball (#21, Alolan Sandslash Half-Deck) 21/30](https://www.tcgplayer.com/product/168219)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/152844_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Great Ball (#21) (Lycanroc Half-Deck) 21/30](https://www.tcgplayer.com/product/152846)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.17 |

@@ -4,12 +4,12 @@ English products: **17** across **16** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632855_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Quilava - 033/182](https://www.tcgplayer.com/product/671551)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632855_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Quilava 033/182](https://www.tcgplayer.com/product/632855)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632855_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Quilava - 033/182](https://www.tcgplayer.com/product/671551)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632855_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Quilava 033/182](https://www.tcgplayer.com/product/632855)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88487_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quilava - 2011 (Christopher Kan) 49/95](https://www.tcgplayer.com/product/480463)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $13.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88487_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quilava 49/95](https://www.tcgplayer.com/product/88487)<br>**Set:** Call of Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272224_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quilava 024/189](https://www.tcgplayer.com/product/272224)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |

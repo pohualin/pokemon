@@ -4,10 +4,10 @@ English products: **3** in **1** set
 
 Unique designs: **3**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/717609_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mew - B/RGB](https://www.tcgplayer.com/product/717609)<br>**Set:** ME: 30th Celebration<br>**Rarity:** RGB Rare RGB orb<br>**Market:** $3,941.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/717608_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mew - G/RGB](https://www.tcgplayer.com/product/717608)<br>**Set:** ME: 30th Celebration<br>**Rarity:** RGB Rare RGB orb<br>**Market:** $3,118.56 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/717607_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mew - R/RGB](https://www.tcgplayer.com/product/717607)<br>**Set:** ME: 30th Celebration<br>**Rarity:** RGB Rare RGB orb<br>**Market:** $3,963.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/717609_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mew - B/RGB](https://www.tcgplayer.com/product/717609)<br>**Set:** ME: 30th Celebration<br>**Rarity:** RGB Rare RGB orb<br>**Market:** $3,974.88 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/717608_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mew - G/RGB](https://www.tcgplayer.com/product/717608)<br>**Set:** ME: 30th Celebration<br>**Rarity:** RGB Rare RGB orb<br>**Market:** $3,083.34 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/717607_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mew - R/RGB](https://www.tcgplayer.com/product/717607)<br>**Set:** ME: 30th Celebration<br>**Rarity:** RGB Rare RGB orb<br>**Market:** $3,837.92 |

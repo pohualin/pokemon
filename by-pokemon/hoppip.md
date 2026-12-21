@@ -4,14 +4,14 @@ English products: **17** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86179_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoppip (2002 E3 Promo) 112/165](https://www.tcgplayer.com/product/724538)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86179_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoppip 112/165](https://www.tcgplayer.com/product/86179)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $1.49 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoppip 096/091](https://www.tcgplayer.com/product/534465)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.51 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497412_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hoppip 001/193](https://www.tcgplayer.com/product/497412)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86179_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hoppip 112/165](https://www.tcgplayer.com/product/86179)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $1.51 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hoppip 096/091](https://www.tcgplayer.com/product/534465)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.47 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497412_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hoppip 001/193](https://www.tcgplayer.com/product/497412)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86181_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hoppip (90) - 2010 (Yuka Furusawa)](https://www.tcgplayer.com/product/480054)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86181_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hoppip 90/132](https://www.tcgplayer.com/product/86181)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86182_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hoppip (67) - 2010 (Yuka Furusawa)](https://www.tcgplayer.com/product/480053)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.53 |

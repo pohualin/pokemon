@@ -6,10 +6,10 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/452005_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wallace (Secret) 208/195](https://www.tcgplayer.com/product/452005)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.47 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/452005_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wallace (Secret) 208/195](https://www.tcgplayer.com/product/452005)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.42 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451842_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wallace (Full Art) 194/195](https://www.tcgplayer.com/product/451842)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.90 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451814_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wallace 166/195](https://www.tcgplayer.com/product/451814)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451814_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wallace 166/195](https://www.tcgplayer.com/product/451814)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |

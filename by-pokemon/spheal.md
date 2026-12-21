@@ -4,14 +4,14 @@ English products: **17** across **13** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-21 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590063_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spheal - 199/191](https://www.tcgplayer.com/product/590063)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.92 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590063_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spheal - 199/191](https://www.tcgplayer.com/product/590063)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.99 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590062_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spheal - 043/191](https://www.tcgplayer.com/product/590062)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241690_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spheal 037/198](https://www.tcgplayer.com/product/241690)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201226_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spheal - 50/236](https://www.tcgplayer.com/product/201226)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201226_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spheal - 50/236](https://www.tcgplayer.com/product/201226)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201225_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spheal - 49/236](https://www.tcgplayer.com/product/201225)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/97049_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Aqua's Spheal 3/34](https://www.tcgplayer.com/product/97049)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $4.33 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/95944_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spheal (46)](https://www.tcgplayer.com/product/95944)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.25 |
