@@ -4,18 +4,18 @@ English products: **17** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516702_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omastar 139/165](https://www.tcgplayer.com/product/516702)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516702_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omastar 139/165](https://www.tcgplayer.com/product/516702)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omastar V (Full Art) 174/195](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.94 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451668_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omastar V 035/195](https://www.tcgplayer.com/product/451668)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.85 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183854_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Omastar 76/181](https://www.tcgplayer.com/product/183854)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.30 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117781_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omastar BREAK 19/124](https://www.tcgplayer.com/product/117781)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.06 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451668_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omastar V 035/195](https://www.tcgplayer.com/product/451668)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.84 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183854_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Omastar 76/181](https://www.tcgplayer.com/product/183854)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.24 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117781_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omastar BREAK 19/124](https://www.tcgplayer.com/product/117781)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117780_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Omastar 18/124](https://www.tcgplayer.com/product/117780)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87872_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Omastar (Delta Species) 13/110](https://www.tcgplayer.com/product/87872)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $25.30 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87871_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Omastar 23/99](https://www.tcgplayer.com/product/87871)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $4.06 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87871_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Omastar 23/99](https://www.tcgplayer.com/product/87871)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $3.94 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87870_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Omastar 26/100](https://www.tcgplayer.com/product/87870)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $4.68 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87869_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Omastar 20/108](https://www.tcgplayer.com/product/87869)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $1.91 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87868_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Omastar 23/92](https://www.tcgplayer.com/product/87868)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $2.78 |

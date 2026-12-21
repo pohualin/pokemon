@@ -4,14 +4,14 @@ English products: **13** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642488_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Musharna (Poke Ball Pattern) 036/086](https://www.tcgplayer.com/product/642732)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642488_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Musharna (Master Ball Pattern) 036/086](https://www.tcgplayer.com/product/642659)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $19.77 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642488_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Musharna 036/086](https://www.tcgplayer.com/product/642488)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642571_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Musharna - 117/086](https://www.tcgplayer.com/product/642571)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.71 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642571_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Musharna - 117/086](https://www.tcgplayer.com/product/642571)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.64 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87660_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Musharna - 2013 (Ian Whiton) 59/99](https://www.tcgplayer.com/product/480715)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $4.78 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87660_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Musharna 59/99](https://www.tcgplayer.com/product/87660)<br>**Set:** Next Destinies<br>**Rarity:** Rare ★<br>**Market:** $1.88 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253299_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Musharna 122/264](https://www.tcgplayer.com/product/253299)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |

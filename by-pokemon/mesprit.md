@@ -4,15 +4,15 @@ English products: **11** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590003_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mesprit - 204/191](https://www.tcgplayer.com/product/590003)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.76 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590002_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mesprit - 079/191](https://www.tcgplayer.com/product/590002)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590003_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mesprit - 204/191](https://www.tcgplayer.com/product/590003)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.31 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590002_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mesprit - 079/191](https://www.tcgplayer.com/product/590002)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87331_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mesprit - 2010 (Mychael Bryan) 14/123](https://www.tcgplayer.com/product/480086)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87331_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mesprit 14/123](https://www.tcgplayer.com/product/87331)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $29.78 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272267_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mesprit 066/189](https://www.tcgplayer.com/product/272267)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272267_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mesprit 066/189](https://www.tcgplayer.com/product/272267)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219179_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mesprit - 84/236 (Mewtwo Stamped) 084/236](https://www.tcgplayer.com/product/219179)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.28 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195014_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mesprit 84/236](https://www.tcgplayer.com/product/195014)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165693_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mesprit 42/131](https://www.tcgplayer.com/product/165693)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |

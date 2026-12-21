@@ -6,11 +6,11 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528027_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fisherman 022/034](https://www.tcgplayer.com/product/528027)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.33 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/528027_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fisherman 022/034](https://www.tcgplayer.com/product/528027)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107254_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fisherman - 2016 (Cody Walinski) 136/162](https://www.tcgplayer.com/product/481746)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.79 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107254_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fisherman 136/162](https://www.tcgplayer.com/product/107254)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fisherman - 2011 (David Cohen) 92/123](https://www.tcgplayer.com/product/480404)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $10.74 |

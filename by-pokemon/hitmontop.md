@@ -4,18 +4,18 @@ English products: **18** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675914_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmontop - 102/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677074)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675914_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmontop - 102/217 (Dusk Ball)](https://www.tcgplayer.com/product/676934)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675914_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmontop - 102/217](https://www.tcgplayer.com/product/675914)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676052_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmontop - 240/217](https://www.tcgplayer.com/product/676052)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.83 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675914_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmontop - 102/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677074)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675914_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmontop - 102/217 (Dusk Ball)](https://www.tcgplayer.com/product/676934)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675914_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmontop - 102/217](https://www.tcgplayer.com/product/675914)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676052_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmontop - 240/217](https://www.tcgplayer.com/product/676052)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.86 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263788_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hitmontop 072/172](https://www.tcgplayer.com/product/263788)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226521_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hitmontop 088/185](https://www.tcgplayer.com/product/226521)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189200_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hitmontop 101/214](https://www.tcgplayer.com/product/189200)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.65 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178926_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hitmontop 113/214](https://www.tcgplayer.com/product/178926)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178926_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hitmontop 113/214](https://www.tcgplayer.com/product/178926)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/125061_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hitmontop - 8/95 (Non-Holo) 008/095](https://www.tcgplayer.com/product/125061)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.95 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92226_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hitmontop 49/111](https://www.tcgplayer.com/product/92226)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86117_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hitmontop 8/95](https://www.tcgplayer.com/product/86117)<br>**Set:** Call of Legends<br>**Rarity:** Holo Rare ★<br>**Market:** $10.02 |

@@ -4,7 +4,7 @@ English products: **9** across **6** sets
 
 Unique designs: **5**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -14,6 +14,6 @@ Unique designs: **5**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550106_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Bundle (Holiday Calendar) 062/167](https://www.tcgplayer.com/product/565434)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $1.32 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550106_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Bundle 062/167](https://www.tcgplayer.com/product/550106)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/526586_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Bundle - 058 (Prerelease) [Staff]](https://www.tcgplayer.com/product/548553)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $26.58 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/526586_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Bundle - 058 (Prerelease)](https://www.tcgplayer.com/product/526586)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.65 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Bundle - 066 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/526657)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $23.00 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Bundle - 066](https://www.tcgplayer.com/product/526656)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.24 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/526586_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Bundle - 058 (Prerelease)](https://www.tcgplayer.com/product/526586)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.64 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Bundle - 066 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/526657)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $23.03 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/526656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Bundle - 066](https://www.tcgplayer.com/product/526656)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.22 |

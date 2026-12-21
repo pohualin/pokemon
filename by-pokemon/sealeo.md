@@ -4,11 +4,11 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590043_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sealeo 044/191](https://www.tcgplayer.com/product/590043)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590043_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sealeo 044/191](https://www.tcgplayer.com/product/590043)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241691_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sealeo 038/198](https://www.tcgplayer.com/product/241691)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201227_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sealeo 51/236](https://www.tcgplayer.com/product/201227)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/97050_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Aqua's Sealeo 4/34](https://www.tcgplayer.com/product/97050)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $0.95 |

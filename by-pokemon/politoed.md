@@ -4,11 +4,11 @@ English products: **13** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/283905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Politoed 032/196](https://www.tcgplayer.com/product/283905)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/283905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Politoed 032/196](https://www.tcgplayer.com/product/283905)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/220667_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Politoed - 7/95 (League Promo) [Staff] 007/095](https://www.tcgplayer.com/product/220668)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $245.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/220667_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Politoed - 7/95 (League Promo) 007/095](https://www.tcgplayer.com/product/220667)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $70.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/148383_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Politoed - 18/111 (Cosmos Holo) 018/111](https://www.tcgplayer.com/product/148383)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $16.02 |

@@ -4,13 +4,13 @@ English products: **18** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497578_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slakoth (Cosmos Holo) 160/193](https://www.tcgplayer.com/product/617568)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497578_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slakoth (Cosmos Holo) 160/193](https://www.tcgplayer.com/product/617568)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497578_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slakoth 160/193](https://www.tcgplayer.com/product/497578)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590057_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slakoth - 212/191](https://www.tcgplayer.com/product/590057)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590057_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slakoth - 212/191](https://www.tcgplayer.com/product/590057)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.48 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slakoth - 145/191](https://www.tcgplayer.com/product/590056)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246856_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slakoth 129/203](https://www.tcgplayer.com/product/246856)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195168_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slakoth (168)](https://www.tcgplayer.com/product/195168)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.30 |

@@ -6,11 +6,11 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88726_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Revive - 2012 (Zachary Bokhari) 102/114](https://www.tcgplayer.com/product/480623)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.62 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88726_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Revive - 2012 (Zachary Bokhari) 102/114](https://www.tcgplayer.com/product/480623)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88726_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Revive - 2011 (Christopher Kan) 102/114](https://www.tcgplayer.com/product/480486)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.39 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88726_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Revive 102/114](https://www.tcgplayer.com/product/88726)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/124098_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Revive 85/108](https://www.tcgplayer.com/product/124098)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

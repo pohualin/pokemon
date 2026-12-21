@@ -4,12 +4,12 @@ English products: **10** across **8** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567421_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lileep - 145/142](https://www.tcgplayer.com/product/567421)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.76 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lileep - 005/142](https://www.tcgplayer.com/product/567231)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567421_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lileep - 145/142](https://www.tcgplayer.com/product/567421)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.94 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567231_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lileep - 005/142](https://www.tcgplayer.com/product/567231)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201159_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lileep 10/236](https://www.tcgplayer.com/product/201159)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86791_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lileep (Delta Species) 68/110](https://www.tcgplayer.com/product/86791)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.77 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86790_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lileep 3/101](https://www.tcgplayer.com/product/86790)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |

@@ -4,14 +4,14 @@ English products: **20** across **19** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fearow 103/132](https://www.tcgplayer.com/product/654442)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fearow 022/165](https://www.tcgplayer.com/product/502589)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654442_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fearow 103/132](https://www.tcgplayer.com/product/654442)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fearow 022/165](https://www.tcgplayer.com/product/502589)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85400_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fearow (Delta Species) - 2007 (Jun Hasebe) 18/100](https://www.tcgplayer.com/product/479660)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $3.99 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85400_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fearow (Delta Species) 18/100](https://www.tcgplayer.com/product/85400)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $2.81 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85400_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fearow (Delta Species) 18/100](https://www.tcgplayer.com/product/85400)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $2.85 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234151_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fearow 112/163](https://www.tcgplayer.com/product/234151)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189246_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fearow 146/214](https://www.tcgplayer.com/product/189246)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126970_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fearow 98/149](https://www.tcgplayer.com/product/126970)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
@@ -26,5 +26,5 @@ Unique designs: **19**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85395_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Fearow 042/110](https://www.tcgplayer.com/product/85395)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $1.89 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85394_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fearow 37/100](https://www.tcgplayer.com/product/85394)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $3.90 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85392_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fearow (11) 011/165](https://www.tcgplayer.com/product/85392)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $74.73 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/45139_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Fearow 36/64](https://www.tcgplayer.com/product/45139)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.11 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/45139_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Fearow 36/64](https://www.tcgplayer.com/product/45139)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.06 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42481_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Fearow 041/130](https://www.tcgplayer.com/product/42481)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.37 |

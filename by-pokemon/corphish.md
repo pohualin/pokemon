@@ -4,7 +4,7 @@ English products: **18** across **13** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -22,7 +22,7 @@ Unique designs: **18**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84435_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Corphish 89/146](https://www.tcgplayer.com/product/84435)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84434_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Corphish - 063/110](https://www.tcgplayer.com/product/84434)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84433_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Corphish - 062/110](https://www.tcgplayer.com/product/84433)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.39 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84432_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Corphish 57/107](https://www.tcgplayer.com/product/84432)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.74 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84432_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Corphish 57/107](https://www.tcgplayer.com/product/84432)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.78 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84431_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Corphish - 54/97](https://www.tcgplayer.com/product/84431)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.87 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84430_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Corphish - 53/97](https://www.tcgplayer.com/product/84430)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.76 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84429_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Corphish - 52/97](https://www.tcgplayer.com/product/84429)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.43 |

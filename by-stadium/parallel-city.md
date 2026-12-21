@@ -6,11 +6,11 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2018 (Robin Schulz) 145/162](https://www.tcgplayer.com/product/482002)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.48 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2018 (Robin Schulz) 145/162](https://www.tcgplayer.com/product/482002)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.53 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2018 (Magnus Pedersen) 145/162](https://www.tcgplayer.com/product/482001)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.49 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2016 (Shintaro Ito) 145/162](https://www.tcgplayer.com/product/481784)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107264_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parallel City - 2016 (Shunto Sadahiro) 145/162](https://www.tcgplayer.com/product/481783)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |

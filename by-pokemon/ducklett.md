@@ -4,16 +4,16 @@ English products: **18** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ducklett (Poke Ball Pattern) 025/086](https://www.tcgplayer.com/product/642381)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ducklett (Master Ball Pattern) 025/086](https://www.tcgplayer.com/product/642309)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ducklett (Master Ball Pattern) 025/086](https://www.tcgplayer.com/product/642309)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.30 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642137_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ducklett 025/086](https://www.tcgplayer.com/product/642137)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642221_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ducklett - 109/086](https://www.tcgplayer.com/product/642221)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.33 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642221_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ducklett - 109/086](https://www.tcgplayer.com/product/642221)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.28 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ducklett 139/167](https://www.tcgplayer.com/product/550183)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283920_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ducklett 046/196](https://www.tcgplayer.com/product/283920)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283920_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ducklett 046/196](https://www.tcgplayer.com/product/283920)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232482_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ducklett SV095/SV122](https://www.tcgplayer.com/product/232482)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.87 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219357_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ducklett 148/189](https://www.tcgplayer.com/product/219357)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201235_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ducklett 59/236](https://www.tcgplayer.com/product/201235)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |

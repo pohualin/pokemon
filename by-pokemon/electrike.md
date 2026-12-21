@@ -4,14 +4,14 @@ English products: **37** across **25** sets
 
 Unique designs: **35**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704780_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electrike 023/084](https://www.tcgplayer.com/product/704780)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.55 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632885_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electrike - 075/182](https://www.tcgplayer.com/product/632885)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704780_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electrike 023/084](https://www.tcgplayer.com/product/704780)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654388_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electrike 049/132](https://www.tcgplayer.com/product/654388)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electrike - 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.48 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632885_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electrike - 075/182](https://www.tcgplayer.com/product/632885)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 2006 (Jason Klaczynski) 60/107](https://www.tcgplayer.com/product/477612)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electrike - 060/107](https://www.tcgplayer.com/product/85133)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89785_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Aqua's Electrike - 2004 (Chris Fulop) 27/95](https://www.tcgplayer.com/product/477444)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.09 |

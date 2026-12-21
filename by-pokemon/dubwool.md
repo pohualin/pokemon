@@ -4,18 +4,18 @@ English products: **15** across **11** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool 136/159](https://www.tcgplayer.com/product/725081)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $10.00 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool - 136/159 (Cosmos Holo)](https://www.tcgplayer.com/product/703843)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool - 136/159](https://www.tcgplayer.com/product/648652)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool (Cosmos Holo) 136/159](https://www.tcgplayer.com/product/628291)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool (Cosmos Holo) 136/159](https://www.tcgplayer.com/product/628291)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool (Best Buy Exclusive) 136/159](https://www.tcgplayer.com/product/628290)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $4.87 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool 136/159](https://www.tcgplayer.com/product/623563)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623563_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop's Dubwool 136/159](https://www.tcgplayer.com/product/623563)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567365_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dubwool 125/142](https://www.tcgplayer.com/product/567365)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478161_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dubwool 122/159](https://www.tcgplayer.com/product/478161)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478161_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dubwool 122/159](https://www.tcgplayer.com/product/478161)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253324_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dubwool 223/264](https://www.tcgplayer.com/product/253324)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232516_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dubwool V SV120/SV122](https://www.tcgplayer.com/product/232516)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.04 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232493_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dubwool SV104/SV122](https://www.tcgplayer.com/product/232493)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.33 |

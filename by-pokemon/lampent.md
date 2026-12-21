@@ -4,15 +4,15 @@ English products: **21** across **18** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704794_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lampent 037/084](https://www.tcgplayer.com/product/704794)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Poke Ball Pattern) 017/086](https://www.tcgplayer.com/product/642710)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.42 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Master Ball Pattern) 017/086](https://www.tcgplayer.com/product/642638)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $16.00 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent 017/086](https://www.tcgplayer.com/product/642465)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lampent - 102/086](https://www.tcgplayer.com/product/642550)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.91 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704794_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lampent 037/084](https://www.tcgplayer.com/product/704794)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Poke Ball Pattern) 017/086](https://www.tcgplayer.com/product/642710)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.41 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent (Master Ball Pattern) 017/086](https://www.tcgplayer.com/product/642638)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $15.95 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642465_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lampent 017/086](https://www.tcgplayer.com/product/642465)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642550_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lampent - 102/086](https://www.tcgplayer.com/product/642550)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lampent 037/167](https://www.tcgplayer.com/product/570564)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550081_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lampent 037/167](https://www.tcgplayer.com/product/550081)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283896_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lampent 025/196](https://www.tcgplayer.com/product/515652)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |

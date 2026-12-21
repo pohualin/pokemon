@@ -4,13 +4,13 @@ English products: **20** across **17** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654346_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tangrowth 007/132](https://www.tcgplayer.com/product/654346)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550046_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tangrowth 002/167](https://www.tcgplayer.com/product/550046)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478051_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tangrowth 005/159](https://www.tcgplayer.com/product/478051)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654346_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tangrowth 007/132](https://www.tcgplayer.com/product/654346)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550046_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tangrowth 002/167](https://www.tcgplayer.com/product/550046)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478051_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tangrowth 005/159](https://www.tcgplayer.com/product/478051)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201142_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tangrowth 6/236](https://www.tcgplayer.com/product/201142)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189059_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tangrowth 17/214](https://www.tcgplayer.com/product/189059)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178799_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tangrowth 2/214](https://www.tcgplayer.com/product/178799)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
@@ -20,7 +20,7 @@ Unique designs: **20**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/120991_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tangrowth 2/114](https://www.tcgplayer.com/product/120991)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98342_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tangrowth (#25) 25/30](https://www.tcgplayer.com/product/98342)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.79 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/98333_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Tangrowth (#12) 12/30](https://www.tcgplayer.com/product/98333)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.50 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/95889_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Tangrowth 5/160](https://www.tcgplayer.com/product/95889)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/95889_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Tangrowth 5/160](https://www.tcgplayer.com/product/95889)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89757_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Tangrowth Lv.X 99/99](https://www.tcgplayer.com/product/89757)<br>**Set:** Arceus<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $63.80 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89756_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Tangrowth 2/113](https://www.tcgplayer.com/product/89756)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89755_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Tangrowth 6/149](https://www.tcgplayer.com/product/89755)<br>**Set:** Boundaries Crossed<br>**Rarity:** Holo Rare ★<br>**Market:** $2.96 |

@@ -4,23 +4,23 @@ English products: **23** across **19** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709974_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Froakie -  060](https://www.tcgplayer.com/product/709974)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $3.04 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693489_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Froakie - 088/086](https://www.tcgplayer.com/product/693489)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.35 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Froakie - 020/086](https://www.tcgplayer.com/product/693488)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567265_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Froakie 039/142](https://www.tcgplayer.com/product/567265)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509803_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froakie - 056/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562166)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.77 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509803_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froakie 056/197](https://www.tcgplayer.com/product/509803)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709974_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Froakie -  060](https://www.tcgplayer.com/product/709974)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.80 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693489_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Froakie - 088/086](https://www.tcgplayer.com/product/693489)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Froakie - 020/086](https://www.tcgplayer.com/product/693488)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567265_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Froakie 039/142](https://www.tcgplayer.com/product/567265)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509803_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froakie - 056/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562166)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.78 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509803_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Froakie 056/197](https://www.tcgplayer.com/product/509803)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550100_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Froakie 056/167](https://www.tcgplayer.com/product/550100)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111545_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Froakie - 2016 (Cody Walinski) 38/122](https://www.tcgplayer.com/product/481752)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $7.08 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/111545_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Froakie 38/122](https://www.tcgplayer.com/product/111545)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232336_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Froakie - 22/25 022/025](https://www.tcgplayer.com/product/232336)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.41 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85568_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Froakie XY03](https://www.tcgplayer.com/product/231457)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.58 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85568_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Froakie XY03](https://www.tcgplayer.com/product/231457)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.56 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85568_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Froakie - XY03](https://www.tcgplayer.com/product/85568)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $27.14 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197765_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Froakie SV11/SV94](https://www.tcgplayer.com/product/197765)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.67 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197765_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Froakie SV11/SV94](https://www.tcgplayer.com/product/197765)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $9.65 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/189150_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Froakie 51/214](https://www.tcgplayer.com/product/189150)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/165671_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Froakie (22)](https://www.tcgplayer.com/product/165671)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/165670_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Froakie (21)](https://www.tcgplayer.com/product/165670)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.28 |

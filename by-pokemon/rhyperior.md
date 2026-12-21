@@ -4,21 +4,21 @@ English products: **19** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567302_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rhyperior - 76/142 (Cosmos Holo) 076/142](https://www.tcgplayer.com/product/625324)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $4.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567302_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rhyperior 076/142](https://www.tcgplayer.com/product/567302)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567302_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rhyperior - 76/142 (Cosmos Holo) 076/142](https://www.tcgplayer.com/product/625324)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $4.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567302_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rhyperior 076/142](https://www.tcgplayer.com/product/567302)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283979_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rhyperior 091/196](https://www.tcgplayer.com/product/283979)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rhyperior V 095/189](https://www.tcgplayer.com/product/219488)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rhyperior V 095/189](https://www.tcgplayer.com/product/219488)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.73 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219302_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rhyperior V (Full Art) 181/189](https://www.tcgplayer.com/product/219302)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208408_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rhyperior 099/202](https://www.tcgplayer.com/product/208408)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189194_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rhyperior 95/214](https://www.tcgplayer.com/product/189194)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189194_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rhyperior 95/214](https://www.tcgplayer.com/product/189194)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/173115_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rhyperior - 62/146 (Cosmos Holo) 062/146](https://www.tcgplayer.com/product/173115)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.05 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149302_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Rhyperior - 67/147 (SM Burning Shadows) 067/147](https://www.tcgplayer.com/product/149302)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138553_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rhyperior 67/147](https://www.tcgplayer.com/product/138553)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $0.42 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125053_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Rhyperior E4 - 32/111 (DPPt Rising Rivals) 032/111](https://www.tcgplayer.com/product/125053)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.60 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138553_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Rhyperior 67/147](https://www.tcgplayer.com/product/138553)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $0.40 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125053_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Rhyperior E4 - 32/111 (DPPt Rising Rivals) 032/111](https://www.tcgplayer.com/product/125053)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $2.97 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/95975_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Rhyperior (Omega) 77/160](https://www.tcgplayer.com/product/95975)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $5.69 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/95974_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Rhyperior 76/160](https://www.tcgplayer.com/product/95974)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.41 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88750_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Rhyperior LV.X - DP29](https://www.tcgplayer.com/product/88750)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $50.25 |

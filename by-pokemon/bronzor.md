@@ -4,20 +4,20 @@ English products: **26** across **22** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704820_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bronzor 063/084](https://www.tcgplayer.com/product/704820)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662138_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bronzor 071/094](https://www.tcgplayer.com/product/662138)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor (Master Ball Pattern) 066/131](https://www.tcgplayer.com/product/610684)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor (Poke Ball Pattern) 066/131](https://www.tcgplayer.com/product/610583)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor (Master Ball Pattern) 066/131](https://www.tcgplayer.com/product/610684)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.12 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor (Poke Ball Pattern) 066/131](https://www.tcgplayer.com/product/610583)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610421_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bronzor 066/131](https://www.tcgplayer.com/product/610421)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.03 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589882_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bronzor 126/191](https://www.tcgplayer.com/product/589882)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.07 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bronzor - 170/162](https://www.tcgplayer.com/product/542891)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.20 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bronzor - 170/162](https://www.tcgplayer.com/product/542891)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.23 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542812_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bronzor - 068/162](https://www.tcgplayer.com/product/542812)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509928_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bronzor 144/197](https://www.tcgplayer.com/product/509928)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284041_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bronzor 125/196](https://www.tcgplayer.com/product/284041)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509928_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bronzor 144/197](https://www.tcgplayer.com/product/509928)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/284041_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bronzor 125/196](https://www.tcgplayer.com/product/284041)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272332_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Bronzor 111/189](https://www.tcgplayer.com/product/272332)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234188_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bronzor 101/163](https://www.tcgplayer.com/product/234188)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213225_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bronzor 129/192](https://www.tcgplayer.com/product/213225)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.08 |

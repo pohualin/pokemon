@@ -4,16 +4,16 @@ English products: **21** across **19** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spearow - 151/132](https://www.tcgplayer.com/product/654490)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.38 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654441_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spearow - 102/132](https://www.tcgplayer.com/product/654441)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spearow 021/165](https://www.tcgplayer.com/product/502587)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spearow - 151/132](https://www.tcgplayer.com/product/654490)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.36 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654441_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spearow - 102/132](https://www.tcgplayer.com/product/654441)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spearow 021/165](https://www.tcgplayer.com/product/502587)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89440_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spearow - 2007 (Jun Hasebe) 61/100](https://www.tcgplayer.com/product/479733)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89440_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spearow 61/100](https://www.tcgplayer.com/product/89440)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.32 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234150_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spearow 111/163](https://www.tcgplayer.com/product/234150)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234150_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spearow 111/163](https://www.tcgplayer.com/product/234150)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189245_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Spearow 145/214](https://www.tcgplayer.com/product/189245)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/152865_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spearow 13/30](https://www.tcgplayer.com/product/152865)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126969_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spearow 97/149](https://www.tcgplayer.com/product/126969)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |

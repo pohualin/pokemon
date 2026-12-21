@@ -4,17 +4,17 @@ English products: **23** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726537_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Druddigon 072/103](https://www.tcgplayer.com/product/726537)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726537_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Druddigon 072/103](https://www.tcgplayer.com/product/726537)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642184_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Druddigon (Poke Ball Pattern) 071/086](https://www.tcgplayer.com/product/642425)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642184_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Druddigon (Master Ball Pattern) 071/086](https://www.tcgplayer.com/product/642353)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $11.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642184_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Druddigon 071/086](https://www.tcgplayer.com/product/642184)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642265_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Druddigon - 151/086](https://www.tcgplayer.com/product/642265)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623542_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Druddigon 115/159](https://www.tcgplayer.com/product/623542)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/452023_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Druddigon TG09/TG30](https://www.tcgplayer.com/product/452023)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.92 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642265_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Druddigon - 151/086](https://www.tcgplayer.com/product/642265)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.05 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623542_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Druddigon 115/159](https://www.tcgplayer.com/product/623542)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/452023_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Druddigon TG09/TG30](https://www.tcgplayer.com/product/452023)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.97 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263834_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Druddigon 113/172](https://www.tcgplayer.com/product/263834)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/179082_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Druddigon - 70/106 (Flashfire) 070/106](https://www.tcgplayer.com/product/245734)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.78 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/179082_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Druddigon - 70/106(Cosmos Holo) 070/106](https://www.tcgplayer.com/product/179082)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $5.83 |

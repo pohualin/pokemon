@@ -4,14 +4,14 @@ English products: **30** across **18** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tornadus 085/103](https://www.tcgplayer.com/product/726544)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Tornadus 085/103](https://www.tcgplayer.com/product/726544)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644835_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tornadus - 210 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/644836)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $11.04 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644835_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tornadus - 210](https://www.tcgplayer.com/product/644835)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.90 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus (Poke Ball Pattern) 078/086](https://www.tcgplayer.com/product/642433)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644835_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tornadus - 210](https://www.tcgplayer.com/product/644835)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.93 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus (Poke Ball Pattern) 078/086](https://www.tcgplayer.com/product/642433)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus (Master Ball Pattern) 078/086](https://www.tcgplayer.com/product/642361)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $10.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642193_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tornadus 078/086](https://www.tcgplayer.com/product/642193)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567346_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tornadus 120/142](https://www.tcgplayer.com/product/567346)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
@@ -21,7 +21,7 @@ Unique designs: **23**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89978_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tornadus EX 90/108](https://www.tcgplayer.com/product/89978)<br>**Set:** Dark Explorers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $17.62 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226600_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tornadus - 142/185 (Cosmos Holo)](https://www.tcgplayer.com/product/266915)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.35 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226600_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tornadus 142/185](https://www.tcgplayer.com/product/226600)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Market:** $0.20 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241807_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tornadus VMAX (Secret) 209/198](https://www.tcgplayer.com/product/241807)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.16 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241807_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tornadus VMAX (Secret) 209/198](https://www.tcgplayer.com/product/241807)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/241806_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tornadus VMAX 125/198](https://www.tcgplayer.com/product/241806)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.24 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/241805_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tornadus V (Alternate Full Art) 185/198](https://www.tcgplayer.com/product/241805)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/241804_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Tornadus V (Full Art) 184/198](https://www.tcgplayer.com/product/241804)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.84 |

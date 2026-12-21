@@ -4,12 +4,12 @@ English products: **9** across **9** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/487053_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skiddo 011/198](https://www.tcgplayer.com/product/487053)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226381_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skiddo 017/185](https://www.tcgplayer.com/product/226381)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/487053_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skiddo 011/198](https://www.tcgplayer.com/product/487053)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226381_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skiddo 017/185](https://www.tcgplayer.com/product/226381)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178838_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skiddo 35/214](https://www.tcgplayer.com/product/178838)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149031_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skiddo (13) 10/111](https://www.tcgplayer.com/product/168241)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/149031_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skiddo 10/111](https://www.tcgplayer.com/product/149031)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |

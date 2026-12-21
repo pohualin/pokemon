@@ -6,7 +6,7 @@ Unique designs: **7**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -16,8 +16,8 @@ Unique designs: **7**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208495_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marnie - 169/202](https://www.tcgplayer.com/product/476085)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $3.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208495_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marnie - 169/202](https://www.tcgplayer.com/product/208812)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208495_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marnie 169/202](https://www.tcgplayer.com/product/208495)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/245872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie - SWSH121](https://www.tcgplayer.com/product/245872)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $23.43 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/245871_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marnie - SWSH120](https://www.tcgplayer.com/product/245871)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/245872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marnie - SWSH121](https://www.tcgplayer.com/product/245872)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $23.44 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/245871_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marnie - SWSH120](https://www.tcgplayer.com/product/245871)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.49 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/223056_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Marnie 56/73](https://www.tcgplayer.com/product/223056)<br>**Set:** Champion's Path<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208497_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marnie (Secret) 208/202](https://www.tcgplayer.com/product/208497)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.41 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208496_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Marnie (Full Art) 200/202](https://www.tcgplayer.com/product/208496)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.01 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208497_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marnie (Secret) 208/202](https://www.tcgplayer.com/product/208497)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $17.46 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208496_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Marnie (Full Art) 200/202](https://www.tcgplayer.com/product/208496)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $27.49 |

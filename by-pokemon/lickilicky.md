@@ -4,11 +4,11 @@ English products: **11** across **11** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542869_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lickilicky 125/162](https://www.tcgplayer.com/product/542869)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542869_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lickilicky 125/162](https://www.tcgplayer.com/product/542869)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/284062_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lickilicky 139/196](https://www.tcgplayer.com/product/284062)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234155_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lickilicky 114/163](https://www.tcgplayer.com/product/234155)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195162_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lickilicky 162/236](https://www.tcgplayer.com/product/195162)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.42 |

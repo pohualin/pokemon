@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -15,5 +15,5 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klara - 145/198](https://www.tcgplayer.com/product/476120)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klara 145/198](https://www.tcgplayer.com/product/241844)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/489692_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klara (Full Art) SWSH302](https://www.tcgplayer.com/product/489692)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.38 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241846_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Klara (Secret) 217/198](https://www.tcgplayer.com/product/241846)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.36 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klara (Full Art) 194/198](https://www.tcgplayer.com/product/241845)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.83 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241846_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Klara (Secret) 217/198](https://www.tcgplayer.com/product/241846)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.32 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klara (Full Art) 194/198](https://www.tcgplayer.com/product/241845)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.77 |

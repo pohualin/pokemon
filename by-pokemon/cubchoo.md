@@ -4,14 +4,14 @@ English products: **13** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642477_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cubchoo (Poke Ball Pattern) 025/086](https://www.tcgplayer.com/product/642722)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642477_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cubchoo (Master Ball Pattern) 025/086](https://www.tcgplayer.com/product/642650)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $4.81 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642477_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cubchoo 025/086](https://www.tcgplayer.com/product/642477)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cubchoo - 109/086](https://www.tcgplayer.com/product/642562)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.99 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642562_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cubchoo - 109/086](https://www.tcgplayer.com/product/642562)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509798_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cubchoo 053/197](https://www.tcgplayer.com/product/509798)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263742_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cubchoo 042/172](https://www.tcgplayer.com/product/263742)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219358_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cubchoo 048/189](https://www.tcgplayer.com/product/219358)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.16 |

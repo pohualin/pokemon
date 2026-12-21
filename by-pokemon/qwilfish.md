@@ -4,11 +4,11 @@ English products: **13** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Qwilfish 052/086](https://www.tcgplayer.com/product/693538)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693538_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Qwilfish 052/086](https://www.tcgplayer.com/product/693538)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272290_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hisuian Qwilfish (89) 089/189](https://www.tcgplayer.com/product/272290)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272289_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hisuian Qwilfish (88) 088/189](https://www.tcgplayer.com/product/272289)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253192_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Qwilfish 060/264](https://www.tcgplayer.com/product/253192)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.11 |

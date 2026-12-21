@@ -4,12 +4,12 @@ English products: **15** across **14** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517031_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omanyte - 180/165](https://www.tcgplayer.com/product/517031)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.88 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omanyte - 138/165](https://www.tcgplayer.com/product/516701)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517031_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omanyte - 180/165](https://www.tcgplayer.com/product/517031)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.95 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516701_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omanyte - 138/165](https://www.tcgplayer.com/product/516701)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/183853_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omanyte 75/181](https://www.tcgplayer.com/product/183853)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/117779_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Omanyte 17/124](https://www.tcgplayer.com/product/117779)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87862_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omanyte (Delta Species) 74/110](https://www.tcgplayer.com/product/87862)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.94 |

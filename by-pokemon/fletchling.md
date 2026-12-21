@@ -4,13 +4,13 @@ English products: **23** across **22** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchling 086/103](https://www.tcgplayer.com/product/728048)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fletchling 066/088](https://www.tcgplayer.com/product/684403)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567348_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fletchling 121/142](https://www.tcgplayer.com/product/567348)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fletchling 066/088](https://www.tcgplayer.com/product/684403)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567348_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fletchling 121/142](https://www.tcgplayer.com/product/567348)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497582_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fletchling 163/193](https://www.tcgplayer.com/product/497582)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451799_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fletchling 150/195](https://www.tcgplayer.com/product/451799)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246879_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fletchling 138/203](https://www.tcgplayer.com/product/246879)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.08 |
@@ -25,7 +25,7 @@ Unique designs: **22**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98329_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Fletchling 4/30](https://www.tcgplayer.com/product/98329)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97966_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fletchling 1/30](https://www.tcgplayer.com/product/98147)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $3.75 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97966_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fletchling (#1) 1/30](https://www.tcgplayer.com/product/97966)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.35 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fletchling 82/108](https://www.tcgplayer.com/product/98118)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/98118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fletchling 82/108](https://www.tcgplayer.com/product/98118)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/97984_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Fletchling (#19) 19/30](https://www.tcgplayer.com/product/97984)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.53 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/94657_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Fletchling 89/119](https://www.tcgplayer.com/product/94657)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/91223_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Fletchling 86/106](https://www.tcgplayer.com/product/91223)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.17 |

@@ -4,11 +4,11 @@ English products: **17** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Floatzel 058/182](https://www.tcgplayer.com/product/632871)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Floatzel 058/182](https://www.tcgplayer.com/product/632871)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509774_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Floatzel 049/197](https://www.tcgplayer.com/product/509774)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487893_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Floatzel 047/198](https://www.tcgplayer.com/product/487893)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Floatzel 039/172](https://www.tcgplayer.com/product/263738)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
@@ -16,7 +16,7 @@ Unique designs: **17**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/157653_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Floatzel 36/156](https://www.tcgplayer.com/product/157653)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/153091_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floatzel - 37/106 037/106](https://www.tcgplayer.com/product/153091)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $69.95 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146676_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Floatzel 23/73](https://www.tcgplayer.com/product/146676)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91162_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floatzel 29/106](https://www.tcgplayer.com/product/91162)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91162_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floatzel 29/106](https://www.tcgplayer.com/product/91162)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85518_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Floatzel GL Lv.X 104/111](https://www.tcgplayer.com/product/85518)<br>**Set:** Rising Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.54 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85517_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Floatzel GL 4/111](https://www.tcgplayer.com/product/85517)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $11.54 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85516_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Floatzel 33/124](https://www.tcgplayer.com/product/85516)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |

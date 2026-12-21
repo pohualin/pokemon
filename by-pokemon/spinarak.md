@@ -4,7 +4,7 @@ English products: **22** across **20** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -18,15 +18,15 @@ Unique designs: **19**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219404_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spinarak 102/189](https://www.tcgplayer.com/product/283815)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.17 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219404_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spinarak 102/189](https://www.tcgplayer.com/product/219404)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276944_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spinarak (Peelable Ditto) 006/078](https://www.tcgplayer.com/product/277793)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $15.63 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276944_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spinarak 006/078](https://www.tcgplayer.com/product/276944)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/276944_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spinarak 006/078](https://www.tcgplayer.com/product/276944)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232509_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Spinarak 043/072](https://www.tcgplayer.com/product/232509)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/178806_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spinarak 9/214](https://www.tcgplayer.com/product/178806)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/170811_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Spinarak 5/168](https://www.tcgplayer.com/product/170811)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89458_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Spinarak 83/123](https://www.tcgplayer.com/product/89458)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89457_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Spinarak 103/123](https://www.tcgplayer.com/product/89457)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89456_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spinarak 75/115](https://www.tcgplayer.com/product/89456)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.60 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89456_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spinarak 75/115](https://www.tcgplayer.com/product/89456)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.62 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89455_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Spinarak 78/109](https://www.tcgplayer.com/product/89455)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $4.42 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89454_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Spinarak (111)](https://www.tcgplayer.com/product/89454)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $2.80 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89453_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Spinarak 075/111](https://www.tcgplayer.com/product/89453)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.33 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89452_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Spinarak 64/75](https://www.tcgplayer.com/product/89452)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $3.32 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89452_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Spinarak 64/75](https://www.tcgplayer.com/product/89452)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $3.36 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89451_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Spinarak (62) 062/147](https://www.tcgplayer.com/product/89451)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $13.27 |

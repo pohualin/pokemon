@@ -4,13 +4,13 @@ English products: **18** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Piloswine 024/094](https://www.tcgplayer.com/product/662213)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623505_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Piloswine 078/159](https://www.tcgplayer.com/product/623505)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272232_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Piloswine 032/189](https://www.tcgplayer.com/product/272232)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Piloswine 024/094](https://www.tcgplayer.com/product/662213)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623505_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Piloswine 078/159](https://www.tcgplayer.com/product/623505)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272232_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Piloswine 032/189](https://www.tcgplayer.com/product/272232)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213016)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine - 46/100 (Prerelease)](https://www.tcgplayer.com/product/213015)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $16.74 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88119_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Piloswine 46/100](https://www.tcgplayer.com/product/88119)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
@@ -21,8 +21,8 @@ Unique designs: **16**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88118_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Piloswine 69/146](https://www.tcgplayer.com/product/88118)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88117_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Piloswine 13/109](https://www.tcgplayer.com/product/88117)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $34.33 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88116_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Piloswine 044/111](https://www.tcgplayer.com/product/88116)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $3.14 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88115_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Piloswine (43) 043/144](https://www.tcgplayer.com/product/88115)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $12.28 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88114_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Piloswine 36/64](https://www.tcgplayer.com/product/88114)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $2.77 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88115_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Piloswine (43) 043/144](https://www.tcgplayer.com/product/88115)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $12.57 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88114_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Piloswine 36/64](https://www.tcgplayer.com/product/88114)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $2.83 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88113_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Piloswine (24) 024/144](https://www.tcgplayer.com/product/88113)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $114.66 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88112_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Piloswine (H22)](https://www.tcgplayer.com/product/88112)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $239.99 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86747_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Light Piloswine 026/105](https://www.tcgplayer.com/product/86747)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $42.21 |

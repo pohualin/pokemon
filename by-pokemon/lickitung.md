@@ -4,20 +4,20 @@ English products: **22** across **21** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542901_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lickitung - 180/162](https://www.tcgplayer.com/product/542901)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.93 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542868_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lickitung - 124/162](https://www.tcgplayer.com/product/542868)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516677_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lickitung 108/165](https://www.tcgplayer.com/product/516677)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542901_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lickitung - 180/162](https://www.tcgplayer.com/product/542901)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $27.86 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542868_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lickitung - 124/162](https://www.tcgplayer.com/product/542868)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516677_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lickitung 108/165](https://www.tcgplayer.com/product/516677)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86724_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lickitung (Delta Species) - 2007 (Tom Roos) 19/101](https://www.tcgplayer.com/product/479700)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $7.95 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86724_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lickitung (Delta Species) 19/101](https://www.tcgplayer.com/product/86724)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $2.58 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/284061_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lickitung 138/196](https://www.tcgplayer.com/product/284061)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234153_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lickitung 113/163](https://www.tcgplayer.com/product/234153)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/195161_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lickitung 161/236](https://www.tcgplayer.com/product/195161)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189254_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lickitung 152/214](https://www.tcgplayer.com/product/189254)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/46473_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lickitung (Holo Common) 16/18](https://www.tcgplayer.com/product/186024)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/46473_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lickitung (Holo Common) 16/18](https://www.tcgplayer.com/product/186024)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/46473_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lickitung 16/18](https://www.tcgplayer.com/product/46473)<br>**Set:** Southern Islands<br>**Rarity:** Rare ★<br>**Market:** $43.29 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/157719_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lickitung 102/156](https://www.tcgplayer.com/product/157719)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/92258_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Lickitung 78/111](https://www.tcgplayer.com/product/92258)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.27 |

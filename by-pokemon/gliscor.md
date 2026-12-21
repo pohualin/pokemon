@@ -4,7 +4,7 @@ English products: **19** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -18,7 +18,7 @@ Unique designs: **19**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189198_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gliscor 99/214](https://www.tcgplayer.com/product/189198)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/130978_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gliscor 68/145](https://www.tcgplayer.com/product/130978)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123630_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Gliscor - 5/146 (DP Legends Awakened) 005/146](https://www.tcgplayer.com/product/123630)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.90 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98073_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gliscor 37/108](https://www.tcgplayer.com/product/98073)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98073_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Gliscor 37/108](https://www.tcgplayer.com/product/98073)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94505_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Gliscor 47/119](https://www.tcgplayer.com/product/94505)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85777_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gliscor LV.X 141/146](https://www.tcgplayer.com/product/85777)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $91.83 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85776_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gliscor E4 62/111](https://www.tcgplayer.com/product/85776)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.47 |

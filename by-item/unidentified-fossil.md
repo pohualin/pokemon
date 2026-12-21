@@ -6,11 +6,11 @@ Unique designs: **7**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-17 02:03
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451813_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unidentified Fossil 165/195](https://www.tcgplayer.com/product/451813)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451813_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Unidentified Fossil 165/195](https://www.tcgplayer.com/product/451813)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272409_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Unidentified Fossil 157/189](https://www.tcgplayer.com/product/272409)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Unidentified Fossil 207/236](https://www.tcgplayer.com/product/201327)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195275_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Unidentified Fossil 210/236](https://www.tcgplayer.com/product/195275)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |

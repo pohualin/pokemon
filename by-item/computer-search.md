@@ -6,7 +6,7 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **1**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2013 (Yugo Sato) 137/149](https://www.tcgplayer.com/product/480674)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2013 (Jason Klaczynski) 137/149](https://www.tcgplayer.com/product/480673)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search - 2013 (Ian Whiton) 137/149](https://www.tcgplayer.com/product/480672)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $8.45 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search 137/149](https://www.tcgplayer.com/product/84416)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $15.69 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84416_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Computer Search 137/149](https://www.tcgplayer.com/product/84416)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $15.62 |

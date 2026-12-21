@@ -4,12 +4,12 @@ English products: **11** across **11** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skorupi 051/088](https://www.tcgplayer.com/product/684432)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208432_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skorupi 121/202](https://www.tcgplayer.com/product/208432)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skorupi 051/088](https://www.tcgplayer.com/product/684432)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208432_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skorupi 121/202](https://www.tcgplayer.com/product/208432)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skorupi 82/236](https://www.tcgplayer.com/product/195012)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157671_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skorupi 54/156](https://www.tcgplayer.com/product/157671)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/153106_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skorupi - 99/130 099/130](https://www.tcgplayer.com/product/153106)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $0.38 |

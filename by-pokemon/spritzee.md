@@ -4,15 +4,15 @@ English products: **11** across **9** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/732591_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spritzee - 115 (Cosmos Holo)](https://www.tcgplayer.com/product/732591)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684420_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spritzee 035/088](https://www.tcgplayer.com/product/684420)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610393_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spritzee (Master Ball Pattern) 038/131](https://www.tcgplayer.com/product/610662)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610393_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spritzee (Poke Ball Pattern) 038/131](https://www.tcgplayer.com/product/610561)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610393_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spritzee 038/131](https://www.tcgplayer.com/product/610393)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/732591_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spritzee - 115 (Cosmos Holo)](https://www.tcgplayer.com/product/732591)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.23 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684420_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spritzee 035/088](https://www.tcgplayer.com/product/684420)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610393_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spritzee (Master Ball Pattern) 038/131](https://www.tcgplayer.com/product/610662)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.11 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610393_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spritzee (Poke Ball Pattern) 038/131](https://www.tcgplayer.com/product/610561)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610393_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spritzee 038/131](https://www.tcgplayer.com/product/610393)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89481_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spritzee - 2014 (Michikazu Tsuda) 92/146](https://www.tcgplayer.com/product/480983)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89481_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spritzee 92/146](https://www.tcgplayer.com/product/89481)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189241_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spritzee 141/214](https://www.tcgplayer.com/product/189241)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.29 |

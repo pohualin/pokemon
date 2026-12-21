@@ -4,16 +4,16 @@ English products: **22** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642150_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sigilyph (Poke Ball Pattern) 038/086](https://www.tcgplayer.com/product/642393)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642150_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sigilyph (Master Ball Pattern) 038/086](https://www.tcgplayer.com/product/642321)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $9.06 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642150_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sigilyph 038/086](https://www.tcgplayer.com/product/642150)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sigilyph - 121/086](https://www.tcgplayer.com/product/642233)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.95 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642150_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sigilyph (Master Ball Pattern) 038/086](https://www.tcgplayer.com/product/642321)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $8.99 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642150_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sigilyph 038/086](https://www.tcgplayer.com/product/642150)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sigilyph - 121/086](https://www.tcgplayer.com/product/642233)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.80 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Sigilyph 064/159](https://www.tcgplayer.com/product/623491)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590048_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sigilyph 081/191](https://www.tcgplayer.com/product/590048)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590048_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sigilyph 081/191](https://www.tcgplayer.com/product/590048)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451729_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sigilyph 075/195](https://www.tcgplayer.com/product/451729)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263782_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sigilyph 066/172](https://www.tcgplayer.com/product/263782)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253303_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sigilyph 123/264](https://www.tcgplayer.com/product/253303)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.11 |

@@ -4,13 +4,13 @@ English products: **22** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delibird 079/103](https://www.tcgplayer.com/product/726540)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693472_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delibird 018/086](https://www.tcgplayer.com/product/693472)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delibird - 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.52 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delibird 079/103](https://www.tcgplayer.com/product/726540)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693472_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delibird 018/086](https://www.tcgplayer.com/product/693472)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delibird - 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.50 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654444_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delibird - 105/132](https://www.tcgplayer.com/product/654444)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird (Holiday Calendar) 046/193](https://www.tcgplayer.com/product/650941)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird 046/193](https://www.tcgplayer.com/product/497457)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13 |
@@ -27,6 +27,6 @@ Unique designs: **17**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84750_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Delibird 39/123](https://www.tcgplayer.com/product/84750)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $2.07 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84749_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Delibird 006/017](https://www.tcgplayer.com/product/84749)<br>**Set:** POP Series 7<br>**Rarity:** Uncommon ◆<br>**Market:** $23.52 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84748_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Delibird 36/106](https://www.tcgplayer.com/product/84748)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84747_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Delibird 21/109](https://www.tcgplayer.com/product/84747)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $17.98 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84747_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Delibird 21/109](https://www.tcgplayer.com/product/84747)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Rare ★<br>**Market:** $17.87 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84746_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Delibird 049/144](https://www.tcgplayer.com/product/84746)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $24.85 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84745_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Delibird 05/64](https://www.tcgplayer.com/product/84745)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $86.87 |

@@ -4,19 +4,19 @@ English products: **30** across **20** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728054_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Malamar ex 123/103](https://www.tcgplayer.com/product/728054)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.28 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726534_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Malamar ex - 069/103](https://www.tcgplayer.com/product/726534)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.37 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728054_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Malamar ex 123/103](https://www.tcgplayer.com/product/728054)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.06 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726534_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Malamar ex - 069/103](https://www.tcgplayer.com/product/726534)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.47 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704809_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Malamar 052/084](https://www.tcgplayer.com/product/704809)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560344_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Malamar 034/064](https://www.tcgplayer.com/product/560344)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560344_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Malamar 034/064](https://www.tcgplayer.com/product/560344)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509909_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Malamar 138/197](https://www.tcgplayer.com/product/509909)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241731_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Malamar - 070/198](https://www.tcgplayer.com/product/476025)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241731_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Malamar 070/198](https://www.tcgplayer.com/product/241731)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452020_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Malamar TG06/TG30](https://www.tcgplayer.com/product/452020)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.36 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283959_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Malamar 078/196](https://www.tcgplayer.com/product/283959)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/452020_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Malamar TG06/TG30](https://www.tcgplayer.com/product/452020)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.34 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/283959_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Malamar 078/196](https://www.tcgplayer.com/product/283959)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/223045_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Malamar 45/73](https://www.tcgplayer.com/product/223045)<br>**Set:** Champion's Path<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/213218_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Malamar VMAX (Secret) 198/192](https://www.tcgplayer.com/product/213218)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $8.53 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213217_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Malamar VMAX 122/192](https://www.tcgplayer.com/product/213217)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.24 |

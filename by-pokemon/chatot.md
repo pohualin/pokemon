@@ -4,11 +4,11 @@ English products: **19** across **14** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542902_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chatot - 181/162](https://www.tcgplayer.com/product/542902)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.04 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542902_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chatot - 181/162](https://www.tcgplayer.com/product/542902)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.06 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542876_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chatot - 132/162](https://www.tcgplayer.com/product/542876)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84240_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chatot - 2009 (Stephen Silvestro) 55/100](https://www.tcgplayer.com/product/479870)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.27 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84240_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chatot - 2008 (Jason Klaczynski) 55/100](https://www.tcgplayer.com/product/479767)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.99 |

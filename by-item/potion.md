@@ -6,20 +6,20 @@ Unique designs: **30**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684320_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Potion 083/088](https://www.tcgplayer.com/product/684320)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684320_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Potion 083/088](https://www.tcgplayer.com/product/684320)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion - Armarouge 37 188/198](https://www.tcgplayer.com/product/557066)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion - Armarouge 25 188/198](https://www.tcgplayer.com/product/557065)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion - Darkrai Deck 188/198](https://www.tcgplayer.com/product/556871)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion 188/198](https://www.tcgplayer.com/product/488094)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488094_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Potion 188/198](https://www.tcgplayer.com/product/488094)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556920_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Potion - Pikachu 18 188/192](https://www.tcgplayer.com/product/556921)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/556920_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Potion - Pikachu 15 188/192](https://www.tcgplayer.com/product/556920)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88347_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Potion - 2012 (Zachary Bokhari) 100/114](https://www.tcgplayer.com/product/480601)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.99 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88347_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Potion 100/114](https://www.tcgplayer.com/product/88347)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478194_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Potion 139/159](https://www.tcgplayer.com/product/478194)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478194_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Potion 139/159](https://www.tcgplayer.com/product/478194)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88330_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Potion - 2004 (Reed Weichler) 91/109](https://www.tcgplayer.com/product/477417)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88330_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Potion 91/109](https://www.tcgplayer.com/product/88330)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#40 Pikachu Stamped)](https://www.tcgplayer.com/product/268218)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.12 |

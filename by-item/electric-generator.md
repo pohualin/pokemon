@@ -6,11 +6,11 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488075_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electric Generator - 170/198 (Cosmos Holo)](https://www.tcgplayer.com/product/703874)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488075_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electric Generator - 170/198 (Cosmos Holo)](https://www.tcgplayer.com/product/703874)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488075_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electric Generator - 2024 (Jesse Parker) 170/198](https://www.tcgplayer.com/product/637572)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488075_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electric Generator - Pikachu 32 170/198](https://www.tcgplayer.com/product/556884)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488075_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electric Generator - 170/198](https://www.tcgplayer.com/product/515469)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |

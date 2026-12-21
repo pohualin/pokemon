@@ -4,7 +4,7 @@ English products: **14** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -12,9 +12,9 @@ Unique designs: **12**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642178_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferroseed (Poke Ball Pattern) 068/086](https://www.tcgplayer.com/product/642419)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642178_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferroseed (Master Ball Pattern) 068/086](https://www.tcgplayer.com/product/642347)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.83 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642178_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferroseed 068/086](https://www.tcgplayer.com/product/642178)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642259_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferroseed - 148/086](https://www.tcgplayer.com/product/642259)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.09 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642259_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferroseed - 148/086](https://www.tcgplayer.com/product/642259)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.93 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523804_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ferroseed 127/182](https://www.tcgplayer.com/product/523804)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451774_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ferroseed 121/195](https://www.tcgplayer.com/product/451774)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.06 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451774_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ferroseed 121/195](https://www.tcgplayer.com/product/451774)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226577_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ferroseed 123/185](https://www.tcgplayer.com/product/226577)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.06 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208441_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ferroseed 130/202](https://www.tcgplayer.com/product/208441)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183884_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Ferroseed 102/181](https://www.tcgplayer.com/product/183884)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.11 |

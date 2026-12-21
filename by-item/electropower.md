@@ -6,12 +6,12 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electropower - 2019 (Haruki Miyamoto) 172/214](https://www.tcgplayer.com/product/482058)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.79 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electropower - 172/214 (#34 Pikachu Stamped)](https://www.tcgplayer.com/product/219128)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.57 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electropower - 172/214 (#34 Pikachu Stamped)](https://www.tcgplayer.com/product/219128)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.58 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electropower - 172/214 (League Cup) [Staff]](https://www.tcgplayer.com/product/181787)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $8.91 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electropower - 172/214 (League Cup)](https://www.tcgplayer.com/product/181786)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.56 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electropower 172/214](https://www.tcgplayer.com/product/178999)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.51 |

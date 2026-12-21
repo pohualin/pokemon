@@ -4,11 +4,11 @@ English products: **18** across **14** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516704_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kabutops 141/165](https://www.tcgplayer.com/product/516704)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516704_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kabutops 141/165](https://www.tcgplayer.com/product/516704)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/183856_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kabutops 78/181](https://www.tcgplayer.com/product/183856)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.90 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/117799_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kabutops 39/124](https://www.tcgplayer.com/product/117799)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/106525_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kabutops (9) 09/62](https://www.tcgplayer.com/product/106525)<br>**Set:** Fossil<br>**Rarity:** Holo Rare ★<br>**Market:** $116.75 |

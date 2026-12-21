@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -23,7 +23,7 @@ Unique designs: **4**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper - 2012 (Igor Costa) 98/108](https://www.tcgplayer.com/product/480609)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.73 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper - 2012 (Chase Moloney) 98/108](https://www.tcgplayer.com/product/480607)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.49 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper - 2012 (Zachary Bokhari) 98/108](https://www.tcgplayer.com/product/480605)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.50 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper - 98/108 (2013)](https://www.tcgplayer.com/product/176632)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $23.82 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper - 98/108 (2013)](https://www.tcgplayer.com/product/176632)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $24.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88396_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Juniper 98/108](https://www.tcgplayer.com/product/88396)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88395_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Juniper - 2011 (Christopher Kan) 101/114](https://www.tcgplayer.com/product/480450)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88395_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Juniper - 101/114 (2013)](https://www.tcgplayer.com/product/176633)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $20.58 |

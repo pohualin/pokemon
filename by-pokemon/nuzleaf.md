@@ -4,7 +4,7 @@ English products: **19** across **18** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -21,9 +21,9 @@ Unique designs: **19**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87826_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nuzleaf 75/111](https://www.tcgplayer.com/product/87826)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87825_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Nuzleaf 57/130](https://www.tcgplayer.com/product/87825)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87824_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Nuzleaf 36/108](https://www.tcgplayer.com/product/87824)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87823_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nuzleaf 39/100](https://www.tcgplayer.com/product/87823)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $2.35 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87823_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Nuzleaf 39/100](https://www.tcgplayer.com/product/87823)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $2.37 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87822_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Nuzleaf 41/92](https://www.tcgplayer.com/product/87822)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87821_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Nuzleaf 43/107](https://www.tcgplayer.com/product/87821)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $0.56 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87820_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Nuzleaf 45/101](https://www.tcgplayer.com/product/87820)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $1.00 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87819_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Nuzleaf - 49/100](https://www.tcgplayer.com/product/87819)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.06 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87818_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Nuzleaf - 48/100](https://www.tcgplayer.com/product/87818)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/87818_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Nuzleaf - 48/100](https://www.tcgplayer.com/product/87818)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.68 |

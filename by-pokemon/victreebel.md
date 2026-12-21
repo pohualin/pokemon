@@ -4,15 +4,15 @@ English products: **20** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel (Energy Symbol Pattern) 006/217](https://www.tcgplayer.com/product/676996)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel (Poke Ball) 006/217](https://www.tcgplayer.com/product/676856)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel (Energy Symbol Pattern) 006/217](https://www.tcgplayer.com/product/676996)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel (Poke Ball) 006/217](https://www.tcgplayer.com/product/676856)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Erika's Victreebel 006/217](https://www.tcgplayer.com/product/675818)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516564_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Victreebel 071/165](https://www.tcgplayer.com/product/516564)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234038_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victreebel 003/163](https://www.tcgplayer.com/product/234038)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516564_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Victreebel 071/165](https://www.tcgplayer.com/product/516564)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234038_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Victreebel 003/163](https://www.tcgplayer.com/product/234038)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189055_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Victreebel 15/214](https://www.tcgplayer.com/product/189055)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.42 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170808_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Victreebel 3/168](https://www.tcgplayer.com/product/170808)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Holo Rare ★<br>**Market:** $1.26 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131325_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Victreebel - 3/111 (XY Furious Fists) 003/111](https://www.tcgplayer.com/product/131325)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.56 |

@@ -4,7 +4,7 @@ English products: **10** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -17,4 +17,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89462_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spinda 017/017](https://www.tcgplayer.com/product/89462)<br>**Set:** POP Series 7<br>**Rarity:** Common ●<br>**Market:** $4.62 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89461_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spinda 111/132](https://www.tcgplayer.com/product/89461)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89460_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Spinda 26/92](https://www.tcgplayer.com/product/89460)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $2.53 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89459_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spinda 48/101](https://www.tcgplayer.com/product/89459)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $4.78 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89459_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spinda 48/101](https://www.tcgplayer.com/product/89459)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $4.98 |

@@ -6,7 +6,7 @@ Unique designs: **11**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -23,5 +23,5 @@ Unique designs: **11**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/117879_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Fan Club 107/124](https://www.tcgplayer.com/product/117879)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/113727_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Fan Club 69/83](https://www.tcgplayer.com/product/113727)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91244_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Fan Club (106 Full Art) 106/106](https://www.tcgplayer.com/product/91244)<br>**Set:** XY - Flashfire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $25.62 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91231_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pokemon Fan Club 94/106](https://www.tcgplayer.com/product/91231)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91231_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pokemon Fan Club 94/106](https://www.tcgplayer.com/product/91231)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88226_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pokemon Fan Club 009/017](https://www.tcgplayer.com/product/88226)<br>**Set:** POP Series 4<br>**Rarity:** Uncommon ◆<br>**Market:** $243.31 |

@@ -4,16 +4,16 @@ English products: **15** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589909_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cryogonal (Holiday Calendar) 047/191](https://www.tcgplayer.com/product/650959)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589909_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cryogonal 047/191](https://www.tcgplayer.com/product/589909)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal (Poke Ball Pattern) 027/086](https://www.tcgplayer.com/product/642724)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal (Poke Ball Pattern) 027/086](https://www.tcgplayer.com/product/642724)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal (Master Ball Pattern) 027/086](https://www.tcgplayer.com/product/642652)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $12.94 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642479_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cryogonal 027/086](https://www.tcgplayer.com/product/642479)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642564_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cryogonal - 111/086](https://www.tcgplayer.com/product/642564)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.98 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642564_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cryogonal - 111/086](https://www.tcgplayer.com/product/642564)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.79 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246865_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cryogonal - 043/203 (Holiday Calendar)](https://www.tcgplayer.com/product/514443)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246865_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cryogonal 043/203](https://www.tcgplayer.com/product/246865)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509802_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cryogonal 055/197](https://www.tcgplayer.com/product/509802)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |

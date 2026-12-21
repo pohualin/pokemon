@@ -4,13 +4,13 @@ English products: **24** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699870_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chikorita - 046](https://www.tcgplayer.com/product/699870)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.52 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/686342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chikorita (Cosmos Holo) 069](https://www.tcgplayer.com/product/686342)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.32 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675820_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chikorita (Cosmos Holo) 008/217](https://www.tcgplayer.com/product/680709)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699870_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chikorita - 046](https://www.tcgplayer.com/product/699870)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.41 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/686342_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chikorita (Cosmos Holo) 069](https://www.tcgplayer.com/product/686342)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.33 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675820_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chikorita (Cosmos Holo) 008/217](https://www.tcgplayer.com/product/680709)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675820_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chikorita (Energy Symbol Pattern) 008/217](https://www.tcgplayer.com/product/676998)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675820_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chikorita (Friend Ball) 008/217](https://www.tcgplayer.com/product/676858)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/675820_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chikorita 008/217](https://www.tcgplayer.com/product/675820)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
@@ -28,7 +28,7 @@ Unique designs: **20**
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84279_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Chikorita 59/123](https://www.tcgplayer.com/product/84279)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $1.91 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/84278_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Chikorita 77/123](https://www.tcgplayer.com/product/84278)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $1.09 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84277_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Chikorita 51/115](https://www.tcgplayer.com/product/84277)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $1.02 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84276_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Chikorita 55/101](https://www.tcgplayer.com/product/84276)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $1.95 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84276_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Chikorita 55/101](https://www.tcgplayer.com/product/84276)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $1.94 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84275_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Chikorita (100)](https://www.tcgplayer.com/product/84275)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $10.62 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84274_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Chikorita (99) 099/165](https://www.tcgplayer.com/product/84274)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $9.17 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84274_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Chikorita (99) 099/165](https://www.tcgplayer.com/product/84274)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $9.27 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/84272_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Chikorita (53)](https://www.tcgplayer.com/product/84272)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $8.31 |

@@ -4,7 +4,7 @@ English products: **17** across **11** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -12,7 +12,7 @@ Unique designs: **14**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat (Poke Ball Pattern) 072/086](https://www.tcgplayer.com/product/642426)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat (Master Ball Pattern) 072/086](https://www.tcgplayer.com/product/642354)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.63 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat 072/086](https://www.tcgplayer.com/product/642185)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642266_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Patrat - 152/086](https://www.tcgplayer.com/product/642266)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.39 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642266_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Patrat - 152/086](https://www.tcgplayer.com/product/642266)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.41 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Patrat (16) 107/145](https://www.tcgplayer.com/product/168244)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Patrat 107/145](https://www.tcgplayer.com/product/131025)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98709_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Patrat (#29) 29/30](https://www.tcgplayer.com/product/98709)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.77 |

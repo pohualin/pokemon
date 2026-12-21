@@ -4,14 +4,14 @@ English products: **16** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone (Energy Symbol Pattern) 131/217](https://www.tcgplayer.com/product/677096)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone (Energy Symbol Pattern) 131/217](https://www.tcgplayer.com/product/677096)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone (Dusk Ball) 131/217](https://www.tcgplayer.com/product/676956)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone 131/217](https://www.tcgplayer.com/product/675943)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662175_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Linoone 082/094](https://www.tcgplayer.com/product/662175)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675943_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Linoone 131/217](https://www.tcgplayer.com/product/675943)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662175_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Linoone 082/094](https://www.tcgplayer.com/product/662175)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509696_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Linoone 168/197](https://www.tcgplayer.com/product/509696)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/268245_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Linoone - 036/073 (Eevee Stamped)](https://www.tcgplayer.com/product/268245)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253374_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Linoone 160/264](https://www.tcgplayer.com/product/253374)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |

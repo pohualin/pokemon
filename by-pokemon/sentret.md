@@ -4,7 +4,7 @@ English products: **12** across **12** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -18,5 +18,5 @@ Unique designs: **12**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89065_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sentret 62/92](https://www.tcgplayer.com/product/89065)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.54 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89064_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sentret 75/109](https://www.tcgplayer.com/product/89064)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $4.96 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89063_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sentret 107/147](https://www.tcgplayer.com/product/89063)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $10.03 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89062_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sentret 071/111](https://www.tcgplayer.com/product/89062)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.90 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89062_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sentret 071/111](https://www.tcgplayer.com/product/89062)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.91 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89061_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sentret 63/75](https://www.tcgplayer.com/product/89061)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $2.18 |

@@ -4,7 +4,7 @@ English products: **18** across **12** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -14,8 +14,8 @@ Unique designs: **14**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642191_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rufflet (Poke Ball Pattern) 077/086](https://www.tcgplayer.com/product/642431)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642191_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rufflet (Master Ball Pattern) 077/086](https://www.tcgplayer.com/product/642359)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642191_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rufflet 077/086](https://www.tcgplayer.com/product/642191)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642271_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rufflet - 154/086](https://www.tcgplayer.com/product/642271)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.59 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590037_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rufflet 152/191](https://www.tcgplayer.com/product/590037)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.05 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642271_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rufflet - 154/086](https://www.tcgplayer.com/product/642271)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.60 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590037_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rufflet 152/191](https://www.tcgplayer.com/product/590037)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.06 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451797_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rufflet 148/195](https://www.tcgplayer.com/product/451797)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272372_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rufflet 131/189](https://www.tcgplayer.com/product/272372)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246874_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rufflet 136/203](https://www.tcgplayer.com/product/246874)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |

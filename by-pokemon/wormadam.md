@@ -4,14 +4,14 @@ English products: **9** across **3** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263817_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wormadam - 098/172](https://www.tcgplayer.com/product/489331)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263817_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wormadam (98) 098/172](https://www.tcgplayer.com/product/263817)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263793_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wormadam - 077/172](https://www.tcgplayer.com/product/489330)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263793_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wormadam (77) 077/172](https://www.tcgplayer.com/product/263793)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263793_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wormadam (77) 077/172](https://www.tcgplayer.com/product/263793)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263598_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wormadam - 010/172](https://www.tcgplayer.com/product/489329)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $11.83 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263598_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wormadam (10) 010/172](https://www.tcgplayer.com/product/263598)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/117816_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wormadam (59)](https://www.tcgplayer.com/product/117816)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |

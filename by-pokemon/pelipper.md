@@ -4,7 +4,7 @@ English products: **18** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -19,7 +19,7 @@ Unique designs: **16**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126909_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pelipper 38/149](https://www.tcgplayer.com/product/126909)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98055_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pelipper 19/108](https://www.tcgplayer.com/product/98055)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87981_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pelipper (Delta Species) 014/017](https://www.tcgplayer.com/product/87981)<br>**Set:** POP Series 5<br>**Rarity:** Common ●<br>**Market:** $4.78 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87980_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pelipper (Delta Species) 26/100](https://www.tcgplayer.com/product/87980)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $3.50 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87980_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pelipper (Delta Species) 26/100](https://www.tcgplayer.com/product/87980)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $3.52 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87979_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pelipper (45)](https://www.tcgplayer.com/product/87979)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87978_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pelipper (24)](https://www.tcgplayer.com/product/87978)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $0.85 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87977_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pelipper 48/106](https://www.tcgplayer.com/product/87977)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |

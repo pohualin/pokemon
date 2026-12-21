@@ -4,19 +4,19 @@ English products: **22** across **17** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684382_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Salandit 015/088](https://www.tcgplayer.com/product/684382)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675846_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salandit (Energy Symbol Pattern) 034/217](https://www.tcgplayer.com/product/677020)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675846_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salandit (Quick Ball) 034/217](https://www.tcgplayer.com/product/676880)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684382_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Salandit 015/088](https://www.tcgplayer.com/product/684382)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675846_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salandit (Energy Symbol Pattern) 034/217](https://www.tcgplayer.com/product/677020)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675846_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salandit (Quick Ball) 034/217](https://www.tcgplayer.com/product/676880)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675846_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Salandit 034/217](https://www.tcgplayer.com/product/675846)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567249_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Salandit 023/142](https://www.tcgplayer.com/product/567249)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509911_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Salandit - Darkrai Deck 139/197](https://www.tcgplayer.com/product/556885)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509911_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Salandit 139/197](https://www.tcgplayer.com/product/509911)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478125_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Salandit 027/159](https://www.tcgplayer.com/product/478125)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234130_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salandit 027/163](https://www.tcgplayer.com/product/234130)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234130_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Salandit 027/163](https://www.tcgplayer.com/product/234130)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219091_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Salandit - 25/156 (#31 Charizard Stamped) 025/156](https://www.tcgplayer.com/product/219094)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.18 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219091_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Salandit - 25/156 (#18 Charizard Stamped) 025/156](https://www.tcgplayer.com/product/219093)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.17 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219091_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Salandit - 25/156 (#13 Charizard Stamped) 025/156](https://www.tcgplayer.com/product/219091)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.16 |
@@ -27,6 +27,6 @@ Unique designs: **17**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/181560_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Salandit - SM154](https://www.tcgplayer.com/product/181560)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $0.80 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/175365_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Salandit 13/70](https://www.tcgplayer.com/product/175365)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/157642_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Salandit 25/156](https://www.tcgplayer.com/product/157642)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/149069_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Salandit 46/111](https://www.tcgplayer.com/product/149069)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/149069_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Salandit 46/111](https://www.tcgplayer.com/product/149069)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/148431_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Salandit - 15/145 (Collection Promo) 015/145](https://www.tcgplayer.com/product/148431)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.54 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/130761_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Salandit 15/145](https://www.tcgplayer.com/product/130761)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.16 |

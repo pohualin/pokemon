@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -16,7 +16,7 @@ Unique designs: **6**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla - 2013 (Yugo Sato) 134/149](https://www.tcgplayer.com/product/480742)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla - 2013 (Ian Whiton) 134/149](https://www.tcgplayer.com/product/480741)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.75 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla - 134/149 (Pokemon League)](https://www.tcgplayer.com/product/126200)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.91 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla 134/149](https://www.tcgplayer.com/product/89286)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89286_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skyla 134/149](https://www.tcgplayer.com/product/89286)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232527_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skyla (Full Art) 072/072](https://www.tcgplayer.com/product/232527)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/213274_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skyla 166/192](https://www.tcgplayer.com/product/213274)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/111641_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skyla 122/122](https://www.tcgplayer.com/product/111641)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $49.52 |

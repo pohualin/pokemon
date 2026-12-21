@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-17 02:03
+**Last updated:** 2026-12-20 02:02
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **8**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/118857_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Tierno (29 - Suicune Deck) 29/30](https://www.tcgplayer.com/product/118857)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/118826_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tierno (20 - Suicune Deck) 20/30](https://www.tcgplayer.com/product/118856)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/118826_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Tierno (20 - Pikachu Libre Deck) 20/30](https://www.tcgplayer.com/product/118826)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/111640_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tierno 112/122](https://www.tcgplayer.com/product/111640)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/111640_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tierno 112/122](https://www.tcgplayer.com/product/111640)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98203_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tierno (Wigglytuff) 26/30](https://www.tcgplayer.com/product/98203)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98167_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tierno (Bisharp) 19/30](https://www.tcgplayer.com/product/98167)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/94675_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tierno 107/119](https://www.tcgplayer.com/product/94675)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
