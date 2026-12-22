@@ -4,14 +4,14 @@ English products: **17** across **13** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove (Poke Ball Pattern) 071/086](https://www.tcgplayer.com/product/642763)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove (Poke Ball Pattern) 071/086](https://www.tcgplayer.com/product/642763)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove (Master Ball Pattern) 071/086](https://www.tcgplayer.com/product/642690)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $3.22 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642522_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pidove 071/086](https://www.tcgplayer.com/product/642522)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642602_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidove - 148/086](https://www.tcgplayer.com/product/642602)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.46 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642602_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pidove - 148/086](https://www.tcgplayer.com/product/642602)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $25.57 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542877_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pidove 133/162](https://www.tcgplayer.com/product/542877)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276985_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pidove 061/078](https://www.tcgplayer.com/product/276985)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213243_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pidove 143/192](https://www.tcgplayer.com/product/213243)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.17 |

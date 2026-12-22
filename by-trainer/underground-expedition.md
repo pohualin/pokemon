@@ -6,11 +6,11 @@ Unique designs: **5**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90155_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Expedition - 2004 (Reed Weichler) 140/144](https://www.tcgplayer.com/product/477458)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.06 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90155_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Expedition - 2004 (Reed Weichler) 140/144](https://www.tcgplayer.com/product/477458)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.04 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90155_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Expedition - 2004 (Tsuguyoshi Yamato) 140/144](https://www.tcgplayer.com/product/477457)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.71 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90155_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Underground Expedition 140/144](https://www.tcgplayer.com/product/90155)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $26.08 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178009_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Underground Expedition - 97/111 (League Promo) 097/111](https://www.tcgplayer.com/product/178009)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.80 |

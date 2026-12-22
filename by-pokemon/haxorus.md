@@ -4,14 +4,14 @@ English products: **15** across **11** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haxorus (Poke Ball Pattern) 070/086](https://www.tcgplayer.com/product/642762)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.40 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haxorus (Poke Ball Pattern) 070/086](https://www.tcgplayer.com/product/642762)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haxorus (Master Ball Pattern) 070/086](https://www.tcgplayer.com/product/642689)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.44 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haxorus 070/086](https://www.tcgplayer.com/product/642521)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642601_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Haxorus - 147/086](https://www.tcgplayer.com/product/642601)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $48.52 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642521_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Haxorus 070/086](https://www.tcgplayer.com/product/642521)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642601_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Haxorus - 147/086](https://www.tcgplayer.com/product/642601)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $47.98 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560356_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Haxorus 046/064](https://www.tcgplayer.com/product/560356)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263833_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Haxorus 112/172](https://www.tcgplayer.com/product/263833)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195154_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Haxorus 156/236](https://www.tcgplayer.com/product/195154)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $0.83 |

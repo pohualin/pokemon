@@ -4,14 +4,14 @@ English products: **18** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parasect 005/159](https://www.tcgplayer.com/product/623432)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623432_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Parasect 005/159](https://www.tcgplayer.com/product/623432)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/527887_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Parasect 005/034](https://www.tcgplayer.com/product/527887)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.05 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516170_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Parasect 047/165](https://www.tcgplayer.com/product/516170)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284253_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Parasect TG01/TG30](https://www.tcgplayer.com/product/284253)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.28 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516170_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Parasect 047/165](https://www.tcgplayer.com/product/516170)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284253_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Parasect TG01/TG30](https://www.tcgplayer.com/product/284253)<br>**Set:** SWSH11: Lost Origin Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/283868_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Parasect 005/196](https://www.tcgplayer.com/product/283868)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219068_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Parasect 004/189](https://www.tcgplayer.com/product/219068)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183778_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Parasect 7/181](https://www.tcgplayer.com/product/183778)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.37 |

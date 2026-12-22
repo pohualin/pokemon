@@ -4,14 +4,14 @@ English products: **22** across **21** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seel - 116 (Cosmos Holo)](https://www.tcgplayer.com/product/731807)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.52 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seel 018/088](https://www.tcgplayer.com/product/684372)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662226_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seel 021/094](https://www.tcgplayer.com/product/662226)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516655_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seel 086/165](https://www.tcgplayer.com/product/516655)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/731807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seel - 116 (Cosmos Holo)](https://www.tcgplayer.com/product/731807)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.48 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684372_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seel 018/088](https://www.tcgplayer.com/product/684372)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662226_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seel 021/094](https://www.tcgplayer.com/product/662226)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516655_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seel 086/165](https://www.tcgplayer.com/product/516655)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478128_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seel 029/159](https://www.tcgplayer.com/product/478128)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283906_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seel 033/196](https://www.tcgplayer.com/product/283906)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189143_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Seel 44/214](https://www.tcgplayer.com/product/189143)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.24 |

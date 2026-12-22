@@ -4,13 +4,13 @@ English products: **15** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Corsola - 2007 (Akira Miyazaki) 37/115](https://www.tcgplayer.com/product/479529)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.08 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84440_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Corsola 37/115](https://www.tcgplayer.com/product/84440)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.87 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Galarian Corsola 117/264](https://www.tcgplayer.com/product/253283)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Galarian Corsola 117/264](https://www.tcgplayer.com/product/253283)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232411_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galarian Corsola SV049/SV122](https://www.tcgplayer.com/product/232411)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.70 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213164_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Corsola 078/192](https://www.tcgplayer.com/product/213164)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/175400_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Corsola 27/70](https://www.tcgplayer.com/product/175400)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.51 |

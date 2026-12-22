@@ -4,14 +4,14 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Petilil (Poke Ball Pattern) 006/086](https://www.tcgplayer.com/product/642700)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Petilil (Master Ball Pattern) 006/086](https://www.tcgplayer.com/product/642628)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.95 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642455_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Petilil 006/086](https://www.tcgplayer.com/product/642455)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642540_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Petilil - 091/086](https://www.tcgplayer.com/product/642540)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.39 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642540_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Petilil - 091/086](https://www.tcgplayer.com/product/642540)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623433_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Petilil 006/159](https://www.tcgplayer.com/product/623433)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451629_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Petilil 009/195](https://www.tcgplayer.com/product/451629)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272215_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Petilil 015/189](https://www.tcgplayer.com/product/272215)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.08 |

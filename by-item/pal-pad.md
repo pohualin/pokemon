@@ -6,7 +6,7 @@ Unique designs: **5**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **5**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488088_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pal Pad - 2023 (Shao Tong Yen) 182/198](https://www.tcgplayer.com/product/542094)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488088_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pal Pad - 2023 (Tord Reklev) 182/198](https://www.tcgplayer.com/product/542069)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488088_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pal Pad - 2023 (Vance Kelley) 182/198](https://www.tcgplayer.com/product/542042)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488088_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pal Pad - 182/198 (Cosmos Holo)](https://www.tcgplayer.com/product/538763)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.33 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488088_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pal Pad - 182/198 (Cosmos Holo)](https://www.tcgplayer.com/product/538763)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $1.30 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488088_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pal Pad 182/198](https://www.tcgplayer.com/product/488088)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/485003_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pal Pad - 2022 (Rikuto Ohashi)](https://www.tcgplayer.com/product/485041)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/485003_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pal Pad - 2022 (Sebastian Lashmet)](https://www.tcgplayer.com/product/485003)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |

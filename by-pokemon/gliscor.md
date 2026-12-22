@@ -4,11 +4,11 @@ English products: **19** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gliscor 050/094](https://www.tcgplayer.com/product/662163)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gliscor 050/094](https://www.tcgplayer.com/product/662163)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523759_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gliscor 092/182](https://www.tcgplayer.com/product/523759)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283985_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gliscor 096/196](https://www.tcgplayer.com/product/283985)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272510_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gliscor E4 - 62/111 (Cracked Ice) 062/111](https://www.tcgplayer.com/product/272510)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $41.99 |

@@ -4,7 +4,7 @@ English products: **10** across **7** sets
 
 Unique designs: **7**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -15,6 +15,6 @@ Unique designs: **7**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497648_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maschiff 141/193](https://www.tcgplayer.com/product/497648)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497650_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maschiff 142/193 (Cosmos Holo)](https://www.tcgplayer.com/product/544444)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497650_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maschiff 142/193](https://www.tcgplayer.com/product/497650)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/536075_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Maschiff 071](https://www.tcgplayer.com/product/536075)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.49 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/536075_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Maschiff 071](https://www.tcgplayer.com/product/536075)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.56 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/488025_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Maschiff 135/198](https://www.tcgplayer.com/product/488025)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/485867_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Maschiff 136/198](https://www.tcgplayer.com/product/485867)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |

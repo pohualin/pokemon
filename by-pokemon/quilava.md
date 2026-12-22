@@ -4,7 +4,7 @@ English products: **17** across **16** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -16,7 +16,7 @@ Unique designs: **15**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178844_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quilava 41/214](https://www.tcgplayer.com/product/178844)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/125131_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Quilava 51](https://www.tcgplayer.com/product/125131)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $6.99 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107138_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quilava 19/162](https://www.tcgplayer.com/product/107138)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88488_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quilava (Delta Species) 36/101](https://www.tcgplayer.com/product/88488)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $3.89 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88488_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quilava (Delta Species) 36/101](https://www.tcgplayer.com/product/88488)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $3.99 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88486_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Quilava 49/123](https://www.tcgplayer.com/product/88486)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $2.20 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88485_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Quilava 60/123](https://www.tcgplayer.com/product/88485)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $2.03 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88484_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Quilava 45/115](https://www.tcgplayer.com/product/88484)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |

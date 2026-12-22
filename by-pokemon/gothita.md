@@ -4,14 +4,14 @@ English products: **16** across **11** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642153_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothita (Poke Ball Pattern) 041/086](https://www.tcgplayer.com/product/642396)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642153_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothita (Poke Ball Pattern) 041/086](https://www.tcgplayer.com/product/642396)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642153_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothita (Master Ball Pattern) 041/086](https://www.tcgplayer.com/product/642324)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $2.54 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642153_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothita 041/086](https://www.tcgplayer.com/product/642153)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642236_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothita - 124/086](https://www.tcgplayer.com/product/642236)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.93 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642236_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothita - 124/086](https://www.tcgplayer.com/product/642236)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.04 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497505_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gothita 090/193](https://www.tcgplayer.com/product/497505)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gothita - 2013 (Ian Whiton) 43/98](https://www.tcgplayer.com/product/480696)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.86 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85845_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gothita (43)](https://www.tcgplayer.com/product/85845)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.35 |

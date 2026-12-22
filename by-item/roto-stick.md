@@ -6,9 +6,9 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roto-Stick (Poke Ball Pattern) 127/131](https://www.tcgplayer.com/product/610635)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.36 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roto-Stick 127/131](https://www.tcgplayer.com/product/610482)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roto-Stick (Poke Ball Pattern) 127/131](https://www.tcgplayer.com/product/610635)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Roto-Stick 127/131](https://www.tcgplayer.com/product/610482)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.22 |

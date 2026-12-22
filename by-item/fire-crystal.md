@@ -6,10 +6,10 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189274_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fire Crystal - 2019 (Henry Brand) 173/214](https://www.tcgplayer.com/product/482066)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189274_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fire Crystal 173/214](https://www.tcgplayer.com/product/189274)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.58 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/189274_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fire Crystal 173/214](https://www.tcgplayer.com/product/189274)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.65 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/189275_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fire Crystal (Secret) 231/214](https://www.tcgplayer.com/product/189275)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.92 |

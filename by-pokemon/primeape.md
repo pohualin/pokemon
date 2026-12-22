@@ -4,17 +4,17 @@ English products: **26** across **25** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704800_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Primeape 043/084](https://www.tcgplayer.com/product/704800)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704800_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Primeape 043/084](https://www.tcgplayer.com/product/704800)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632900_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Primeape 091/182](https://www.tcgplayer.com/product/632900)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590029_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Primeape 099/191](https://www.tcgplayer.com/product/590029)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534730_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Primeape - 170/091](https://www.tcgplayer.com/product/534730)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $5.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534730_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Primeape - 170/091](https://www.tcgplayer.com/product/534730)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.97 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534194_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Primeape - 046/091](https://www.tcgplayer.com/product/534194)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516246_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Primeape 057/165](https://www.tcgplayer.com/product/516246)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497522_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primeape - 107/193 (Cosmos Holo)](https://www.tcgplayer.com/product/504789)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/516246_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Primeape 057/165](https://www.tcgplayer.com/product/516246)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497522_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primeape - 107/193 (Cosmos Holo)](https://www.tcgplayer.com/product/504789)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497522_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Primeape 107/193](https://www.tcgplayer.com/product/497522)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/487994_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Primeape 108/198](https://www.tcgplayer.com/product/487994)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/253337_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Primeape 134/264](https://www.tcgplayer.com/product/253337)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |

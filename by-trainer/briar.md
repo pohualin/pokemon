@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -16,5 +16,5 @@ Unique designs: **4**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567385_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Briar - 132/142](https://www.tcgplayer.com/product/567385)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610455_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Briar (Poke Ball Pattern) 100/131](https://www.tcgplayer.com/product/610611)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610455_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Briar 100/131](https://www.tcgplayer.com/product/610455)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567482_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Briar - 171/142](https://www.tcgplayer.com/product/567482)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.58 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567482_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Briar - 171/142](https://www.tcgplayer.com/product/567482)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $10.50 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567460_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Briar - 163/142](https://www.tcgplayer.com/product/567460)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.47 |

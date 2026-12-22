@@ -4,7 +4,7 @@ English products: **11** across **5** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -17,5 +17,5 @@ Unique designs: **10**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/166288_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pheromosa - SM115 (Prerelease)](https://www.tcgplayer.com/product/166288)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $12.02 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165658_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pheromosa 11/131](https://www.tcgplayer.com/product/165658)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $11.58 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/157774_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pheromosa GX (Secret Rare) 158/156](https://www.tcgplayer.com/product/157774)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $21.33 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/157756_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pheromosa GX (Full Art) 140/156](https://www.tcgplayer.com/product/157756)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.03 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/157756_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pheromosa GX (Full Art) 140/156](https://www.tcgplayer.com/product/157756)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $21.19 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149381_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pheromosa GX - SM66](https://www.tcgplayer.com/product/149381)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $13.70 |

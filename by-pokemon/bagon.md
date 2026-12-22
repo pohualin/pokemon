@@ -4,7 +4,7 @@ English products: **28** across **18** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -28,8 +28,8 @@ Unique designs: **23**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83702_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bagon 62/101](https://www.tcgplayer.com/product/83702)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83701_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Bagon 6/20](https://www.tcgplayer.com/product/83701)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $3.91 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83700_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Bagon (Shiny) SH10](https://www.tcgplayer.com/product/83700)<br>**Set:** Arceus<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $150.00 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83699_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bagon 52/99](https://www.tcgplayer.com/product/83699)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.41 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83698_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bagon 53/100](https://www.tcgplayer.com/product/83698)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.84 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83699_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Bagon 52/99](https://www.tcgplayer.com/product/83699)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.40 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83698_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Bagon 53/100](https://www.tcgplayer.com/product/83698)<br>**Set:** Stormfront<br>**Rarity:** Common ●<br>**Market:** $0.83 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83697_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Bagon 76/132](https://www.tcgplayer.com/product/83697)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/83696_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Bagon 43/108](https://www.tcgplayer.com/product/83696)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/83695_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Bagon 52/107](https://www.tcgplayer.com/product/83695)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.54 |

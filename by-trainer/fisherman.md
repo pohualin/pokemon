@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -15,6 +15,6 @@ Unique designs: **6**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/107254_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fisherman 136/162](https://www.tcgplayer.com/product/107254)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fisherman - 2011 (David Cohen) 92/123](https://www.tcgplayer.com/product/480404)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $10.74 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85472_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fisherman 92/123](https://www.tcgplayer.com/product/85472)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $16.26 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197837_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fisherman SV83/SV94](https://www.tcgplayer.com/product/197837)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170991_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fisherman 130/168](https://www.tcgplayer.com/product/170991)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197837_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fisherman SV83/SV94](https://www.tcgplayer.com/product/197837)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $8.18 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170991_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fisherman 130/168](https://www.tcgplayer.com/product/170991)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85471_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fisherman 125/144](https://www.tcgplayer.com/product/85471)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $16.36 |

@@ -4,12 +4,12 @@ English products: **8** across **8** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706131_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Binacle - 087 (Cosmos Holo)](https://www.tcgplayer.com/product/706131)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.24 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684334_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Binacle 042/088](https://www.tcgplayer.com/product/684334)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/706131_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Binacle - 087 (Cosmos Holo)](https://www.tcgplayer.com/product/706131)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684334_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Binacle 042/088](https://www.tcgplayer.com/product/684334)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/284001_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Binacle 106/196](https://www.tcgplayer.com/product/284001)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213191_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Binacle 103/192](https://www.tcgplayer.com/product/213191)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165718_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Binacle 66/131](https://www.tcgplayer.com/product/165718)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.48 |

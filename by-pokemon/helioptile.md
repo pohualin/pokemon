@@ -4,16 +4,16 @@ English products: **17** across **13** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Helioptile (Energy Symbol Pattern) 063/217](https://www.tcgplayer.com/product/677042)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Helioptile (Quick Ball) 063/217](https://www.tcgplayer.com/product/676902)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Helioptile (Energy Symbol Pattern) 063/217](https://www.tcgplayer.com/product/677042)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Helioptile (Quick Ball) 063/217](https://www.tcgplayer.com/product/676902)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675875_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Helioptile 063/217](https://www.tcgplayer.com/product/675875)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654482_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Helioptile - 143/132](https://www.tcgplayer.com/product/654482)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.92 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654482_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Helioptile - 143/132](https://www.tcgplayer.com/product/654482)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.73 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654391_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Helioptile - 052/132](https://www.tcgplayer.com/product/654391)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589963_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Helioptile 154/191](https://www.tcgplayer.com/product/589963)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589963_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Helioptile 154/191](https://www.tcgplayer.com/product/589963)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/550114_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Helioptile 070/167](https://www.tcgplayer.com/product/550114)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478158_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Helioptile 049/159](https://www.tcgplayer.com/product/478158)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253254_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Helioptile 098/264](https://www.tcgplayer.com/product/253254)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |

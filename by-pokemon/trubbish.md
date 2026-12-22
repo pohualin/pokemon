@@ -4,16 +4,16 @@ English products: **22** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693557_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Trubbish 056/086](https://www.tcgplayer.com/product/693557)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish (Poke Ball Pattern) 059/086](https://www.tcgplayer.com/product/642413)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish (Master Ball Pattern) 059/086](https://www.tcgplayer.com/product/642341)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.04 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish 059/086](https://www.tcgplayer.com/product/642171)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642253_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trubbish - 140/086](https://www.tcgplayer.com/product/642253)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523790_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trubbish 116/182](https://www.tcgplayer.com/product/523790)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642171_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Trubbish 059/086](https://www.tcgplayer.com/product/642171)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642253_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Trubbish - 140/086](https://www.tcgplayer.com/product/642253)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.21 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523790_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Trubbish 116/182](https://www.tcgplayer.com/product/523790)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trubbish - 2018 (Robin Schulz) 56/122](https://www.tcgplayer.com/product/482027)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.50 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trubbish - 2018 (Magnus Pedersen) 56/122](https://www.tcgplayer.com/product/482026)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $4.94 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111597_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Trubbish - 2017 (Naoto Suzuki) 56/122](https://www.tcgplayer.com/product/481919)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.29 |

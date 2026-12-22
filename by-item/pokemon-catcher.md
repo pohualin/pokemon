@@ -6,11 +6,11 @@ Unique designs: **16**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher - 2024 (Fernando Cifuentes) 187/198](https://www.tcgplayer.com/product/637579)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher 187/198](https://www.tcgplayer.com/product/488093)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
@@ -29,7 +29,7 @@ Unique designs: **16**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208505_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Catcher - 175/202 (#54 Cinderace Stamped)](https://www.tcgplayer.com/product/268153)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.10 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208505_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Catcher - 175/202 (#49 Cinderace Stamped)](https://www.tcgplayer.com/product/268152)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208505_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Catcher 175/202](https://www.tcgplayer.com/product/208505)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher - 126/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219187)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.16 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher - 126/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219187)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher - 126/149 (#54 Charizard Stamped)](https://www.tcgplayer.com/product/219085)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.28 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher 126/149](https://www.tcgplayer.com/product/126998)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/177707_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Catcher - 36/39 (Pokemon League) 036/039](https://www.tcgplayer.com/product/177707)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.60 |
@@ -39,4 +39,4 @@ Unique designs: **16**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/98009_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Pokemon Catcher (Noivern) 14/30](https://www.tcgplayer.com/product/98009)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/97988_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Pokemon Catcher (Sylveon) 23/30](https://www.tcgplayer.com/product/97988)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88212_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Pokemon Catcher (Gold) 111/108](https://www.tcgplayer.com/product/88212)<br>**Set:** Dark Explorers<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $94.49 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88210_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pokemon Catcher 83/101](https://www.tcgplayer.com/product/88210)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88210_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Pokemon Catcher 83/101](https://www.tcgplayer.com/product/88210)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.82 |

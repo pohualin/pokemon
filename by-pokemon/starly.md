@@ -4,15 +4,15 @@ English products: **18** across **15** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Energy Symbol Pattern) 168/217](https://www.tcgplayer.com/product/677122)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Poke Ball) 168/217](https://www.tcgplayer.com/product/676982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly 168/217](https://www.tcgplayer.com/product/675980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Starly - 221/198](https://www.tcgplayer.com/product/490079)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.29 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488037_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Starly - 148/198](https://www.tcgplayer.com/product/488037)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly (Poke Ball) 168/217](https://www.tcgplayer.com/product/676982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675980_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Starly 168/217](https://www.tcgplayer.com/product/675980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Starly - 221/198](https://www.tcgplayer.com/product/490079)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488037_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Starly - 148/198](https://www.tcgplayer.com/product/488037)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478137_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Starly 110/159](https://www.tcgplayer.com/product/478137)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263842_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Starly 117/172](https://www.tcgplayer.com/product/263842)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219352_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Starly 145/189](https://www.tcgplayer.com/product/219352)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.12 |
@@ -25,4 +25,4 @@ Unique designs: **14**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89523_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Starly 75/100](https://www.tcgplayer.com/product/89523)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89522_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Starly 7/11](https://www.tcgplayer.com/product/89522)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89521_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Starly 016/017](https://www.tcgplayer.com/product/89521)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $8.77 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89520_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Starly 101/130](https://www.tcgplayer.com/product/89520)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89520_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Starly 101/130](https://www.tcgplayer.com/product/89520)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.33 |

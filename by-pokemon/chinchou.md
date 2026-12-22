@@ -4,7 +4,7 @@ English products: **27** across **23** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -15,10 +15,10 @@ Unique designs: **27**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246888_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Chinchou 052/203](https://www.tcgplayer.com/product/246888)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208367_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chinchou (068) 068/202](https://www.tcgplayer.com/product/208367)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208366_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chinchou (067) 067/202](https://www.tcgplayer.com/product/208366)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201245_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chinchou 71/236](https://www.tcgplayer.com/product/201245)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201245_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chinchou 71/236](https://www.tcgplayer.com/product/201245)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178882_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chinchou 73/214](https://www.tcgplayer.com/product/178882)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170868_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chinchou 49/168](https://www.tcgplayer.com/product/170868)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126920_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chinchou 49/149](https://www.tcgplayer.com/product/126920)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.07 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/170868_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chinchou 49/168](https://www.tcgplayer.com/product/170868)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/126920_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chinchou 49/149](https://www.tcgplayer.com/product/126920)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/95955_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Chinchou 57/160](https://www.tcgplayer.com/product/95955)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89779_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Aqua's Chinchou 49/95](https://www.tcgplayer.com/product/89779)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/84312_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Chinchou 35/116](https://www.tcgplayer.com/product/84312)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.22 |
@@ -32,6 +32,6 @@ Unique designs: **27**
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84304_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Chinchou - 57/101](https://www.tcgplayer.com/product/84304)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84303_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Chinchou - 56/101](https://www.tcgplayer.com/product/84303)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84302_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Chinchou (71) 071/147](https://www.tcgplayer.com/product/84302)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $5.43 |
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84301_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Chinchou (70) 070/147](https://www.tcgplayer.com/product/84301)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $15.22 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/84301_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Chinchou (70) 070/147](https://www.tcgplayer.com/product/84301)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $15.31 |
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84300_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Chinchou 055/111](https://www.tcgplayer.com/product/84300)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $1.78 |
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/84299_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Chinchou 42/64](https://www.tcgplayer.com/product/84299)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.16 |

@@ -4,11 +4,11 @@ English products: **23** across **22** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchling 086/103](https://www.tcgplayer.com/product/728048)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728048_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fletchling 086/103](https://www.tcgplayer.com/product/728048)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fletchling 066/088](https://www.tcgplayer.com/product/684403)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567348_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fletchling 121/142](https://www.tcgplayer.com/product/567348)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497582_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fletchling 163/193](https://www.tcgplayer.com/product/497582)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.11 |
@@ -21,7 +21,7 @@ Unique designs: **22**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/121220_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Fletchling 94/114](https://www.tcgplayer.com/product/121220)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/118823_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fletchling 16/30](https://www.tcgplayer.com/product/118823)<br>**Set:** XY Trainer Kit: Pikachu Libre & Suicune<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/113768_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Fletchling RC25/RC32](https://www.tcgplayer.com/product/113768)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.15 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/110416_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Fletchling - 11/12 011/012](https://www.tcgplayer.com/product/110416)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $15.96 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/110416_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Fletchling - 11/12 011/012](https://www.tcgplayer.com/product/110416)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $16.15 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/98329_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Fletchling 4/30](https://www.tcgplayer.com/product/98329)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97966_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fletchling 1/30](https://www.tcgplayer.com/product/98147)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $3.75 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/97966_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fletchling (#1) 1/30](https://www.tcgplayer.com/product/97966)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.35 |

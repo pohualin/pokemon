@@ -4,7 +4,7 @@ English products: **13** across **9** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -17,7 +17,7 @@ Unique designs: **12**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253369_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Falinks (155)](https://www.tcgplayer.com/product/253369)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253368_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Falinks (154)](https://www.tcgplayer.com/product/253368)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234260_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Falinks 083/163](https://www.tcgplayer.com/product/234260)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232508_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Falinks V SV115/SV122](https://www.tcgplayer.com/product/232508)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.32 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232508_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Falinks V SV115/SV122](https://www.tcgplayer.com/product/232508)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.33 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/232447_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Falinks SV074/SV122](https://www.tcgplayer.com/product/232447)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.21 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213202_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Falinks V (Full Art) 185/192](https://www.tcgplayer.com/product/213202)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.59 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/213201_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Falinks V 110/192](https://www.tcgplayer.com/product/213201)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.93 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/213202_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Falinks V (Full Art) 185/192](https://www.tcgplayer.com/product/213202)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.72 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/213201_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Falinks V 110/192](https://www.tcgplayer.com/product/213201)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.92 |

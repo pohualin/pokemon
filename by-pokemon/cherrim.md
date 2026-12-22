@@ -4,14 +4,14 @@ English products: **14** across **14** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716441_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherrim 007/128](https://www.tcgplayer.com/product/716441)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim - 008/163](https://www.tcgplayer.com/product/475974)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim - 008/163](https://www.tcgplayer.com/product/475974)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $1.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim - 008/163](https://www.tcgplayer.com/product/234558)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.70 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim 008/163](https://www.tcgplayer.com/product/234054)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.73 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234054_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cherrim 008/163](https://www.tcgplayer.com/product/234054)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.74 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234276_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cherrim - SWSH088 (Prerelease)](https://www.tcgplayer.com/product/234276)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $17.35 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157628_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cherrim 11/156](https://www.tcgplayer.com/product/157628)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84258_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cherrim 7/135](https://www.tcgplayer.com/product/84258)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $3.59 |

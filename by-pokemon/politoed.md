@@ -4,7 +4,7 @@ English products: **13** across **10** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -13,7 +13,7 @@ Unique designs: **12**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/220667_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Politoed - 7/95 (League Promo) 007/095](https://www.tcgplayer.com/product/220667)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $70.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/148383_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Politoed - 18/111 (Cosmos Holo) 018/111](https://www.tcgplayer.com/product/148383)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $16.02 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/130925_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Politoed 25/145](https://www.tcgplayer.com/product/130925)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $2.36 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/92193_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Politoed 18/111](https://www.tcgplayer.com/product/92193)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $3.41 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/92193_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Politoed 18/111](https://www.tcgplayer.com/product/92193)<br>**Set:** XY - Furious Fists<br>**Rarity:** Rare ★<br>**Market:** $3.39 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88252_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Politoed ex 107/115](https://www.tcgplayer.com/product/88252)<br>**Set:** EX Unseen Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $330.00 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88251_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Politoed 7/95](https://www.tcgplayer.com/product/88251)<br>**Set:** Unleashed<br>**Rarity:** Holo Rare ★<br>**Market:** $35.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88250_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Politoed 12/146](https://www.tcgplayer.com/product/88250)<br>**Set:** Legends Awakened<br>**Rarity:** Holo Rare ★<br>**Market:** $36.55 |

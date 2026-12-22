@@ -4,14 +4,14 @@ English products: **18** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansage (Poke Ball Pattern) 004/086](https://www.tcgplayer.com/product/642698)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.27 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansage (Master Ball Pattern) 004/086](https://www.tcgplayer.com/product/642626)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.91 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansage 004/086](https://www.tcgplayer.com/product/642453)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642538_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pansage - 089/086](https://www.tcgplayer.com/product/642538)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansage (Poke Ball Pattern) 004/086](https://www.tcgplayer.com/product/642698)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansage (Master Ball Pattern) 004/086](https://www.tcgplayer.com/product/642626)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.93 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642453_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansage 004/086](https://www.tcgplayer.com/product/642453)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642538_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pansage - 089/086](https://www.tcgplayer.com/product/642538)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.99 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523603_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pansage 004/182](https://www.tcgplayer.com/product/523603)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/262506_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pansage - 7/114 (Energy Holo) 007/114](https://www.tcgplayer.com/product/262506)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $9.00 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253077_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pansage 007/264](https://www.tcgplayer.com/product/253077)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.10 |

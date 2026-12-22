@@ -4,15 +4,15 @@ English products: **19** across **12** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704783_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vikavolt 026/084](https://www.tcgplayer.com/product/704783)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vikavolt - 066/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677045)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vikavolt - 066/217 (Quick Ball)](https://www.tcgplayer.com/product/676905)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vikavolt - 066/217](https://www.tcgplayer.com/product/675878)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676042_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vikavolt - 230/217](https://www.tcgplayer.com/product/676042)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.54 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675878_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vikavolt - 066/217](https://www.tcgplayer.com/product/675878)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/676042_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vikavolt - 230/217](https://www.tcgplayer.com/product/676042)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.62 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567279_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vikavolt 053/142](https://www.tcgplayer.com/product/567279)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/542800_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vikavolt 056/162](https://www.tcgplayer.com/product/542800)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253257_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Vikavolt 101/264](https://www.tcgplayer.com/product/253257)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
@@ -26,4 +26,4 @@ Unique designs: **17**
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/130949_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Vikavolt GX (Secret) 152/145](https://www.tcgplayer.com/product/130949)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $12.29 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/130948_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Vikavolt GX (Full Art) 134/145](https://www.tcgplayer.com/product/130948)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.32 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/130947_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Vikavolt GX 45/145](https://www.tcgplayer.com/product/130947)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.96 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/126923_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vikavolt 52/149](https://www.tcgplayer.com/product/126923)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/126923_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Vikavolt 52/149](https://www.tcgplayer.com/product/126923)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |

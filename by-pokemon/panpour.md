@@ -4,7 +4,7 @@ English products: **15** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -20,6 +20,6 @@ Unique designs: **13**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/107160_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Panpour 41/162](https://www.tcgplayer.com/product/107160)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87931_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Panpour 11/39](https://www.tcgplayer.com/product/87931)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.90 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87930_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Panpour 37/146](https://www.tcgplayer.com/product/87930)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87929_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Panpour 28/99](https://www.tcgplayer.com/product/87929)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87929_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Panpour 28/99](https://www.tcgplayer.com/product/87929)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87928_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Panpour 22/98](https://www.tcgplayer.com/product/87928)<br>**Set:** Emerging Powers<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87927_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Panpour 33/114](https://www.tcgplayer.com/product/87927)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.28 |

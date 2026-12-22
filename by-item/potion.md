@@ -6,7 +6,7 @@ Unique designs: **30**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -22,9 +22,9 @@ Unique designs: **30**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478194_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Potion 139/159](https://www.tcgplayer.com/product/478194)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88330_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Potion - 2004 (Reed Weichler) 91/109](https://www.tcgplayer.com/product/477417)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88330_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Potion 91/109](https://www.tcgplayer.com/product/88330)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.24 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#40 Pikachu Stamped)](https://www.tcgplayer.com/product/268218)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.12 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#18 Pikachu Stamped)](https://www.tcgplayer.com/product/268217)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.12 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#42 Cinderace Stamped)](https://www.tcgplayer.com/product/268154)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#40 Pikachu Stamped)](https://www.tcgplayer.com/product/268218)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#18 Pikachu Stamped)](https://www.tcgplayer.com/product/268217)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion - 177/202 (#42 Cinderace Stamped)](https://www.tcgplayer.com/product/268154)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208507_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Potion 177/202](https://www.tcgplayer.com/product/208507)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/223061_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Potion 61/73](https://www.tcgplayer.com/product/223061)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126999_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Potion - 127/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219188)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.14 |
@@ -61,6 +61,6 @@ Unique designs: **30**
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/88338_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Potion 101/113](https://www.tcgplayer.com/product/88338)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/88337_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Potion 95/115](https://www.tcgplayer.com/product/88337)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88335_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Potion (Latios) 8/10](https://www.tcgplayer.com/product/88336)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88335_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Potion (Latias) 8/10](https://www.tcgplayer.com/product/88335)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/88335_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Potion (Latias) 8/10](https://www.tcgplayer.com/product/88335)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design AC\|300](https://tcgplayer-cdn.tcgplayer.com/product/88334_in_1000x1000.jpg) | **Design:** AC<br>**Card #:** [Potion 101/112](https://www.tcgplayer.com/product/88334)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design AD\|300](https://tcgplayer-cdn.tcgplayer.com/product/88332_in_1000x1000.jpg) | **Design:** AD<br>**Card #:** [Potion 110/110](https://www.tcgplayer.com/product/88332)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.31 |

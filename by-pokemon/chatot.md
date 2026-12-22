@@ -4,7 +4,7 @@ English products: **19** across **14** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -20,7 +20,7 @@ Unique designs: **15**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226595_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Chatot 139/185](https://www.tcgplayer.com/product/226595)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213242_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Chatot 142/192](https://www.tcgplayer.com/product/213242)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189264_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Chatot 162/214](https://www.tcgplayer.com/product/189264)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107247_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chatot 128/162](https://www.tcgplayer.com/product/107247)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107247_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Chatot 128/162](https://www.tcgplayer.com/product/107247)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84245_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Chatot G 54](https://www.tcgplayer.com/product/84245)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $1.19 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84244_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Chatot (Team Plasma) 77/101](https://www.tcgplayer.com/product/84244)<br>**Set:** Plasma Blast<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84243_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Chatot 85/108](https://www.tcgplayer.com/product/84243)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |

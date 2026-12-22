@@ -4,7 +4,7 @@ English products: **13** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -18,6 +18,6 @@ Unique designs: **13**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86845_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Loudred 106/135](https://www.tcgplayer.com/product/86845)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86844_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Loudred 64](https://www.tcgplayer.com/product/86844)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86843_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Loudred 44/106](https://www.tcgplayer.com/product/86843)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86842_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Loudred 23/100](https://www.tcgplayer.com/product/86842)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $0.85 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86842_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Loudred 23/100](https://www.tcgplayer.com/product/86842)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $0.86 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86841_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Loudred 35/106](https://www.tcgplayer.com/product/86841)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.56 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86840_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Loudred 39/101](https://www.tcgplayer.com/product/86840)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.70 |

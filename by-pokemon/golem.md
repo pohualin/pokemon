@@ -4,13 +4,13 @@ English products: **28** across **22** sets
 
 Unique designs: **28**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623473_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Golem 046/159](https://www.tcgplayer.com/product/623473)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517021_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golem ex - 189/165](https://www.tcgplayer.com/product/517021)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.00 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516574_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golem ex - 076/165](https://www.tcgplayer.com/product/516574)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517021_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golem ex - 189/165](https://www.tcgplayer.com/product/517021)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.01 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516574_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golem ex - 076/165](https://www.tcgplayer.com/product/516574)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.05 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253342_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golem 137/264](https://www.tcgplayer.com/product/253342)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/251240_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Golem - 6/92 (Regional Championships) 006/092](https://www.tcgplayer.com/product/251240)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.50 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/197679_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golem 35/68](https://www.tcgplayer.com/product/197679)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
@@ -19,10 +19,10 @@ Unique designs: **28**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/173100_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Alolan Golem - 42/145 (Cosmos Holo) 042/145](https://www.tcgplayer.com/product/173100)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $3.78 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/149129_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Alolan Golem GX (Secret) 113/111](https://www.tcgplayer.com/product/149129)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $11.84 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/149128_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Alolan Golem GX (Full Art) 102/111](https://www.tcgplayer.com/product/149128)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.98 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149057_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Golem GX 34/111](https://www.tcgplayer.com/product/149057)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.54 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130944_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Golem 42/145](https://www.tcgplayer.com/product/130944)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $0.56 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113704_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Golem EX 46/83](https://www.tcgplayer.com/product/113704)<br>**Set:** Generations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.53 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/113703_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Golem 45/83](https://www.tcgplayer.com/product/113703)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $3.13 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149057_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Alolan Golem GX 34/111](https://www.tcgplayer.com/product/149057)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.51 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/130944_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Alolan Golem 42/145](https://www.tcgplayer.com/product/130944)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Holo Rare ★<br>**Market:** $0.55 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113704_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Golem EX 46/83](https://www.tcgplayer.com/product/113704)<br>**Set:** Generations<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.51 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/113703_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Golem 45/83](https://www.tcgplayer.com/product/113703)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $3.11 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/91180_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Golem 47/106](https://www.tcgplayer.com/product/91180)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.48 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85831_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Golem ex 91/97](https://www.tcgplayer.com/product/85831)<br>**Set:** EX Dragon<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $77.73 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85830_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Golem E4 23/111](https://www.tcgplayer.com/product/85830)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $2.22 |

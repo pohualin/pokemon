@@ -4,15 +4,15 @@ English products: **17** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516702_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omastar 139/165](https://www.tcgplayer.com/product/516702)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omastar V (Full Art) 174/195](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.96 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451668_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omastar V 035/195](https://www.tcgplayer.com/product/451668)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.84 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516702_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omastar 139/165](https://www.tcgplayer.com/product/516702)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omastar V (Full Art) 174/195](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.89 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451668_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omastar V 035/195](https://www.tcgplayer.com/product/451668)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.82 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183854_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Omastar 76/181](https://www.tcgplayer.com/product/183854)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.24 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117781_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omastar BREAK 19/124](https://www.tcgplayer.com/product/117781)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.08 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117781_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omastar BREAK 19/124](https://www.tcgplayer.com/product/117781)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117780_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Omastar 18/124](https://www.tcgplayer.com/product/117780)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87872_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Omastar (Delta Species) 13/110](https://www.tcgplayer.com/product/87872)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $25.30 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87871_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Omastar 23/99](https://www.tcgplayer.com/product/87871)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $3.94 |

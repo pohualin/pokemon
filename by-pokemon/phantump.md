@@ -4,13 +4,13 @@ English products: **17** across **15** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phantump 038/086](https://www.tcgplayer.com/product/693531)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Energy Symbol Pattern) 095/217](https://www.tcgplayer.com/product/677067)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Poke Ball) 095/217](https://www.tcgplayer.com/product/676927)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Poke Ball) 095/217](https://www.tcgplayer.com/product/676927)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump 095/217](https://www.tcgplayer.com/product/675907)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phantump 012/167](https://www.tcgplayer.com/product/570363)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phantump 012/167](https://www.tcgplayer.com/product/550056)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
@@ -23,5 +23,5 @@ Unique designs: **11**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253094_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Phantump 016/264](https://www.tcgplayer.com/product/253094)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213084_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Phantump 014/192](https://www.tcgplayer.com/product/213084)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201267_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Phantump 93/236](https://www.tcgplayer.com/product/201267)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/130691_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Phantump 6/145](https://www.tcgplayer.com/product/130691)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/130691_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Phantump 6/145](https://www.tcgplayer.com/product/130691)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/111605_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Phantump 64/122](https://www.tcgplayer.com/product/111605)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.20 |

@@ -4,16 +4,16 @@ English products: **15** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704766_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sizzlipede 009/084](https://www.tcgplayer.com/product/704766)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704766_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sizzlipede 009/084](https://www.tcgplayer.com/product/704766)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654368_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sizzlipede 029/132](https://www.tcgplayer.com/product/654368)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590050_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sizzlipede 027/191](https://www.tcgplayer.com/product/590050)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.06 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542780_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sizzlipede 036/162](https://www.tcgplayer.com/product/542780)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542780_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sizzlipede 036/162](https://www.tcgplayer.com/product/542780)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sizzlipede - 046/264 (#56 Cinderace Stamped)](https://www.tcgplayer.com/product/268080)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.20 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sizzlipede - 046/264 (#17 Cinderace Stamped)](https://www.tcgplayer.com/product/268079)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.18 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sizzlipede - 046/264 (#17 Cinderace Stamped)](https://www.tcgplayer.com/product/268079)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sizzlipede - 046/264 (#14 Cinderace Stamped)](https://www.tcgplayer.com/product/268078)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sizzlipede - 046/264 (#1 Cinderace Stamped)](https://www.tcgplayer.com/product/268077)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sizzlipede (46) 046/264](https://www.tcgplayer.com/product/253172)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.15 |

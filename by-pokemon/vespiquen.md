@@ -4,13 +4,13 @@ English products: **14** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727568_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vespiquen 007/103](https://www.tcgplayer.com/product/727568)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509961_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vespiquen ex - 212/197](https://www.tcgplayer.com/product/509961)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.23 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509926_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vespiquen ex 096/197](https://www.tcgplayer.com/product/509926)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727568_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vespiquen 007/103](https://www.tcgplayer.com/product/727568)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509961_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vespiquen ex - 212/197](https://www.tcgplayer.com/product/509961)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509926_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vespiquen ex 096/197](https://www.tcgplayer.com/product/509926)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497420_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vespiquen 009/193](https://www.tcgplayer.com/product/497420)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/101435_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vespiquen - 2016 (Jesper Eriksen) 10/98](https://www.tcgplayer.com/product/481812)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/101435_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vespiquen (10)](https://www.tcgplayer.com/product/101435)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |

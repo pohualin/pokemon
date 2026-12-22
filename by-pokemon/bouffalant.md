@@ -4,17 +4,17 @@ English products: **20** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant - 119/142 (Cosmos Holo)](https://www.tcgplayer.com/product/703833)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.65 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant - 119/142](https://www.tcgplayer.com/product/619068)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant - 119/142](https://www.tcgplayer.com/product/576969)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant 119/142](https://www.tcgplayer.com/product/567345)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642287_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bouffalant ex - 170/086](https://www.tcgplayer.com/product/642287)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.39 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642279_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bouffalant ex - 162/086](https://www.tcgplayer.com/product/642279)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.76 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642190_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bouffalant ex 077/086](https://www.tcgplayer.com/product/642190)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.41 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567345_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bouffalant 119/142](https://www.tcgplayer.com/product/567345)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642287_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bouffalant ex - 170/086](https://www.tcgplayer.com/product/642287)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.38 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642279_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bouffalant ex - 162/086](https://www.tcgplayer.com/product/642279)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642190_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bouffalant ex 077/086](https://www.tcgplayer.com/product/642190)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.44 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589877_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bouffalant 151/191](https://www.tcgplayer.com/product/589877)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/576976_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bouffalant - 136 (Prerelease) [Staff]](https://www.tcgplayer.com/product/580337)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $30.86 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/576976_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bouffalant - 136](https://www.tcgplayer.com/product/576976)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.22 |

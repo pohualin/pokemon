@@ -6,10 +6,10 @@ Unique designs: **2**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213280_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Training Court - 2022 (Rikuto Ohashi) 169/192](https://www.tcgplayer.com/product/485030)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.95 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/213280_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Training Court 169/192](https://www.tcgplayer.com/product/213280)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253286_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Training Court (Secret) 282/264](https://www.tcgplayer.com/product/253286)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.33 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253286_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Training Court (Secret) 282/264](https://www.tcgplayer.com/product/253286)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.40 |

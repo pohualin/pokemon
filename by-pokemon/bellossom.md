@@ -4,7 +4,7 @@ English products: **15** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -18,7 +18,7 @@ Unique designs: **14**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83803_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bellossom (Delta Species) 19/110](https://www.tcgplayer.com/product/83803)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Rare ★<br>**Market:** $5.10 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83802_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bellossom 4/149](https://www.tcgplayer.com/product/83802)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare ★<br>**Market:** $0.87 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83801_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Bellossom 1/90](https://www.tcgplayer.com/product/83801)<br>**Set:** Undaunted<br>**Rarity:** Holo Rare ★<br>**Market:** $12.39 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83800_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bellossom 20/146](https://www.tcgplayer.com/product/83800)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $4.68 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83800_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Bellossom 20/146](https://www.tcgplayer.com/product/83800)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $4.67 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83799_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Bellossom 3/115](https://www.tcgplayer.com/product/83799)<br>**Set:** EX Unseen Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $29.15 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83797_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Bellossom (H5) H05/H32](https://www.tcgplayer.com/product/83797)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $139.99 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83796_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Bellossom 005/147](https://www.tcgplayer.com/product/83796)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $28.59 |

@@ -4,12 +4,12 @@ English products: **13** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ambipom - 107/094](https://www.tcgplayer.com/product/662128)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.64 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ambipom - 079/094](https://www.tcgplayer.com/product/662127)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662128_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ambipom - 107/094](https://www.tcgplayer.com/product/662128)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.51 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662127_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ambipom - 079/094](https://www.tcgplayer.com/product/662127)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550182_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ambipom 138/167](https://www.tcgplayer.com/product/550182)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523827_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ambipom 146/182](https://www.tcgplayer.com/product/523827)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/284071_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ambipom 145/196](https://www.tcgplayer.com/product/284071)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |

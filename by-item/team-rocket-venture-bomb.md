@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632979_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Venture Bomb 179/182](https://www.tcgplayer.com/product/632979)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632979_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Venture Bomb 179/182](https://www.tcgplayer.com/product/632979)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |

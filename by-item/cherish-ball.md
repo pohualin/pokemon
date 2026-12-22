@@ -6,11 +6,11 @@ Unique designs: **3**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195226_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherish Ball - 2019 (Haruki Miyamoto) 191/236](https://www.tcgplayer.com/product/482045)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195226_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherish Ball - 2019 (Haruki Miyamoto) 191/236](https://www.tcgplayer.com/product/482045)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.99 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195226_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherish Ball - 2019 (Henry Brand) 191/236](https://www.tcgplayer.com/product/482044)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195226_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherish Ball - 2019 (Shintaro Ito) 191/236](https://www.tcgplayer.com/product/482043)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195226_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cherish Ball - 2019 (Kaya Lichtleitner) 191/236](https://www.tcgplayer.com/product/482042)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |

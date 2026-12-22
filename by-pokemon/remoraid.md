@@ -4,7 +4,7 @@ English products: **20** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -18,7 +18,7 @@ Unique designs: **16**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/107151_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Remoraid (32)](https://www.tcgplayer.com/product/107151)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107150_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Remoraid - 2017 (Zachary Bokhari) 31/162](https://www.tcgplayer.com/product/481901)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107150_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Remoraid (31)](https://www.tcgplayer.com/product/107150)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.24 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149043_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Remoraid 22/111](https://www.tcgplayer.com/product/149043)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149043_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Remoraid 22/111](https://www.tcgplayer.com/product/149043)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88700_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Remoraid 18/101](https://www.tcgplayer.com/product/88700)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88699_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Remoraid 59/95](https://www.tcgplayer.com/product/88699)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88698_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Remoraid 90/127](https://www.tcgplayer.com/product/88698)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.36 |

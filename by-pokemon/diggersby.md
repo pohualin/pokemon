@@ -4,7 +4,7 @@ English products: **11** across **11** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-19 01:59
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **10**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219491_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Diggersby 096/189](https://www.tcgplayer.com/product/219491)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213247_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Diggersby 147/192](https://www.tcgplayer.com/product/213247)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149113_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Diggersby (18) 88/111](https://www.tcgplayer.com/product/168248)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149113_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Diggersby 88/111](https://www.tcgplayer.com/product/149113)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149113_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Diggersby 88/111](https://www.tcgplayer.com/product/149113)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165760_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Diggersby 98/131](https://www.tcgplayer.com/product/165760)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/95988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Diggersby 90/160](https://www.tcgplayer.com/product/95988)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94656_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Diggersby 88/119](https://www.tcgplayer.com/product/94656)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.27 |

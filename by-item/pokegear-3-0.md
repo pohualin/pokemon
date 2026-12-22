@@ -6,18 +6,18 @@ Unique designs: **8**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 - 084/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729923)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 (Poke Ball Pattern) 084/086](https://www.tcgplayer.com/product/644830)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $2.77 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 084/086](https://www.tcgplayer.com/product/642530)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 (Poke Ball Pattern) 084/086](https://www.tcgplayer.com/product/644830)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $2.79 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642530_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokegear 3.0 084/086](https://www.tcgplayer.com/product/642530)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/690277_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokegear 3.0 - 2025 (Liao Fu Guan)](https://www.tcgplayer.com/product/690277)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.52 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 - 2024 (Fernando Cifuentes) 186/198](https://www.tcgplayer.com/product/637577)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.96 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 - 2024 (Sakuya O.) 186/198](https://www.tcgplayer.com/product/637561)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.94 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 - 186/198](https://www.tcgplayer.com/product/515501)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $3.90 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 186/198](https://www.tcgplayer.com/product/488092)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488092_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokegear 3.0 186/198](https://www.tcgplayer.com/product/488092)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokegear 3.0 - 2019 (Henry Brand) 182/214](https://www.tcgplayer.com/product/482098)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189289_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokegear 3.0 182/214](https://www.tcgplayer.com/product/189289)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/216705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pokegear 3.0 - 182b/214](https://www.tcgplayer.com/product/216705)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $2.36 |

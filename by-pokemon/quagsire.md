@@ -4,17 +4,17 @@ English products: **17** across **17** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/614376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Quagsire 007/015](https://www.tcgplayer.com/product/614376)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $0.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quagsire - 156](https://www.tcgplayer.com/product/594403)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.06 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/614376_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Quagsire 007/015](https://www.tcgplayer.com/product/614376)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Market:** $0.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/594403_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Quagsire - 156](https://www.tcgplayer.com/product/594403)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226492_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quagsire 084/185](https://www.tcgplayer.com/product/226492)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/197764_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quagsire SV10/SV94](https://www.tcgplayer.com/product/197764)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $19.67 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189196_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Quagsire 97/214](https://www.tcgplayer.com/product/189196)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/175392_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quagsire 26/70](https://www.tcgplayer.com/product/175392)<br>**Set:** Dragon Majesty<br>**Rarity:** Uncommon ◆<br>**Market:** $2.41 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101461_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quagsire 39/98](https://www.tcgplayer.com/product/101461)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/101461_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quagsire 39/98](https://www.tcgplayer.com/product/101461)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88476_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Quagsire GL 76/111](https://www.tcgplayer.com/product/88476)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $1.66 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88475_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Quagsire (Delta Species) 21/101](https://www.tcgplayer.com/product/88475)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $15.72 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88474_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Quagsire 22/116](https://www.tcgplayer.com/product/88474)<br>**Set:** Plasma Freeze<br>**Rarity:** Rare ★<br>**Market:** $5.19 |

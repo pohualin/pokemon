@@ -4,14 +4,14 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677002)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217 (Love Ball)](https://www.tcgplayer.com/product/676862)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217](https://www.tcgplayer.com/product/675825)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676031_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beautifly - 219/217](https://www.tcgplayer.com/product/676031)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.78 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675825_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Beautifly - 013/217](https://www.tcgplayer.com/product/675825)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676031_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Beautifly - 219/217](https://www.tcgplayer.com/product/676031)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.85 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283872_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Beautifly 008/196](https://www.tcgplayer.com/product/283872)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.40 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178827_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Beautifly 26/214](https://www.tcgplayer.com/product/178827)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98041_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Beautifly 5/108](https://www.tcgplayer.com/product/98041)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.71 |

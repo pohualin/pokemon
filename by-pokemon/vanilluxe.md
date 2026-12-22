@@ -4,17 +4,17 @@ English products: **16** across **11** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675863_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Vanilluxe (Energy Symbol Pattern) 051/217](https://www.tcgplayer.com/product/677033)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675863_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Vanilluxe (Poke Ball) 051/217](https://www.tcgplayer.com/product/676893)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675863_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Vanilluxe 051/217](https://www.tcgplayer.com/product/675863)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642141_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vanilluxe (Poke Ball Pattern) 029/086](https://www.tcgplayer.com/product/642385)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675863_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Vanilluxe 051/217](https://www.tcgplayer.com/product/675863)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642141_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vanilluxe (Poke Ball Pattern) 029/086](https://www.tcgplayer.com/product/642385)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642141_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vanilluxe (Master Ball Pattern) 029/086](https://www.tcgplayer.com/product/642313)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $11.46 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642141_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vanilluxe 029/086](https://www.tcgplayer.com/product/642141)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642225_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vanilluxe - 113/086](https://www.tcgplayer.com/product/642225)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $29.27 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642225_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vanilluxe - 113/086](https://www.tcgplayer.com/product/642225)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $29.19 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523654_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vanilluxe (Holiday Calendar) 045/182](https://www.tcgplayer.com/product/565448)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $1.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523654_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vanilluxe 045/182](https://www.tcgplayer.com/product/523654)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219351_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vanilluxe 047/189](https://www.tcgplayer.com/product/219351)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |

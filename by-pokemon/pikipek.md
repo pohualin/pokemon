@@ -4,11 +4,11 @@ English products: **8** across **7** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pikipek 066/084](https://www.tcgplayer.com/product/704823)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704823_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pikipek 066/084](https://www.tcgplayer.com/product/704823)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226601_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pikipek 143/185](https://www.tcgplayer.com/product/226601)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178987_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pikipek (164)](https://www.tcgplayer.com/product/178987)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178986_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pikipek (163)](https://www.tcgplayer.com/product/178986)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.16 |

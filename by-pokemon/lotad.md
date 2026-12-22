@@ -4,18 +4,18 @@ English products: **20** across **15** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lotad 005/094](https://www.tcgplayer.com/product/662178)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662178_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lotad 005/094](https://www.tcgplayer.com/product/662178)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623462_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lotad 035/159](https://www.tcgplayer.com/product/623462)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86831_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lotad (66) - 2005 (Michael Gonzalez)](https://www.tcgplayer.com/product/477547)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $22.00 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86831_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lotad - 66/100](https://www.tcgplayer.com/product/86831)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $2.26 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86831_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lotad - 66/100](https://www.tcgplayer.com/product/86831)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $2.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86834_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lotad (63) - 2005 (Michael Gonzalez)](https://www.tcgplayer.com/product/477546)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $17.93 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/86834_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lotad - 063/107](https://www.tcgplayer.com/product/86834)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.45 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246829_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lotad 032/203](https://www.tcgplayer.com/product/246829)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213077_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lotad 007/192](https://www.tcgplayer.com/product/213077)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246829_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lotad 032/203](https://www.tcgplayer.com/product/246829)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213077_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lotad 007/192](https://www.tcgplayer.com/product/213077)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170853_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lotad 36/168](https://www.tcgplayer.com/product/170853)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/110422_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lotad - 2/12 002/012](https://www.tcgplayer.com/product/110422)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $13.24 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98340_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lotad (#23) 23/30](https://www.tcgplayer.com/product/98340)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.17 |

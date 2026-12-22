@@ -4,15 +4,15 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642188_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Herdier (Poke Ball Pattern) 075/086](https://www.tcgplayer.com/product/642429)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642188_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Herdier (Master Ball Pattern) 075/086](https://www.tcgplayer.com/product/642357)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $18.64 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642188_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Herdier 075/086](https://www.tcgplayer.com/product/642188)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642269_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Herdier - 155/086](https://www.tcgplayer.com/product/642269)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.49 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509711_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Herdier 171/197](https://www.tcgplayer.com/product/509711)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642188_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Herdier 075/086](https://www.tcgplayer.com/product/642188)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642269_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Herdier - 155/086](https://www.tcgplayer.com/product/642269)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.44 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509711_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Herdier 171/197](https://www.tcgplayer.com/product/509711)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246869_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Herdier 134/203](https://www.tcgplayer.com/product/246869)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201297_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Herdier 175/236](https://www.tcgplayer.com/product/201297)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126976_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Herdier 104/149](https://www.tcgplayer.com/product/126976)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

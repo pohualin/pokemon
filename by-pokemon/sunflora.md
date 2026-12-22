@@ -4,13 +4,13 @@ English products: **12** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sunflora - 169/167](https://www.tcgplayer.com/product/550213)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.86 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sunflora - 169/167](https://www.tcgplayer.com/product/550213)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.67 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550051_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sunflora - 007/167](https://www.tcgplayer.com/product/550051)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451844_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sunflora - SWSH269 (Prerelease) [STAFF]](https://www.tcgplayer.com/product/451884)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $26.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451844_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sunflora - SWSH269 (Prerelease) [STAFF]](https://www.tcgplayer.com/product/451884)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $25.62 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451844_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sunflora - SWSH269 (Prerelease)](https://www.tcgplayer.com/product/451844)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.98 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451626_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sunflora 006/195](https://www.tcgplayer.com/product/451626)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201155_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sunflora 8/236](https://www.tcgplayer.com/product/201155)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.34 |

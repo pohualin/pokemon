@@ -4,7 +4,7 @@ English products: **26** across **22** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -14,12 +14,12 @@ Unique designs: **26**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219312_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Butterfree VMAX (Secret) 190/189](https://www.tcgplayer.com/product/219312)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $18.44 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219297_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Butterfree V (Full Art) 177/189](https://www.tcgplayer.com/product/219297)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.02 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/219055_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Butterfree VMAX 002/189](https://www.tcgplayer.com/product/219055)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.46 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219054_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Butterfree V 001/189](https://www.tcgplayer.com/product/219054)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.36 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213073_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Butterfree 003/192](https://www.tcgplayer.com/product/213073)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Butterfree 3/68](https://www.tcgplayer.com/product/197645)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219054_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Butterfree V 001/189](https://www.tcgplayer.com/product/219054)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.35 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/213073_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Butterfree 003/192](https://www.tcgplayer.com/product/213073)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/197645_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Butterfree 3/68](https://www.tcgplayer.com/product/197645)<br>**Set:** Hidden Fates<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/189042_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Butterfree 4/214](https://www.tcgplayer.com/product/189042)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.64 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/138273_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Butterfree 3/147](https://www.tcgplayer.com/product/138273)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/126874_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Butterfree 3/149](https://www.tcgplayer.com/product/126874)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/138273_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Butterfree 3/147](https://www.tcgplayer.com/product/138273)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/126874_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Butterfree 3/149](https://www.tcgplayer.com/product/126874)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/116005_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Butterfree FB - 17/147 (League Promo) 017/147](https://www.tcgplayer.com/product/116005)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $10.25 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/113663_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Butterfree 5/83](https://www.tcgplayer.com/product/113663)<br>**Set:** Generations<br>**Rarity:** Holo Rare ★<br>**Market:** $4.32 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/91136_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Butterfree 3/106](https://www.tcgplayer.com/product/91136)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.73 |

@@ -4,17 +4,17 @@ English products: **25** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvesta (Poke Ball Pattern)](https://www.tcgplayer.com/product/642712)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvesta (Master Ball Pattern)](https://www.tcgplayer.com/product/642640)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.97 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/642467)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642552_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Larvesta 099/086](https://www.tcgplayer.com/product/642552)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.02 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvesta (Poke Ball Pattern)](https://www.tcgplayer.com/product/642712)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvesta (Master Ball Pattern)](https://www.tcgplayer.com/product/642640)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.95 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642467_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/642467)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642552_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Larvesta 099/086](https://www.tcgplayer.com/product/642552)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.99 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623455_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/623455)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589982_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Larvesta 196/191](https://www.tcgplayer.com/product/589982)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.17 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589981_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Larvesta 024/191](https://www.tcgplayer.com/product/589981)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/589982_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Larvesta 196/191](https://www.tcgplayer.com/product/589982)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.22 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589981_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Larvesta 024/191](https://www.tcgplayer.com/product/589981)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509746_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Larvesta Armarouge 44](https://www.tcgplayer.com/product/557056)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509746_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Larvesta Armarouge 31](https://www.tcgplayer.com/product/557055)<br>**Set:** Battle Academy 2024<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509746_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/509746)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.16 |
@@ -26,7 +26,7 @@ Unique designs: **18**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219242_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/219242)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/201212_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/201212)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/146665_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/146665)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/121003_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/121003)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/121003_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/121003)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/101438_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/101438)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86631_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Larvesta](https://www.tcgplayer.com/product/86631)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86630_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Larvesta (21)](https://www.tcgplayer.com/product/86630)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $0.35 |

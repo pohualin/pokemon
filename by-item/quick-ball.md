@@ -6,7 +6,7 @@ Unique designs: **5**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -20,6 +20,6 @@ Unique designs: **5**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quick Ball - 179/202](https://www.tcgplayer.com/product/476107)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $4.53 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quick Ball - 179/202 (League Cup) [Staff]](https://www.tcgplayer.com/product/209912)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $34.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quick Ball - 179/202 (League Cup)](https://www.tcgplayer.com/product/209911)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.69 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quick Ball 179/202](https://www.tcgplayer.com/product/208511)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208512_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quick Ball (Secret) 216/202](https://www.tcgplayer.com/product/208512)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.51 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208511_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quick Ball 179/202](https://www.tcgplayer.com/product/208511)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208512_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quick Ball (Secret) 216/202](https://www.tcgplayer.com/product/208512)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $10.65 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/88478_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Quick Ball 10/11](https://www.tcgplayer.com/product/88478)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $1.00 |

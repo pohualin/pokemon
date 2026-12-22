@@ -4,7 +4,7 @@ English products: **17** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -14,13 +14,13 @@ Unique designs: **16**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grumpig - 29/106 (Prerelease)](https://www.tcgplayer.com/product/220759)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $40.84 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grumpig - 029/106](https://www.tcgplayer.com/product/85966)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.22 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170881_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grumpig 60/168](https://www.tcgplayer.com/product/170881)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.29 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149065_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Grumpig 42/111](https://www.tcgplayer.com/product/149065)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/117791_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grumpig 31/124](https://www.tcgplayer.com/product/117791)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.36 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149065_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Grumpig 42/111](https://www.tcgplayer.com/product/149065)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/117791_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grumpig 31/124](https://www.tcgplayer.com/product/117791)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85973_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grumpig 50/146](https://www.tcgplayer.com/product/85973)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85972_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grumpig 60/149](https://www.tcgplayer.com/product/85972)<br>**Set:** Boundaries Crossed<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85971_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grumpig 23/102](https://www.tcgplayer.com/product/85971)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $0.63 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85970_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grumpig 56/146](https://www.tcgplayer.com/product/85970)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85969_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Grumpig 20/100](https://www.tcgplayer.com/product/85969)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $0.99 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85970_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Grumpig 56/146](https://www.tcgplayer.com/product/85970)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85969_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Grumpig 20/100](https://www.tcgplayer.com/product/85969)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $0.98 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85968_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Grumpig 3/12](https://www.tcgplayer.com/product/85968)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.60 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85967_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Grumpig - 030/106](https://www.tcgplayer.com/product/85967)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.82 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85965_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Grumpig 32/107](https://www.tcgplayer.com/product/85965)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $0.48 |

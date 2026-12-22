@@ -4,14 +4,14 @@ English products: **16** across **12** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684426_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hippowdon 040/088](https://www.tcgplayer.com/product/684426)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684426_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hippowdon 040/088](https://www.tcgplayer.com/product/684426)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632914_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hippowdon 106/182](https://www.tcgplayer.com/product/632914)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon (Master Ball Pattern) 053/131](https://www.tcgplayer.com/product/610675)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $5.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon (Poke Ball Pattern) 053/131](https://www.tcgplayer.com/product/610574)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon (Master Ball Pattern) 053/131](https://www.tcgplayer.com/product/610675)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $5.34 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon (Poke Ball Pattern) 053/131](https://www.tcgplayer.com/product/610574)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/610408_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hippowdon 053/131](https://www.tcgplayer.com/product/610408)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272281_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hippowdon 080/189](https://www.tcgplayer.com/product/272281)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246880_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hippowdon 085/203](https://www.tcgplayer.com/product/246880)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |

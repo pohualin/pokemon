@@ -4,15 +4,15 @@ English products: **25** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728034_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carvanha 061/103](https://www.tcgplayer.com/product/728034)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662140_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carvanha 060/094](https://www.tcgplayer.com/product/662140)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.24 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/544183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Carvanha - 093](https://www.tcgplayer.com/product/544183)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.42 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662140_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carvanha 060/094](https://www.tcgplayer.com/product/662140)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/544183_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Carvanha - 093](https://www.tcgplayer.com/product/544183)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.43 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542786_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Carvanha 042/162](https://www.tcgplayer.com/product/542786)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509763_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Carvanha 046/197](https://www.tcgplayer.com/product/509763)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509763_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Carvanha 046/197](https://www.tcgplayer.com/product/509763)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253376_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Carvanha - 162/264 (Eevee Stamped)](https://www.tcgplayer.com/product/268240)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253376_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Carvanha 162/264](https://www.tcgplayer.com/product/253376)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246839_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Carvanha 035/203](https://www.tcgplayer.com/product/246839)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.08 |
@@ -24,7 +24,7 @@ Unique designs: **24**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/97066_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Aqua's Carvanha 20/34](https://www.tcgplayer.com/product/97066)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89778_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Aqua's Carvanha - 48/95](https://www.tcgplayer.com/product/89778)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89777_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Team Aqua's Carvanha - 47/95](https://www.tcgplayer.com/product/89777)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $0.79 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89776_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Team Aqua's Carvanha - 25/95](https://www.tcgplayer.com/product/89776)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.48 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89776_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Team Aqua's Carvanha - 25/95](https://www.tcgplayer.com/product/89776)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.49 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84118_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Carvanha (Delta Species) 61/110](https://www.tcgplayer.com/product/84118)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/84117_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Carvanha 32/135](https://www.tcgplayer.com/product/84117)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/84116_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Carvanha 59/102](https://www.tcgplayer.com/product/84116)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.36 |

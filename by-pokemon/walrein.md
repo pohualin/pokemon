@@ -4,17 +4,17 @@ English products: **13** across **13** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Walrein 045/191](https://www.tcgplayer.com/product/590093)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241692_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Walrein 039/198](https://www.tcgplayer.com/product/241692)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590093_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Walrein 045/191](https://www.tcgplayer.com/product/590093)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241692_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Walrein 039/198](https://www.tcgplayer.com/product/241692)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201228_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Walrein 52/236](https://www.tcgplayer.com/product/201228)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/97051_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Aqua's Walrein 5/34](https://www.tcgplayer.com/product/97051)<br>**Set:** Double Crisis<br>**Rarity:** Holo Rare ★<br>**Market:** $2.36 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/95946_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Walrein 48/160](https://www.tcgplayer.com/product/95946)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/91159_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Walrein 26/106](https://www.tcgplayer.com/product/91159)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.50 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90471_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Walrein ex 99/108](https://www.tcgplayer.com/product/90471)<br>**Set:** EX Power Keepers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $83.19 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90471_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Walrein ex 99/108](https://www.tcgplayer.com/product/90471)<br>**Set:** EX Power Keepers<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $76.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90470_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Walrein ex 89/92](https://www.tcgplayer.com/product/90470)<br>**Set:** EX Legend Maker<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $96.40 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/90469_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Walrein 31/124](https://www.tcgplayer.com/product/90469)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90468_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Walrein 36/111](https://www.tcgplayer.com/product/90468)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $1.99 |

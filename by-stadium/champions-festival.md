@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -67,4 +67,4 @@ Unique designs: **8**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Quarter Finalist)](https://www.tcgplayer.com/product/96481)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Top Sixteen)](https://www.tcgplayer.com/product/96480)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $0.25 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014 Top Thirty-Two)](https://www.tcgplayer.com/product/96479)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014)](https://www.tcgplayer.com/product/96390)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $200.00 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96390_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Champions Festival - XY27 (2014)](https://www.tcgplayer.com/product/96390)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** — |

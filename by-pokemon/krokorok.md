@@ -4,15 +4,15 @@ English products: **18** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662173_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krokorok 065/094](https://www.tcgplayer.com/product/662173)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642510_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krokorok (Poke Ball Pattern) 058/086](https://www.tcgplayer.com/product/642752)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.44 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662173_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Krokorok 065/094](https://www.tcgplayer.com/product/662173)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642510_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krokorok (Poke Ball Pattern) 058/086](https://www.tcgplayer.com/product/642752)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642510_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krokorok (Master Ball Pattern) 058/086](https://www.tcgplayer.com/product/642679)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $11.42 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642510_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krokorok 058/086](https://www.tcgplayer.com/product/642510)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642591_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Krokorok - 136/086](https://www.tcgplayer.com/product/642591)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.27 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642510_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Krokorok 058/086](https://www.tcgplayer.com/product/642510)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642591_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Krokorok - 136/086](https://www.tcgplayer.com/product/642591)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488005_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Krokorok 116/198](https://www.tcgplayer.com/product/488005)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478218_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Krokorok 079/159](https://www.tcgplayer.com/product/478218)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/451766_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Krokorok 112/195](https://www.tcgplayer.com/product/451766)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |

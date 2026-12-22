@@ -4,7 +4,7 @@ English products: **26** across **22** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -15,20 +15,20 @@ Unique designs: **26**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208368_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lanturn 069/202](https://www.tcgplayer.com/product/208368)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201246_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lanturn 72/236](https://www.tcgplayer.com/product/201246)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/178883_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lanturn 74/214](https://www.tcgplayer.com/product/178883)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.43 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170869_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lanturn 50/168](https://www.tcgplayer.com/product/170869)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126921_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lanturn 50/149](https://www.tcgplayer.com/product/126921)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/95956_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lanturn 58/160](https://www.tcgplayer.com/product/95956)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170869_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Lanturn 50/168](https://www.tcgplayer.com/product/170869)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126921_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Lanturn 50/149](https://www.tcgplayer.com/product/126921)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/95956_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lanturn 58/160](https://www.tcgplayer.com/product/95956)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89789_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Team Aqua's Lanturn 28/95](https://www.tcgplayer.com/product/89789)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.01 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86742_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Light Lanturn 023/105](https://www.tcgplayer.com/product/86742)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $19.59 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86612_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lanturn 36/116](https://www.tcgplayer.com/product/86612)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86611_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lanturn (Prime) 86/95](https://www.tcgplayer.com/product/86611)<br>**Set:** Unleashed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $60.30 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86611_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lanturn (Prime) 86/95](https://www.tcgplayer.com/product/86611)<br>**Set:** Unleashed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $59.87 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86610_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lanturn 18/95](https://www.tcgplayer.com/product/86610)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $1.35 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86609_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lanturn (59)](https://www.tcgplayer.com/product/86609)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86608_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lanturn (58)](https://www.tcgplayer.com/product/86608)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.09 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86609_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lanturn (59)](https://www.tcgplayer.com/product/86609)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.86 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86608_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lanturn (58)](https://www.tcgplayer.com/product/86608)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86607_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lanturn 15/108](https://www.tcgplayer.com/product/86607)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $1.34 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86606_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lanturn 19/92](https://www.tcgplayer.com/product/86606)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86605_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lanturn 40/115](https://www.tcgplayer.com/product/86605)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.09 |
-| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86604_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lanturn 38/101](https://www.tcgplayer.com/product/86604)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.76 |
+| ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86604_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lanturn 38/101](https://www.tcgplayer.com/product/86604)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.75 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86603_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lanturn 038/111](https://www.tcgplayer.com/product/86603)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.95 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86602_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Lanturn 32/64](https://www.tcgplayer.com/product/86602)<br>**Set:** Neo Revelation<br>**Rarity:** Uncommon ◆<br>**Market:** $5.12 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86601_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Lanturn (21) 021/147](https://www.tcgplayer.com/product/86601)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $35.00 |

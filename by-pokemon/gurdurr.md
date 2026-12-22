@@ -4,12 +4,12 @@ English products: **12** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr (Poke Ball Pattern) 048/086](https://www.tcgplayer.com/product/642742)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.46 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642669)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.77 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr (Master Ball Pattern) 048/086](https://www.tcgplayer.com/product/642669)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.75 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gurdurr 048/086](https://www.tcgplayer.com/product/642500)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642581_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gurdurr - 126/086](https://www.tcgplayer.com/product/642581)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.04 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550148_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gurdurr 104/167](https://www.tcgplayer.com/product/550148)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |

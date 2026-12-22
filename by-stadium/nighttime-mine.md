@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676009_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nighttime Mine 197/217](https://www.tcgplayer.com/product/676009)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/676009_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nighttime Mine 197/217](https://www.tcgplayer.com/product/676009)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

@@ -4,16 +4,16 @@ English products: **16** across **13** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bewear 112/132](https://www.tcgplayer.com/product/654451)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654451_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bewear 112/132](https://www.tcgplayer.com/product/654451)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/560390_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bewear - 079/064](https://www.tcgplayer.com/product/560390)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $21.63 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560364_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bewear - 053/064](https://www.tcgplayer.com/product/560364)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/281504_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bewear - 12/15 012/015](https://www.tcgplayer.com/product/281504)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253365_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Bewear 151/264](https://www.tcgplayer.com/product/253365)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213250_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bewear 150/192](https://www.tcgplayer.com/product/213250)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213250_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bewear 150/192](https://www.tcgplayer.com/product/213250)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/201304_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bewear 182/236](https://www.tcgplayer.com/product/201304)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/161363_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Bewear - 56/111 (Prerelease Kit Exclusive) 056/111](https://www.tcgplayer.com/product/161363)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.31 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/152874_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Bewear 18/30](https://www.tcgplayer.com/product/152874)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |

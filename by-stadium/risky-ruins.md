@@ -6,9 +6,9 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Risky Ruins - 127/132](https://www.tcgplayer.com/product/671327)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Risky Ruins 127/132](https://www.tcgplayer.com/product/654466)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Risky Ruins 127/132](https://www.tcgplayer.com/product/654466)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |

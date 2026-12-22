@@ -6,7 +6,7 @@ Unique designs: **9**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -25,4 +25,4 @@ Unique designs: **9**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98700_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pokemon Communication (Zoroark) 18/30](https://www.tcgplayer.com/product/98700)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98699_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Communication (Excadrill) 24/30](https://www.tcgplayer.com/product/98699)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88222_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Communication (#27) 27/30](https://www.tcgplayer.com/product/88222)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.99 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Communication (#22) 22/30](https://www.tcgplayer.com/product/88221)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.99 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88221_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Communication (#22) 22/30](https://www.tcgplayer.com/product/88221)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $0.97 |

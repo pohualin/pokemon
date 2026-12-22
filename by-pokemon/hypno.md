@@ -4,17 +4,17 @@ English products: **25** across **22** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-22 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726526_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypno 044/103](https://www.tcgplayer.com/product/726526)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632890_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Hypno 080/182](https://www.tcgplayer.com/product/632890)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726526_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hypno 044/103](https://www.tcgplayer.com/product/726526)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632890_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Hypno 080/182](https://www.tcgplayer.com/product/632890)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hypno 017/064](https://www.tcgplayer.com/product/560327)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/528000_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hypno 012/034](https://www.tcgplayer.com/product/528000)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $1.86 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/516666_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hypno 097/165](https://www.tcgplayer.com/product/516666)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/487946_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Hypno 083/198](https://www.tcgplayer.com/product/487946)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451715_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hypno 061/195](https://www.tcgplayer.com/product/451715)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451715_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Hypno 061/195](https://www.tcgplayer.com/product/451715)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/246833_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Hypno 062/203](https://www.tcgplayer.com/product/246833)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/189172_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Hypno 72/214](https://www.tcgplayer.com/product/189172)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.35 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/126931_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Hypno 60/149](https://www.tcgplayer.com/product/126931)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
@@ -31,5 +31,5 @@ Unique designs: **25**
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86248_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Hypno (H12)](https://www.tcgplayer.com/product/86248)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $252.50 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84615_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Hypno 6/109](https://www.tcgplayer.com/product/84615)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $59.99 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/84614_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Dark Hypno (26)](https://www.tcgplayer.com/product/84614)<br>**Set:** Team Rocket<br>**Rarity:** Rare ★<br>**Market:** $14.37 |
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84613_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dark Hypno (9) 09/82](https://www.tcgplayer.com/product/84613)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $99.49 |
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/84613_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Dark Hypno (9) 09/82](https://www.tcgplayer.com/product/84613)<br>**Set:** Team Rocket<br>**Rarity:** Holo Rare ★<br>**Market:** $99.11 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/44431_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Hypno (23)](https://www.tcgplayer.com/product/44431)<br>**Set:** Fossil<br>**Rarity:** Rare ★<br>**Market:** $16.95 |
