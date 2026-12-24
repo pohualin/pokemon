@@ -4,12 +4,12 @@ English products: **11** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590003_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mesprit - 204/191](https://www.tcgplayer.com/product/590003)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.39 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590002_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mesprit - 079/191](https://www.tcgplayer.com/product/590002)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590003_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mesprit - 204/191](https://www.tcgplayer.com/product/590003)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.37 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590002_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mesprit - 079/191](https://www.tcgplayer.com/product/590002)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87331_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mesprit - 2010 (Mychael Bryan) 14/123](https://www.tcgplayer.com/product/480086)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87331_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mesprit 14/123](https://www.tcgplayer.com/product/87331)<br>**Set:** Mysterious Treasures<br>**Rarity:** Holo Rare ★<br>**Market:** $30.96 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272267_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mesprit 066/189](https://www.tcgplayer.com/product/272267)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |

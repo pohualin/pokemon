@@ -4,15 +4,15 @@ English products: **12** across **8** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon (Poke Ball Pattern) 002/086](https://www.tcgplayer.com/product/642363)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.36 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon (Master Ball Pattern) 002/086](https://www.tcgplayer.com/product/642291)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $14.50 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon (Master Ball Pattern) 002/086](https://www.tcgplayer.com/product/642291)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $14.47 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642117_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swadloon 002/086](https://www.tcgplayer.com/product/642117)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642203_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swadloon - 088/086](https://www.tcgplayer.com/product/642203)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.99 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253080_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swadloon 010/264](https://www.tcgplayer.com/product/253080)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642203_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swadloon - 088/086](https://www.tcgplayer.com/product/642203)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.70 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253080_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swadloon 010/264](https://www.tcgplayer.com/product/253080)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194924_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swadloon 8/236](https://www.tcgplayer.com/product/194924)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/94139_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swadloon 6/119](https://www.tcgplayer.com/product/94139)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.60 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89669_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swadloon 11/113](https://www.tcgplayer.com/product/89669)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |

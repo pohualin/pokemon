@@ -4,21 +4,21 @@ English products: **17** across **11** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693529_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Patrat 070/086](https://www.tcgplayer.com/product/693529)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693529_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Patrat 070/086](https://www.tcgplayer.com/product/693529)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat (Poke Ball Pattern) 072/086](https://www.tcgplayer.com/product/642426)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.30 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat (Master Ball Pattern) 072/086](https://www.tcgplayer.com/product/642354)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.60 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat (Master Ball Pattern) 072/086](https://www.tcgplayer.com/product/642354)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $1.65 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Patrat 072/086](https://www.tcgplayer.com/product/642185)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642266_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Patrat - 152/086](https://www.tcgplayer.com/product/642266)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.05 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642266_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Patrat - 152/086](https://www.tcgplayer.com/product/642266)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.02 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Patrat (16) 107/145](https://www.tcgplayer.com/product/168244)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131025_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Patrat 107/145](https://www.tcgplayer.com/product/131025)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98709_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Patrat (#29) 29/30](https://www.tcgplayer.com/product/98709)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.77 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/98708_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Patrat (#12) 12/30](https://www.tcgplayer.com/product/98708)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98166_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Patrat 17/30](https://www.tcgplayer.com/product/98166)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92264_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Patrat 84/111](https://www.tcgplayer.com/product/92264)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/92264_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Patrat 84/111](https://www.tcgplayer.com/product/92264)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87966_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Patrat (111)](https://www.tcgplayer.com/product/87966)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87965_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Patrat (110)](https://www.tcgplayer.com/product/87965)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87964_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Patrat 118/149](https://www.tcgplayer.com/product/87964)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.27 |

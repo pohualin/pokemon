@@ -4,15 +4,15 @@ English products: **27** across **16** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika (Poke Ball Pattern) 032/086](https://www.tcgplayer.com/product/642387)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika (Master Ball Pattern) 032/086](https://www.tcgplayer.com/product/642315)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $11.98 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika (Master Ball Pattern) 032/086](https://www.tcgplayer.com/product/642315)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $12.08 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642144_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zebstrika 032/086](https://www.tcgplayer.com/product/642144)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642227_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zebstrika - 115/086](https://www.tcgplayer.com/product/642227)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.27 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/637669_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zebstrika - 201 (Cosmos Holo)](https://www.tcgplayer.com/product/637669)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642227_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zebstrika - 115/086](https://www.tcgplayer.com/product/642227)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $18.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/637669_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zebstrika - 201 (Cosmos Holo)](https://www.tcgplayer.com/product/637669)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/590100_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zebstrika 063/191](https://www.tcgplayer.com/product/590100)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523679_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zebstrika 063/182](https://www.tcgplayer.com/product/523679)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226451_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Zebstrika - 054/185 (#56 Pikachu Stamped)](https://www.tcgplayer.com/product/268236)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.14 |

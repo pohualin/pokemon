@@ -4,23 +4,23 @@ English products: **32** across **22** sets
 
 Unique designs: **31**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Treecko - 055](https://www.tcgplayer.com/product/709969)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232318_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Treecko - 3/25 003/025](https://www.tcgplayer.com/product/232318)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.38 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Treecko - 055](https://www.tcgplayer.com/product/709969)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.30 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232318_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Treecko - 3/25 003/025](https://www.tcgplayer.com/product/232318)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.37 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/231473_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Treecko 076/109](https://www.tcgplayer.com/product/231473)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.99 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213010_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Treecko - 70/106 (GEN CON) 070/106](https://www.tcgplayer.com/product/213010)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $80.98 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/212048_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Treecko - 6/160 (Sheen Holo) 006/160](https://www.tcgplayer.com/product/212048)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178819_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Treecko 20/214](https://www.tcgplayer.com/product/178819)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.74 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/174502_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Treecko - 8/168 (Toys R Us) 008/168](https://www.tcgplayer.com/product/174502)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $55.61 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170816_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Treecko (8)](https://www.tcgplayer.com/product/170816)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.32 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170816_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Treecko (8)](https://www.tcgplayer.com/product/170816)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/170813_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Treecko (7)](https://www.tcgplayer.com/product/170813)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/162268_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Treecko - 1/5 001/005](https://www.tcgplayer.com/product/162268)<br>**Set:** Kids WB Promos<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90035_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Treecko - 016 (Target Promo)](https://www.tcgplayer.com/product/153316)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $84.36 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90035_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Treecko - 016 (EX Deck Tin)](https://www.tcgplayer.com/product/90035)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $48.99 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/110429_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Treecko - 1/12 001/012](https://www.tcgplayer.com/product/110429)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $7.59 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/110429_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Treecko - 1/12 001/012](https://www.tcgplayer.com/product/110429)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $7.52 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/98341_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Treecko (#24) 24/30](https://www.tcgplayer.com/product/98341)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98331_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Treecko (#7) 7/30](https://www.tcgplayer.com/product/98331)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/96419_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Treecko - XY36](https://www.tcgplayer.com/product/96419)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $5.94 |

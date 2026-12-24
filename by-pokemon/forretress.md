@@ -4,18 +4,18 @@ English products: **25** across **19** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632947_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Forretress 140/182](https://www.tcgplayer.com/product/632947)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497416_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Forretress ex - 005/193](https://www.tcgplayer.com/product/546468)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.90 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497416_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Forretress ex - 005/193](https://www.tcgplayer.com/product/497416)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542854_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Forretress 110/162](https://www.tcgplayer.com/product/542854)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535297_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Forretress ex - 212/091](https://www.tcgplayer.com/product/535297)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.21 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Forretress ex - 002/091](https://www.tcgplayer.com/product/534133)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542854_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Forretress 110/162](https://www.tcgplayer.com/product/542854)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/535297_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Forretress ex - 212/091](https://www.tcgplayer.com/product/535297)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Ultra Rare Gold ✦✦<br>**Market:** $1.24 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534133_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Forretress ex - 002/091](https://www.tcgplayer.com/product/534133)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.49 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497634_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Forretress ex - 230/193](https://www.tcgplayer.com/product/497634)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.21 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488027_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Forretress 139/198](https://www.tcgplayer.com/product/488027)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488027_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Forretress 139/198](https://www.tcgplayer.com/product/488027)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226567_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Forretress 114/185](https://www.tcgplayer.com/product/226567)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178939_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Forretress 124/214](https://www.tcgplayer.com/product/178939)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91197_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Forretress 60/106](https://www.tcgplayer.com/product/91197)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $1.32 |

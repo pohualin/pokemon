@@ -4,13 +4,13 @@ English products: **19** across **18** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/660413_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seviper 062/094](https://www.tcgplayer.com/product/660413)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497635_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seviper - Darkrai Deck 137/193](https://www.tcgplayer.com/product/556891)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497635_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seviper 137/193](https://www.tcgplayer.com/product/497635)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497635_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seviper 137/193](https://www.tcgplayer.com/product/497635)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488016_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seviper 128/198](https://www.tcgplayer.com/product/488016)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284015_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seviper 116/196](https://www.tcgplayer.com/product/284015)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/241776_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seviper 102/198](https://www.tcgplayer.com/product/241776)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.27 |

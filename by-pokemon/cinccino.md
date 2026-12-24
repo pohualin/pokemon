@@ -4,17 +4,17 @@ English products: **24** across **16** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cinccino ex - 119/086](https://www.tcgplayer.com/product/693465)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $33.64 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693464_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cinccino ex - 105/086](https://www.tcgplayer.com/product/693464)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.61 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693463_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cinccino ex - 073/086](https://www.tcgplayer.com/product/693463)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693465_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cinccino ex - 119/086](https://www.tcgplayer.com/product/693465)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $32.78 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693464_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cinccino ex - 105/086](https://www.tcgplayer.com/product/693464)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.50 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/693463_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cinccino ex - 073/086](https://www.tcgplayer.com/product/693463)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.53 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642527_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cinccino (Poke Ball Pattern) 076/086](https://www.tcgplayer.com/product/642768)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642527_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cinccino (Master Ball Pattern) 076/086](https://www.tcgplayer.com/product/642695)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $12.70 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642527_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cinccino 076/086](https://www.tcgplayer.com/product/642527)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642607_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cinccino - 153/086](https://www.tcgplayer.com/product/642607)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.50 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/642607_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cinccino - 153/086](https://www.tcgplayer.com/product/642607)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.07 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/623553_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cinccino 126/159](https://www.tcgplayer.com/product/623553)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/542904_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cinccino - 183/162](https://www.tcgplayer.com/product/542904)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $32.67 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/542881_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cinccino - 137/162](https://www.tcgplayer.com/product/542881)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
@@ -23,7 +23,7 @@ Unique designs: **20**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/263848_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cinccino 125/172](https://www.tcgplayer.com/product/263848)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/232480_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cinccino SV094/SV122](https://www.tcgplayer.com/product/232480)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $10.35 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208266_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cinccino - SWSH009 (Prerelease) [Staff]](https://www.tcgplayer.com/product/208267)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $194.50 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208266_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cinccino - SWSH009 (Prerelease)](https://www.tcgplayer.com/product/208266)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $31.71 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/208266_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Cinccino - SWSH009 (Prerelease)](https://www.tcgplayer.com/product/208266)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $31.43 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149111_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Cinccino 86/111](https://www.tcgplayer.com/product/149111)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/117862_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Cinccino (89)](https://www.tcgplayer.com/product/117862)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/117861_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Cinccino (88)](https://www.tcgplayer.com/product/117861)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |

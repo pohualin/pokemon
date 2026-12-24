@@ -4,11 +4,11 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ledyba 002/142](https://www.tcgplayer.com/product/567228)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ledyba 002/142](https://www.tcgplayer.com/product/567228)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/281476_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ledyba - 1/15 001/015](https://www.tcgplayer.com/product/281476)<br>**Set:** McDonald's Promos 2022<br>**Rarity:** Promo<br>**Market:** $0.30 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241651_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ledyba 004/198](https://www.tcgplayer.com/product/241651)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/138279_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ledyba 9/147](https://www.tcgplayer.com/product/138279)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.16 |

@@ -4,11 +4,11 @@ English products: **20** across **16** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693539_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Remoraid 016/086](https://www.tcgplayer.com/product/693539)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693539_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Remoraid 016/086](https://www.tcgplayer.com/product/693539)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623460_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Remoraid 033/159](https://www.tcgplayer.com/product/623460)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523642_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Remoraid 033/182](https://www.tcgplayer.com/product/523642)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234168_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Remoraid - 2022 (Sebastian Lashmet) 036/163](https://www.tcgplayer.com/product/484981)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.20 |
@@ -26,5 +26,5 @@ Unique designs: **16**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88696_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Remoraid 71/115](https://www.tcgplayer.com/product/88696)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $1.30 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88695_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Remoraid 73/109](https://www.tcgplayer.com/product/88695)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88694_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Remoraid 105/147](https://www.tcgplayer.com/product/88694)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $5.48 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88693_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Remoraid 080/105](https://www.tcgplayer.com/product/88693)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $1.97 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88693_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Remoraid 080/105](https://www.tcgplayer.com/product/88693)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $1.99 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88692_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Remoraid 50/64](https://www.tcgplayer.com/product/88692)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $1.96 |

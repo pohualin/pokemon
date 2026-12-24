@@ -4,14 +4,14 @@ English products: **11** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728042_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jangmo-o 073/103](https://www.tcgplayer.com/product/728042)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716503_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jangmo-o 110/128](https://www.tcgplayer.com/product/716503)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/716503_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jangmo-o 110/128](https://www.tcgplayer.com/product/716503)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/162459_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jangmo-o - 75/111 (Cosmos Holo) (EB Games Promo) 075/111](https://www.tcgplayer.com/product/224673)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $18.83 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/162459_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jangmo-o - 75/111 (Toys R Us Promo) 075/111](https://www.tcgplayer.com/product/162459)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $12.18 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/162459_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jangmo-o - 75/111 (Toys R Us Promo) 075/111](https://www.tcgplayer.com/product/162459)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $12.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201282_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jangmo-o - 161/236](https://www.tcgplayer.com/product/201282)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201281_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jangmo-o - 160/236](https://www.tcgplayer.com/product/201281)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/175482_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jangmo-o 52/70](https://www.tcgplayer.com/product/175482)<br>**Set:** Dragon Majesty<br>**Rarity:** Common ●<br>**Market:** $0.31 |

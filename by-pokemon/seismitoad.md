@@ -4,16 +4,16 @@ English products: **17** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716480_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seismitoad 084/128](https://www.tcgplayer.com/product/716480)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716480_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seismitoad 084/128](https://www.tcgplayer.com/product/716480)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad (Poke Ball Pattern) 021/086](https://www.tcgplayer.com/product/642718)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad (Master Ball Pattern) 021/086](https://www.tcgplayer.com/product/642646)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $10.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad (Master Ball Pattern) 021/086](https://www.tcgplayer.com/product/642646)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $10.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642473_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seismitoad 021/086](https://www.tcgplayer.com/product/642473)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642558_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seismitoad - 105/086](https://www.tcgplayer.com/product/642558)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $169.91 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509796_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seismitoad 052/197](https://www.tcgplayer.com/product/509796)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642558_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seismitoad - 105/086](https://www.tcgplayer.com/product/642558)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $169.35 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509796_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seismitoad 052/197](https://www.tcgplayer.com/product/509796)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/92195_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seismitoad EX - 2015 (Patrick Martinez) 20/111](https://www.tcgplayer.com/product/481246)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/92195_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seismitoad EX 20/111](https://www.tcgplayer.com/product/92195)<br>**Set:** XY - Furious Fists<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.67 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246892_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seismitoad 090/203](https://www.tcgplayer.com/product/246892)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.15 |

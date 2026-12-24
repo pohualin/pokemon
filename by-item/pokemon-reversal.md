@@ -6,13 +6,13 @@ Unique designs: **4**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal - 2007 (Jeremy Scharff-Kim) 88/115](https://www.tcgplayer.com/product/479714)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.91 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal - 2006 (Miska Saari) 88/115](https://www.tcgplayer.com/product/477898)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.19 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal 88/115](https://www.tcgplayer.com/product/88235)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88235_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Reversal 88/115](https://www.tcgplayer.com/product/88235)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $3.27 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal - 2005 (Michael Gonzalez) 97/112](https://www.tcgplayer.com/product/477568)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal - 2005 (Curran Hill) 97/112](https://www.tcgplayer.com/product/477567)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/88239_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Reversal 97/112](https://www.tcgplayer.com/product/88239)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Uncommon ◆<br>**Market:** $7.04 |

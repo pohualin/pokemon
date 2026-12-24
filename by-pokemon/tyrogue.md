@@ -4,7 +4,7 @@ English products: **9** across **9** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -15,5 +15,5 @@ Unique designs: **8**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/90132_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tyrogue 36/95](https://www.tcgplayer.com/product/90132)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $3.04 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90130_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tyrogue 126/146](https://www.tcgplayer.com/product/90130)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.76 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90129_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tyrogue 33/115](https://www.tcgplayer.com/product/90129)<br>**Set:** EX Unseen Forces<br>**Rarity:** Rare ★<br>**Market:** $18.78 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90128_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tyrogue 66/75](https://www.tcgplayer.com/product/90128)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $3.58 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/90128_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tyrogue 66/75](https://www.tcgplayer.com/product/90128)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $3.57 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90127_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tyrogue 063/147](https://www.tcgplayer.com/product/90127)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $38.46 |

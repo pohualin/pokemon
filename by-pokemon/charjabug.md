@@ -4,12 +4,12 @@ English products: **13** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704782_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charjabug 025/084](https://www.tcgplayer.com/product/704782)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675877_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charjabug (Energy Symbol Pattern) 065/217](https://www.tcgplayer.com/product/677044)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704782_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Charjabug 025/084](https://www.tcgplayer.com/product/704782)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675877_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charjabug (Energy Symbol Pattern) 065/217](https://www.tcgplayer.com/product/677044)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675877_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charjabug (Quick Ball) 065/217](https://www.tcgplayer.com/product/676904)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675877_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Charjabug 065/217](https://www.tcgplayer.com/product/675877)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567278_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Charjabug 052/142](https://www.tcgplayer.com/product/567278)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.11 |

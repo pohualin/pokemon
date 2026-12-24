@@ -4,7 +4,7 @@ English products: **27** across **17** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -17,12 +17,12 @@ Unique designs: **27**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/123628_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sceptile - 10/100 (DP Stormfront) 010/100](https://www.tcgplayer.com/product/123628)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $10.10 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/101507_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sceptile EX (84 Full Art) 84/98](https://www.tcgplayer.com/product/101507)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $65.38 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/101506_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [M Sceptile EX (85 Full Art) 85/98](https://www.tcgplayer.com/product/101506)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $124.71 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/100618_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [M Sceptile EX 8/98](https://www.tcgplayer.com/product/100618)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.41 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/100618_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [M Sceptile EX 8/98](https://www.tcgplayer.com/product/100618)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $26.49 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/100617_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sceptile EX 7/98](https://www.tcgplayer.com/product/100617)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.07 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/100509_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sceptile EX - XY53](https://www.tcgplayer.com/product/100509)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $11.47 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/97730_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sceptile 10/106](https://www.tcgplayer.com/product/97730)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $46.25 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/95893_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sceptile (Omega) 9/160](https://www.tcgplayer.com/product/95893)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $17.52 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/95892_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sceptile 8/160](https://www.tcgplayer.com/product/95892)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $3.45 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/95893_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sceptile (Omega) 9/160](https://www.tcgplayer.com/product/95893)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $17.53 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/95892_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Sceptile 8/160](https://www.tcgplayer.com/product/95892)<br>**Set:** XY - Primal Clash<br>**Rarity:** Rare ★<br>**Market:** $3.40 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88955_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Sceptile ex (Delta Species) 96/100](https://www.tcgplayer.com/product/88955)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $253.99 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88954_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Sceptile ex 93/95](https://www.tcgplayer.com/product/88954)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $494.99 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88953_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Sceptile 8/116](https://www.tcgplayer.com/product/88953)<br>**Set:** Plasma Freeze<br>**Rarity:** Holo Rare ★<br>**Market:** $9.35 |

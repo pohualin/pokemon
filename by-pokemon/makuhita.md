@@ -4,15 +4,15 @@ English products: **20** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/686275_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Makuhita - 068](https://www.tcgplayer.com/product/686275)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.31 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654411_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Makuhita 072/132](https://www.tcgplayer.com/product/654411)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/686275_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Makuhita - 068](https://www.tcgplayer.com/product/686275)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $0.32 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654411_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Makuhita 072/132](https://www.tcgplayer.com/product/654411)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497527_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Makuhita 112/193](https://www.tcgplayer.com/product/497527)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283987_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Makuhita 097/196](https://www.tcgplayer.com/product/283987)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253352_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Makuhita 142/264](https://www.tcgplayer.com/product/253352)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253352_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Makuhita 142/264](https://www.tcgplayer.com/product/253352)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/152839_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Makuhita 18/30](https://www.tcgplayer.com/product/152839)<br>**Set:** SM Trainer Kit: Lycanroc & Alolan Raichu<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126938_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Makuhita 67/149](https://www.tcgplayer.com/product/126938)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/125142_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Makuhita 57](https://www.tcgplayer.com/product/125142)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.27 |

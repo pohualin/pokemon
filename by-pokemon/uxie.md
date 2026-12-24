@@ -4,11 +4,11 @@ English products: **19** across **10** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90260_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Uxie 43/146](https://www.tcgplayer.com/product/716163)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.52 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90260_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Uxie 43/146](https://www.tcgplayer.com/product/716163)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.62 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90260_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Uxie - 2010 (Yuka Furusawa) 43/146](https://www.tcgplayer.com/product/534467)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.00 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90260_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Uxie - 2010 (Yuta Komatsuda) 43/146](https://www.tcgplayer.com/product/480125)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $8.05 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/90260_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Uxie - 2010 (Mychael Bryan) 43/146](https://www.tcgplayer.com/product/480124)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.99 |

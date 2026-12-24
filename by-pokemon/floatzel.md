@@ -4,7 +4,7 @@ English products: **17** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -15,7 +15,7 @@ Unique designs: **17**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232419_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Floatzel 023/072](https://www.tcgplayer.com/product/232419)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/157653_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Floatzel 36/156](https://www.tcgplayer.com/product/157653)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/153091_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Floatzel - 37/106 037/106](https://www.tcgplayer.com/product/153091)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $69.95 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146676_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Floatzel 23/73](https://www.tcgplayer.com/product/146676)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/146676_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Floatzel 23/73](https://www.tcgplayer.com/product/146676)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91162_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Floatzel 29/106](https://www.tcgplayer.com/product/91162)<br>**Set:** XY - Flashfire<br>**Rarity:** Rare ★<br>**Market:** $0.44 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85518_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Floatzel GL Lv.X 104/111](https://www.tcgplayer.com/product/85518)<br>**Set:** Rising Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $108.54 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85517_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Floatzel GL 4/111](https://www.tcgplayer.com/product/85517)<br>**Set:** Rising Rivals<br>**Rarity:** Holo Rare ★<br>**Market:** $11.74 |

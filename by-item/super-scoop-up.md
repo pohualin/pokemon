@@ -6,7 +6,7 @@ Unique designs: **10**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -14,7 +14,7 @@ Unique designs: **10**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/92283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Super Scoop Up - 2015 (Rowan Stavenow) 100/111](https://www.tcgplayer.com/product/481261)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/92283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Super Scoop Up - 2015 (Patrick Martinez) 100/111](https://www.tcgplayer.com/product/481260)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/92283_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Super Scoop Up 100/111](https://www.tcgplayer.com/product/92283)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/171007_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Super Scoop Up 146/168](https://www.tcgplayer.com/product/171007)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/171007_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Super Scoop Up 146/168](https://www.tcgplayer.com/product/171007)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/146725_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Super Scoop Up 66/73](https://www.tcgplayer.com/product/146725)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/138643_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Super Scoop Up (Secret) 166/147](https://www.tcgplayer.com/product/138643)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $3.89 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138642_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Super Scoop Up 124/147](https://www.tcgplayer.com/product/138642)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

@@ -4,12 +4,12 @@ English products: **9** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550076_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Monferno 032/167](https://www.tcgplayer.com/product/550076)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263724_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Monferno 025/172](https://www.tcgplayer.com/product/263724)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550076_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Monferno 032/167](https://www.tcgplayer.com/product/550076)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/263724_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Monferno 025/172](https://www.tcgplayer.com/product/263724)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/174129_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Monferno - 56/130 [Diamond & Pearl] 056/130](https://www.tcgplayer.com/product/174129)<br>**Set:** Burger King Promos<br>**Rarity:** Promo<br>**Market:** $22.49 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157639_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Monferno 22/156](https://www.tcgplayer.com/product/157639)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121008_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Monferno 19/114](https://www.tcgplayer.com/product/121008)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |

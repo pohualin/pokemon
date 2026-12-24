@@ -4,13 +4,13 @@ English products: **16** across **9** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silvally - 070/084 (Non-Holo)](https://www.tcgplayer.com/product/707027)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.00 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silvally - 070/084](https://www.tcgplayer.com/product/704827)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704852_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silvally - 095/084](https://www.tcgplayer.com/product/704852)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silvally - 070/084](https://www.tcgplayer.com/product/704827)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704852_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silvally - 095/084](https://www.tcgplayer.com/product/704852)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195214_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silvally - 184/236 (Cosmos Holo)](https://www.tcgplayer.com/product/216742)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.65 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195214_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silvally - 184/236 (SM Unified Minds)](https://www.tcgplayer.com/product/196722)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195214_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silvally 184/236](https://www.tcgplayer.com/product/195214)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $1.91 |

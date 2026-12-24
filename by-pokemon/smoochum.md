@@ -4,12 +4,12 @@ English products: **8** across **8** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590059_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Smoochum 075/191](https://www.tcgplayer.com/product/590059)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89365_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Smoochum (Delta Species) 64/101](https://www.tcgplayer.com/product/89365)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $1.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590059_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Smoochum 075/191](https://www.tcgplayer.com/product/590059)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89365_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Smoochum (Delta Species) 64/101](https://www.tcgplayer.com/product/89365)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $1.27 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89364_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Smoochum - HGSS13](https://www.tcgplayer.com/product/89364)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $45.93 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89363_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Smoochum 30/123](https://www.tcgplayer.com/product/89363)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $6.47 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89362_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Smoochum 67/132](https://www.tcgplayer.com/product/89362)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $2.95 |

@@ -4,15 +4,15 @@ English products: **23** across **20** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lairon - 184/167](https://www.tcgplayer.com/product/550228)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.60 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lairon - 184/167](https://www.tcgplayer.com/product/550228)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.51 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550165_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lairon - 121/167](https://www.tcgplayer.com/product/550165)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478225_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lairon 088/159](https://www.tcgplayer.com/product/478225)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478225_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lairon 088/159](https://www.tcgplayer.com/product/478225)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241785_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lairon 110/198](https://www.tcgplayer.com/product/241785)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219380_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lairon 122/189](https://www.tcgplayer.com/product/219380)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219380_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lairon 122/189](https://www.tcgplayer.com/product/219380)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189223_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Lairon 124/214](https://www.tcgplayer.com/product/189223)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/149089_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Lairon 66/111](https://www.tcgplayer.com/product/149089)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/97059_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Team Magma's Lairon 13/34](https://www.tcgplayer.com/product/97059)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $0.87 |

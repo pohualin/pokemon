@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Mentor - 2007 (Tom Roos) 75/101](https://www.tcgplayer.com/product/479677)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.34 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86148_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Mentor 75/101](https://www.tcgplayer.com/product/86148)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $6.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/86147_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Holon Mentor - 2006 (Miska Saari) 93/113](https://www.tcgplayer.com/product/477628)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.65 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/86147_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Holon Mentor 93/113](https://www.tcgplayer.com/product/86147)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $5.64 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/86147_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Holon Mentor 93/113](https://www.tcgplayer.com/product/86147)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $5.74 |

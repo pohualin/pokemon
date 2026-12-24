@@ -4,18 +4,18 @@ English products: **18** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497578_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slakoth (Cosmos Holo) 160/193](https://www.tcgplayer.com/product/617568)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497578_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slakoth (Cosmos Holo) 160/193](https://www.tcgplayer.com/product/617568)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497578_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Slakoth 160/193](https://www.tcgplayer.com/product/497578)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590057_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slakoth - 212/191](https://www.tcgplayer.com/product/590057)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.39 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590057_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Slakoth - 212/191](https://www.tcgplayer.com/product/590057)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slakoth - 145/191](https://www.tcgplayer.com/product/590056)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246856_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Slakoth 129/203](https://www.tcgplayer.com/product/246856)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195168_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Slakoth (168)](https://www.tcgplayer.com/product/195168)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195167_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Slakoth (167)](https://www.tcgplayer.com/product/195167)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.33 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170942_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slakoth 113/168](https://www.tcgplayer.com/product/170942)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.24 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170942_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Slakoth 113/168](https://www.tcgplayer.com/product/170942)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98173_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Slakoth (#26) 26/30](https://www.tcgplayer.com/product/98173)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $5.56 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98164_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Slakoth (#15) 15/30](https://www.tcgplayer.com/product/98164)<br>**Set:** XY Trainer Kit: Bisharp & Wigglytuff<br>**Rarity:** Common ●<br>**Market:** $9.15 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92261_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Slakoth 81/111](https://www.tcgplayer.com/product/92261)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.32 |

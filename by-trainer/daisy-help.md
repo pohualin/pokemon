@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517042_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Daisy's Help - 195/165](https://www.tcgplayer.com/product/517042)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.70 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516720_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Daisy's Help - 158/165](https://www.tcgplayer.com/product/516720)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517042_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Daisy's Help - 195/165](https://www.tcgplayer.com/product/517042)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.61 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516720_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Daisy's Help - 158/165](https://www.tcgplayer.com/product/516720)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

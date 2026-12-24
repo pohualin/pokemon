@@ -4,14 +4,14 @@ English products: **20** across **17** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728051_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Inkay - 113/103](https://www.tcgplayer.com/product/728051)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.03 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728041_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Inkay - 068/103](https://www.tcgplayer.com/product/728041)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704808_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Inkay 051/084](https://www.tcgplayer.com/product/704808)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560343_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Inkay 033/064](https://www.tcgplayer.com/product/560343)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728051_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Inkay - 113/103](https://www.tcgplayer.com/product/728051)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.91 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/728041_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Inkay - 068/103](https://www.tcgplayer.com/product/728041)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/704808_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Inkay 051/084](https://www.tcgplayer.com/product/704808)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560343_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Inkay 033/064](https://www.tcgplayer.com/product/560343)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509901_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Inkay 137/197](https://www.tcgplayer.com/product/509901)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/284029_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Inkay (121)](https://www.tcgplayer.com/product/284029)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283958_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Inkay (077) 077/196](https://www.tcgplayer.com/product/283958)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.17 |

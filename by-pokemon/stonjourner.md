@@ -4,14 +4,14 @@ English products: **13** across **9** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654420_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stonjourner 081/132](https://www.tcgplayer.com/product/654420)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488010_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stonjourner 121/198](https://www.tcgplayer.com/product/488010)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451755_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stonjourner 101/195](https://www.tcgplayer.com/product/451755)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284006_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stonjourner 111/196](https://www.tcgplayer.com/product/284006)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451755_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stonjourner 101/195](https://www.tcgplayer.com/product/451755)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/284006_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stonjourner 111/196](https://www.tcgplayer.com/product/284006)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234261_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stonjourner 084/163](https://www.tcgplayer.com/product/234261)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232449_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Stonjourner SV075/SV122](https://www.tcgplayer.com/product/232449)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $1.52 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213203_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stonjourner - 111/192](https://www.tcgplayer.com/product/220673)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.44 |

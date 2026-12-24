@@ -4,15 +4,15 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dwebble (Poke Ball Pattern) 051/086](https://www.tcgplayer.com/product/642745)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dwebble (Poke Ball Pattern) 051/086](https://www.tcgplayer.com/product/642745)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dwebble (Master Ball Pattern) 051/086](https://www.tcgplayer.com/product/642672)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.99 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642503_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dwebble 051/086](https://www.tcgplayer.com/product/642503)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642584_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dwebble - 129/086](https://www.tcgplayer.com/product/642584)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632837_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dwebble 011/182](https://www.tcgplayer.com/product/632837)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642584_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dwebble - 129/086](https://www.tcgplayer.com/product/642584)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $36.69 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632837_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dwebble 011/182](https://www.tcgplayer.com/product/632837)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523605_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dwebble 006/182](https://www.tcgplayer.com/product/523605)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246825_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dwebble 011/203](https://www.tcgplayer.com/product/246825)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/194926_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dwebble 10/236](https://www.tcgplayer.com/product/194926)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.36 |

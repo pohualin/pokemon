@@ -4,12 +4,12 @@ English products: **26** across **24** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527899_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmonchan 012/034](https://www.tcgplayer.com/product/527899)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $13.72 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516676_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmonchan 107/165](https://www.tcgplayer.com/product/516676)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527899_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hitmonchan 012/034](https://www.tcgplayer.com/product/527899)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $13.68 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516676_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hitmonchan 107/165](https://www.tcgplayer.com/product/516676)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246871_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Hitmonchan 081/203](https://www.tcgplayer.com/product/246871)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208404_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Hitmonchan 095/202](https://www.tcgplayer.com/product/208404)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/183852_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Hitmonchan 74/181](https://www.tcgplayer.com/product/183852)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.64 |

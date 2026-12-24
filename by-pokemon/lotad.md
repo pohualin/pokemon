@@ -4,7 +4,7 @@ English products: **20** across **15** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -24,7 +24,7 @@ Unique designs: **18**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86839_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Lotad 29/135](https://www.tcgplayer.com/product/86839)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86838_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Lotad (Shiny) SH4](https://www.tcgplayer.com/product/86838)<br>**Set:** Platinum<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $141.33 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86837_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Lotad 81/127](https://www.tcgplayer.com/product/86837)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.42 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86836_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lotad 92/132](https://www.tcgplayer.com/product/86836)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.47 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86836_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Lotad 92/132](https://www.tcgplayer.com/product/86836)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86835_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lotad 55/100](https://www.tcgplayer.com/product/86835)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.72 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86833_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lotad - 035/107](https://www.tcgplayer.com/product/86833)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.70 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86832_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lotad - 67/100](https://www.tcgplayer.com/product/86832)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $2.39 |

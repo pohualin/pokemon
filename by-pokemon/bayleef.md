@@ -4,13 +4,13 @@ English products: **16** across **13** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Energy Symbol Pattern) 009/217](https://www.tcgplayer.com/product/676999)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Friend Ball) 009/217](https://www.tcgplayer.com/product/676859)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef 009/217](https://www.tcgplayer.com/product/675821)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Energy Symbol Pattern) 009/217](https://www.tcgplayer.com/product/676999)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef (Friend Ball) 009/217](https://www.tcgplayer.com/product/676859)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675821_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bayleef 009/217](https://www.tcgplayer.com/product/675821)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654348_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bayleef 009/132](https://www.tcgplayer.com/product/654348)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83746_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bayleef - 35/115 (Prerelease)](https://www.tcgplayer.com/product/232876)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $37.75 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83746_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bayleef 35/115](https://www.tcgplayer.com/product/83746)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.27 |

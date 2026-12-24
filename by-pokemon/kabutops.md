@@ -4,7 +4,7 @@ English products: **18** across **14** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -18,9 +18,9 @@ Unique designs: **18**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86400_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kabutops 4/99](https://www.tcgplayer.com/product/86400)<br>**Set:** Arceus<br>**Rarity:** Holo Rare ★<br>**Market:** $20.45 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86399_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kabutops 6/100](https://www.tcgplayer.com/product/86399)<br>**Set:** Majestic Dawn<br>**Rarity:** Holo Rare ★<br>**Market:** $36.00 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86398_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kabutops 10/108](https://www.tcgplayer.com/product/86398)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $28.20 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86397_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kabutops 7/92](https://www.tcgplayer.com/product/86397)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $56.12 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86397_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kabutops 7/92](https://www.tcgplayer.com/product/86397)<br>**Set:** EX Legend Maker<br>**Rarity:** Holo Rare ★<br>**Market:** $56.53 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86396_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kabutops (150)](https://www.tcgplayer.com/product/86396)<br>**Set:** Skyridge<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $1000.00 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86395_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kabutops 027/110](https://www.tcgplayer.com/product/86395)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $10.44 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86395_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kabutops 027/110](https://www.tcgplayer.com/product/86395)<br>**Set:** Legendary Collection<br>**Rarity:** Rare ★<br>**Market:** $10.43 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86394_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kabutops (25)](https://www.tcgplayer.com/product/86394)<br>**Set:** Neo Discovery<br>**Rarity:** Rare ★<br>**Market:** $45.65 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/86392_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Kabutops (14) 014/144](https://www.tcgplayer.com/product/86392)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $38.99 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86391_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Kabutops (H13)](https://www.tcgplayer.com/product/86391)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $399.99 |

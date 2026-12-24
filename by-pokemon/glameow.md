@@ -4,11 +4,11 @@ English products: **13** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567342_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glameow 116/142](https://www.tcgplayer.com/product/567342)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567342_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glameow 116/142](https://www.tcgplayer.com/product/567342)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272364_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Glameow 127/189](https://www.tcgplayer.com/product/272364)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/234157_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Glameow 115/163](https://www.tcgplayer.com/product/234157)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189261_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glameow 159/214](https://www.tcgplayer.com/product/189261)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.30 |

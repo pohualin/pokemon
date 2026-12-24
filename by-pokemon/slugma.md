@@ -4,12 +4,12 @@ English products: **27** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Energy Symbol Pattern) 023/217](https://www.tcgplayer.com/product/677011)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Poke Ball) 023/217](https://www.tcgplayer.com/product/676871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma (Poke Ball) 023/217](https://www.tcgplayer.com/product/676871)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675835_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ethan's Slugma 023/217](https://www.tcgplayer.com/product/675835)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630810_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Slugma 035/182](https://www.tcgplayer.com/product/630810)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550072_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Slugma 028/167](https://www.tcgplayer.com/product/550072)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
@@ -28,7 +28,7 @@ Unique designs: **24**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89346_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Slugma 67/90](https://www.tcgplayer.com/product/89346)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $5.54 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89345_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Slugma 83/106](https://www.tcgplayer.com/product/89345)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89344_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Slugma 73/115](https://www.tcgplayer.com/product/89344)<br>**Set:** EX Unseen Forces<br>**Rarity:** Common ●<br>**Market:** $1.11 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89343_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Slugma - 075/107](https://www.tcgplayer.com/product/89343)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.65 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89343_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Slugma - 075/107](https://www.tcgplayer.com/product/89343)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.64 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89341_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Slugma 77/109](https://www.tcgplayer.com/product/89341)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89340_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Slugma 72/97](https://www.tcgplayer.com/product/89340)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.65 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89339_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Slugma (99) 099/144](https://www.tcgplayer.com/product/89339)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $28.40 |

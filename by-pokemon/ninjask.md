@@ -4,12 +4,12 @@ English products: **11** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654476_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ninjask - 137/132](https://www.tcgplayer.com/product/654476)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.40 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654356_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ninjask - 017/132](https://www.tcgplayer.com/product/654356)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654476_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ninjask - 137/132](https://www.tcgplayer.com/product/654476)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.44 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654356_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ninjask - 017/132](https://www.tcgplayer.com/product/654356)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226378_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ninjask 014/185](https://www.tcgplayer.com/product/226378)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178831_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ninjask 30/214](https://www.tcgplayer.com/product/178831)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/98046_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ninjask 10/108](https://www.tcgplayer.com/product/98046)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |

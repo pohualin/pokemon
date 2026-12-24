@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/246808_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Toy Catcher (Secret) 233/203](https://www.tcgplayer.com/product/246808)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/246808_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Toy Catcher (Secret) 233/203](https://www.tcgplayer.com/product/246808)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246788_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Toy Catcher 163/203](https://www.tcgplayer.com/product/246788)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.06 |

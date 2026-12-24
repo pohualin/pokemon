@@ -4,18 +4,18 @@ English products: **23** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darumaka (Energy Symbol Pattern) 032/217](https://www.tcgplayer.com/product/677018)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darumaka (Energy Symbol Pattern) 032/217](https://www.tcgplayer.com/product/677018)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darumaka (Poke Ball) 032/217](https://www.tcgplayer.com/product/676878)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darumaka 032/217](https://www.tcgplayer.com/product/675844)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675844_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [N's Darumaka 032/217](https://www.tcgplayer.com/product/675844)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662147_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Darumaka 015/094](https://www.tcgplayer.com/product/662147)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642462_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Darumaka (Poke Ball Pattern) 013/086](https://www.tcgplayer.com/product/642707)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642462_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Darumaka (Master Ball Pattern) 013/086](https://www.tcgplayer.com/product/642635)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.60 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642462_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Darumaka 013/086](https://www.tcgplayer.com/product/642462)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.06 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642547_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Darumaka - 097/086](https://www.tcgplayer.com/product/642547)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.53 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642462_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Darumaka (Poke Ball Pattern) 013/086](https://www.tcgplayer.com/product/642707)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642462_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Darumaka (Master Ball Pattern) 013/086](https://www.tcgplayer.com/product/642635)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.61 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642462_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Darumaka 013/086](https://www.tcgplayer.com/product/642462)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.05 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642547_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Darumaka - 097/086](https://www.tcgplayer.com/product/642547)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.52 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/623453_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [N's Darumaka 026/159](https://www.tcgplayer.com/product/623453)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/550078_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Darumaka 034/167](https://www.tcgplayer.com/product/550078)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/509733_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Darumaka 034/197](https://www.tcgplayer.com/product/509733)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |

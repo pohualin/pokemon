@@ -4,15 +4,15 @@ English products: **16** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728024_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Golett 046/103](https://www.tcgplayer.com/product/728024)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642494_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golett (Poke Ball Pattern) 042/086](https://www.tcgplayer.com/product/642738)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642494_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golett (Master Ball Pattern) 042/086](https://www.tcgplayer.com/product/642665)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.32 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642494_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golett (Poke Ball Pattern) 042/086](https://www.tcgplayer.com/product/642738)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642494_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golett (Master Ball Pattern) 042/086](https://www.tcgplayer.com/product/642665)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.36 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642494_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Golett 042/086](https://www.tcgplayer.com/product/642494)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642577_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golett - 122/086](https://www.tcgplayer.com/product/642577)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.08 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642577_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Golett - 122/086](https://www.tcgplayer.com/product/642577)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $7.06 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542831_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Golett 087/162](https://www.tcgplayer.com/product/542831)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263798_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Golett 082/172](https://www.tcgplayer.com/product/263798)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241726_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Golett 065/198](https://www.tcgplayer.com/product/241726)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |

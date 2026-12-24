@@ -4,20 +4,20 @@ English products: **22** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642146_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galvantula (Poke Ball Pattern) 034/086](https://www.tcgplayer.com/product/642389)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642146_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galvantula (Master Ball Pattern) 034/086](https://www.tcgplayer.com/product/642317)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $9.41 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642146_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galvantula 034/086](https://www.tcgplayer.com/product/642146)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642229_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Galvantula - 117/086](https://www.tcgplayer.com/product/642229)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.85 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642229_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Galvantula - 117/086](https://www.tcgplayer.com/product/642229)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $16.87 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560312_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galvantula - 002/064 (Cosmos Holo)](https://www.tcgplayer.com/product/619118)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560312_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Galvantula 002/064](https://www.tcgplayer.com/product/560312)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567277_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galvantula ex - 051/142](https://www.tcgplayer.com/product/619117)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.54 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567277_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galvantula ex - 051/142](https://www.tcgplayer.com/product/567277)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.93 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567474_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galvantula ex - 168/142](https://www.tcgplayer.com/product/567474)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.73 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567449_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galvantula ex - 159/142](https://www.tcgplayer.com/product/567449)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.06 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567277_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galvantula ex - 051/142](https://www.tcgplayer.com/product/567277)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.90 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567474_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galvantula ex - 168/142](https://www.tcgplayer.com/product/567474)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $18.13 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/567449_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galvantula ex - 159/142](https://www.tcgplayer.com/product/567449)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.07 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/523699_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Galvantula 065/182](https://www.tcgplayer.com/product/523699)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226453_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Galvantula 056/185](https://www.tcgplayer.com/product/226453)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208370_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Galvantula 071/202](https://www.tcgplayer.com/product/208370)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

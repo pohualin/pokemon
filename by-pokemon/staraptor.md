@@ -4,14 +4,14 @@ English products: **15** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675982_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staraptor - 170/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677124)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675982_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staraptor - 170/217 (Poke Ball)](https://www.tcgplayer.com/product/676984)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675982_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staraptor - 170/217](https://www.tcgplayer.com/product/675982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676061_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Larry's Staraptor - 249/217](https://www.tcgplayer.com/product/676061)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675982_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staraptor - 170/217 (Poke Ball)](https://www.tcgplayer.com/product/676984)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675982_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staraptor - 170/217](https://www.tcgplayer.com/product/675982)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676061_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Larry's Staraptor - 249/217](https://www.tcgplayer.com/product/676061)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488040_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Staraptor 150/198](https://www.tcgplayer.com/product/488040)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263844_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Staraptor 119/172](https://www.tcgplayer.com/product/263844)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219355_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Staraptor 147/189](https://www.tcgplayer.com/product/219355)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.24 |

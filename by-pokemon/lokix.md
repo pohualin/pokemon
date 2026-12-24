@@ -4,7 +4,7 @@ English products: **8** across **7** sets
 
 Unique designs: **5**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -13,6 +13,6 @@ Unique designs: **5**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/567242_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lokix 016/142](https://www.tcgplayer.com/product/567242)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523797_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lokix - 122/182 (Cosmos Holo)](https://www.tcgplayer.com/product/557166)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $1.58 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523797_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lokix - 122/182](https://www.tcgplayer.com/product/547649)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523797_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lokix 122/182](https://www.tcgplayer.com/product/523797)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/523797_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Lokix 122/182](https://www.tcgplayer.com/product/523797)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497432_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lokix - 021/193](https://www.tcgplayer.com/product/505065)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497432_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Lokix 021/193](https://www.tcgplayer.com/product/497432)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.19 |

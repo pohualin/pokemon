@@ -4,11 +4,11 @@ English products: **24** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728032_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoqueen 057/103](https://www.tcgplayer.com/product/728032)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728032_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nidoqueen 057/103](https://www.tcgplayer.com/product/728032)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632924_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Nidoqueen 116/182](https://www.tcgplayer.com/product/632924)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516004_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidoqueen 031/165](https://www.tcgplayer.com/product/516004)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/87709_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoqueen - 2009 (David Cohen) 30/111](https://www.tcgplayer.com/product/479929)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.99 |
@@ -31,4 +31,4 @@ Unique designs: **20**
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87703_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Nidoqueen (H21)](https://www.tcgplayer.com/product/87703)<br>**Set:** Skyridge<br>**Rarity:** Holo Rare ★<br>**Market:** $249.99 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85719_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Giovanni's Nidoqueen 023/132](https://www.tcgplayer.com/product/85719)<br>**Set:** Gym Challenge<br>**Rarity:** Rare ★<br>**Market:** $31.14 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45133_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Nidoqueen (7) 07/64](https://www.tcgplayer.com/product/45133)<br>**Set:** Jungle<br>**Rarity:** Holo Rare ★<br>**Market:** $111.59 |
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42453_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Nidoqueen 012/130](https://www.tcgplayer.com/product/42453)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $42.57 |
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42453_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Nidoqueen 012/130](https://www.tcgplayer.com/product/42453)<br>**Set:** Base Set 2<br>**Rarity:** Holo Rare ★<br>**Market:** $43.32 |

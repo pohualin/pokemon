@@ -4,11 +4,11 @@ English products: **17** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carnivine 004/086](https://www.tcgplayer.com/product/693459)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Carnivine 004/086](https://www.tcgplayer.com/product/693459)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567233_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Carnivine 007/142](https://www.tcgplayer.com/product/567233)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478064_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Carnivine 012/159](https://www.tcgplayer.com/product/478064)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234058_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Carnivine 009/163](https://www.tcgplayer.com/product/234058)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |

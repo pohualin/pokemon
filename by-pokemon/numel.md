@@ -4,7 +4,7 @@ English products: **30** across **23** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -17,8 +17,8 @@ Unique designs: **26**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509726_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Numel 031/197](https://www.tcgplayer.com/product/509726)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89837_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Numel - 2004 (Tsuguyoshi Yamato) 64/95](https://www.tcgplayer.com/product/477452)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $21.49 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89837_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Team Magma's Numel 64/95](https://www.tcgplayer.com/product/89837)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Common ●<br>**Market:** $1.18 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel (Peelable Ditto) 013/078](https://www.tcgplayer.com/product/277791)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $14.77 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel 013/078](https://www.tcgplayer.com/product/276947)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel (Peelable Ditto) 013/078](https://www.tcgplayer.com/product/277791)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $14.65 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/276947_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Numel 013/078](https://www.tcgplayer.com/product/276947)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/194939_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Numel 23/236](https://www.tcgplayer.com/product/194939)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/149034_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Numel 13/111](https://www.tcgplayer.com/product/149034)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/125126_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Numel (61)](https://www.tcgplayer.com/product/125126)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.31 |
@@ -34,7 +34,7 @@ Unique designs: **26**
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87811_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Numel - 058/106](https://www.tcgplayer.com/product/87811)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.72 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87810_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Numel - 057/106](https://www.tcgplayer.com/product/87810)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $1.34 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87809_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Numel 68/107](https://www.tcgplayer.com/product/87809)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $1.08 |
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87808_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Numel 5/10](https://www.tcgplayer.com/product/87808)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.03 |
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87808_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Numel 5/10](https://www.tcgplayer.com/product/87808)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.02 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87807_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Numel 70/97](https://www.tcgplayer.com/product/87807)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.85 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/87806_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Numel - 69/97](https://www.tcgplayer.com/product/87806)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.85 |
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/87805_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Numel 61/109](https://www.tcgplayer.com/product/87805)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.79 |

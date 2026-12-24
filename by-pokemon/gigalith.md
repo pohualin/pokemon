@@ -4,7 +4,7 @@ English products: **14** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -15,8 +15,8 @@ Unique designs: **10**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246887_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gigalith 088/203](https://www.tcgplayer.com/product/246887)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/173103_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gigalith - 71/149 (Cosmos Holo) 071/149](https://www.tcgplayer.com/product/173103)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.43 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith 53/98 (Prerelease) [Staff]](https://www.tcgplayer.com/product/173096)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $43.45 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith - 53/98 (Prerelease)](https://www.tcgplayer.com/product/173095)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $10.70 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith 53/98](https://www.tcgplayer.com/product/85705)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.57 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith - 53/98 (Prerelease)](https://www.tcgplayer.com/product/173095)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $10.97 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85705_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gigalith 53/98](https://www.tcgplayer.com/product/85705)<br>**Set:** Emerging Powers<br>**Rarity:** Rare ★<br>**Market:** $0.58 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/173094_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gigalith - 53/98 (Cracked Ice Holo) 053/098](https://www.tcgplayer.com/product/173094)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $8.46 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126942_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gigalith 71/149](https://www.tcgplayer.com/product/126942)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.43 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/94508_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gigalith 50/119](https://www.tcgplayer.com/product/94508)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Holo Rare ★<br>**Market:** $0.55 |

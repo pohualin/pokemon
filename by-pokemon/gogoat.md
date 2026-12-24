@@ -4,7 +4,7 @@ English products: **9** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **9**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149032_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gogoat 11/111](https://www.tcgplayer.com/product/149032)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/107136_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gogoat 17/162](https://www.tcgplayer.com/product/107136)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/96378_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gogoat - XY16](https://www.tcgplayer.com/product/96378)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $6.80 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85789_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gogoat 19/146](https://www.tcgplayer.com/product/85789)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.92 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85789_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Gogoat 19/146](https://www.tcgplayer.com/product/85789)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.91 |

@@ -6,13 +6,13 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2019 (Haruki Miyamoto) 119/156](https://www.tcgplayer.com/product/482051)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.44 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2019 (Shintaro Ito) 119/156](https://www.tcgplayer.com/product/482050)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2018 (Robin Schulz) 119/156](https://www.tcgplayer.com/product/481948)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $12.99 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2018 (Robin Schulz) 119/156](https://www.tcgplayer.com/product/481948)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $13.39 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2018 (Magnus Pedersen) 119/156](https://www.tcgplayer.com/product/481947)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.68 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 2018 (Naohito Inoue) 119/156](https://www.tcgplayer.com/product/481946)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.74 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/157736_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia - 119/156 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219184)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.50 |

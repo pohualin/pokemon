@@ -4,15 +4,15 @@ English products: **21** across **21** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dodrio - 085/165 (Cosmos Holo)](https://www.tcgplayer.com/product/565454)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $4.89 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dodrio 085/165](https://www.tcgplayer.com/product/516654)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516654_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dodrio 085/165](https://www.tcgplayer.com/product/516654)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/535185_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dodrio 200/091](https://www.tcgplayer.com/product/535185)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $4.29 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527901_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dodrio 014/034](https://www.tcgplayer.com/product/527901)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $2.30 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253295_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dodrio V 201/264](https://www.tcgplayer.com/product/253295)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.81 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253295_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dodrio V 201/264](https://www.tcgplayer.com/product/253295)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.80 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189253_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dodrio 151/214](https://www.tcgplayer.com/product/189253)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/113714_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dodrio 56/83](https://www.tcgplayer.com/product/113714)<br>**Set:** Generations<br>**Rarity:** Rare ★<br>**Market:** $0.49 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/107237_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dodrio 117/162](https://www.tcgplayer.com/product/107237)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
@@ -28,4 +28,4 @@ Unique designs: **20**
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/84847_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Dodrio 041/110](https://www.tcgplayer.com/product/84847)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/83865_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Blaine's Dodrio 032/132](https://www.tcgplayer.com/product/83865)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $5.17 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45137_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Dodrio 34/64](https://www.tcgplayer.com/product/45137)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $4.65 |
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42476_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dodrio 037/130](https://www.tcgplayer.com/product/42476)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.81 |
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42476_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Dodrio 037/130](https://www.tcgplayer.com/product/42476)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.71 |

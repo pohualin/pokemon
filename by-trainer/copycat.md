@@ -6,7 +6,7 @@ Unique designs: **12**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -17,7 +17,7 @@ Unique designs: **12**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copycat - 2008 (Tristan Robinson) 73/101](https://www.tcgplayer.com/product/479770)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.96 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copycat - 2007 (Akira Miyazaki) 73/101](https://www.tcgplayer.com/product/479528)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.97 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copycat - 2007 (Jun Hasebe) 73/101](https://www.tcgplayer.com/product/479527)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copycat 73/101](https://www.tcgplayer.com/product/84425)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.24 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84425_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Copycat 73/101](https://www.tcgplayer.com/product/84425)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.35 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84424_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Copycat - 2006 (Hiroki Yano) 83/109](https://www.tcgplayer.com/product/477605)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.93 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84424_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Copycat - 2006 (Jimmy Ballard) 83/109](https://www.tcgplayer.com/product/477604)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $7.99 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/84424_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Copycat - 2005 (Jeremy Maron) 83/109](https://www.tcgplayer.com/product/477505)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.10 |
@@ -30,12 +30,12 @@ Unique designs: **12**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84423_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copycat 138/165](https://www.tcgplayer.com/product/84423)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.60 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246768_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copycat - 143/203](https://www.tcgplayer.com/product/476105)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246768_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copycat 143/203](https://www.tcgplayer.com/product/246768)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246794_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Copycat (Secret) 222/203](https://www.tcgplayer.com/product/246794)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.61 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246793_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copycat (Full Art) 200/203](https://www.tcgplayer.com/product/246793)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.24 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246794_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Copycat (Secret) 222/203](https://www.tcgplayer.com/product/246794)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.60 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246793_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copycat (Full Art) 200/203](https://www.tcgplayer.com/product/246793)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.30 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Copycat - 127/168 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/180461)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $50.00 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Copycat - 127/168 (Regional Championships)](https://www.tcgplayer.com/product/177525)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.74 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Copycat 127/168](https://www.tcgplayer.com/product/170988)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/171015_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Copycat (Full Art) 163/168](https://www.tcgplayer.com/product/171015)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.30 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123191_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Copycat - 90/123 (League Promo) 090/123](https://www.tcgplayer.com/product/123191)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.71 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/123191_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Copycat - 90/123 (League Promo) 090/123](https://www.tcgplayer.com/product/123191)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $4.77 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84427_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Copycat 21/30](https://www.tcgplayer.com/product/84427)<br>**Set:** HGSS Trainer Kit: Gyarados & Raichu<br>**Rarity:** Common ●<br>**Market:** $1.39 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84426_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Copycat 90/123](https://www.tcgplayer.com/product/84426)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |

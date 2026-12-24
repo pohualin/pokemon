@@ -4,15 +4,15 @@ English products: **11** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jellicent 028/103](https://www.tcgplayer.com/product/727580)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727580_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jellicent 028/103](https://www.tcgplayer.com/product/727580)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642157_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jellicent ex - 045/086](https://www.tcgplayer.com/product/704427)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.75 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642157_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jellicent ex 045/086](https://www.tcgplayer.com/product/642157)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642157_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jellicent ex 045/086](https://www.tcgplayer.com/product/642157)<br>**Set:** SV: White Flare<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642285_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jellicent ex - 168/086](https://www.tcgplayer.com/product/642285)<br>**Set:** SV: White Flare<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $20.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642277_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jellicent ex - 160/086](https://www.tcgplayer.com/product/642277)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.84 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642277_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jellicent ex - 160/086](https://www.tcgplayer.com/product/642277)<br>**Set:** SV: White Flare<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.87 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234185_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jellicent 042/163](https://www.tcgplayer.com/product/234185)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/94154_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jellicent 21/119](https://www.tcgplayer.com/product/94154)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.81 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/86308_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Jellicent (Team Plasma) 39/135](https://www.tcgplayer.com/product/86308)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $1.23 |

@@ -4,15 +4,15 @@ English products: **20** across **16** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin - 011/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729911)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin - 011/086 (30th Celebration) (Reverse Holo)](https://www.tcgplayer.com/product/729911)<br>**Set:** Deck Exclusives<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Fennekin 011/086](https://www.tcgplayer.com/product/693484)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/709973_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fennekin -  059](https://www.tcgplayer.com/product/709973)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.67 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/694695)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $18.96 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080](https://www.tcgplayer.com/product/694694)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/709973_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Fennekin -  059](https://www.tcgplayer.com/product/709973)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.83 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/694695)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $19.05 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/694694_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Fennekin - 080](https://www.tcgplayer.com/product/694694)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $1.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165662_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fennekin - 15/131 (Toys R' Us Promo)](https://www.tcgplayer.com/product/558745)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $50.03 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/165662_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Fennekin (15)](https://www.tcgplayer.com/product/165662)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451656_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Fennekin 025/195](https://www.tcgplayer.com/product/451656)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.19 |

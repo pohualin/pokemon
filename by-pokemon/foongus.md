@@ -4,14 +4,14 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus (Poke Ball Pattern) 010/086](https://www.tcgplayer.com/product/642704)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.44 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus (Master Ball Pattern) 010/086](https://www.tcgplayer.com/product/642632)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.49 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus 010/086](https://www.tcgplayer.com/product/642459)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642544_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Foongus - 095/086](https://www.tcgplayer.com/product/642544)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus (Poke Ball Pattern) 010/086](https://www.tcgplayer.com/product/642704)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus (Master Ball Pattern) 010/086](https://www.tcgplayer.com/product/642632)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.51 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642459_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Foongus 010/086](https://www.tcgplayer.com/product/642459)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642544_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Foongus - 095/086](https://www.tcgplayer.com/product/642544)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $14.05 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623437_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Foongus 010/159](https://www.tcgplayer.com/product/623437)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509665_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Foongus 009/197](https://www.tcgplayer.com/product/509665)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451632_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Foongus 011/195](https://www.tcgplayer.com/product/451632)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.13 |

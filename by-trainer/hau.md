@@ -6,12 +6,12 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#54 Pikachu Stamped)](https://www.tcgplayer.com/product/220082)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.14 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#42 Pikachu Stamped)](https://www.tcgplayer.com/product/220081)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#42 Pikachu Stamped)](https://www.tcgplayer.com/product/220081)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.15 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#33 Pikachu Stamped)](https://www.tcgplayer.com/product/220080)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $1.30 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#13 Pikachu Stamped)](https://www.tcgplayer.com/product/220079)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $1.47 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219186)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.12 |

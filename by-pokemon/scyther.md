@@ -4,17 +4,17 @@ English products: **38** across **31** sets
 
 Unique designs: **34**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542646_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Scyther 001/162](https://www.tcgplayer.com/product/542646)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534463_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scyther 095/091](https://www.tcgplayer.com/product/534463)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.05 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527888_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scyther 006/034](https://www.tcgplayer.com/product/527888)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $11.69 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516686_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scyther 123/165](https://www.tcgplayer.com/product/516686)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/534463_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Scyther 095/091](https://www.tcgplayer.com/product/534463)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $10.35 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527888_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Scyther 006/034](https://www.tcgplayer.com/product/527888)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $11.56 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516686_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Scyther 123/165](https://www.tcgplayer.com/product/516686)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509655_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Scyther 004/197](https://www.tcgplayer.com/product/509655)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89000_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scyther - 2008 (Tristan Robinson) 46/100](https://www.tcgplayer.com/product/479824)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $14.65 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89000_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scyther 46/100](https://www.tcgplayer.com/product/89000)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $2.86 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89000_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Scyther 46/100](https://www.tcgplayer.com/product/89000)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $2.87 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478052_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Scyther 006/159](https://www.tcgplayer.com/product/478052)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/272205_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Scyther (005) 005/189](https://www.tcgplayer.com/product/272205)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/272204_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Scyther (004) 004/189](https://www.tcgplayer.com/product/272204)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.20 |
@@ -29,11 +29,11 @@ Unique designs: **34**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/170810_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Scyther 4/168](https://www.tcgplayer.com/product/170810)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/106988_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Scyther (26)](https://www.tcgplayer.com/product/106988)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $30.61 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89007_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Scyther ex 102/109](https://www.tcgplayer.com/product/89007)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $183.39 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89006_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Scyther 7/149](https://www.tcgplayer.com/product/89006)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $1.40 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89006_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Scyther 7/149](https://www.tcgplayer.com/product/89006)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $1.38 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89005_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Scyther 4/108](https://www.tcgplayer.com/product/89005)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $7.23 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89004_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Scyther (65)](https://www.tcgplayer.com/product/89004)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $1.11 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/89003_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Scyther (36)](https://www.tcgplayer.com/product/89003)<br>**Set:** Undaunted<br>**Rarity:** Uncommon ◆<br>**Market:** $1.68 |
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89002_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Scyther 130/127](https://www.tcgplayer.com/product/89002)<br>**Set:** Platinum<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $34.04 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/89002_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Scyther 130/127](https://www.tcgplayer.com/product/89002)<br>**Set:** Platinum<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $34.13 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89001_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Scyther 49/100](https://www.tcgplayer.com/product/89001)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $3.01 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88999_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Scyther 46/115](https://www.tcgplayer.com/product/88999)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $7.77 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88998_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Scyther 29/112](https://www.tcgplayer.com/product/88998)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $6.08 |

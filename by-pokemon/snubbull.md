@@ -4,11 +4,11 @@ English products: **23** across **21** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Snubbull 037/094](https://www.tcgplayer.com/product/662228)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662228_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Snubbull 037/094](https://www.tcgplayer.com/product/662228)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509854_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Snubbull 087/197](https://www.tcgplayer.com/product/509854)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253278_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Snubbull 115/264](https://www.tcgplayer.com/product/253278)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/230942_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Snubbull - 90/149 (Build-A-Bear Workshop Exclusive) 090/149](https://www.tcgplayer.com/product/230942)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $48.80 |
@@ -18,9 +18,9 @@ Unique designs: **22**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/186023_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Snubbull (Holo Common) 15/18](https://www.tcgplayer.com/product/186023)<br>**Set:** Detective Pikachu<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/178956_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Snubbull 137/214](https://www.tcgplayer.com/product/178956)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/126962_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Snubbull 90/149](https://www.tcgplayer.com/product/126962)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/117843_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Snubbull 68/124](https://www.tcgplayer.com/product/117843)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.36 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/117843_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Snubbull 68/124](https://www.tcgplayer.com/product/117843)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/110413_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Snubbull - 8/12 008/012](https://www.tcgplayer.com/product/110413)<br>**Set:** McDonald's Promos 2014<br>**Rarity:** Promo<br>**Market:** $13.39 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107217_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Snubbull 98/162](https://www.tcgplayer.com/product/107217)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $1.46 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/107217_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Snubbull 98/162](https://www.tcgplayer.com/product/107217)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $1.40 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/97992_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Snubbull (#27) 27/30](https://www.tcgplayer.com/product/97992)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $2.27 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/97976_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Snubbull (#11) 11/30](https://www.tcgplayer.com/product/97976)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.70 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89418_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Snubbull 22/39](https://www.tcgplayer.com/product/89418)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.63 |

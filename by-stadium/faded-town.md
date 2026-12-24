@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-11-26 21:45
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101495_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Faded Town 73/98](https://www.tcgplayer.com/product/101495)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101495_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Faded Town 73/98](https://www.tcgplayer.com/product/101495)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |

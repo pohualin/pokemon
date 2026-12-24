@@ -4,16 +4,16 @@ English products: **11** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cascoon (Energy Symbol Pattern) 014/217](https://www.tcgplayer.com/product/677003)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cascoon (Love Ball) 014/217](https://www.tcgplayer.com/product/676863)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cascoon (Love Ball) 014/217](https://www.tcgplayer.com/product/676863)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675826_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cascoon 014/217](https://www.tcgplayer.com/product/675826)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283873_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cascoon 009/196](https://www.tcgplayer.com/product/283873)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178828_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cascoon 27/214](https://www.tcgplayer.com/product/178828)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98042_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cascoon 6/108](https://www.tcgplayer.com/product/98042)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98042_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cascoon 6/108](https://www.tcgplayer.com/product/98042)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/84123_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cascoon 9/124](https://www.tcgplayer.com/product/84123)<br>**Set:** Dragons Exalted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/84122_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cascoon 44/127](https://www.tcgplayer.com/product/84122)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.93 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/84121_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cascoon 44/130](https://www.tcgplayer.com/product/84121)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |

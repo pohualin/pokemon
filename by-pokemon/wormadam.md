@@ -4,7 +4,7 @@ English products: **9** across **3** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -16,4 +16,4 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263598_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wormadam (10) 010/172](https://www.tcgplayer.com/product/263598)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/117816_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wormadam (59)](https://www.tcgplayer.com/product/117816)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117804_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wormadam (44)](https://www.tcgplayer.com/product/117804)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117766_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wormadam (3)](https://www.tcgplayer.com/product/117766)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117766_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Wormadam (3)](https://www.tcgplayer.com/product/117766)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |

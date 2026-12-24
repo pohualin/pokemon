@@ -4,7 +4,7 @@ English products: **21** across **20** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -12,9 +12,9 @@ Unique designs: **20**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523673_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Plusle - 060/182](https://www.tcgplayer.com/product/523673)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle - 2006 (Hiroki Yano) 44/107](https://www.tcgplayer.com/product/477892)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $9.96 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle 44/107](https://www.tcgplayer.com/product/88164)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $8.92 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253245_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Plusle 089/264](https://www.tcgplayer.com/product/253245)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253245_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Plusle 089/264](https://www.tcgplayer.com/product/253245)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170872_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Plusle 53/168](https://www.tcgplayer.com/product/170872)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $2.25 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/146685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Plusle 33/73](https://www.tcgplayer.com/product/146685)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $1.40 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/146685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Plusle 33/73](https://www.tcgplayer.com/product/146685)<br>**Set:** Shining Legends<br>**Rarity:** Common ●<br>**Market:** $1.39 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/92206_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Plusle 31/111](https://www.tcgplayer.com/product/92206)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.69 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88174_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Plusle 47/113](https://www.tcgplayer.com/product/88174)<br>**Set:** Legendary Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $4.32 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88173_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Plusle 39/108](https://www.tcgplayer.com/product/88173)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $10.23 |
@@ -27,5 +27,5 @@ Unique designs: **20**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88166_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Plusle 6/12](https://www.tcgplayer.com/product/88166)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $21.89 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88165_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Plusle 39/106](https://www.tcgplayer.com/product/88165)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $6.57 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88163_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Plusle 013/017](https://www.tcgplayer.com/product/88163)<br>**Set:** POP Series 1<br>**Rarity:** Common ●<br>**Market:** $5.67 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88162_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Plusle 69/101](https://www.tcgplayer.com/product/88162)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $41.47 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/88162_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Plusle 69/101](https://www.tcgplayer.com/product/88162)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $41.35 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/88161_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Plusle 8/97](https://www.tcgplayer.com/product/88161)<br>**Set:** EX Dragon<br>**Rarity:** Holo Rare ★<br>**Market:** $111.64 |

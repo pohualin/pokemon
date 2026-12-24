@@ -4,20 +4,20 @@ English products: **28** across **26** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517025_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Machoke - 177/165](https://www.tcgplayer.com/product/517025)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.53 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516383_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Machoke - 067/165](https://www.tcgplayer.com/product/516383)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/517025_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Machoke - 177/165](https://www.tcgplayer.com/product/517025)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.51 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516383_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Machoke - 067/165](https://www.tcgplayer.com/product/516383)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283973_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Machoke 087/196](https://www.tcgplayer.com/product/283973)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/251242_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Machoke - 41/101 (State Championships) 041/101](https://www.tcgplayer.com/product/251242)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $47.50 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/223018_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Machoke 25/73](https://www.tcgplayer.com/product/223018)<br>**Set:** Champion's Path<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/130974_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Machoke 64/145](https://www.tcgplayer.com/product/130974)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/124071_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Machoke 58/108](https://www.tcgplayer.com/product/124071)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/124071_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Machoke 58/108](https://www.tcgplayer.com/product/124071)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/113699_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Machoke 41/83](https://www.tcgplayer.com/product/113699)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42376_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Machoke 034/102](https://www.tcgplayer.com/product/107031)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $52.67 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42376_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Machoke 034/102](https://www.tcgplayer.com/product/42376)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.86 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42376_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Machoke 034/102](https://www.tcgplayer.com/product/42376)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98370_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Machoke (#22) 22/30](https://www.tcgplayer.com/product/98370)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98369_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Machoke (#14) 14/30](https://www.tcgplayer.com/product/98369)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.02 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/92222_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Machoke 45/111](https://www.tcgplayer.com/product/92222)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
@@ -33,6 +33,6 @@ Unique designs: **27**
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86976_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Machoke 051/110](https://www.tcgplayer.com/product/86976)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.60 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/86975_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Machoke 038/144](https://www.tcgplayer.com/product/86975)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $21.73 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/86745_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Light Machoke 049/105](https://www.tcgplayer.com/product/86745)<br>**Set:** Neo Destiny<br>**Rarity:** Uncommon ◆<br>**Market:** $39.43 |
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85713_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Giovanni's Machoke 042/132](https://www.tcgplayer.com/product/85713)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $6.68 |
-| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84621_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Machoke 40/82](https://www.tcgplayer.com/product/84621)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $8.58 |
-| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42512_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Machoke 049/130](https://www.tcgplayer.com/product/42512)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.78 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85713_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Giovanni's Machoke 042/132](https://www.tcgplayer.com/product/85713)<br>**Set:** Gym Challenge<br>**Rarity:** Uncommon ◆<br>**Market:** $6.70 |
+| ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/84621_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Dark Machoke 40/82](https://www.tcgplayer.com/product/84621)<br>**Set:** Team Rocket<br>**Rarity:** Uncommon ◆<br>**Market:** $8.29 |
+| ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/42512_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Machoke 049/130](https://www.tcgplayer.com/product/42512)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |

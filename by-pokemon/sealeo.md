@@ -4,7 +4,7 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
@@ -21,4 +21,4 @@ Unique designs: **14**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89032_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sealeo 62/123](https://www.tcgplayer.com/product/89032)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89031_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sealeo 37/108](https://www.tcgplayer.com/product/89031)<br>**Set:** EX Power Keepers<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89030_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Sealeo 43/92](https://www.tcgplayer.com/product/89030)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89029_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sealeo 47/101](https://www.tcgplayer.com/product/89029)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.33 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89029_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Sealeo 47/101](https://www.tcgplayer.com/product/89029)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.27 |

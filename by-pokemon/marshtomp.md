@@ -4,14 +4,14 @@ English products: **14** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshtomp - 2004 (Reed Weichler) 40/109](https://www.tcgplayer.com/product/477403)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.07 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshtomp - 40/109](https://www.tcgplayer.com/product/87232)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.07 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253201_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marshtomp 063/264](https://www.tcgplayer.com/product/253201)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170851_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marshtomp 34/168](https://www.tcgplayer.com/product/170851)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170851_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marshtomp 34/168](https://www.tcgplayer.com/product/170851)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/95926_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marshtomp 34/160](https://www.tcgplayer.com/product/95926)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87240_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Marshtomp 67](https://www.tcgplayer.com/product/87240)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $3.69 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87239_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marshtomp 46/106](https://www.tcgplayer.com/product/87239)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $2.14 |

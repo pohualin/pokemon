@@ -4,17 +4,17 @@ English products: **15** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/534469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jumpluff 098/091](https://www.tcgplayer.com/product/534469)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.37 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/534469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jumpluff 098/091](https://www.tcgplayer.com/product/534469)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $6.43 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497414_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jumpluff 003/193](https://www.tcgplayer.com/product/497414)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86367_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jumpluff - 2010 (Yuka Furusawa) 6/123](https://www.tcgplayer.com/product/480062)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.28 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86367_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jumpluff 6/123](https://www.tcgplayer.com/product/86367)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Holo Rare ★<br>**Market:** $15.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246817_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Jumpluff 004/203](https://www.tcgplayer.com/product/246817)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.29 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/180301_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Jumpluff - 14/214 (Pokemon League) 014/214](https://www.tcgplayer.com/product/180301)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.58 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178811_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jumpluff 14/214](https://www.tcgplayer.com/product/178811)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $1.43 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178811_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Jumpluff 14/214](https://www.tcgplayer.com/product/178811)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $1.47 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/120994_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Jumpluff 5/114](https://www.tcgplayer.com/product/120994)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare ★<br>**Market:** $0.37 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86368_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Jumpluff 3/124](https://www.tcgplayer.com/product/86368)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.89 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86366_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Jumpluff 11/132](https://www.tcgplayer.com/product/86366)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $10.93 |

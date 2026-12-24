@@ -4,20 +4,20 @@ English products: **28** across **22** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064 (Cosmos Holo)](https://www.tcgplayer.com/product/703842)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.84 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064 (GYM)](https://www.tcgplayer.com/product/683198)<br>**Set:** Southeast Asia Exclusives<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops  - 019/064](https://www.tcgplayer.com/product/648349)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064](https://www.tcgplayer.com/product/560329)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops (Master Ball Pattern) 036/131](https://www.tcgplayer.com/product/610660)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.69 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/560329_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Dusclops - 019/064](https://www.tcgplayer.com/product/560329)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops (Master Ball Pattern) 036/131](https://www.tcgplayer.com/product/610660)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $1.64 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops (Poke Ball Pattern) 036/131](https://www.tcgplayer.com/product/610559)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.40 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops 036/131](https://www.tcgplayer.com/product/610391)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610391_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Dusclops 036/131](https://www.tcgplayer.com/product/610391)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560380_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Dusclops - 069/064](https://www.tcgplayer.com/product/560380)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $29.86 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusclops 070/185](https://www.tcgplayer.com/product/515663)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusclops 070/185](https://www.tcgplayer.com/product/226476)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/226476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dusclops 070/185](https://www.tcgplayer.com/product/226476)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/91172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dusclops - 2014 (Trent Orndorff) 39/106](https://www.tcgplayer.com/product/480846)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.93 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/91172_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dusclops 39/106](https://www.tcgplayer.com/product/91172)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85030_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dusclops - 2010 (Michael Pramawat) 35/100](https://www.tcgplayer.com/product/480031)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.98 |

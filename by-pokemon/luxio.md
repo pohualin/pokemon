@@ -4,13 +4,13 @@ English products: **29** across **22** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684410_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxio 027/088](https://www.tcgplayer.com/product/684410)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550111_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luxio 067/167](https://www.tcgplayer.com/product/550111)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxio 136/091](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.52 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550111_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luxio 067/167](https://www.tcgplayer.com/product/550111)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxio 136/091](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.79 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497481_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luxio 070/193](https://www.tcgplayer.com/product/497481)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478146_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luxio (42) 042/159](https://www.tcgplayer.com/product/478146)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478145_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxio (41) 041/159](https://www.tcgplayer.com/product/478145)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
@@ -28,7 +28,7 @@ Unique designs: **22**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/232459_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Luxio 032/072](https://www.tcgplayer.com/product/232459)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/213142_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Luxio 061/192](https://www.tcgplayer.com/product/213142)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/157664_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Luxio 47/156](https://www.tcgplayer.com/product/157664)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/111552_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Luxio 45/122](https://www.tcgplayer.com/product/111552)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/111552_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Luxio 45/122](https://www.tcgplayer.com/product/111552)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86945_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Luxio - BW34 (Cracked Ice Holo)](https://www.tcgplayer.com/product/96884)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $102.93 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86945_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Luxio - BW34 (Cosmos Holo)](https://www.tcgplayer.com/product/86945)<br>**Set:** Black and White Promos<br>**Rarity:** Holo Rare ★<br>**Market:** $39.85 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/91166_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Luxio 33/106](https://www.tcgplayer.com/product/91166)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |

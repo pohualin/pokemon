@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-24 02:01
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84157_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cerulean City Gym 108/132](https://www.tcgplayer.com/product/84157)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $3.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84157_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cerulean City Gym 108/132](https://www.tcgplayer.com/product/84157)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $3.01 |
