@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88353_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Power Charge 147/165](https://www.tcgplayer.com/product/88353)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.02 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88353_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Power Charge 147/165](https://www.tcgplayer.com/product/88353)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.03 |

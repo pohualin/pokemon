@@ -4,12 +4,12 @@ English products: **16** across **14** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272360_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ursaring 123/189](https://www.tcgplayer.com/product/272360)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246850_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ursaring 127/203](https://www.tcgplayer.com/product/246850)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/272360_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ursaring 123/189](https://www.tcgplayer.com/product/272360)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/246850_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ursaring 127/203](https://www.tcgplayer.com/product/246850)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219337_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ursaring 139/189](https://www.tcgplayer.com/product/219337)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201294_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ursaring 172/236](https://www.tcgplayer.com/product/201294)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/107241_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ursaring 122/162](https://www.tcgplayer.com/product/107241)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |

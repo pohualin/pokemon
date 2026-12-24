@@ -4,19 +4,19 @@ English products: **15** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Watchog 097/086](https://www.tcgplayer.com/product/693560)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.03 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Watchog 097/086](https://www.tcgplayer.com/product/693560)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.00 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693559_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Watchog 071/086](https://www.tcgplayer.com/product/693559)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.07 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Watchog (Poke Ball Pattern)](https://www.tcgplayer.com/product/642427)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Watchog (Master Ball Pattern)](https://www.tcgplayer.com/product/642355)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $9.66 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Watchog (Poke Ball Pattern)](https://www.tcgplayer.com/product/642427)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Watchog (Master Ball Pattern)](https://www.tcgplayer.com/product/642355)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $9.55 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642186_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Watchog](https://www.tcgplayer.com/product/642186)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642267_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Watchog 153/086](https://www.tcgplayer.com/product/642267)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.18 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642267_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Watchog 153/086](https://www.tcgplayer.com/product/642267)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90495_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Watchog 79/114 (League Promo)](https://www.tcgplayer.com/product/164287)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.56 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90495_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Watchog](https://www.tcgplayer.com/product/98705)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90495_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Watchog](https://www.tcgplayer.com/product/90495)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $1.06 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90495_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Watchog](https://www.tcgplayer.com/product/90495)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/131026_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Watchog](https://www.tcgplayer.com/product/131026)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/92265_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Watchog](https://www.tcgplayer.com/product/92265)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90499_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Watchog (Team Plasma) (113)](https://www.tcgplayer.com/product/90499)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $0.83 |

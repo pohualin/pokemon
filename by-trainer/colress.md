@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-14 02:03
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -20,5 +20,5 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2013 (Clement Lamberton) 118/135](https://www.tcgplayer.com/product/480669)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.32 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 2013 (Ian Whiton) 118/135](https://www.tcgplayer.com/product/480668)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.69 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress - 118/135 (League Promo)](https://www.tcgplayer.com/product/195619)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $16.85 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress (Team Plasma) 118/135](https://www.tcgplayer.com/product/84389)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/84389_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Colress (Team Plasma) 118/135](https://www.tcgplayer.com/product/84389)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/84390_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Colress (Team Plasma) (135 Full Art) 135/135](https://www.tcgplayer.com/product/84390)<br>**Set:** Plasma Storm<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $90.91 |

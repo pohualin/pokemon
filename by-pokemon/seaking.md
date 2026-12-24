@@ -4,16 +4,16 @@ English products: **22** across **19** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704771_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seaking 014/084](https://www.tcgplayer.com/product/704771)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seaking (Master Ball Pattern) 021/131](https://www.tcgplayer.com/product/610652)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $2.73 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seaking (Poke Ball Pattern) 021/131](https://www.tcgplayer.com/product/610551)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704771_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seaking 014/084](https://www.tcgplayer.com/product/704771)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seaking (Master Ball Pattern) 021/131](https://www.tcgplayer.com/product/610652)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $2.62 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seaking (Poke Ball Pattern) 021/131](https://www.tcgplayer.com/product/610551)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seaking 021/131](https://www.tcgplayer.com/product/610376)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550089_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Seaking 045/167](https://www.tcgplayer.com/product/550089)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516682_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seaking 119/165](https://www.tcgplayer.com/product/516682)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516682_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Seaking 119/165](https://www.tcgplayer.com/product/516682)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208346_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Seaking 047/202](https://www.tcgplayer.com/product/208346)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189148_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seaking 49/214](https://www.tcgplayer.com/product/189148)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/125117_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Seaking 21](https://www.tcgplayer.com/product/125117)<br>**Set:** EX Battle Stadium<br>**Rarity:** Rare ★<br>**Market:** $0.62 |

@@ -4,12 +4,12 @@ English products: **10** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590038_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sandygast 090/191](https://www.tcgplayer.com/product/590038)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.05 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550135_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sandygast 091/167](https://www.tcgplayer.com/product/550135)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550135_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sandygast 091/167](https://www.tcgplayer.com/product/550135)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497617_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sandygast - 214/193](https://www.tcgplayer.com/product/497617)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497510_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Sandygast - 095/193](https://www.tcgplayer.com/product/497510)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451753_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sandygast 099/195](https://www.tcgplayer.com/product/451753)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.09 |

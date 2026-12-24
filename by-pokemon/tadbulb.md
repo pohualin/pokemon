@@ -4,7 +4,7 @@ English products: **11** across **6** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,5 +17,5 @@ Unique designs: **8**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509853_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Tadbulb 076/197](https://www.tcgplayer.com/product/509853)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509851_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Tadbulb 075/197](https://www.tcgplayer.com/product/509851)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509850_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Tadbulb 074/197](https://www.tcgplayer.com/product/509850)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497489_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tadbulb - 078/193](https://www.tcgplayer.com/product/497489)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497489_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tadbulb - 078/193](https://www.tcgplayer.com/product/497489)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497488_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tadbulb - 077/193](https://www.tcgplayer.com/product/497488)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.10 |

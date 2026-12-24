@@ -4,7 +4,7 @@ English products: **13** across **13** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -16,8 +16,8 @@ Unique designs: **11**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Dartrix 10/149](https://www.tcgplayer.com/product/126881)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272220_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Dartrix 020/189](https://www.tcgplayer.com/product/272220)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232367_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Dartrix 007/072](https://www.tcgplayer.com/product/232367)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232344_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dartrix SV002/SV122](https://www.tcgplayer.com/product/232344)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.38 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219092_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dartrix 012/189](https://www.tcgplayer.com/product/219092)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232344_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Dartrix SV002/SV122](https://www.tcgplayer.com/product/232344)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.35 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219092_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Dartrix 012/189](https://www.tcgplayer.com/product/219092)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201175_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Dartrix 19/236](https://www.tcgplayer.com/product/201175)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197740_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Dartrix SV3/SV94](https://www.tcgplayer.com/product/197740)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $2.33 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/133823_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Dartrix - 10/149 (Cosmos Holo) 010/149](https://www.tcgplayer.com/product/133823)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.29 |

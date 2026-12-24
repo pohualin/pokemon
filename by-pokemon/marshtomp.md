@@ -4,7 +4,7 @@ English products: **14** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -19,6 +19,6 @@ Unique designs: **13**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87237_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Marshtomp - 024/100](https://www.tcgplayer.com/product/87237)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $4.41 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87236_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Marshtomp 015/017](https://www.tcgplayer.com/product/87236)<br>**Set:** POP Series 3<br>**Rarity:** Common ●<br>**Market:** $10.76 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87235_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Marshtomp 36/106](https://www.tcgplayer.com/product/87235)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.99 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87234_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marshtomp 36/97](https://www.tcgplayer.com/product/87234)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $3.01 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87234_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marshtomp 36/97](https://www.tcgplayer.com/product/87234)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $3.08 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87233_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Marshtomp - 41/109](https://www.tcgplayer.com/product/87233)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $5.68 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87231_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marshtomp - 011 (e-League) [Winner]](https://www.tcgplayer.com/product/87231)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $314.15 |

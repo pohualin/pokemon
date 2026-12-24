@@ -4,13 +4,13 @@ English products: **9** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/487843_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gogoat 012/198](https://www.tcgplayer.com/product/487843)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/257485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gogoat - 19/146 (Cosmos Holo) 019/146](https://www.tcgplayer.com/product/257485)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.86 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226382_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gogoat 018/185](https://www.tcgplayer.com/product/226382)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/257485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gogoat - 19/146 (Cosmos Holo) 019/146](https://www.tcgplayer.com/product/257485)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $1.87 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226382_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gogoat 018/185](https://www.tcgplayer.com/product/226382)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178839_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gogoat 36/214](https://www.tcgplayer.com/product/178839)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165657_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gogoat 10/131](https://www.tcgplayer.com/product/165657)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/149032_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gogoat 11/111](https://www.tcgplayer.com/product/149032)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |

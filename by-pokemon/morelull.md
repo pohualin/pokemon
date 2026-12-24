@@ -4,7 +4,7 @@ English products: **7** across **7** sets
 
 Unique designs: **7**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -14,4 +14,4 @@ Unique designs: **7**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/178966_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Morelull 147/214](https://www.tcgplayer.com/product/178966)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/157709_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Morelull 92/156](https://www.tcgplayer.com/product/157709)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/138591_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Morelull 97/147](https://www.tcgplayer.com/product/138591)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.27 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126887_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morelull 16/149](https://www.tcgplayer.com/product/126887)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126887_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Morelull 16/149](https://www.tcgplayer.com/product/126887)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |

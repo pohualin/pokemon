@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523918_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Norman - 237/182](https://www.tcgplayer.com/product/523918)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523918_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Norman - 237/182](https://www.tcgplayer.com/product/523918)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523849_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Norman 168/182](https://www.tcgplayer.com/product/523849)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |

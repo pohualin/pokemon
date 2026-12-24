@@ -6,11 +6,11 @@ Unique designs: **8**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Rod - 188/193 (Cosmos Holo)](https://www.tcgplayer.com/product/703812)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Rod - 188/193 (Cosmos Holo)](https://www.tcgplayer.com/product/703812)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $0.64 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Rod - 188/193 - 2024 (Evan Pavelski)](https://www.tcgplayer.com/product/637554)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Rod - 188/193 - 2024 (Sakuya O.)](https://www.tcgplayer.com/product/637549)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.45 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497560_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Rod - 188/193](https://www.tcgplayer.com/product/554532)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $0.45 |
@@ -29,11 +29,11 @@ Unique designs: **8**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527919_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Super Rod (CLB) 028/034](https://www.tcgplayer.com/product/528023)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.47 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/527919_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Super Rod (CLV) 028/034](https://www.tcgplayer.com/product/527919)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.35 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/527967_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Super Rod (CLC) 027/034](https://www.tcgplayer.com/product/527967)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.37 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497697_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Super Rod - 276/193](https://www.tcgplayer.com/product/497697)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $5.26 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497697_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Super Rod - 276/193](https://www.tcgplayer.com/product/497697)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $4.80 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89632_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Super Rod - 2014 (Andrew Estrada) 20/20](https://www.tcgplayer.com/product/480992)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.80 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89632_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Super Rod - 2014 (Michikazu Tsuda) 20/20](https://www.tcgplayer.com/product/480991)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89632_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Super Rod - 2013 (Clement Lamberton) 20/20](https://www.tcgplayer.com/product/480745)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.50 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89632_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Super Rod - 2013 (Ian Whiton) 20/20](https://www.tcgplayer.com/product/480744)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.90 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89632_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Super Rod 20/20](https://www.tcgplayer.com/product/89632)<br>**Set:** Dragon Vault<br>**Rarity:** Holo Rare ★<br>**Market:** $5.38 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89631_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Super Rod - 2012 (Chase Moloney) 95/101](https://www.tcgplayer.com/product/480633)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.99 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89631_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Super Rod 95/101](https://www.tcgplayer.com/product/89631)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.73 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89631_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Super Rod 95/101](https://www.tcgplayer.com/product/89631)<br>**Set:** Noble Victories<br>**Rarity:** Uncommon ◆<br>**Market:** $1.72 |

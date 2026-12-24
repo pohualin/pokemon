@@ -4,16 +4,16 @@ English products: **20** across **18** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bidoof - 2022 (Ondrej Skubal) 120/172](https://www.tcgplayer.com/product/485050)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.62 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bidoof 120/172](https://www.tcgplayer.com/product/263845)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478139_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bidoof 111/159](https://www.tcgplayer.com/product/478139)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.24 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478048_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bidoof GG29/GG70](https://www.tcgplayer.com/product/478048)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.33 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276982_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bidoof (Peelable Ditto) 059/078](https://www.tcgplayer.com/product/277788)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $21.36 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276982_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bidoof 059/078](https://www.tcgplayer.com/product/276982)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/263845_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bidoof 120/172](https://www.tcgplayer.com/product/263845)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478139_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bidoof 111/159](https://www.tcgplayer.com/product/478139)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478048_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bidoof GG29/GG70](https://www.tcgplayer.com/product/478048)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.27 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276982_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bidoof (Peelable Ditto) 059/078](https://www.tcgplayer.com/product/277788)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $21.19 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/276982_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bidoof 059/078](https://www.tcgplayer.com/product/276982)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/247386_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Special Delivery Bidoof SWSH177](https://www.tcgplayer.com/product/247386)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $602.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195171_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Bidoof 171/236](https://www.tcgplayer.com/product/195171)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.30 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/153084_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Bidoof - 73/123 073/123](https://www.tcgplayer.com/product/153084)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $71.22 |

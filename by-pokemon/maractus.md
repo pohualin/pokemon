@@ -4,15 +4,15 @@ English products: **15** across **10** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642457_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maractus (Poke Ball Pattern) 008/086](https://www.tcgplayer.com/product/642702)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.52 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642457_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maractus (Master Ball Pattern) 008/086](https://www.tcgplayer.com/product/642630)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $21.32 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642457_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Maractus 008/086](https://www.tcgplayer.com/product/642457)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642542_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Maractus - 093/086](https://www.tcgplayer.com/product/642542)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.89 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maractus - 160/159](https://www.tcgplayer.com/product/623587)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.50 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642542_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Maractus - 093/086](https://www.tcgplayer.com/product/642542)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.93 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Maractus - 160/159](https://www.tcgplayer.com/product/623587)<br>**Set:** SV09: Journey Together<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.41 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623435_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Maractus - 008/159](https://www.tcgplayer.com/product/623435)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534136_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Maractus 003/091](https://www.tcgplayer.com/product/534136)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253086_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Maractus 012/264](https://www.tcgplayer.com/product/253086)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.14 |

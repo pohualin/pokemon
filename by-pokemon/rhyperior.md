@@ -4,7 +4,7 @@ English products: **19** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -24,6 +24,6 @@ Unique designs: **18**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88750_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Rhyperior LV.X - DP29](https://www.tcgplayer.com/product/88750)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $50.25 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88749_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Rhyperior LV.X 145/146](https://www.tcgplayer.com/product/88749)<br>**Set:** Legends Awakened<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $83.48 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88748_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rhyperior E4 32/111](https://www.tcgplayer.com/product/88748)<br>**Set:** Rising Rivals<br>**Rarity:** Rare ★<br>**Market:** $1.22 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88747_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Rhyperior 62/146](https://www.tcgplayer.com/product/88747)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.77 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88747_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Rhyperior 62/146](https://www.tcgplayer.com/product/88747)<br>**Set:** XY Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.76 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88746_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rhyperior 10](https://www.tcgplayer.com/product/88746)<br>**Set:** Supreme Victors<br>**Rarity:** Holo Rare ★<br>**Market:** $5.95 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/88745_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Rhyperior 12/130](https://www.tcgplayer.com/product/88745)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $9.80 |

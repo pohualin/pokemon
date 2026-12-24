@@ -2,7 +2,7 @@
 
 **Owner:** George — [collection](george-collection.md)
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-23
 
 The buy list for George's single cards. **6 missing designs** cost
 **~$51.40**; buying **every printing** (6 products) costs **~$51.40**. Market is
@@ -15,16 +15,16 @@ Owned cards are tracked separately in [george-collection.md](george-collection.m
 
 | Card | New designs | Design cost | All products | Product cost |
 |---|---|---|---|---|
-| Greninja ex | 1 | $12.08 | 1 | $12.08 |
+| Greninja ex | 1 | $12.31 | 1 | $12.31 |
 | Greninja V-UNION | 4 | $30.06 | 4 | $30.06 |
 | M Gardevoir EX | 1 | $29.30 | 1 | $29.30 |
-| **Total** | **6** | **$71.44** | **6** | **$71.44** |
+| **Total** | **6** | **$71.67** | **6** | **$71.67** |
 
 ## Greninja ex — 1 design, 1 product
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg" width="55" alt="Greninja ex 148/128"></a> | A | 148/128 | Greninja ex | ME: 30th Celebration | Special Illustration Rare Gold | $12.08 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg" width="55" alt="Greninja ex 148/128"></a> | A | 148/128 | Greninja ex | ME: 30th Celebration | Special Illustration Rare Gold | $12.31 | New art |
 
 ## Greninja V-UNION — 4 designs, 4 products
 

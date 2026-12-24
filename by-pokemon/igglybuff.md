@@ -4,11 +4,11 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716509_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Igglybuff 120/128](https://www.tcgplayer.com/product/716509)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716509_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Igglybuff 120/128](https://www.tcgplayer.com/product/716509)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226129_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togepi & Cleffa & Igglybuff GX - 143a/236](https://www.tcgplayer.com/product/226129)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $293.37 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201290_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Igglybuff 168/236](https://www.tcgplayer.com/product/201290)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $2.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/200353_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togepi & Cleffa & Igglybuff GX 143/236](https://www.tcgplayer.com/product/200353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.12 |

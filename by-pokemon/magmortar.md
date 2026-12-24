@@ -4,20 +4,20 @@ English products: **26** across **20** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727575_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magmortar - 021/103](https://www.tcgplayer.com/product/732417)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.34 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727575_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magmortar 021/103](https://www.tcgplayer.com/product/727575)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/730453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmortar - 112 [Staff]](https://www.tcgplayer.com/product/730454)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $33.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/730453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmortar - 112](https://www.tcgplayer.com/product/730453)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $8.19 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726560_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magmortar - 107/103](https://www.tcgplayer.com/product/726560)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.73 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727575_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Magmortar 021/103](https://www.tcgplayer.com/product/727575)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/730453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmortar - 112 [Staff]](https://www.tcgplayer.com/product/730454)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $32.89 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/730453_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Magmortar - 112](https://www.tcgplayer.com/product/730453)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $8.07 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/726560_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Magmortar - 107/103](https://www.tcgplayer.com/product/726560)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.65 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623448_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Magmortar 021/159](https://www.tcgplayer.com/product/623448)<br>**Set:** SV09: Journey Together<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534150_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmortar - 010/091 (Paldean Fates)](https://www.tcgplayer.com/product/604895)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.23 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534150_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmortar 010/091](https://www.tcgplayer.com/product/534150)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478020_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magmortar GG03/GG70](https://www.tcgplayer.com/product/478020)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.75 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263708_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magmortar 020/172](https://www.tcgplayer.com/product/263708)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/534150_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Magmortar 010/091](https://www.tcgplayer.com/product/534150)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478020_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Magmortar GG03/GG70](https://www.tcgplayer.com/product/478020)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $10.71 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/263708_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Magmortar 020/172](https://www.tcgplayer.com/product/263708)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226911_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Magmortar - 2/95 (Cracked Ice Holo) 002/095](https://www.tcgplayer.com/product/226911)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $30.42 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219028_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Magmortar - 31/132 (Secret Wonders) 031/132](https://www.tcgplayer.com/product/219028)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $3.42 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/213106_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Magmortar 030/192](https://www.tcgplayer.com/product/213106)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.24 |

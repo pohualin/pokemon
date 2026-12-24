@@ -4,7 +4,7 @@ English products: **10** across **6** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -12,7 +12,7 @@ Unique designs: **8**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/149383_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Xurkitree GX - SM68](https://www.tcgplayer.com/product/149383)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $13.89 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/197803_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Xurkitree GX SV58/SV94](https://www.tcgplayer.com/product/197803)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $17.57 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/197768_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Xurkitree SV14/SV94](https://www.tcgplayer.com/product/197768)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $5.45 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194996_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Xurkitree 70/236](https://www.tcgplayer.com/product/194996)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $1.70 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/194996_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Xurkitree 70/236](https://www.tcgplayer.com/product/194996)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $1.73 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/166290_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xurkitree - SM116 (Prerelease) [Staff]](https://www.tcgplayer.com/product/166291)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $64.99 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/166290_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Xurkitree - SM116 (Prerelease)](https://www.tcgplayer.com/product/166290)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $8.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/165690_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Xurkitree 39/131](https://www.tcgplayer.com/product/165690)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $2.59 |

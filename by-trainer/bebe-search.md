@@ -6,7 +6,7 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-12 02:14
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -24,4 +24,4 @@ Unique designs: **4**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83762_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bebe's Search 119/132](https://www.tcgplayer.com/product/83762)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.45 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83761_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bebe's Search - 109/123 (Cosmos Holofoil)](https://www.tcgplayer.com/product/177128)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $6.20 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/83761_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Bebe's Search 109/123](https://www.tcgplayer.com/product/83761)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/123194_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bebe's Search - 89/111 (League Promo) 089/111](https://www.tcgplayer.com/product/123194)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.68 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/123194_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Bebe's Search - 89/111 (League Promo) 089/111](https://www.tcgplayer.com/product/123194)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.72 |

@@ -5,13 +5,13 @@ layout: page
 
 # Pokémon card lists
 
-2,119 card lists in five sections, English printings, market prices — plus three
+2,120 card lists in five sections, English printings, market prices — plus three
 owner collections.
 
 <div class="hub">
   <a class="hub-card" href="pokemon.html">
     <span class="hub-name">Pokémon</span>
-    <span class="hub-count">1,024 card lists</span>
+    <span class="hub-count">1,025 card lists</span>
     <span class="hub-note">Every English printing, by species</span>
   </a>
   <a class="hub-card" href="trainers.html">

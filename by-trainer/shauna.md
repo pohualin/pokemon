@@ -6,7 +6,7 @@ Unique designs: **8**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -19,9 +19,9 @@ Unique designs: **8**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#59 Cinderace Stamped)](https://www.tcgplayer.com/product/268157)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#50 Cinderace Stamped)](https://www.tcgplayer.com/product/268156)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna - 240/264 (#21 Cinderace Stamped)](https://www.tcgplayer.com/product/268155)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna 240/264](https://www.tcgplayer.com/product/253117)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253117_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shauna 240/264](https://www.tcgplayer.com/product/253117)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253280_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shauna (Secret) 278/264](https://www.tcgplayer.com/product/253280)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.74 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253165_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shauna (Full Art) 263/264](https://www.tcgplayer.com/product/253165)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.92 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/253165_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shauna (Full Art) 263/264](https://www.tcgplayer.com/product/253165)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.99 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/148349_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shauna - 111a/124](https://www.tcgplayer.com/product/148349)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $46.05 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117882_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shauna 111/124](https://www.tcgplayer.com/product/117882)<br>**Set:** XY - Fates Collide<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/113730_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shauna 72/83](https://www.tcgplayer.com/product/113730)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |

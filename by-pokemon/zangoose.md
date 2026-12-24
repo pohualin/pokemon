@@ -4,13 +4,13 @@ English products: **19** across **17** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675979_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zangoose ex 167/217](https://www.tcgplayer.com/product/675979)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.54 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590098_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zangoose 149/191](https://www.tcgplayer.com/product/590098)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488036_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zangoose - 147/198](https://www.tcgplayer.com/product/488036)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675979_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Zangoose ex 167/217](https://www.tcgplayer.com/product/675979)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.52 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590098_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zangoose 149/191](https://www.tcgplayer.com/product/590098)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488036_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zangoose - 147/198](https://www.tcgplayer.com/product/488036)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/488035_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Zangoose - 146/198](https://www.tcgplayer.com/product/488035)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zangoose - 2009 (Jason Martinez) 66/127](https://www.tcgplayer.com/product/479986)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $10.76 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90707_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Zangoose 66/127](https://www.tcgplayer.com/product/90707)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $1.72 |

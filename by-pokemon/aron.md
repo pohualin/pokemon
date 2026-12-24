@@ -4,12 +4,12 @@ English products: **24** across **21** sets
 
 Unique designs: **23**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550164_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Aron 120/167](https://www.tcgplayer.com/product/550164)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478224_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aron 087/159](https://www.tcgplayer.com/product/478224)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/478224_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Aron 087/159](https://www.tcgplayer.com/product/478224)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/241784_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Aron 109/198](https://www.tcgplayer.com/product/241784)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219378_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Aron 121/189](https://www.tcgplayer.com/product/219378)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189222_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Aron 123/214](https://www.tcgplayer.com/product/189222)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.22 |
@@ -21,8 +21,8 @@ Unique designs: **23**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83641_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Aron 57/101](https://www.tcgplayer.com/product/83641)<br>**Set:** Plasma Blast<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/83640_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Aron 78/124](https://www.tcgplayer.com/product/83640)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/83639_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Aron 56/102](https://www.tcgplayer.com/product/83639)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.79 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83638_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Aron 42/90](https://www.tcgplayer.com/product/83638)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.40 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83637_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Aron 57/111](https://www.tcgplayer.com/product/83637)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/83638_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Aron 42/90](https://www.tcgplayer.com/product/83638)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.38 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/83637_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Aron 57/111](https://www.tcgplayer.com/product/83637)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.65 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/83636_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Aron 71/123](https://www.tcgplayer.com/product/83636)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $9.51 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/83635_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Aron 42/108](https://www.tcgplayer.com/product/83635)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $2.23 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/83634_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Aron 44/100](https://www.tcgplayer.com/product/83634)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.60 |

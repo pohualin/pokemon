@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241867_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welcoming Lantern (Secret) 230/198](https://www.tcgplayer.com/product/241867)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.04 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241867_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Welcoming Lantern (Secret) 230/198](https://www.tcgplayer.com/product/241867)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.02 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241866_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Welcoming Lantern 156/198](https://www.tcgplayer.com/product/241866)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |

@@ -4,14 +4,14 @@ English products: **18** across **14** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178820_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grovyle 21/214](https://www.tcgplayer.com/product/178820)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170817_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grovyle 9/168](https://www.tcgplayer.com/product/170817)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/178820_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grovyle 21/214](https://www.tcgplayer.com/product/178820)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/170817_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grovyle 9/168](https://www.tcgplayer.com/product/170817)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/98344_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grovyle (#27) 27/30](https://www.tcgplayer.com/product/98344)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98337_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grovyle (#18) 18/30](https://www.tcgplayer.com/product/98337)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.51 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98337_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Grovyle (#18) 18/30](https://www.tcgplayer.com/product/98337)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/95891_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Grovyle 7/160](https://www.tcgplayer.com/product/95891)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85946_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Grovyle (Delta Species) 19/100](https://www.tcgplayer.com/product/85946)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $6.50 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85945_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grovyle 7/116](https://www.tcgplayer.com/product/85945)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |

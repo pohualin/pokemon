@@ -4,13 +4,13 @@ English products: **16** across **9** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silvally - 070/084 (Non-Holo)](https://www.tcgplayer.com/product/707027)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $2.00 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704827_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silvally - 070/084](https://www.tcgplayer.com/product/704827)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704852_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silvally - 095/084](https://www.tcgplayer.com/product/704852)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.31 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/704852_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silvally - 095/084](https://www.tcgplayer.com/product/704852)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $1.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195214_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silvally - 184/236 (Cosmos Holo)](https://www.tcgplayer.com/product/216742)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.65 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195214_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silvally - 184/236 (SM Unified Minds)](https://www.tcgplayer.com/product/196722)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.33 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/195214_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Silvally 184/236](https://www.tcgplayer.com/product/195214)<br>**Set:** SM - Unified Minds<br>**Rarity:** Holo Rare ★<br>**Market:** $1.91 |
@@ -23,4 +23,4 @@ Unique designs: **13**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/152604_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Silvally GX - SM91](https://www.tcgplayer.com/product/152604)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $4.36 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/149141_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Silvally GX (Secret) 119/111](https://www.tcgplayer.com/product/149141)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $14.99 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149140_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Silvally GX (Full Art) 108/111](https://www.tcgplayer.com/product/149140)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.77 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149115_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Silvally GX 90/111](https://www.tcgplayer.com/product/149115)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.03 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149115_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Silvally GX 90/111](https://www.tcgplayer.com/product/149115)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.99 |

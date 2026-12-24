@@ -4,12 +4,12 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simipour (Poke Ball Pattern) 018/086](https://www.tcgplayer.com/product/642715)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simipour (Master Ball Pattern) 018/086](https://www.tcgplayer.com/product/642643)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $15.03 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simipour (Poke Ball Pattern) 018/086](https://www.tcgplayer.com/product/642715)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simipour (Master Ball Pattern) 018/086](https://www.tcgplayer.com/product/642643)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $14.94 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642470_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Simipour 018/086](https://www.tcgplayer.com/product/642470)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642555_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Simipour - 102/086](https://www.tcgplayer.com/product/642555)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.68 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523651_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Simipour 042/182](https://www.tcgplayer.com/product/523651)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |

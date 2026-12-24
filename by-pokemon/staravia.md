@@ -4,7 +4,7 @@ English products: **15** across **13** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -20,6 +20,6 @@ Unique designs: **12**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89518_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Staravia 96/116](https://www.tcgplayer.com/product/89518)<br>**Set:** Plasma Freeze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89517_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Staravia 85](https://www.tcgplayer.com/product/89517)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89516_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Staravia 52/100](https://www.tcgplayer.com/product/89516)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89515_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Staravia 47/100](https://www.tcgplayer.com/product/89515)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89515_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Staravia 47/100](https://www.tcgplayer.com/product/89515)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89514_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Staravia 010/015](https://www.tcgplayer.com/product/89514)<br>**Set:** POP Series 6<br>**Rarity:** Uncommon ◆<br>**Market:** $28.77 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89513_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Staravia 64/130](https://www.tcgplayer.com/product/89513)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |

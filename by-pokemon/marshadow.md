@@ -4,16 +4,16 @@ English products: **23** across **12** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704797_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshadow - 040/084 (Cosmos Holo)](https://www.tcgplayer.com/product/714065)<br>**Set:** Blister Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.34 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704797_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshadow 040/084](https://www.tcgplayer.com/product/704797)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marshadow - 146/132](https://www.tcgplayer.com/product/654485)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.46 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654419_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marshadow - 080/132](https://www.tcgplayer.com/product/654419)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246866_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marshadow 080/203](https://www.tcgplayer.com/product/515673)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246866_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marshadow - 080/203 (Cosmos Holo)](https://www.tcgplayer.com/product/514450)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704797_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshadow - 040/084 (Cosmos Holo)](https://www.tcgplayer.com/product/714065)<br>**Set:** Blister Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704797_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshadow 040/084](https://www.tcgplayer.com/product/704797)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marshadow - 146/132](https://www.tcgplayer.com/product/654485)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.66 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654419_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marshadow - 080/132](https://www.tcgplayer.com/product/654419)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246866_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marshadow 080/203](https://www.tcgplayer.com/product/515673)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Holo Rare ★<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246866_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marshadow - 080/203 (Cosmos Holo)](https://www.tcgplayer.com/product/514450)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246866_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marshadow 080/203](https://www.tcgplayer.com/product/246866)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189181_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Marshadow - 2019 (Haruki Miyamoto) 81/214](https://www.tcgplayer.com/product/482084)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.09 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189181_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Marshadow - 2019 (Henry Brand) 81/214](https://www.tcgplayer.com/product/482083)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $1.50 |
@@ -30,4 +30,4 @@ Unique designs: **17**
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/148422_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Marshadow GX - SM59](https://www.tcgplayer.com/product/148422)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $3.27 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/138568_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Marshadow GX (Secret) 156/147](https://www.tcgplayer.com/product/138568)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $32.42 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/138567_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Marshadow GX (Full Art) 137/147](https://www.tcgplayer.com/product/138567)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $12.32 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/138566_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Marshadow GX 80/147](https://www.tcgplayer.com/product/138566)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.47 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/138566_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Marshadow GX 80/147](https://www.tcgplayer.com/product/138566)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.44 |

@@ -4,7 +4,7 @@ English products: **8** across **8** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,4 +15,4 @@ Unique designs: **8**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121198_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shieldon 69/114](https://www.tcgplayer.com/product/121198)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89151_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shieldon 62/127](https://www.tcgplayer.com/product/89151)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $1.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89150_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shieldon - DP08](https://www.tcgplayer.com/product/89150)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $34.89 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89149_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shieldon 63/123](https://www.tcgplayer.com/product/89149)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89149_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shieldon 63/123](https://www.tcgplayer.com/product/89149)<br>**Set:** Mysterious Treasures<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |

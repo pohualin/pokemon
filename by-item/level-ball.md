@@ -6,14 +6,14 @@ Unique designs: **5**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/484996_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Level Ball - 2023 (Tord Reklev)](https://www.tcgplayer.com/product/542062)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/484996_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Level Ball - 2022 (Rikuto Ohashi)](https://www.tcgplayer.com/product/485032)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/484996_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Level Ball - 2022 (Sebastian Lashmet)](https://www.tcgplayer.com/product/484996)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/101498_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Level Ball - 2016 (Cody Walinski) 76/98](https://www.tcgplayer.com/product/481770)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/101498_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Level Ball - 2016 (Cody Walinski) 76/98](https://www.tcgplayer.com/product/481770)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/101498_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Level Ball - 2016 (Jesper Eriksen) 76/98](https://www.tcgplayer.com/product/481769)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/101498_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Level Ball 76/98](https://www.tcgplayer.com/product/101498)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86710_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Level Ball - 2014 (Trent Orndorff) 89/99](https://www.tcgplayer.com/product/480895)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.71 |

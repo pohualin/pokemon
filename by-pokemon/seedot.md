@@ -4,7 +4,7 @@ English products: **20** across **18** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-21 02:01
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -16,7 +16,7 @@ Unique designs: **20**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170820_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Seedot (12)](https://www.tcgplayer.com/product/170820)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170819_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Seedot (11)](https://www.tcgplayer.com/product/170819)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/120998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Seedot 9/114](https://www.tcgplayer.com/product/120998)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/111507_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Seedot 4/122](https://www.tcgplayer.com/product/111507)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/111507_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Seedot 4/122](https://www.tcgplayer.com/product/111507)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/91138_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Seedot 5/106](https://www.tcgplayer.com/product/91138)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89045_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Seedot 2/99](https://www.tcgplayer.com/product/89045)<br>**Set:** Next Destinies<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89044_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Seedot 78/111](https://www.tcgplayer.com/product/89044)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.29 |
@@ -25,6 +25,6 @@ Unique designs: **20**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89041_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Seedot 60/100](https://www.tcgplayer.com/product/89041)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89040_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Seedot 61/92](https://www.tcgplayer.com/product/89040)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.84 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89039_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Seedot 71/107](https://www.tcgplayer.com/product/89039)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.36 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89038_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Seedot 71/101](https://www.tcgplayer.com/product/89038)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89038_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Seedot 71/101](https://www.tcgplayer.com/product/89038)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.27 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89037_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Seedot - 77/100](https://www.tcgplayer.com/product/89037)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.03 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/89036_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Seedot - 76/100](https://www.tcgplayer.com/product/89036)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $0.52 |

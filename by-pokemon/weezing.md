@@ -4,17 +4,17 @@ English products: **31** across **27** sets
 
 Unique designs: **30**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Weezing - 199/182](https://www.tcgplayer.com/product/632999)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.93 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632999_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Weezing - 199/182](https://www.tcgplayer.com/product/632999)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $4.90 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632934_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Weezing - 126/182](https://www.tcgplayer.com/product/632934)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623519_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Weezing 092/159](https://www.tcgplayer.com/product/623519)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516680_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Weezing 110/165](https://www.tcgplayer.com/product/516680)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.24 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213205_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Weezing - 113/192](https://www.tcgplayer.com/product/476044)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $6.07 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623519_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Weezing 092/159](https://www.tcgplayer.com/product/623519)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/516680_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Weezing 110/165](https://www.tcgplayer.com/product/516680)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213205_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Weezing - 113/192](https://www.tcgplayer.com/product/476044)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $6.36 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213205_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Galarian Weezing 113/192](https://www.tcgplayer.com/product/213205)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $0.42 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241765_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Weezing 096/198](https://www.tcgplayer.com/product/241765)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241765_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Galarian Weezing 096/198](https://www.tcgplayer.com/product/241765)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241764_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Weezing 095/198](https://www.tcgplayer.com/product/241764)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232505_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Galarian Weezing 042/072](https://www.tcgplayer.com/product/232505)<br>**Set:** Shining Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.31 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/232452_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Galarian Weezing SV077/SV122](https://www.tcgplayer.com/product/232452)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $3.90 |
@@ -28,9 +28,9 @@ Unique designs: **30**
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90565_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Weezing 38/95](https://www.tcgplayer.com/product/90565)<br>**Set:** Call of Legends<br>**Rarity:** Rare ★<br>**Market:** $1.26 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90564_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Weezing 34/123](https://www.tcgplayer.com/product/90564)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Rare ★<br>**Market:** $1.75 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90563_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Weezing 87/111](https://www.tcgplayer.com/product/90563)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.43 |
-| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90562_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Weezing 31/106](https://www.tcgplayer.com/product/90562)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $2.29 |
+| ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90562_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Weezing 31/106](https://www.tcgplayer.com/product/90562)<br>**Set:** Great Encounters<br>**Rarity:** Rare ★<br>**Market:** $2.32 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90561_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Weezing 33/113](https://www.tcgplayer.com/product/90561)<br>**Set:** EX Delta Species<br>**Rarity:** Rare ★<br>**Market:** $1.78 |
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90560_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Weezing 51/107](https://www.tcgplayer.com/product/90560)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.42 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90560_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Weezing 51/107](https://www.tcgplayer.com/product/90560)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $1.43 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/90559_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Weezing (70) 070/165](https://www.tcgplayer.com/product/90559)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $5.62 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/90557_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Weezing (32) 032/165](https://www.tcgplayer.com/product/90557)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $90.17 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/90556_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Weezing 24/109](https://www.tcgplayer.com/product/90556)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Rare ★<br>**Market:** $1.74 |

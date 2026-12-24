@@ -4,21 +4,21 @@ English products: **26** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726524_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Thundurus 035/103](https://www.tcgplayer.com/product/726524)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/644834)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $12.27 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209](https://www.tcgplayer.com/product/644833)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.11 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus (Poke Ball Pattern) 033/086](https://www.tcgplayer.com/product/642730)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.54 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209 (Pokemon Center Exclusive)](https://www.tcgplayer.com/product/644834)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $12.30 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/644833_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Thundurus - 209](https://www.tcgplayer.com/product/644833)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus (Poke Ball Pattern) 033/086](https://www.tcgplayer.com/product/642730)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.53 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus (Master Ball Pattern) 033/086](https://www.tcgplayer.com/product/642657)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $11.33 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642485_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Thundurus 033/086](https://www.tcgplayer.com/product/642485)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534540_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Thundurus 139/091](https://www.tcgplayer.com/product/534540)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.30 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534540_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Thundurus 139/091](https://www.tcgplayer.com/product/534540)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.33 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/509837_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Thundurus 070/197](https://www.tcgplayer.com/product/509837)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Thundurus EX - 2014 (Haruto Kobayashi) 38/116](https://www.tcgplayer.com/product/480996)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.55 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Thundurus EX - 2013 (Yugo Sato) 38/116](https://www.tcgplayer.com/product/480748)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.68 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Thundurus EX (Team Plasma) 38/116](https://www.tcgplayer.com/product/89907)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.76 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89907_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Thundurus EX (Team Plasma) 38/116](https://www.tcgplayer.com/product/89907)<br>**Set:** Plasma Freeze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $15.86 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241709_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Thundurus - 052/198 (Cosmos Holo)](https://www.tcgplayer.com/product/266913)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.38 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241709_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Thundurus - 52/198 052/198](https://www.tcgplayer.com/product/251982)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241709_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Thundurus 052/198](https://www.tcgplayer.com/product/241709)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Holo Rare ★<br>**Market:** $0.23 |

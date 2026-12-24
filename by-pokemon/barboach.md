@@ -4,7 +4,7 @@ English products: **10** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,4 +17,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83729_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Barboach 72/123](https://www.tcgplayer.com/product/83729)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83728_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Barboach 60/110](https://www.tcgplayer.com/product/83728)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83727_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Barboach 54/107](https://www.tcgplayer.com/product/83727)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.61 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83726_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Barboach 51/97](https://www.tcgplayer.com/product/83726)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $2.48 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83726_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Barboach 51/97](https://www.tcgplayer.com/product/83726)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $2.49 |

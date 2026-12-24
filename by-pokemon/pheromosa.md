@@ -4,15 +4,15 @@ English products: **11** across **5** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197743_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pheromosa SV5/SV94](https://www.tcgplayer.com/product/197743)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197743_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pheromosa SV5/SV94](https://www.tcgplayer.com/product/197743)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $11.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/189321_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pheromosa & Buzzwole GX (Secret) 215/214](https://www.tcgplayer.com/product/189321)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $41.35 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189304_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pheromosa & Buzzwole GX (192) (Alternate Full Art)](https://www.tcgplayer.com/product/189304)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $94.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189303_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pheromosa & Buzzwole GX (191) (Full Art)](https://www.tcgplayer.com/product/189303)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.56 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/188401_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pheromosa & Buzzwole GX 1/214](https://www.tcgplayer.com/product/188401)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.08 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189303_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pheromosa & Buzzwole GX (191) (Full Art)](https://www.tcgplayer.com/product/189303)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $24.67 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/188401_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pheromosa & Buzzwole GX 1/214](https://www.tcgplayer.com/product/188401)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/166288_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pheromosa - SM115 (Prerelease) [Staff]](https://www.tcgplayer.com/product/166289)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $60.00 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/166288_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pheromosa - SM115 (Prerelease)](https://www.tcgplayer.com/product/166288)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $12.02 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165658_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pheromosa 11/131](https://www.tcgplayer.com/product/165658)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $11.58 |

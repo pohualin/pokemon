@@ -6,14 +6,14 @@ Unique designs: **17**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/125123_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Search 90](https://www.tcgplayer.com/product/709052)<br>**Set:** Deck Exclusives<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/125123_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Energy Search 90](https://www.tcgplayer.com/product/125123)<br>**Set:** EX Battle Stadium<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684322_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Search 072/088](https://www.tcgplayer.com/product/684322)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488077_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Energy Search 172/198](https://www.tcgplayer.com/product/488077)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684322_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Energy Search 072/088](https://www.tcgplayer.com/product/684322)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488077_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Energy Search 172/198](https://www.tcgplayer.com/product/488077)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/484997_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Energy Search - 2022 (Sebastian Lashmet)](https://www.tcgplayer.com/product/484997)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search - 2013 (Yugo Sato) 128/149](https://www.tcgplayer.com/product/480689)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search - 2013 (Jason Klaczynski) 128/149](https://www.tcgplayer.com/product/480688)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.10 |

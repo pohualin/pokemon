@@ -4,18 +4,18 @@ English products: **23** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550077_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Infernape - 033/167](https://www.tcgplayer.com/product/619131)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550077_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Infernape - 033/167](https://www.tcgplayer.com/product/551684)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550077_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Infernape - 033/167](https://www.tcgplayer.com/product/619131)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550077_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Infernape - 033/167](https://www.tcgplayer.com/product/551684)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.32 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550077_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Infernape - 033/167](https://www.tcgplayer.com/product/550077)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/551689_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Infernape - 116 (Prerelease) [Staff]](https://www.tcgplayer.com/product/563316)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $66.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/551689_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Infernape - 116](https://www.tcgplayer.com/product/551689)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.28 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Infernape - 173/167](https://www.tcgplayer.com/product/550217)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.15 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/551689_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Infernape - 116](https://www.tcgplayer.com/product/551689)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.23 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550217_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Infernape - 173/167](https://www.tcgplayer.com/product/550217)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $11.54 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283369_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Infernape V - SWSH252](https://www.tcgplayer.com/product/283369)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.98 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263725_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Infernape - 026/172](https://www.tcgplayer.com/product/264823)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263725_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Infernape - 026/172](https://www.tcgplayer.com/product/264823)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/263725_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Infernape 026/172](https://www.tcgplayer.com/product/263725)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/166499_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Infernape - 23/156 (Pokemon League) 023/156](https://www.tcgplayer.com/product/166499)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $1.57 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165711_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Infernape 59/131](https://www.tcgplayer.com/product/165711)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Holo Rare ★<br>**Market:** $1.96 |
@@ -30,4 +30,4 @@ Unique designs: **19**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86277_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Infernape 31/127](https://www.tcgplayer.com/product/86277)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $4.69 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86276_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Infernape 3/100](https://www.tcgplayer.com/product/86276)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $105.61 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86275_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Infernape 22/100](https://www.tcgplayer.com/product/86275)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $12.84 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86274_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Infernape 5/130](https://www.tcgplayer.com/product/86274)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $31.17 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86274_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Infernape 5/130](https://www.tcgplayer.com/product/86274)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $31.62 |

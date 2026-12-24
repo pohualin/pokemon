@@ -6,11 +6,11 @@ Unique designs: **19**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Ball 080/088](https://www.tcgplayer.com/product/684321)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684321_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poke Ball 080/088](https://www.tcgplayer.com/product/684321)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/528018_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poke Ball (CLB) 023/034](https://www.tcgplayer.com/product/528018)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.26 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poke Ball (CLC) 021/034](https://www.tcgplayer.com/product/527958)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/527910_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poke Ball (CLV) 021/034](https://www.tcgplayer.com/product/527910)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.26 |
@@ -18,8 +18,8 @@ Unique designs: **19**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478191_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Poke Ball 137/159](https://www.tcgplayer.com/product/478191)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/223059_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Poke Ball 59/73](https://www.tcgplayer.com/product/223059)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/213271_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Poke Ball 164/192](https://www.tcgplayer.com/product/213271)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126997_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poke Ball 125/149](https://www.tcgplayer.com/product/126997)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113725_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poke Ball 67/83](https://www.tcgplayer.com/product/113725)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126997_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poke Ball 125/149](https://www.tcgplayer.com/product/126997)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/113725_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poke Ball 67/83](https://www.tcgplayer.com/product/113725)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98019_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Poke Ball (Noivern) 21/30](https://www.tcgplayer.com/product/98019)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/97991_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Poke Ball (Sylveon) 26/30](https://www.tcgplayer.com/product/97991)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88194_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Poke Ball 35/39](https://www.tcgplayer.com/product/88194)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $0.16 |

@@ -4,18 +4,18 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516660_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cloyster 091/165](https://www.tcgplayer.com/product/516660)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516660_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cloyster 091/165](https://www.tcgplayer.com/product/516660)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253182_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cloyster 051/264](https://www.tcgplayer.com/product/253182)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cloyster 041/202](https://www.tcgplayer.com/product/208340)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.26 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/208340_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cloyster 041/202](https://www.tcgplayer.com/product/208340)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126905_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cloyster 34/149](https://www.tcgplayer.com/product/126905)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/113678_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cloyster 20/83](https://www.tcgplayer.com/product/113678)<br>**Set:** Generations<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/111527_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cloyster 24/122](https://www.tcgplayer.com/product/111527)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87525_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Misty's Cloyster 029/132](https://www.tcgplayer.com/product/87525)<br>**Set:** Gym Heroes<br>**Rarity:** Rare ★<br>**Market:** $26.40 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84376_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cloyster (Delta Species) 14/101](https://www.tcgplayer.com/product/84376)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $1.68 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84376_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cloyster (Delta Species) 14/101](https://www.tcgplayer.com/product/84376)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Rare ★<br>**Market:** $1.71 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84375_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cloyster 32/146](https://www.tcgplayer.com/product/84375)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/84374_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Cloyster 47/132](https://www.tcgplayer.com/product/84374)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84373_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Cloyster 20/112](https://www.tcgplayer.com/product/84373)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Rare ★<br>**Market:** $2.99 |

@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610486_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Treasure Tracker 131/131](https://www.tcgplayer.com/product/610486)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/610486_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Treasure Tracker 131/131](https://www.tcgplayer.com/product/610486)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** ACE SPEC Rare Pink ✦<br>**Market:** $0.28 |

@@ -4,7 +4,7 @@ English products: **18** across **9** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -13,10 +13,10 @@ Unique designs: **13**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/195158_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Naganadel GX 160/236](https://www.tcgplayer.com/product/195158)<br>**Set:** SM - Unified Minds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.51 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178921_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel - 2019 (Shintaro Ito) 108/214](https://www.tcgplayer.com/product/482090)<br>**Set:** World Championship Decks<br>**Rarity:** Rare Ace ACE SPEC<br>**Market:** $2.78 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178921_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel - 108/214 (Pokemon League)](https://www.tcgplayer.com/product/184216)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $3.78 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178921_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel - 108/214 (SM Lost Thunder)](https://www.tcgplayer.com/product/179439)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.33 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178921_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel - 108/214 (SM Lost Thunder)](https://www.tcgplayer.com/product/179439)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.35 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/178921_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Naganadel 108/214](https://www.tcgplayer.com/product/178921)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Holo Rare ★<br>**Market:** $5.51 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201622_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Naganadel & Guzzlord GX (Secret) 260/236](https://www.tcgplayer.com/product/201622)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $37.19 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201341_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Naganadel & Guzzlord GX (Alternate Full Art) 224/236](https://www.tcgplayer.com/product/201341)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $105.24 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201341_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Naganadel & Guzzlord GX (Alternate Full Art) 224/236](https://www.tcgplayer.com/product/201341)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $105.77 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201340_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Naganadel & Guzzlord GX (Full Art) 223/236](https://www.tcgplayer.com/product/201340)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $22.76 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/201208_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Naganadel & Guzzlord GX 158/236](https://www.tcgplayer.com/product/201208)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.70 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/197814_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Naganadel GX SV63/SV94](https://www.tcgplayer.com/product/197814)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $14.19 |

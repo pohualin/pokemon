@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-20 02:02
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83552_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ancient Ruins 119/144](https://www.tcgplayer.com/product/83552)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $13.69 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/83552_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ancient Ruins 119/144](https://www.tcgplayer.com/product/83552)<br>**Set:** Skyridge<br>**Rarity:** Uncommon ◆<br>**Market:** $14.14 |

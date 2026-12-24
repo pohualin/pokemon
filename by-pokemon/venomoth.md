@@ -4,15 +4,15 @@ English products: **17** across **13** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venomoth 049/165](https://www.tcgplayer.com/product/516213)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516213_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venomoth 049/165](https://www.tcgplayer.com/product/516213)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451621_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Venomoth 002/195](https://www.tcgplayer.com/product/451621)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/189052_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Venomoth GX (Secret) 216/214](https://www.tcgplayer.com/product/189052)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $22.01 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189051_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Venomoth GX (Full Art) 193/214](https://www.tcgplayer.com/product/189051)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.45 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189050_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Venomoth GX 12/214](https://www.tcgplayer.com/product/189050)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.67 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/189051_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Venomoth GX (Full Art) 193/214](https://www.tcgplayer.com/product/189051)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $7.54 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189050_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Venomoth GX 12/214](https://www.tcgplayer.com/product/189050)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.72 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189049_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Venomoth 11/214](https://www.tcgplayer.com/product/189049)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.51 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/125070_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Venomoth - 11/102 (HGSS Triumphant) 011/102](https://www.tcgplayer.com/product/125070)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $1.45 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/106991_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Venomoth (29)](https://www.tcgplayer.com/product/106991)<br>**Set:** Jungle<br>**Rarity:** Rare ★<br>**Market:** $13.31 |

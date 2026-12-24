@@ -4,11 +4,11 @@ English products: **11** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542885_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grotle - 164/162](https://www.tcgplayer.com/product/542885)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542885_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Grotle - 164/162](https://www.tcgplayer.com/product/542885)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $17.02 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542669_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Grotle - 011/162](https://www.tcgplayer.com/product/542669)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grotle - 007/172](https://www.tcgplayer.com/product/489316)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.43 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263592_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Grotle 007/172](https://www.tcgplayer.com/product/263592)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
@@ -18,4 +18,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85919_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Grotle 31/95](https://www.tcgplayer.com/product/85919)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $1.24 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/85918_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Grotle 49/127](https://www.tcgplayer.com/product/85918)<br>**Set:** Platinum<br>**Rarity:** Uncommon ◆<br>**Market:** $0.80 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/85917_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Grotle 37/100](https://www.tcgplayer.com/product/85917)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85916_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grotle 49/130](https://www.tcgplayer.com/product/85916)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.12 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/85916_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Grotle 49/130](https://www.tcgplayer.com/product/85916)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |

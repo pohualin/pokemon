@@ -4,17 +4,17 @@ English products: **17** across **10** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-23 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642519_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Axew (Poke Ball Pattern) 068/086](https://www.tcgplayer.com/product/642760)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642519_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Axew (Poke Ball Pattern) 068/086](https://www.tcgplayer.com/product/642760)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642519_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Axew (Master Ball Pattern) 068/086](https://www.tcgplayer.com/product/642687)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $3.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642519_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Axew 068/086](https://www.tcgplayer.com/product/642519)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642599_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Axew - 145/086](https://www.tcgplayer.com/product/642599)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.32 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642599_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Axew - 145/086](https://www.tcgplayer.com/product/642599)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $15.36 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/560354_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Axew 044/064](https://www.tcgplayer.com/product/560354)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263830_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Axew 110/172](https://www.tcgplayer.com/product/263830)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195152_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Axew 154/236](https://www.tcgplayer.com/product/195152)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.30 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263830_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Axew 110/172](https://www.tcgplayer.com/product/263830)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195152_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Axew 154/236](https://www.tcgplayer.com/product/195152)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/107228_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Axew (109)](https://www.tcgplayer.com/product/107228)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/107227_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Axew (108)](https://www.tcgplayer.com/product/107227)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83673_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Axew - 12/12 012/012](https://www.tcgplayer.com/product/83673)<br>**Set:** McDonald's Promos 2012<br>**Rarity:** Promo<br>**Market:** $12.98 |
