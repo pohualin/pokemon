@@ -11,6 +11,7 @@
 | Boltund | 1 | 1 of 15 | $1.99 | $2.59 |
 | Budew | 1 | 1 of 5 | $3.47 | $4.84 |
 | Cufant | 1 | 1 of 9 | $10.99 | $14.88 |
+| Dewgong | 1 | 1 of 19 | $2.00 | $3.78 |
 | Eevee | 12 | 12 of 86 | — | $16.62 |
 | Espeon | 1 | 1 of 40 | — | $0.28 |
 | Exeggutor | 2 | 2 of 51 | $2.69 | $4.95 |
@@ -33,9 +34,9 @@
 | Vaporeon | 1 | 1 of 34 | — | $0.32 |
 | Wigglytuff | 1 | 1 of 31 | $3.48 | $4.53 |
 | Yanma | 1 | 1 of 21 | $1.49 | $2.69 |
-| **Total** | **39** | **38 of 718** | **$40.70** | **$127.18** |
+| **Total** | **40** | **39 of 737** | **$42.70** | **$130.96** |
 
-Market value is a marketplace snapshot — catalogue 2026-12-25 for every card — not what was paid.
+Market value is a marketplace snapshot — catalogue 2026-12-25 for ordered rows; rows already in the file keep the value they had — not what was paid.
 
 **Paid** is the card price from the orders for the owned copies, before shipping and tax.
 
@@ -46,6 +47,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-25 for every card �
 | ![Boltund V (Full Art) 249/264\|300](https://tcgplayer-cdn.tcgplayer.com/product/253144_in_1000x1000.jpg) | **Design:** I of 15<br>**Card #:** [Boltund V (Full Art) 249/264](https://www.tcgplayer.com/product/253144)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.99<br>**Market:** $2.59<br>**All printings:** [Boltund](../../by-pokemon/boltund.md) |
 | ![Budew 221/217\|300](https://tcgplayer-cdn.tcgplayer.com/product/676033_in_1000x1000.jpg) | **Design:** C of 5<br>**Card #:** [Budew 221/217](https://www.tcgplayer.com/product/676033)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $3.47<br>**Market:** $4.84<br>**All printings:** [Budew](../../by-pokemon/budew.md) |
 | ![Cufant 076/064\|300](https://tcgplayer-cdn.tcgplayer.com/product/560387_in_1000x1000.jpg) | **Design:** B of 9<br>**Card #:** [Cufant 076/064](https://www.tcgplayer.com/product/560387)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Illustration Rare ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $10.99<br>**Market:** $14.88<br>**All printings:** [Cufant](../../by-pokemon/cufant.md) |
+| ![Dewgong 097/094\|300](https://tcgplayer-cdn.tcgplayer.com/product/662152_in_1000x1000.jpg) | **Design:** B of 19<br>**Card #:** [Dewgong 097/094](https://www.tcgplayer.com/product/662152)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.00<br>**Market:** $3.78<br>**All printings:** [Dewgong](../../by-pokemon/dewgong.md) |
 | ![Eevee 013/015\|300](https://tcgplayer-cdn.tcgplayer.com/product/253300_in_1000x1000.jpg) | **Design:** M of 86<br>**Card #:** [Eevee 013/015](https://www.tcgplayer.com/product/253300)<br>**Set:** McDonald's Promos 2024<br>**Rarity:** Promo<br>**Owned:** 1<br>**Market:** $0.26<br>**All printings:** [Eevee](../../by-pokemon/eevee.md) |
 | ![Eevee 050/064\|300](https://tcgplayer-cdn.tcgplayer.com/product/560361_in_1000x1000.jpg) | **Design:** A of 86<br>**Card #:** [Eevee 050/064](https://www.tcgplayer.com/product/560361)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Common ●<br>**Owned:** 1<br>**Market:** $0.29<br>**All printings:** [Eevee](../../by-pokemon/eevee.md) |
 | ![Eevee 052/072\|300](https://tcgplayer-cdn.tcgplayer.com/product/232528_in_1000x1000.jpg) | **Design:** AO of 86<br>**Card #:** [Eevee 052/072](https://www.tcgplayer.com/product/232528)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Owned:** 1<br>**Market:** $0.30<br>**All printings:** [Eevee](../../by-pokemon/eevee.md) |

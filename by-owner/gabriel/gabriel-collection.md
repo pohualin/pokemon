@@ -14,6 +14,7 @@
 | Cetitan | 1 | 1 of 8 | $0.20 | $0.47 |
 | Clamperl | 1 | 1 of 8 | $2.58 | $3.39 |
 | Crobat | 1 | 1 of 41 | $0.99 | $1.22 |
+| Delibird | 1 | 1 of 17 | $1.25 | $2.17 |
 | Dreepy | 1 | 1 of 8 | $1.99 | $4.50 |
 | Earthen Seal Stone | 1 | 1 of 1 | $0.01 | $0.25 |
 | Electrode | 1 | 1 of 47 | $0.10 | $0.28 |
@@ -33,6 +34,7 @@
 | Raboot | 1 | 1 of 8 | $4.91 | $7.45 |
 | Raticate | 2 | 2 of 30 | $3.75 | $5.00 |
 | Regidrago | 1 | 1 of 8 | $0.49 | $0.78 |
+| Rotom | 1 | 1 of 53 | $1.25 | $2.53 |
 | Scraggy | 1 | 1 of 21 | $0.75 | $0.87 |
 | Shaymin | 1 | 1 of 37 | $0.50 | $0.87 |
 | Slowbro | 1 | 1 of 28 | $2.99 | $3.83 |
@@ -44,9 +46,9 @@
 | Zamazenta | 1 | 1 of 20 | $0.60 | $0.77 |
 | Zapdos | 1 | 1 of 58 | $2.00 | $1.97 |
 | Zorua | 1 | 1 of 31 | $1.34 | $1.64 |
-| **Total** | **52** | **51 of 652** | **$79.82** | **$110.00** |
+| **Total** | **54** | **53 of 722** | **$82.32** | **$114.70** |
 
-Market value is a marketplace snapshot — catalogue 2026-12-25 for every card — not what was paid.
+Market value is a marketplace snapshot — catalogue 2026-12-25 for ordered rows; rows already in the file keep the value they had — not what was paid.
 
 **Paid** is the card price from the orders for the owned copies, before shipping and tax.
 
@@ -66,6 +68,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-25 for every card �
 | ![Cetitan ex 065/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632878_in_1000x1000.jpg) | **Design:** B of 8<br>**Card #:** [Cetitan ex 065/182](https://www.tcgplayer.com/product/632878)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.20<br>**Market:** $0.47<br>**All printings:** [Cetitan](../../by-pokemon/cetitan.md) |
 | ![Clamperl 195/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632995_in_1000x1000.jpg) | **Design:** A of 8<br>**Card #:** [Clamperl 195/182](https://www.tcgplayer.com/product/632995)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.58<br>**Market:** $3.39<br>**All printings:** [Clamperl](../../by-pokemon/clamperl.md) |
 | ![Crobat 093/086\|300](https://tcgplayer-cdn.tcgplayer.com/product/693471_in_1000x1000.jpg) | **Design:** D of 41<br>**Card #:** [Crobat 093/086](https://www.tcgplayer.com/product/693471)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.99<br>**Market:** $1.22<br>**All printings:** [Crobat](../../by-pokemon/crobat.md) |
+| ![Delibird 152/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C of 17<br>**Card #:** [Delibird 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.25<br>**Market:** $2.17<br>**All printings:** [Delibird](../../by-pokemon/delibird.md) |
 | ![Dreepy 247/217\|300](https://tcgplayer-cdn.tcgplayer.com/product/676059_in_1000x1000.jpg) | **Design:** C of 8<br>**Card #:** [Dreepy 247/217](https://www.tcgplayer.com/product/676059)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.99<br>**Market:** $4.50<br>**All printings:** [Dreepy](../../by-pokemon/dreepy.md) |
 | ![Earthen Seal Stone - 154/195\|300](https://tcgplayer-cdn.tcgplayer.com/product/451802_in_1000x1000.jpg) | **Design:** A of 1<br>**Card #:** [Earthen Seal Stone - 154/195](https://www.tcgplayer.com/product/451802)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.01<br>**Market:** $0.25<br>**All printings:** [Earthen Seal Stone](../../by-item/earthen-seal-stone.md) |
 | ![Electrode 046/185\|300](https://tcgplayer-cdn.tcgplayer.com/product/226437_in_1000x1000.jpg) | **Design:** L of 47<br>**Card #:** [Electrode 046/185](https://www.tcgplayer.com/product/226437)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Holo Rare ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.10<br>**Market:** $0.28<br>**All printings:** [Electrode](../../by-pokemon/electrode.md) |
@@ -94,6 +97,7 @@ Market value is a marketplace snapshot — catalogue 2026-12-25 for every card �
 | ![Raticate 099/088\|300](https://tcgplayer-cdn.tcgplayer.com/product/684439_in_1000x1000.jpg) | **Design:** A of 30<br>**Card #:** [Raticate 099/088](https://www.tcgplayer.com/product/684439)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.00<br>**Market:** $1.49<br>**All printings:** [Raticate](../../by-pokemon/raticate.md) |
 | ![Team Rocket's Raticate 202/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/633002_in_1000x1000.jpg) | **Design:** C of 30<br>**Card #:** [Team Rocket's Raticate 202/182](https://www.tcgplayer.com/product/633002)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.75<br>**Market:** $3.51<br>**All printings:** [Raticate](../../by-pokemon/raticate.md) |
 | ![Regidrago V - 2024 (Evan Pavelski) 135/195\|300](https://tcgplayer-cdn.tcgplayer.com/product/451788_in_1000x1000.jpg) | **Design:** B of 8<br>**Card #:** [Regidrago V - 2024 (Evan Pavelski) 135/195](https://www.tcgplayer.com/product/451788)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.49<br>**Market:** $0.78<br>**All printings:** [Regidrago](../../by-pokemon/regidrago.md) |
+| ![Rotom 197/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632997_in_1000x1000.jpg) | **Design:** J of 53<br>**Card #:** [Rotom 197/182](https://www.tcgplayer.com/product/632997)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.25<br>**Market:** $2.53<br>**All printings:** [Rotom](../../by-pokemon/rotom.md) |
 | ![Scraggy 140/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B of 21<br>**Card #:** [Scraggy 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.75<br>**Market:** $0.87<br>**All printings:** [Scraggy](../../by-pokemon/scraggy.md) |
 | ![Shaymin V - 013/172\|300](https://tcgplayer-cdn.tcgplayer.com/product/263608_in_1000x1000.jpg) | **Design:** I of 37<br>**Card #:** [Shaymin V - 013/172](https://www.tcgplayer.com/product/263608)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.87<br>**All printings:** [Shaymin](../../by-pokemon/shaymin.md) |
 | ![Slowbro 090/084\|300](https://tcgplayer-cdn.tcgplayer.com/product/704847_in_1000x1000.jpg) | **Design:** B of 28<br>**Card #:** [Slowbro 090/084](https://www.tcgplayer.com/product/704847)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.99<br>**Market:** $3.83<br>**All printings:** [Slowbro](../../by-pokemon/slowbro.md) |

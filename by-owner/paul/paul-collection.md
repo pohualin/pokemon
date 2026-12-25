@@ -19,8 +19,6 @@
 | Clive | 1 | 1 of 3 | $0.61 | $0.44 |
 | Crobat | 1 | 1 of 41 | $0.99 | $1.22 |
 | Crustle | 1 | 1 of 12 | $1.40 | $2.22 |
-| Delibird | 1 | 1 of 17 | $1.25 | $2.17 |
-| Dewgong | 1 | 1 of 19 | $2.00 | $3.78 |
 | Dhelmise | 1 | 1 of 18 | $1.18 | $1.51 |
 | Dialga | 1 | 1 of 49 | $0.50 | $0.75 |
 | Drapion | 1 | 1 of 19 | $0.67 | $0.96 |
@@ -53,7 +51,6 @@
 | Raticate | 1 | 1 of 30 | $1.03 | $1.49 |
 | Rosa's Encouragement | 1 | 1 of 3 | $0.99 | $3.51 |
 | Rose | 1 | 1 of 4 | $0.75 | $0.96 |
-| Rotom | 1 | 1 of 53 | $1.25 | $2.53 |
 | Sacred Charm | 1 | — | $0.50 | $0.50 |
 | Scraggy | 1 | 1 of 21 | $0.39 | $0.87 |
 | Shedinja | 1 | 1 of 11 | $1.70 | $2.81 |
@@ -76,7 +73,7 @@
 | Zamazenta | 1 | 1 of 20 | $2.29 | $2.83 |
 | Zapdos | 1 | 1 of 58 | $1.00 | $1.97 |
 | Zorua | 2 | 1 of 31 | $2.68 | $3.28 |
-| **Total** | **84** | **70 of 1359** | **$108.95** | **$169.97** |
+| **Total** | **81** | **67 of 1270** | **$104.45** | **$161.49** |
 
 Market value is a marketplace snapshot — 2026-12-25 for every card — not what was paid.
 
@@ -99,8 +96,6 @@ Cards from orders not yet marked received are tracked in [paul-in-transit.md](pa
 | ![Clive 227/091\|300](https://tcgplayer-cdn.tcgplayer.com/product/534743_in_1000x1000.jpg) | **Design:** B of 3<br>**Card #:** [Clive 227/091](https://www.tcgplayer.com/product/534743)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.61<br>**Market:** $0.44<br>**All printings:** [Clive](../../by-trainer/clive.md) |
 | ![Crobat 093/086\|300](https://tcgplayer-cdn.tcgplayer.com/product/693471_in_1000x1000.jpg) | **Design:** D of 41<br>**Card #:** [Crobat 093/086](https://www.tcgplayer.com/product/693471)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.99<br>**Market:** $1.22<br>**All printings:** [Crobat](../../by-pokemon/crobat.md) |
 | ![Crustle 186/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632986_in_1000x1000.jpg) | **Design:** D of 12<br>**Card #:** [Crustle 186/182](https://www.tcgplayer.com/product/632986)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.40<br>**Market:** $2.22<br>**All printings:** [Crustle](../../by-pokemon/crustle.md) |
-| ![Delibird 152/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C of 17<br>**Card #:** [Delibird 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.25<br>**Market:** $2.17<br>**All printings:** [Delibird](../../by-pokemon/delibird.md) |
-| ![Dewgong 097/094\|300](https://tcgplayer-cdn.tcgplayer.com/product/662152_in_1000x1000.jpg) | **Design:** B of 19<br>**Card #:** [Dewgong 097/094](https://www.tcgplayer.com/product/662152)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $2.00<br>**Market:** $3.78<br>**All printings:** [Dewgong](../../by-pokemon/dewgong.md) |
 | ![Dhelmise 091/084\|300](https://tcgplayer-cdn.tcgplayer.com/product/704848_in_1000x1000.jpg) | **Design:** B of 18<br>**Card #:** [Dhelmise 091/084](https://www.tcgplayer.com/product/704848)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.18<br>**Market:** $1.51<br>**All printings:** [Dhelmise](../../by-pokemon/dhelmise.md) |
 | ![Dialga ex 180\|300](https://tcgplayer-cdn.tcgplayer.com/product/619587_in_1000x1000.jpg) | **Design:** C of 49<br>**Card #:** [Dialga ex 180](https://www.tcgplayer.com/product/619587)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.75<br>**All printings:** [Dialga](../../by-pokemon/dialga.md) |
 | ![Drapion 097/088\|300](https://tcgplayer-cdn.tcgplayer.com/product/684434_in_1000x1000.jpg) | **Design:** A of 19<br>**Card #:** [Drapion 097/088](https://www.tcgplayer.com/product/684434)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.67<br>**Market:** $0.96<br>**All printings:** [Drapion](../../by-pokemon/drapion.md) |
@@ -136,7 +131,6 @@ Cards from orders not yet marked received are tracked in [paul-in-transit.md](pa
 | ![Raticate 099/088\|300](https://tcgplayer-cdn.tcgplayer.com/product/684439_in_1000x1000.jpg) | **Design:** A of 30<br>**Card #:** [Raticate 099/088](https://www.tcgplayer.com/product/684439)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.03<br>**Market:** $1.49<br>**All printings:** [Raticate](../../by-pokemon/raticate.md) |
 | ![Rosa's Encouragement 114/088\|300](https://tcgplayer-cdn.tcgplayer.com/product/684391_in_1000x1000.jpg) | **Design:** C of 3<br>**Card #:** [Rosa's Encouragement 114/088](https://www.tcgplayer.com/product/684391)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.99<br>**Market:** $3.51<br>**All printings:** [Rosa's Encouragement](../../by-trainer/rosa-encouragement.md) |
 | ![Rose (Full Art) 071/072\|300](https://tcgplayer-cdn.tcgplayer.com/product/232529_in_1000x1000.jpg) | **Design:** A of 4<br>**Card #:** [Rose (Full Art) 071/072](https://www.tcgplayer.com/product/232529)<br>**Set:** Shining Fates<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.75<br>**Market:** $0.96<br>**All printings:** [Rose](../../by-trainer/rose.md) |
-| ![Rotom 197/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632997_in_1000x1000.jpg) | **Design:** J of 53<br>**Card #:** [Rotom 197/182](https://www.tcgplayer.com/product/632997)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.25<br>**Market:** $2.53<br>**All printings:** [Rotom](../../by-pokemon/rotom.md) |
 | ![Sacred Charm 122/094\|300](https://tcgplayer-cdn.tcgplayer.com/product/662224_in_1000x1000.jpg) | **Design:** —<br>**Card #:** [Sacred Charm 122/094](https://www.tcgplayer.com/product/662224)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.50 |
 | ![Scraggy 140/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716225_in_1000x1000.jpg) | **Design:** B of 21<br>**Card #:** [Scraggy 140/128](https://www.tcgplayer.com/product/716225)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.39<br>**Market:** $0.87<br>**All printings:** [Scraggy](../../by-pokemon/scraggy.md) |
 | ![Shedinja 144/132\|300](https://tcgplayer-cdn.tcgplayer.com/product/654483_in_1000x1000.jpg) | **Design:** A of 11<br>**Card #:** [Shedinja 144/132](https://www.tcgplayer.com/product/654483)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.70<br>**Market:** $2.81<br>**All printings:** [Shedinja](../../by-pokemon/shedinja.md) |
