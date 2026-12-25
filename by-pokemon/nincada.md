@@ -4,11 +4,11 @@ English products: **11** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654355_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nincada 016/132](https://www.tcgplayer.com/product/654355)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654355_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nincada 016/132](https://www.tcgplayer.com/product/654355)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226376_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nincada 013/185](https://www.tcgplayer.com/product/226376)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/178830_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nincada 29/214](https://www.tcgplayer.com/product/178830)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/98045_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nincada 9/108](https://www.tcgplayer.com/product/98045)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.28 |

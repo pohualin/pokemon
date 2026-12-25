@@ -4,7 +4,7 @@ English products: **15** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -18,8 +18,8 @@ Unique designs: **14**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/117855_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Whismur 80/124](https://www.tcgplayer.com/product/117855)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/94651_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Whismur 83/119](https://www.tcgplayer.com/product/94651)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/90585_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Whismur 105/135](https://www.tcgplayer.com/product/90585)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.26 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90584_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Whismur 132](https://www.tcgplayer.com/product/90584)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $3.85 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90584_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Whismur 132](https://www.tcgplayer.com/product/90584)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $3.79 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90583_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Whismur 94/106](https://www.tcgplayer.com/product/90583)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90582_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Whismur 69/100](https://www.tcgplayer.com/product/90582)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90581_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Whismur 73/106](https://www.tcgplayer.com/product/90581)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.69 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90580_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Whismur 82/101](https://www.tcgplayer.com/product/90580)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.91 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90580_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Whismur 82/101](https://www.tcgplayer.com/product/90580)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.94 |

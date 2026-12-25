@@ -4,13 +4,13 @@ English products: **16** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth (Cosmos Holo) 161/193](https://www.tcgplayer.com/product/617570)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth 161/193](https://www.tcgplayer.com/product/497579)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590088_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vigoroth 146/191](https://www.tcgplayer.com/product/590088)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth (Cosmos Holo) 161/193](https://www.tcgplayer.com/product/617570)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/497579_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Vigoroth 161/193](https://www.tcgplayer.com/product/497579)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590088_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Vigoroth 146/191](https://www.tcgplayer.com/product/590088)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246859_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Vigoroth 130/203](https://www.tcgplayer.com/product/246859)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Vigoroth 169/236](https://www.tcgplayer.com/product/195169)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170943_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Vigoroth 114/168](https://www.tcgplayer.com/product/170943)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |

@@ -4,7 +4,7 @@ English products: **18** across **14** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -23,6 +23,6 @@ Unique designs: **18**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85939_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Grovyle 32/100](https://www.tcgplayer.com/product/85939)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85938_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Grovyle 28/106](https://www.tcgplayer.com/product/85938)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $2.11 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85937_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Grovyle 31/97](https://www.tcgplayer.com/product/85937)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $5.08 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85936_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Grovyle - 32/109](https://www.tcgplayer.com/product/85936)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $4.22 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85936_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Grovyle - 32/109](https://www.tcgplayer.com/product/85936)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $4.23 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85935_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Grovyle - 31/109](https://www.tcgplayer.com/product/85935)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.18 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85934_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Grovyle - 004 (e-League) [Winner]](https://www.tcgplayer.com/product/85934)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $149.50 |

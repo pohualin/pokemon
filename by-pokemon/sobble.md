@@ -4,11 +4,11 @@ English products: **15** across **11** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699878_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sobble - 054](https://www.tcgplayer.com/product/699878)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.74 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/699878_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sobble - 054](https://www.tcgplayer.com/product/699878)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $2.88 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/200311_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sobble (Library Exclusive) 055/202](https://www.tcgplayer.com/product/695479)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** — |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/200311_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sobble (055) 055/202](https://www.tcgplayer.com/product/208352)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/200311_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sobble - 055/202 (Premium Collection)](https://www.tcgplayer.com/product/200311)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.70 |
@@ -21,5 +21,5 @@ Unique designs: **9**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/200302_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sobble SWSH003](https://www.tcgplayer.com/product/231468)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.91 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/200302_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sobble - SWSH003](https://www.tcgplayer.com/product/200302)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $4.94 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/221754_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sobble - SWSH073](https://www.tcgplayer.com/product/221754)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $6.26 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208351_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sobble - 54/202 (Cosmos Holo) 054/202](https://www.tcgplayer.com/product/212996)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.69 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208351_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sobble - 54/202 (Cosmos Holo) 054/202](https://www.tcgplayer.com/product/212996)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $0.71 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208351_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sobble (054) 054/202](https://www.tcgplayer.com/product/208351)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.18 |

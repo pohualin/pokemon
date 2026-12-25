@@ -4,12 +4,12 @@ English products: **17** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Floatzel 058/182](https://www.tcgplayer.com/product/632871)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509774_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Floatzel 049/197](https://www.tcgplayer.com/product/509774)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Floatzel 058/182](https://www.tcgplayer.com/product/632871)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509774_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Floatzel 049/197](https://www.tcgplayer.com/product/509774)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487893_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Floatzel 047/198](https://www.tcgplayer.com/product/487893)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Floatzel 039/172](https://www.tcgplayer.com/product/263738)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232419_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Floatzel 023/072](https://www.tcgplayer.com/product/232419)<br>**Set:** Shining Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |

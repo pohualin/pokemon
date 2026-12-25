@@ -4,11 +4,11 @@ English products: **11** across **7** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chesnaught 007/086](https://www.tcgplayer.com/product/693460)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693460_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Chesnaught 007/086](https://www.tcgplayer.com/product/693460)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Chesnaught V (Full Art) 171/195](https://www.tcgplayer.com/product/451819)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.84 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451643_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Chesnaught V 015/195](https://www.tcgplayer.com/product/451643)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.57 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/141245_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Chesnaught - 14/146 (Cosmos Holo) 014/146](https://www.tcgplayer.com/product/141245)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.11 |

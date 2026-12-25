@@ -4,18 +4,18 @@ English products: **30** across **24** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Wobbuffet 082/182](https://www.tcgplayer.com/product/725084)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $22.50 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Wobbuffet 082/182](https://www.tcgplayer.com/product/632892)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet (Pokemon Center Exclusive) 203](https://www.tcgplayer.com/product/635468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $70.93 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet 203](https://www.tcgplayer.com/product/635467)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.35 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/113753_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wobbuffet - 2018 (Magnus Pedersen) RC11/RC32](https://www.tcgplayer.com/product/482032)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $7.82 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/113753_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wobbuffet RC11/RC32](https://www.tcgplayer.com/product/113753)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $6.07 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Wobbuffet 082/182](https://www.tcgplayer.com/product/632892)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet (Pokemon Center Exclusive) 203](https://www.tcgplayer.com/product/635468)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $70.76 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/635467_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Wobbuffet 203](https://www.tcgplayer.com/product/635467)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $3.31 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/113753_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wobbuffet - 2018 (Magnus Pedersen) RC11/RC32](https://www.tcgplayer.com/product/482032)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $7.80 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/113753_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Wobbuffet RC11/RC32](https://www.tcgplayer.com/product/113753)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $5.98 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wobbuffet - 2015 (Alejandro Ng-Guzman) 36/119](https://www.tcgplayer.com/product/481277)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $2.68 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wobbuffet 36/119](https://www.tcgplayer.com/product/94169)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.37 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94169_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Wobbuffet 36/119](https://www.tcgplayer.com/product/94169)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.41 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90613_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wobbuffet - 2005 (Curran Hill) 26/100](https://www.tcgplayer.com/product/477597)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.03 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90613_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wobbuffet - 2004 (Reed Weichler) 26/100](https://www.tcgplayer.com/product/477464)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $18.55 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90613_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Wobbuffet 26/100](https://www.tcgplayer.com/product/90613)<br>**Set:** EX Sandstorm<br>**Rarity:** Rare ★<br>**Market:** $1.69 |

@@ -6,14 +6,14 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lysandre - 2016 (Shintaro Ito) 78/98](https://www.tcgplayer.com/product/481773)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lysandre - 2016 (Shunto Sadahiro) 78/98](https://www.tcgplayer.com/product/481772)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lysandre - 2016 (Jesper Eriksen) 78/98](https://www.tcgplayer.com/product/481771)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lysandre 78/98](https://www.tcgplayer.com/product/101500)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101500_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lysandre 78/98](https://www.tcgplayer.com/product/101500)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/91227_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lysandre - 2015 (Rowan Stavenow) 90/106](https://www.tcgplayer.com/product/481223)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.65 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/91227_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lysandre - 2015 (Patrick Martinez) 90/106](https://www.tcgplayer.com/product/481222)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.65 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/91227_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lysandre - 2015 (Alejandro Ng-Guzman) 90/106](https://www.tcgplayer.com/product/481221)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |

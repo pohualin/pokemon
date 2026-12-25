@@ -4,11 +4,11 @@ English products: **21** across **20** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523874_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Plusle - 193/182](https://www.tcgplayer.com/product/523874)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.19 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523874_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Plusle - 193/182](https://www.tcgplayer.com/product/523874)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $37.82 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523673_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Plusle - 060/182](https://www.tcgplayer.com/product/523673)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle - 2006 (Hiroki Yano) 44/107](https://www.tcgplayer.com/product/477892)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $9.96 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88164_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Plusle 44/107](https://www.tcgplayer.com/product/88164)<br>**Set:** EX Deoxys<br>**Rarity:** Uncommon ◆<br>**Market:** $8.92 |

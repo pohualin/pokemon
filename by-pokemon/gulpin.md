@@ -4,14 +4,14 @@ English products: **11** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gulpin - 154/142](https://www.tcgplayer.com/product/567439)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.86 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567439_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gulpin - 154/142](https://www.tcgplayer.com/product/567439)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.71 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567317_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gulpin - 091/142](https://www.tcgplayer.com/product/567317)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170878_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gulpin 57/168](https://www.tcgplayer.com/product/170878)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.84 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/113754_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gulpin RC12/RC32](https://www.tcgplayer.com/product/113754)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $10.48 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/113754_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gulpin RC12/RC32](https://www.tcgplayer.com/product/113754)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $10.39 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/94235_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gulpin 37/119](https://www.tcgplayer.com/product/94235)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85979_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gulpin (66)](https://www.tcgplayer.com/product/85979)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.51 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/85978_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gulpin (40)](https://www.tcgplayer.com/product/85978)<br>**Set:** Arceus<br>**Rarity:** Uncommon ◆<br>**Market:** $2.90 |

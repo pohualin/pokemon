@@ -4,14 +4,14 @@ English products: **26** across **19** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/671742)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.38 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/632831)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.49 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633028_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanmega ex - 228/182](https://www.tcgplayer.com/product/633028)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.88 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633006_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanmega ex - 206/182](https://www.tcgplayer.com/product/633006)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.93 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/671742)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.37 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanmega ex - 003/182](https://www.tcgplayer.com/product/632831)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.50 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/633028_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanmega ex - 228/182](https://www.tcgplayer.com/product/633028)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $12.74 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633006_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanmega ex - 206/182](https://www.tcgplayer.com/product/633006)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.99 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/627724_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanmega - 187 (Cosmos Holo)](https://www.tcgplayer.com/product/627724)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.37 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/120997_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanmega BREAK - 2016 (Jesper Eriksen) 8/114](https://www.tcgplayer.com/product/481824)<br>**Set:** World Championship Decks<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $5.70 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/120997_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanmega BREAK 8/114](https://www.tcgplayer.com/product/120997)<br>**Set:** XY - Steam Siege<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.01 |

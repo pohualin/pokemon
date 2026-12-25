@@ -6,10 +6,10 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seeker - 2011 (Ross Cawthon) 88/102](https://www.tcgplayer.com/product/480492)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.80 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89046_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Seeker 88/102](https://www.tcgplayer.com/product/89046)<br>**Set:** Triumphant<br>**Rarity:** Uncommon ◆<br>**Market:** $8.04 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/213025_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seeker - 88/102 (League Promo) 088/102](https://www.tcgplayer.com/product/213025)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $121.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/213025_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Seeker - 88/102 (League Promo) 088/102](https://www.tcgplayer.com/product/213025)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $123.42 |

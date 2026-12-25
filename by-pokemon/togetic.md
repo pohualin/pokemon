@@ -4,19 +4,19 @@ English products: **18** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675893_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togetic (Energy Symbol Pattern) 081/217](https://www.tcgplayer.com/product/677055)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675893_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togetic (Love Ball) 081/217](https://www.tcgplayer.com/product/676915)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.26 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675893_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togetic 081/217](https://www.tcgplayer.com/product/675893)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675893_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togetic 081/217](https://www.tcgplayer.com/product/675893)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590080_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togetic 071/191](https://www.tcgplayer.com/product/590080)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Togetic 084/197](https://www.tcgplayer.com/product/509833)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/454225_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togetic - SWSH276](https://www.tcgplayer.com/product/454225)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.71 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509833_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Togetic 084/197](https://www.tcgplayer.com/product/509833)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/454225_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togetic - SWSH276](https://www.tcgplayer.com/product/454225)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.81 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272257_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Togetic 056/189](https://www.tcgplayer.com/product/272257)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189235_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Togetic 137/214](https://www.tcgplayer.com/product/189235)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $1.14 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98080_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Togetic 44/108](https://www.tcgplayer.com/product/98080)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189235_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Togetic 137/214](https://www.tcgplayer.com/product/189235)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $1.16 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98080_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Togetic 44/108](https://www.tcgplayer.com/product/98080)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89946_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Togetic (Delta Species) 11/101](https://www.tcgplayer.com/product/89946)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Holo Rare ★<br>**Market:** $42.88 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89945_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Togetic 103/135](https://www.tcgplayer.com/product/89945)<br>**Set:** Plasma Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.79 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89944_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Togetic 39/90](https://www.tcgplayer.com/product/89944)<br>**Set:** Undaunted<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |

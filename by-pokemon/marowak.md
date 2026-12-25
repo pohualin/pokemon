@@ -4,15 +4,15 @@ English products: **27** across **23** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/623484_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Alolan Marowak 057/159](https://www.tcgplayer.com/product/623484)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/567299_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marowak 073/142](https://www.tcgplayer.com/product/567299)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516674_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marowak 105/165](https://www.tcgplayer.com/product/516674)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.27 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516674_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marowak 105/165](https://www.tcgplayer.com/product/516674)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234246_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Marowak 070/163](https://www.tcgplayer.com/product/234246)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.25 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195003_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Marowak 75/236](https://www.tcgplayer.com/product/195003)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.45 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/195003_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Marowak 75/236](https://www.tcgplayer.com/product/195003)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.46 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189190_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Marowak 91/214](https://www.tcgplayer.com/product/189190)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/185987_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Alolan Marowak GX - SM187](https://www.tcgplayer.com/product/185987)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $24.93 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183842_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Alolan Marowak 64/181](https://www.tcgplayer.com/product/183842)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $1.40 |
@@ -34,4 +34,4 @@ Unique designs: **24**
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87225_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Marowak 054/147](https://www.tcgplayer.com/product/87225)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $14.83 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/84627_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Dark Marowak 7/109](https://www.tcgplayer.com/product/84627)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $200.16 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/45142_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Marowak 39/64](https://www.tcgplayer.com/product/45142)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $9.78 |
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/42515_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Marowak 052/130](https://www.tcgplayer.com/product/42515)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.79 |
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/42515_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Marowak 052/130](https://www.tcgplayer.com/product/42515)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $2.70 |

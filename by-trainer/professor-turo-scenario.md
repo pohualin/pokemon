@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -20,5 +20,5 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/658742_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Turo's Scenario - 171/182 177/182](https://www.tcgplayer.com/product/658742)<br>**Set:** Professor Program Promos<br>**Rarity:** Uncommon ◆<br>**Market:** $175.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Turo's Scenario (Poke Ball Pattern) 121/131](https://www.tcgplayer.com/product/610629)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/610476_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Professor Turo's Scenario 121/131](https://www.tcgplayer.com/product/610476)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523938_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Turo's Scenario - 257/182](https://www.tcgplayer.com/product/523938)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.29 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Professor Turo's Scenario - 240/182](https://www.tcgplayer.com/product/523921)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.05 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523938_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Professor Turo's Scenario - 257/182](https://www.tcgplayer.com/product/523938)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $4.28 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523921_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Professor Turo's Scenario - 240/182](https://www.tcgplayer.com/product/523921)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |

@@ -4,7 +4,7 @@ English products: **35** across **25** sets
 
 Unique designs: **30**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -13,17 +13,17 @@ Unique designs: **30**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523641_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kingdra (Cosmos Holo) 032/182](https://www.tcgplayer.com/product/617017)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $11.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523641_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kingdra 032/182](https://www.tcgplayer.com/product/523641)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/562019_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kingdra ex - 131](https://www.tcgplayer.com/product/562019)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $75.58 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560391_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kingdra ex - 080/064](https://www.tcgplayer.com/product/560391)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.90 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/560391_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kingdra ex - 080/064](https://www.tcgplayer.com/product/560391)<br>**Set:** SV: Shrouded Fable<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.92 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86448_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kingdra - 2011 (Gustavo Wada) 85/95](https://www.tcgplayer.com/product/480416)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $14.99 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/86448_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kingdra (Prime) 85/95](https://www.tcgplayer.com/product/86448)<br>**Set:** Unleashed<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $200.00 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283911_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kingdra - 037/196](https://www.tcgplayer.com/product/449536)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283911_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kingdra 037/196](https://www.tcgplayer.com/product/283911)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.28 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kingdra TG03/TG30](https://www.tcgplayer.com/product/272474)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.23 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283911_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kingdra 037/196](https://www.tcgplayer.com/product/283911)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Holo Rare ★<br>**Market:** $0.27 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kingdra TG03/TG30](https://www.tcgplayer.com/product/272474)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $11.08 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234161_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kingdra 033/163](https://www.tcgplayer.com/product/234161)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178693_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kingdra GX - SM155](https://www.tcgplayer.com/product/178693)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $17.18 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/178693_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Kingdra GX - SM155](https://www.tcgplayer.com/product/178693)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $17.17 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/175496_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Kingdra GX (Full Art) 66/70](https://www.tcgplayer.com/product/175496)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $13.45 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/175380_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Kingdra GX 18/70](https://www.tcgplayer.com/product/175380)<br>**Set:** Dragon Majesty<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.07 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/169761_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kingdra - 31/147 (SM Burning Shadows) 031/147](https://www.tcgplayer.com/product/169761)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.69 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/169761_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Kingdra - 31/147 (SM Burning Shadows) 031/147](https://www.tcgplayer.com/product/169761)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.68 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/138511_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Kingdra 31/147](https://www.tcgplayer.com/product/138511)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Holo Rare ★<br>**Market:** $0.74 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/117894_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Kingdra EX (Full Art) 122/124](https://www.tcgplayer.com/product/117894)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $23.94 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/117848_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Kingdra EX 73/124](https://www.tcgplayer.com/product/117848)<br>**Set:** XY - Fates Collide<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.96 |

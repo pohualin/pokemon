@@ -4,19 +4,19 @@ English products: **23** across **21** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togepi (Energy Symbol Pattern) 080/217](https://www.tcgplayer.com/product/677054)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.27 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togepi (Love Ball) 080/217](https://www.tcgplayer.com/product/676914)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.35 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togepi 080/217](https://www.tcgplayer.com/product/675892)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togepi 070/191](https://www.tcgplayer.com/product/590079)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togepi (Love Ball) 080/217](https://www.tcgplayer.com/product/676914)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.34 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675892_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Togepi 080/217](https://www.tcgplayer.com/product/675892)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/590079_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Togepi 070/191](https://www.tcgplayer.com/product/590079)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509825_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Togepi 083/197](https://www.tcgplayer.com/product/509825)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/275065_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Togepi - 9/12 009/012](https://www.tcgplayer.com/product/275065)<br>**Set:** McDonald's Promos 2016<br>**Rarity:** Promo<br>**Market:** $100.00 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272256_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Togepi 055/189](https://www.tcgplayer.com/product/272256)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226129_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Togepi & Cleffa & Igglybuff GX - 143a/236](https://www.tcgplayer.com/product/226129)<br>**Set:** Alternate Art Promos<br>**Rarity:** Promo<br>**Market:** $292.68 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/200353_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Togepi & Cleffa & Igglybuff GX 143/236](https://www.tcgplayer.com/product/200353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.12 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/200353_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Togepi & Cleffa & Igglybuff GX 143/236](https://www.tcgplayer.com/product/200353)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $57.32 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189234_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Togepi 136/214](https://www.tcgplayer.com/product/189234)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.71 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/98079_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Togepi 43/108](https://www.tcgplayer.com/product/98079)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.49 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89938_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Togepi (Delta Species) 41/101](https://www.tcgplayer.com/product/89938)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $8.35 |

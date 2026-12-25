@@ -4,14 +4,14 @@ English products: **11** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venipede (Poke Ball Pattern) 054/086](https://www.tcgplayer.com/product/642748)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.42 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venipede (Master Ball Pattern) 054/086](https://www.tcgplayer.com/product/642675)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.95 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venipede (Master Ball Pattern) 054/086](https://www.tcgplayer.com/product/642675)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.92 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642506_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Venipede 054/086](https://www.tcgplayer.com/product/642506)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642587_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Venipede - 132/086](https://www.tcgplayer.com/product/642587)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.82 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642587_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Venipede - 132/086](https://www.tcgplayer.com/product/642587)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.80 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550159_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Venipede 115/167](https://www.tcgplayer.com/product/550159)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241780_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Venipede 105/198](https://www.tcgplayer.com/product/241780)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/138538_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Venipede 56/147](https://www.tcgplayer.com/product/138538)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.15 |

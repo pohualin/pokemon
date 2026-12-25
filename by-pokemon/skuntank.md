@@ -4,14 +4,14 @@ English products: **14** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693544_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skuntank 054/086](https://www.tcgplayer.com/product/693544)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.08 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skuntank G - 2009 (Tsubasa Nakamura) 94/127](https://www.tcgplayer.com/product/479953)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skuntank G - 2009 (Tsubasa Nakamura) 94/127](https://www.tcgplayer.com/product/479953)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89284_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skuntank G 94/127](https://www.tcgplayer.com/product/89284)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.48 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451829_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skuntank V (Alternate Full Art) 181/195](https://www.tcgplayer.com/product/451829)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.29 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451829_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skuntank V (Alternate Full Art) 181/195](https://www.tcgplayer.com/product/451829)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.31 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/451828_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skuntank V (Full Art) 180/195](https://www.tcgplayer.com/product/451828)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451762_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Skuntank V 108/195](https://www.tcgplayer.com/product/451762)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.56 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213207_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Skuntank 115/192](https://www.tcgplayer.com/product/213207)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |

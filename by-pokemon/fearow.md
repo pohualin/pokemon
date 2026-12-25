@@ -4,7 +4,7 @@ English products: **20** across **19** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -17,7 +17,7 @@ Unique designs: **19**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/126970_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Fearow 98/149](https://www.tcgplayer.com/product/126970)<br>**Set:** SM Base Set<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/108594_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Fearow XY57](https://www.tcgplayer.com/product/108594)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $83.92 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/98102_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Fearow 66/108](https://www.tcgplayer.com/product/98102)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94647_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Fearow 79/119](https://www.tcgplayer.com/product/94647)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/94647_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Fearow 79/119](https://www.tcgplayer.com/product/94647)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86854_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Lt. Surge's Fearow 007/132](https://www.tcgplayer.com/product/86854)<br>**Set:** Gym Heroes<br>**Rarity:** Holo Rare ★<br>**Market:** $200.00 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85399_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Fearow 15/95](https://www.tcgplayer.com/product/85399)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $0.78 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/85398_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Fearow 36/100](https://www.tcgplayer.com/product/85398)<br>**Set:** Majestic Dawn<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |
@@ -26,5 +26,5 @@ Unique designs: **19**
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85395_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Fearow 042/110](https://www.tcgplayer.com/product/85395)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $1.89 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85394_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Fearow 37/100](https://www.tcgplayer.com/product/85394)<br>**Set:** EX Sandstorm<br>**Rarity:** Uncommon ◆<br>**Market:** $3.90 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85392_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Fearow (11) 011/165](https://www.tcgplayer.com/product/85392)<br>**Set:** Expedition<br>**Rarity:** Holo Rare ★<br>**Market:** $74.73 |
-| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/45139_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Fearow 36/64](https://www.tcgplayer.com/product/45139)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.12 |
+| ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/45139_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Fearow 36/64](https://www.tcgplayer.com/product/45139)<br>**Set:** Jungle<br>**Rarity:** Uncommon ◆<br>**Market:** $5.08 |
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/42481_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Fearow 041/130](https://www.tcgplayer.com/product/42481)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $1.33 |

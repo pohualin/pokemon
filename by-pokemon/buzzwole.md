@@ -4,13 +4,13 @@ English products: **19** across **9** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/149080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buzzwole GX 57/111](https://www.tcgplayer.com/product/716193)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.55 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/149080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buzzwole GX 57/111](https://www.tcgplayer.com/product/716193)<br>**Set:** ME: 30th Celebration Classic Collection<br>**Rarity:** Classic Collection<br>**Market:** $1.59 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/149080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buzzwole GX - 2018 (Naohito Inoue) 57/111](https://www.tcgplayer.com/product/481941)<br>**Set:** World Championship Decks<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.76 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/149080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buzzwole GX 57/111](https://www.tcgplayer.com/product/149080)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.43 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/149080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buzzwole GX 57/111](https://www.tcgplayer.com/product/149080)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.32 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/165731_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Buzzwole - 2018 (Magnus Pedersen) 77/131](https://www.tcgplayer.com/product/481940)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $3.29 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/165731_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Buzzwole - 2018 (Naohito Inoue) 77/131](https://www.tcgplayer.com/product/481939)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/165731_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Buzzwole 77/131](https://www.tcgplayer.com/product/165731)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $3.50 |
@@ -26,4 +26,4 @@ Unique designs: **14**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/169142_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Buzzwole - 77/131 (Pokemon League) 077/131](https://www.tcgplayer.com/product/169142)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $2.08 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/149384_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Buzzwole GX - SM69](https://www.tcgplayer.com/product/149384)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $7.51 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/149133_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Buzzwole GX (Secret) 115/111](https://www.tcgplayer.com/product/149133)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $16.22 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/149132_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Buzzwole GX (Full Art) 104/111](https://www.tcgplayer.com/product/149132)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.61 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/149132_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Buzzwole GX (Full Art) 104/111](https://www.tcgplayer.com/product/149132)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $8.57 |

@@ -4,14 +4,14 @@ English products: **12** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Duosion (Poke Ball Pattern) 038/086](https://www.tcgplayer.com/product/642734)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.56 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Duosion (Master Ball Pattern) 038/086](https://www.tcgplayer.com/product/642661)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $13.11 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Duosion 038/086](https://www.tcgplayer.com/product/642490)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642573_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Duosion - 119/086](https://www.tcgplayer.com/product/642573)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.89 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642573_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Duosion - 119/086](https://www.tcgplayer.com/product/642573)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $10.84 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542815_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Duosion 071/162](https://www.tcgplayer.com/product/542815)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Duosion - 2011 (Ross Cawthon) 56/114](https://www.tcgplayer.com/product/480378)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.63 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85016_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Duosion 56/114](https://www.tcgplayer.com/product/85016)<br>**Set:** Black and White<br>**Rarity:** Uncommon ◆<br>**Market:** $0.57 |

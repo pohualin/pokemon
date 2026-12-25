@@ -4,7 +4,7 @@ English products: **14** across **7** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -17,8 +17,8 @@ Unique designs: **9**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/537973_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Quaquaval ex - 084](https://www.tcgplayer.com/product/537973)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.16 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487751_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quaquaval - 005 (Prerelease) [Staff]](https://www.tcgplayer.com/product/522650)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $42.04 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487751_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Quaquaval - 005 (Prerelease)](https://www.tcgplayer.com/product/487751)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.27 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/513874_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Quaquaval ex - 035](https://www.tcgplayer.com/product/513874)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.63 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497694_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quaquaval ex - 273/193](https://www.tcgplayer.com/product/497694)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.32 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497679_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quaquaval ex - 260/193](https://www.tcgplayer.com/product/497679)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.73 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/513874_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Quaquaval ex - 035](https://www.tcgplayer.com/product/513874)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.65 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/497694_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Quaquaval ex - 273/193](https://www.tcgplayer.com/product/497694)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $7.09 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/497679_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Quaquaval ex - 260/193](https://www.tcgplayer.com/product/497679)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $14.50 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/497641_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Quaquaval ex - 235/193](https://www.tcgplayer.com/product/497641)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.83 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/497463_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Quaquaval ex - 052/193](https://www.tcgplayer.com/product/497463)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |

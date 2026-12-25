@@ -6,11 +6,11 @@ Unique designs: **5**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527907_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill (CLB) 018/034](https://www.tcgplayer.com/product/528014)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527907_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill (CLB) 018/034](https://www.tcgplayer.com/product/528014)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.27 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527907_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill (CLC) 018/034](https://www.tcgplayer.com/product/527954)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/527907_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Bill (CLV) 018/034](https://www.tcgplayer.com/product/527907)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $0.26 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/83836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Bill 108/110](https://www.tcgplayer.com/product/83836)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $1.12 |

@@ -4,20 +4,20 @@ English products: **32** across **25** sets
 
 Unique designs: **28**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727587_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electivire 108/103](https://www.tcgplayer.com/product/727587)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727587_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Electivire 108/103](https://www.tcgplayer.com/product/727587)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/726521_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Electivire - 031/103](https://www.tcgplayer.com/product/726521)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electivire ex - 212/182](https://www.tcgplayer.com/product/633012)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.06 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632882_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electivire ex - 069/182](https://www.tcgplayer.com/product/632882)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.48 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567273_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electivire 047/142](https://www.tcgplayer.com/product/567273)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/633012_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Electivire ex - 212/182](https://www.tcgplayer.com/product/633012)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/632882_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Electivire ex - 069/182](https://www.tcgplayer.com/product/632882)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.51 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/567273_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Electivire 047/142](https://www.tcgplayer.com/product/567273)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/542798_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Electivire 054/162](https://www.tcgplayer.com/product/542798)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/209564_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Electivire - 3/130 (Regional Championships) [Staff] 003/130](https://www.tcgplayer.com/product/532633)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $299.99 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/209564_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Electivire - 3/130 (Regional Championships) 003/130](https://www.tcgplayer.com/product/209564)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $49.00 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478025_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Electivire GG08/GG70](https://www.tcgplayer.com/product/478025)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.45 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263751_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Electivire 047/172](https://www.tcgplayer.com/product/263751)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478025_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Electivire GG08/GG70](https://www.tcgplayer.com/product/478025)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.50 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/263751_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Electivire 047/172](https://www.tcgplayer.com/product/263751)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/234195_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Electivire 045/163](https://www.tcgplayer.com/product/234195)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85123_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Electivire - 20/102 (Prerelease) [Staff]](https://www.tcgplayer.com/product/224196)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $164.33 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/85123_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Electivire - 20/102 (Prerelease)](https://www.tcgplayer.com/product/224195)<br>**Set:** HGSS Promos<br>**Rarity:** Promo<br>**Market:** $57.62 |

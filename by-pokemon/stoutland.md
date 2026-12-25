@@ -4,20 +4,20 @@ English products: **16** across **11** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland (Poke Ball Pattern) 076/086](https://www.tcgplayer.com/product/642430)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.54 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland (Master Ball Pattern) 076/086](https://www.tcgplayer.com/product/642358)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $12.59 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland 076/086](https://www.tcgplayer.com/product/642189)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642270_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stoutland - 156/086](https://www.tcgplayer.com/product/642270)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland (Master Ball Pattern) 076/086](https://www.tcgplayer.com/product/642358)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $12.48 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642189_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Stoutland 076/086](https://www.tcgplayer.com/product/642189)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642270_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Stoutland - 156/086](https://www.tcgplayer.com/product/642270)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509713_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Stoutland 172/197](https://www.tcgplayer.com/product/509713)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478151_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stoutland V 116/159](https://www.tcgplayer.com/product/478151)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.71 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/478151_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Stoutland V 116/159](https://www.tcgplayer.com/product/478151)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246872_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Stoutland 135/203](https://www.tcgplayer.com/product/246872)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234159_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Stoutland V 117/163](https://www.tcgplayer.com/product/234159)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.74 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234159_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Stoutland V 117/163](https://www.tcgplayer.com/product/234159)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234065_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Stoutland V (Full Art) 157/163](https://www.tcgplayer.com/product/234065)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.28 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201359_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Stoutland (Secret) 248/236](https://www.tcgplayer.com/product/201359)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.56 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/201359_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Stoutland (Secret) 248/236](https://www.tcgplayer.com/product/201359)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $9.43 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201298_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Stoutland 176/236](https://www.tcgplayer.com/product/201298)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $0.49 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/126977_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Stoutland 105/149](https://www.tcgplayer.com/product/126977)<br>**Set:** SM Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.22 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89573_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Stoutland 110/146](https://www.tcgplayer.com/product/89573)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $0.52 |

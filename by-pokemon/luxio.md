@@ -4,17 +4,17 @@ English products: **29** across **22** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684410_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Luxio 027/088](https://www.tcgplayer.com/product/684410)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550111_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luxio 067/167](https://www.tcgplayer.com/product/550111)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxio 136/091](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.79 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550111_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Luxio 067/167](https://www.tcgplayer.com/product/550111)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Luxio 136/091](https://www.tcgplayer.com/product/534529)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $7.85 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497481_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Luxio 070/193](https://www.tcgplayer.com/product/497481)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/478146_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Luxio (42) 042/159](https://www.tcgplayer.com/product/478146)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478145_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Luxio (41) 041/159](https://www.tcgplayer.com/product/478145)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio - 092/264 (#53 Pikachu Stamped)](https://www.tcgplayer.com/product/268209)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.20 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio - 092/264 (#53 Pikachu Stamped)](https://www.tcgplayer.com/product/268209)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio - 092/264 (#37 Pikachu Stamped)](https://www.tcgplayer.com/product/268208)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.14 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio - 092/264 (#14 Pikachu Stamped)](https://www.tcgplayer.com/product/268207)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $1.36 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Luxio 092/264](https://www.tcgplayer.com/product/253248)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |

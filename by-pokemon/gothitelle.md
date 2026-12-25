@@ -4,15 +4,15 @@ English products: **13** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/647306_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothitelle - 211](https://www.tcgplayer.com/product/647306)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.04 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/647306_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gothitelle - 211](https://www.tcgplayer.com/product/647306)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $2.03 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothitelle (Poke Ball Pattern) 043/086](https://www.tcgplayer.com/product/642398)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.56 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothitelle (Master Ball Pattern) 043/086](https://www.tcgplayer.com/product/642326)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $12.63 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gothitelle 043/086](https://www.tcgplayer.com/product/642155)<br>**Set:** SV: White Flare<br>**Rarity:** Rare ★<br>**Market:** $0.18 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497507_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gothitelle 092/193](https://www.tcgplayer.com/product/497507)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/497507_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gothitelle 092/193](https://www.tcgplayer.com/product/497507)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85851_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gothitelle - 2013 (Ian Whiton) 47/98](https://www.tcgplayer.com/product/480698)<br>**Set:** World Championship Decks<br>**Rarity:** Holo Rare ★<br>**Market:** $2.99 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85851_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gothitelle (47)](https://www.tcgplayer.com/product/85851)<br>**Set:** Emerging Powers<br>**Rarity:** Holo Rare ★<br>**Market:** $2.26 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/219454_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gothitelle 075/189](https://www.tcgplayer.com/product/219454)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Rare ★<br>**Market:** $0.23 |

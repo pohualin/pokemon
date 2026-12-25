@@ -4,11 +4,11 @@ English products: **15** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Panpour (Poke Ball Pattern) 017/086](https://www.tcgplayer.com/product/642714)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.27 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Panpour (Poke Ball Pattern) 017/086](https://www.tcgplayer.com/product/642714)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Panpour (Master Ball Pattern) 017/086](https://www.tcgplayer.com/product/642642)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.59 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642469_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Panpour 017/086](https://www.tcgplayer.com/product/642469)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642554_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Panpour - 101/086](https://www.tcgplayer.com/product/642554)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $9.69 |

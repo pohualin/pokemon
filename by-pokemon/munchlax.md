@@ -4,7 +4,7 @@ English products: **6** across **5** sets
 
 Unique designs: **6**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -13,4 +13,4 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87640_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Munchlax (70)](https://www.tcgplayer.com/product/87640)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $11.42 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/87639_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Munchlax (69)](https://www.tcgplayer.com/product/87639)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $12.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87638_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Munchlax 68/100](https://www.tcgplayer.com/product/87638)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $15.66 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87637_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Munchlax 33/130](https://www.tcgplayer.com/product/87637)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $22.25 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87637_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Munchlax 33/130](https://www.tcgplayer.com/product/87637)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $23.14 |

@@ -4,11 +4,11 @@ English products: **11** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/509801_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whiscash 109/197](https://www.tcgplayer.com/product/509801)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/509801_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Whiscash 109/197](https://www.tcgplayer.com/product/509801)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272236_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Whiscash 036/189](https://www.tcgplayer.com/product/272236)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/213188_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Whiscash 100/192](https://www.tcgplayer.com/product/213188)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/130981_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Whiscash 71/145](https://www.tcgplayer.com/product/130981)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Rare ★<br>**Market:** $0.34 |

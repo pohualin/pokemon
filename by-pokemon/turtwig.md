@@ -4,15 +4,15 @@ English products: **23** across **21** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684464_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Turtwig - 040](https://www.tcgplayer.com/product/684464)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $6.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542760_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Turtwig 010/162](https://www.tcgplayer.com/product/542760)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478059_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Turtwig GG31/GG70](https://www.tcgplayer.com/product/478059)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.08 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684464_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Turtwig - 040](https://www.tcgplayer.com/product/684464)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.43 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542760_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Turtwig 010/162](https://www.tcgplayer.com/product/542760)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/478059_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Turtwig GG31/GG70](https://www.tcgplayer.com/product/478059)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $9.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263589_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Turtwig 006/172](https://www.tcgplayer.com/product/263589)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232319_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Turtwig - 4/25 004/025](https://www.tcgplayer.com/product/232319)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.48 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/232319_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Turtwig - 4/25 004/025](https://www.tcgplayer.com/product/232319)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.49 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90071_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Turtwig 103/130](https://www.tcgplayer.com/product/231474)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.78 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90071_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Turtwig - 103/130 (Cosmos Holofoil)](https://www.tcgplayer.com/product/177130)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $40.12 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/90071_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Turtwig 103/130](https://www.tcgplayer.com/product/90071)<br>**Set:** Diamond and Pearl<br>**Rarity:** Common ●<br>**Market:** $0.76 |

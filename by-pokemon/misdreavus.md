@@ -4,20 +4,20 @@ English products: **25** across **22** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675897_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misdreavus - 085/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677058)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675897_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misdreavus - 085/217 (Dusk Ball)](https://www.tcgplayer.com/product/676918)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675897_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Misdreavus - 085/217](https://www.tcgplayer.com/product/675897)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676045_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misdreavus - 233/217](https://www.tcgplayer.com/product/676045)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.97 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676045_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Misdreavus - 233/217](https://www.tcgplayer.com/product/676045)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.80 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/662198_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Misdreavus 035/094](https://www.tcgplayer.com/product/662198)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497501_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Misdreavus 087/193](https://www.tcgplayer.com/product/497501)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451717_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Misdreavus 063/195](https://www.tcgplayer.com/product/451717)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272259_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Misdreavus 058/189](https://www.tcgplayer.com/product/283820)<br>**Set:** Trick or Trade BOOster Bundle<br>**Rarity:** Promo<br>**Market:** $0.16 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272259_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Misdreavus 058/189](https://www.tcgplayer.com/product/272259)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.15 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189177_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Misdreavus 77/214](https://www.tcgplayer.com/product/189177)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272259_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Misdreavus 058/189](https://www.tcgplayer.com/product/272259)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/189177_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Misdreavus 77/214](https://www.tcgplayer.com/product/189177)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149062_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Misdreavus 39/111](https://www.tcgplayer.com/product/149062)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/107184_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Misdreavus 65/162](https://www.tcgplayer.com/product/107184)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87513_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Misdreavus 57/113](https://www.tcgplayer.com/product/87513)<br>**Set:** Legendary Treasures<br>**Rarity:** Common ●<br>**Market:** $0.63 |

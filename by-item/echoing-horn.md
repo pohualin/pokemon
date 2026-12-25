@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -14,4 +14,4 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241828_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Echoing Horn - 2022 (Andre Chiasson) 136/198](https://www.tcgplayer.com/product/485086)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241828_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Echoing Horn - 136/198](https://www.tcgplayer.com/product/476111)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/241828_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Echoing Horn 136/198](https://www.tcgplayer.com/product/241828)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241829_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Echoing Horn (Secret) 225/198](https://www.tcgplayer.com/product/241829)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.05 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241829_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Echoing Horn (Secret) 225/198](https://www.tcgplayer.com/product/241829)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $2.04 |

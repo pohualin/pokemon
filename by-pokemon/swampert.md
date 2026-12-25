@@ -4,7 +4,7 @@ English products: **21** across **13** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -15,7 +15,7 @@ Unique designs: **19**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253205_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swampert 064/264](https://www.tcgplayer.com/product/253205)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.41 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/177124_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swampert - 27/100 (EX Crystal Guardians) 027/100](https://www.tcgplayer.com/product/177124)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $48.73 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/173063_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swampert - 35/168 (SM Celestial Storm) 035/168](https://www.tcgplayer.com/product/173063)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $18.85 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swampert 35/168](https://www.tcgplayer.com/product/170852)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $1.44 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swampert 35/168](https://www.tcgplayer.com/product/170852)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $1.42 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/125075_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Swampert - 12/147 (DPPt Supreme Victors) 012/147](https://www.tcgplayer.com/product/125075)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $8.68 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/108617_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [M Swampert EX XY87](https://www.tcgplayer.com/product/108617)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $70.82 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/100511_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swampert EX - XY55](https://www.tcgplayer.com/product/100511)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $10.24 |

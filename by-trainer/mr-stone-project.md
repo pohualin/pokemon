@@ -6,10 +6,10 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87602_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mr. Stone's Project 77/101](https://www.tcgplayer.com/product/87602)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Uncommon ◆<br>**Market:** $2.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87601_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mr. Stone's Project 88/110](https://www.tcgplayer.com/product/87601)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $1.20 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87600_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mr. Stone's Project 79/106](https://www.tcgplayer.com/product/87600)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $5.39 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87601_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mr. Stone's Project 88/110](https://www.tcgplayer.com/product/87601)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Uncommon ◆<br>**Market:** $1.21 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/87600_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mr. Stone's Project 79/106](https://www.tcgplayer.com/product/87600)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $4.06 |

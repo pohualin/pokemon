@@ -4,13 +4,13 @@ English products: **18** across **14** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542658_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torterra ex - 012/162](https://www.tcgplayer.com/product/596428)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.81 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542658_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torterra ex - 012/162](https://www.tcgplayer.com/product/542658)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.94 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542906_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Torterra ex - 185/162](https://www.tcgplayer.com/product/542906)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/542658_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torterra ex - 012/162](https://www.tcgplayer.com/product/542658)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.91 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542906_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Torterra ex - 185/162](https://www.tcgplayer.com/product/542906)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.28 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torterra - 008/172](https://www.tcgplayer.com/product/489328)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $2.05 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torterra - 008/172](https://www.tcgplayer.com/product/264822)<br>**Set:** Deck Exclusives<br>**Rarity:** Promo<br>**Market:** $0.34 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263597_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torterra 008/172](https://www.tcgplayer.com/product/263597)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.37 |
@@ -25,4 +25,4 @@ Unique designs: **15**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89986_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Torterra 39/127](https://www.tcgplayer.com/product/89986)<br>**Set:** Platinum<br>**Rarity:** Rare ★<br>**Market:** $3.96 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89985_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Torterra 11/100](https://www.tcgplayer.com/product/89985)<br>**Set:** Stormfront<br>**Rarity:** Holo Rare ★<br>**Market:** $23.86 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89984_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Torterra 30/100](https://www.tcgplayer.com/product/89984)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $2.68 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89983_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Torterra 17/130](https://www.tcgplayer.com/product/89983)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $28.43 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89983_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Torterra 17/130](https://www.tcgplayer.com/product/89983)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $33.55 |

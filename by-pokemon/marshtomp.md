@@ -4,11 +4,11 @@ English products: **14** across **12** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshtomp - 2004 (Reed Weichler) 40/109](https://www.tcgplayer.com/product/477403)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.07 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshtomp - 2004 (Reed Weichler) 40/109](https://www.tcgplayer.com/product/477403)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $3.03 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87232_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Marshtomp - 40/109](https://www.tcgplayer.com/product/87232)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $2.07 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/253201_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Marshtomp 063/264](https://www.tcgplayer.com/product/253201)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/170851_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Marshtomp 34/168](https://www.tcgplayer.com/product/170851)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.52 |
@@ -19,6 +19,6 @@ Unique designs: **13**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87237_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Marshtomp - 024/100](https://www.tcgplayer.com/product/87237)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Rare ★<br>**Market:** $4.41 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87236_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Marshtomp 015/017](https://www.tcgplayer.com/product/87236)<br>**Set:** POP Series 3<br>**Rarity:** Common ●<br>**Market:** $10.76 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87235_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Marshtomp 36/106](https://www.tcgplayer.com/product/87235)<br>**Set:** EX Emerald<br>**Rarity:** Uncommon ◆<br>**Market:** $1.99 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87234_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marshtomp 36/97](https://www.tcgplayer.com/product/87234)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $3.08 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87234_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Marshtomp 36/97](https://www.tcgplayer.com/product/87234)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $3.02 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87233_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Marshtomp - 41/109](https://www.tcgplayer.com/product/87233)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Uncommon ◆<br>**Market:** $5.68 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87231_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Marshtomp - 011 (e-League) [Winner]](https://www.tcgplayer.com/product/87231)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $314.15 |

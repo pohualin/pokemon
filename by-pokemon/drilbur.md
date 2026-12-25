@@ -4,7 +4,7 @@ English products: **20** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -14,11 +14,11 @@ Unique designs: **17**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642497_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drilbur (Poke Ball Pattern) 045/086](https://www.tcgplayer.com/product/642740)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642497_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drilbur (Master Ball Pattern) 045/086](https://www.tcgplayer.com/product/642667)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $2.43 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642497_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Drilbur 045/086](https://www.tcgplayer.com/product/642497)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.07 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642579_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drilbur - 124/086](https://www.tcgplayer.com/product/642579)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.36 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589926_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drilbur 108/191](https://www.tcgplayer.com/product/589926)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642579_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Drilbur - 124/086](https://www.tcgplayer.com/product/642579)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.24 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/589926_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Drilbur 108/191](https://www.tcgplayer.com/product/589926)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/509808_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drilbur 111/197](https://www.tcgplayer.com/product/509808)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/253361_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Drilbur 147/264](https://www.tcgplayer.com/product/253361)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226527_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drilbur 091/185](https://www.tcgplayer.com/product/226527)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/226527_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drilbur 091/185](https://www.tcgplayer.com/product/226527)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/201146_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drilbur 114/236](https://www.tcgplayer.com/product/201146)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/195073_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Drilbur 118/236](https://www.tcgplayer.com/product/195073)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98690_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Drilbur (#25) 25/30](https://www.tcgplayer.com/product/98690)<br>**Set:** BW Trainer Kit: Excadrill & Zoroark<br>**Rarity:** Common ●<br>**Market:** $0.20 |

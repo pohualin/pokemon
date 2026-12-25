@@ -4,15 +4,15 @@ English products: **19** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567302_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rhyperior - 76/142 (Cosmos Holo) 076/142](https://www.tcgplayer.com/product/625324)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $4.22 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/567302_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rhyperior 076/142](https://www.tcgplayer.com/product/567302)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Rare ★<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283979_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Rhyperior 091/196](https://www.tcgplayer.com/product/283979)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.13 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rhyperior V 095/189](https://www.tcgplayer.com/product/219488)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219302_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rhyperior V (Full Art) 181/189](https://www.tcgplayer.com/product/219302)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.02 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219488_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Rhyperior V 095/189](https://www.tcgplayer.com/product/219488)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.72 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/219302_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rhyperior V (Full Art) 181/189](https://www.tcgplayer.com/product/219302)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.01 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208408_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Rhyperior 099/202](https://www.tcgplayer.com/product/208408)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.30 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189194_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Rhyperior 95/214](https://www.tcgplayer.com/product/189194)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/173115_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Rhyperior - 62/146 (Cosmos Holo) 062/146](https://www.tcgplayer.com/product/173115)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $2.05 |

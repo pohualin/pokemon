@@ -4,13 +4,13 @@ English products: **16** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662181_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mamoswine 025/094](https://www.tcgplayer.com/product/662181)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623506_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mamoswine ex - 079/159](https://www.tcgplayer.com/product/648692)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623506_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mamoswine ex - 079/159](https://www.tcgplayer.com/product/623506)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.58 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662181_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mamoswine 025/094](https://www.tcgplayer.com/product/662181)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623506_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mamoswine ex - 079/159](https://www.tcgplayer.com/product/648692)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $1.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/623506_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mamoswine ex - 079/159](https://www.tcgplayer.com/product/623506)<br>**Set:** SV09: Journey Together<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.56 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623601_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mamoswine ex - 174/159](https://www.tcgplayer.com/product/623601)<br>**Set:** SV09: Journey Together<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.84 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/484950_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mamoswine (Japanese 11th Movie Commemoration Set) 006/009](https://www.tcgplayer.com/product/484950)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $35.00 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272233_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mamoswine 033/189](https://www.tcgplayer.com/product/272233)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.23 |

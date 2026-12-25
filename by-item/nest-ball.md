@@ -6,11 +6,11 @@ Unique designs: **6**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 (Cosmos Holo)](https://www.tcgplayer.com/product/703878)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.66 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 (Cosmos Holo)](https://www.tcgplayer.com/product/703878)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.67 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 - 2024 (Jesse Parker)](https://www.tcgplayer.com/product/637573)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.47 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 - 2024 (Evan Pavelski)](https://www.tcgplayer.com/product/637567)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.39 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198 - 2024 (Sakuya O.)](https://www.tcgplayer.com/product/637560)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.94 |
@@ -23,7 +23,7 @@ Unique designs: **6**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - Darkrai Deck 181/198](https://www.tcgplayer.com/product/556849)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 2023 (Shao Tong Yen) 181/198](https://www.tcgplayer.com/product/542088)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198](https://www.tcgplayer.com/product/515500)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198](https://www.tcgplayer.com/product/488087)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.33 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nest Ball - 181/198](https://www.tcgplayer.com/product/488087)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/689034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nest Ball - 2025 (Yuya Okita)](https://www.tcgplayer.com/product/690474)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.83 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/689034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nest Ball - 2025 (Liao Fu Guan)](https://www.tcgplayer.com/product/690273)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.50 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/689034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nest Ball - 2025 (Riley McKay)](https://www.tcgplayer.com/product/689034)<br>**Set:** World Championship Decks<br>**Rarity:** None<br>**Market:** $0.19 |
@@ -32,6 +32,6 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/534446_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nest Ball 084/091](https://www.tcgplayer.com/product/534446)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/490297_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nest Ball - 255/198](https://www.tcgplayer.com/product/490297)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $3.53 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/126995_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nest Ball - 123/149 (League Cup)](https://www.tcgplayer.com/product/131740)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $6.33 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/126995_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nest Ball - 123/149 (League Cup) [Staff]](https://www.tcgplayer.com/product/131739)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $33.99 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/126995_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nest Ball - 123/149 (League Cup) [Staff]](https://www.tcgplayer.com/product/131739)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/126995_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nest Ball 123/149](https://www.tcgplayer.com/product/126995)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/127197_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nest Ball (Secret) 158/149](https://www.tcgplayer.com/product/127197)<br>**Set:** SM Base Set<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $7.07 |

@@ -4,12 +4,12 @@ English products: **9** across **7** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/451769_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Toxapex 115/195](https://www.tcgplayer.com/product/451769)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219379_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Toxapex 052/189](https://www.tcgplayer.com/product/219379)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/219379_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Toxapex 052/189](https://www.tcgplayer.com/product/219379)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/219175_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Toxapex - 97/236 (Mewtwo Stamped) 097/236](https://www.tcgplayer.com/product/219175)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195030_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Toxapex 97/236](https://www.tcgplayer.com/product/195030)<br>**Set:** SM - Unified Minds<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/178878_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Toxapex 69/214](https://www.tcgplayer.com/product/178878)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Rare ★<br>**Market:** $0.52 |

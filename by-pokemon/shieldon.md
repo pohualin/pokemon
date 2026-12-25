@@ -4,11 +4,11 @@ English products: **8** across **8** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shieldon 061/084](https://www.tcgplayer.com/product/704818)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704818_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shieldon 061/084](https://www.tcgplayer.com/product/704818)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/484953_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shieldon (Japanese 11th Movie Commemoration Set) 007/009](https://www.tcgplayer.com/product/484953)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/272324_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shieldon 109/189](https://www.tcgplayer.com/product/272324)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/157701_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shieldon 84/156](https://www.tcgplayer.com/product/157701)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |

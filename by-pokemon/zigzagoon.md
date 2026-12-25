@@ -4,14 +4,14 @@ English products: **18** across **16** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon (Energy Symbol Pattern) 130/217](https://www.tcgplayer.com/product/677095)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon (Dusk Ball) 130/217](https://www.tcgplayer.com/product/676955)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon 130/217](https://www.tcgplayer.com/product/675942)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662246_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zigzagoon 081/094](https://www.tcgplayer.com/product/662246)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon (Dusk Ball) 130/217](https://www.tcgplayer.com/product/676955)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675942_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Galarian Zigzagoon 130/217](https://www.tcgplayer.com/product/675942)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662246_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Zigzagoon 081/094](https://www.tcgplayer.com/product/662246)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/509690_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Zigzagoon 167/197](https://www.tcgplayer.com/product/509690)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208427_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Zigzagoon - 117/202](https://www.tcgplayer.com/product/476053)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Common ●<br>**Market:** $3.92 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/208427_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Galarian Zigzagoon 117/202](https://www.tcgplayer.com/product/208427)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.21 |
@@ -24,5 +24,5 @@ Unique designs: **15**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90748_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Zigzagoon 96/106](https://www.tcgplayer.com/product/90748)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.62 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90747_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Zigzagoon 74/106](https://www.tcgplayer.com/product/90747)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $7.99 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90746_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Zigzagoon 7/10](https://www.tcgplayer.com/product/90746)<br>**Set:** EX Trainer Kit 1: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.45 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90745_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zigzagoon 85/100](https://www.tcgplayer.com/product/90745)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.16 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90745_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Zigzagoon 85/100](https://www.tcgplayer.com/product/90745)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $1.17 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/90744_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Zigzagoon 79/109](https://www.tcgplayer.com/product/90744)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $1.26 |

@@ -4,21 +4,21 @@ English products: **21** across **19** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550086_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwhirl 042/167](https://www.tcgplayer.com/product/550086)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poliwhirl - 176/165](https://www.tcgplayer.com/product/517034)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $36.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/517034_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poliwhirl - 176/165](https://www.tcgplayer.com/product/517034)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $35.86 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/516250_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poliwhirl - 061/165](https://www.tcgplayer.com/product/516250)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283904_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poliwhirl 031/196](https://www.tcgplayer.com/product/283904)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283904_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poliwhirl 031/196](https://www.tcgplayer.com/product/283904)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/231416_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Poliwhirl - 37/95 (League Promo) [Staff] 037/095](https://www.tcgplayer.com/product/231417)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/231416_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Poliwhirl - 37/95 (League Promo) 037/095](https://www.tcgplayer.com/product/231416)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $39.20 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/189112_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Poliwhirl 38/214](https://www.tcgplayer.com/product/189112)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126902_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Poliwhirl 31/149](https://www.tcgplayer.com/product/126902)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124037_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwhirl 24/108](https://www.tcgplayer.com/product/124037)<br>**Set:** XY - Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/107035)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Uncommon ◆<br>**Market:** $37.85 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/42380)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $2.03 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42380_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwhirl 038/102](https://www.tcgplayer.com/product/42380)<br>**Set:** Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $1.99 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92190_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Poliwhirl 16/111](https://www.tcgplayer.com/product/92190)<br>**Set:** XY - Furious Fists<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88268_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Poliwhirl 37/95](https://www.tcgplayer.com/product/88268)<br>**Set:** Unleashed<br>**Rarity:** Uncommon ◆<br>**Market:** $5.87 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88267_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Poliwhirl 115/146](https://www.tcgplayer.com/product/88267)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $4.01 |

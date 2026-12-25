@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -19,4 +19,4 @@ Unique designs: **6**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131060_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Max Potion (Secret) 164/145](https://www.tcgplayer.com/product/131060)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $6.59 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/131048_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Max Potion 128/145](https://www.tcgplayer.com/product/131048)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111634_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Max Potion 103/122](https://www.tcgplayer.com/product/111634)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87267_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Max Potion (121 Secret Rare) 121/116](https://www.tcgplayer.com/product/87267)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $39.51 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87267_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Max Potion (121 Secret Rare) 121/116](https://www.tcgplayer.com/product/87267)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $39.02 |

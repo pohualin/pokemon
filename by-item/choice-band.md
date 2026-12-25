@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -20,4 +20,4 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/481840_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Choice Band - 2017 (Naoto Suzuki) 121/145](https://www.tcgplayer.com/product/481840)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/247301_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Choice Band - 121a/145 (North America Championships) [Staff]](https://www.tcgplayer.com/product/247303)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/247301_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Choice Band - 121a/145 (Oceania Championships)](https://www.tcgplayer.com/product/247302)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/247301_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Choice Band - 121a/145 (North America Championships)](https://www.tcgplayer.com/product/247301)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $28.99 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/247301_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Choice Band - 121a/145 (North America Championships)](https://www.tcgplayer.com/product/247301)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $29.09 |

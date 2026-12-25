@@ -4,12 +4,12 @@ English products: **29** across **28** sets
 
 Unique designs: **28**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684437_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Rattata 060/088](https://www.tcgplayer.com/product/684437)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632953_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Rattata 147/182](https://www.tcgplayer.com/product/632953)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632953_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Team Rocket's Rattata 147/182](https://www.tcgplayer.com/product/632953)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.08 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/528003_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lt. Surge's Rattata 015/034](https://www.tcgplayer.com/product/528003)<br>**Set:** Trading Card Game Classic<br>**Rarity:** Classic Collection<br>**Market:** $2.45 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/502568_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Rattata 019/165](https://www.tcgplayer.com/product/502568)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277002_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Alolan Rattata 041/078](https://www.tcgplayer.com/product/277002)<br>**Set:** Pokemon GO<br>**Rarity:** Common ●<br>**Market:** $0.14 |
@@ -22,7 +22,7 @@ Unique designs: **28**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42406_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Rattata 061/102](https://www.tcgplayer.com/product/107058)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $32.86 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/42406_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Rattata 061/102](https://www.tcgplayer.com/product/42406)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.72 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/88623_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Rattata 87/116](https://www.tcgplayer.com/product/88623)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88622_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Rattata 104/149](https://www.tcgplayer.com/product/88622)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.58 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/88622_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Rattata 104/149](https://www.tcgplayer.com/product/88622)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.59 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/88621_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Rattata 64/90](https://www.tcgplayer.com/product/88621)<br>**Set:** Undaunted<br>**Rarity:** Common ●<br>**Market:** $0.78 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/88620_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Rattata 15](https://www.tcgplayer.com/product/88620)<br>**Set:** Rumble<br>**Rarity:** Promo<br>**Market:** $123.18 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/88619_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Rattata 73/99](https://www.tcgplayer.com/product/88619)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.41 |
@@ -33,7 +33,7 @@ Unique designs: **28**
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/88614_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Rattata 128/165](https://www.tcgplayer.com/product/88614)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $10.67 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/88613_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Rattata 090/144](https://www.tcgplayer.com/product/88613)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $13.85 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/88612_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Rattata 089/110](https://www.tcgplayer.com/product/88612)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.61 |
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88611_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Rattata 66/82](https://www.tcgplayer.com/product/88611)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.78 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/88611_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Rattata 66/82](https://www.tcgplayer.com/product/88611)<br>**Set:** Team Rocket<br>**Rarity:** Common ●<br>**Market:** $1.77 |
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/86866_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Lt. Surge's Rattata 085/132](https://www.tcgplayer.com/product/86866)<br>**Set:** Gym Challenge<br>**Rarity:** Common ●<br>**Market:** $2.56 |
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/86865_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Lt. Surge's Rattata 082/132](https://www.tcgplayer.com/product/86865)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $2.72 |
-| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42540_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Rattata 089/130](https://www.tcgplayer.com/product/42540)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.64 |
+| ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/42540_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Rattata 089/130](https://www.tcgplayer.com/product/42540)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.62 |

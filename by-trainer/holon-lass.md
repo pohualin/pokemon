@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86145_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Lass 92/113](https://www.tcgplayer.com/product/86145)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $0.98 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86145_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Holon Lass 92/113](https://www.tcgplayer.com/product/86145)<br>**Set:** EX Delta Species<br>**Rarity:** Uncommon ◆<br>**Market:** $0.99 |

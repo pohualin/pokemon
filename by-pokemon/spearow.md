@@ -4,13 +4,13 @@ English products: **21** across **19** sets
 
 Unique designs: **20**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654490_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Spearow - 151/132](https://www.tcgplayer.com/product/654490)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.90 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654441_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spearow - 102/132](https://www.tcgplayer.com/product/654441)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spearow 021/165](https://www.tcgplayer.com/product/502587)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654441_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Spearow - 102/132](https://www.tcgplayer.com/product/654441)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/502587_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Spearow 021/165](https://www.tcgplayer.com/product/502587)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89440_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spearow - 2007 (Jun Hasebe) 61/100](https://www.tcgplayer.com/product/479733)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.00 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89440_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Spearow 61/100](https://www.tcgplayer.com/product/89440)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.32 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234150_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Spearow 111/163](https://www.tcgplayer.com/product/234150)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Common ●<br>**Market:** $0.11 |
@@ -22,10 +22,10 @@ Unique designs: **20**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89442_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Spearow 62/95](https://www.tcgplayer.com/product/89442)<br>**Set:** Unleashed<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89441_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Spearow 74/100](https://www.tcgplayer.com/product/89441)<br>**Set:** Majestic Dawn<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89439_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Spearow 81/112](https://www.tcgplayer.com/product/89439)<br>**Set:** EX FireRed & LeafGreen<br>**Rarity:** Common ●<br>**Market:** $0.54 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89438_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spearow 130/165](https://www.tcgplayer.com/product/89438)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.61 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89438_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spearow 130/165](https://www.tcgplayer.com/product/89438)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $3.60 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89437_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Spearow 094/110](https://www.tcgplayer.com/product/89437)<br>**Set:** Legendary Collection<br>**Rarity:** Common ●<br>**Market:** $0.56 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89436_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Spearow 81/100](https://www.tcgplayer.com/product/89436)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $0.92 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86869_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lt. Surge's Spearow (83) 083/132](https://www.tcgplayer.com/product/86869)<br>**Set:** Gym Heroes<br>**Rarity:** Common ●<br>**Market:** $3.45 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86868_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lt. Surge's Spearow (52) 052/132](https://www.tcgplayer.com/product/86868)<br>**Set:** Gym Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $3.58 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45165_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Spearow 62/64](https://www.tcgplayer.com/product/45165)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $1.84 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/45165_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Spearow 62/64](https://www.tcgplayer.com/product/45165)<br>**Set:** Jungle<br>**Rarity:** Common ●<br>**Market:** $1.81 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/42543_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Spearow 092/130](https://www.tcgplayer.com/product/42543)<br>**Set:** Base Set 2<br>**Rarity:** Common ●<br>**Market:** $0.88 |

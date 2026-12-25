@@ -4,17 +4,17 @@ English products: **17** across **15** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630803_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roselia 007/182](https://www.tcgplayer.com/product/630803)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542655_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roselia 008/162](https://www.tcgplayer.com/product/542655)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/630803_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Roselia 007/182](https://www.tcgplayer.com/product/630803)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542655_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Roselia 008/162](https://www.tcgplayer.com/product/542655)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia - 2006 (Jason Klaczynski) 42/92](https://www.tcgplayer.com/product/477928)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $5.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88818_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Roselia 42/92](https://www.tcgplayer.com/product/88818)<br>**Set:** EX Legend Maker<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roselia 014/196](https://www.tcgplayer.com/product/283881)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/283881_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Roselia 014/196](https://www.tcgplayer.com/product/283881)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/208269_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Roselia (003) 003/202](https://www.tcgplayer.com/product/208269)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208268_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roselia (002) 002/202](https://www.tcgplayer.com/product/208268)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/208268_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Roselia (002) 002/202](https://www.tcgplayer.com/product/208268)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157621_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Roselia 4/156](https://www.tcgplayer.com/product/157621)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/91141_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Roselia 8/106](https://www.tcgplayer.com/product/91141)<br>**Set:** XY - Flashfire<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88825_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Roselia (13)](https://www.tcgplayer.com/product/88825)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.29 |

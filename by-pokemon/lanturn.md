@@ -4,7 +4,7 @@ English products: **26** across **22** sets
 
 Unique designs: **26**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -26,7 +26,7 @@ Unique designs: **26**
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/86609_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Lanturn (59)](https://www.tcgplayer.com/product/86609)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $0.86 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/86608_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Lanturn (58)](https://www.tcgplayer.com/product/86608)<br>**Set:** Legends Awakened<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/86607_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Lanturn 15/108](https://www.tcgplayer.com/product/86607)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $1.48 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86606_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lanturn 19/92](https://www.tcgplayer.com/product/86606)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86606_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Lanturn 19/92](https://www.tcgplayer.com/product/86606)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $1.08 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86605_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Lanturn 40/115](https://www.tcgplayer.com/product/86605)<br>**Set:** EX Unseen Forces<br>**Rarity:** Uncommon ◆<br>**Market:** $1.09 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86604_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Lanturn 38/101](https://www.tcgplayer.com/product/86604)<br>**Set:** EX Hidden Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $2.82 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/86603_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Lanturn 038/111](https://www.tcgplayer.com/product/86603)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.95 |

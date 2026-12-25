@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Old Rod 64/64](https://www.tcgplayer.com/product/87851)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $0.83 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87851_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Old Rod 64/64](https://www.tcgplayer.com/product/87851)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $0.84 |

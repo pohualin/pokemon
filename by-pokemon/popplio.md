@@ -4,12 +4,12 @@ English products: **13** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704775_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Popplio 018/084](https://www.tcgplayer.com/product/704775)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.10 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Popplio - 045](https://www.tcgplayer.com/product/684469)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.96 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704775_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Popplio 018/084](https://www.tcgplayer.com/product/704775)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684469_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Popplio - 045](https://www.tcgplayer.com/product/684469)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $4.61 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/232337_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Popplio - 23/25 023/025](https://www.tcgplayer.com/product/232337)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.40 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126029_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Popplio SM03](https://www.tcgplayer.com/product/231464)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $2.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/126029_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Popplio - SM03 (General Mills Promo)](https://www.tcgplayer.com/product/140166)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $2.33 |

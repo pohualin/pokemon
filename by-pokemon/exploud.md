@@ -4,11 +4,11 @@ English products: **12** across **12** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Exploud 150/182](https://www.tcgplayer.com/product/523831)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523831_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Exploud 150/182](https://www.tcgplayer.com/product/523831)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/251243_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Exploud - 3/106 (National Championships) 003/109](https://www.tcgplayer.com/product/251243)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $42.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/226593_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Exploud 137/185](https://www.tcgplayer.com/product/226593)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/170977_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Exploud 119/168](https://www.tcgplayer.com/product/170977)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $0.40 |

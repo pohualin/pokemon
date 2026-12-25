@@ -6,7 +6,7 @@ Unique designs: **17**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -18,7 +18,7 @@ Unique designs: **17**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search - 2013 (Yugo Sato) 128/149](https://www.tcgplayer.com/product/480689)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search - 2013 (Jason Klaczynski) 128/149](https://www.tcgplayer.com/product/480688)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search - 2013 (Clement Lamberton) 128/149](https://www.tcgplayer.com/product/480687)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $2.99 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search 128/149](https://www.tcgplayer.com/product/85250)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/85250_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Energy Search 128/149](https://www.tcgplayer.com/product/85250)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.23 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85249_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Energy Search - 2012 (Zachary Bokhari) 93/114](https://www.tcgplayer.com/product/480555)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.23 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/85249_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Energy Search 93/114](https://www.tcgplayer.com/product/85249)<br>**Set:** Black and White<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/478176_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Energy Search 128/159](https://www.tcgplayer.com/product/478176)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.14 |

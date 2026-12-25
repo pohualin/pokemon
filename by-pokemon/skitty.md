@@ -4,15 +4,15 @@ English products: **29** across **22** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675977_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skitty (Energy Symbol Pattern) 165/217](https://www.tcgplayer.com/product/677120)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675977_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skitty (Love Ball) 165/217](https://www.tcgplayer.com/product/676980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675977_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skitty (Love Ball) 165/217](https://www.tcgplayer.com/product/676980)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675977_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skitty 165/217](https://www.tcgplayer.com/product/675977)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542874_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skitty 130/162](https://www.tcgplayer.com/product/542874)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89262_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skitty - 2004 (Kevin Nguyen) 79/100](https://www.tcgplayer.com/product/477432)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.78 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542874_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skitty 130/162](https://www.tcgplayer.com/product/542874)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89262_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skitty - 2004 (Kevin Nguyen) 79/100](https://www.tcgplayer.com/product/477432)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.70 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89262_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skitty 79/100](https://www.tcgplayer.com/product/89262)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $6.91 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89259_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skitty - 2004 (Reed Weichler) 44/109](https://www.tcgplayer.com/product/477431)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $4.32 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/89259_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Skitty - 2004 (Chris Fulop) 44/109](https://www.tcgplayer.com/product/477430)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $6.35 |
@@ -24,7 +24,7 @@ Unique designs: **24**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/110432_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skitty - 12/12 012/012](https://www.tcgplayer.com/product/110432)<br>**Set:** McDonald's Promos 2015<br>**Rarity:** Promo<br>**Market:** $20.81 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/98348_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skitty (#27) 27/30](https://www.tcgplayer.com/product/98348)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $1.07 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/98347_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Skitty (#1) 1/30](https://www.tcgplayer.com/product/98347)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $5.34 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96011_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skitty 113/160](https://www.tcgplayer.com/product/96011)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $1.47 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96011_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skitty 113/160](https://www.tcgplayer.com/product/96011)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $1.41 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89272_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Skitty 28/39](https://www.tcgplayer.com/product/89272)<br>**Set:** Kalos Starter Set<br>**Rarity:** Common ●<br>**Market:** $6.62 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89271_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Skitty 104/146](https://www.tcgplayer.com/product/89271)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.41 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89270_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Skitty 109/135](https://www.tcgplayer.com/product/89270)<br>**Set:** Plasma Storm<br>**Rarity:** Common ●<br>**Market:** $0.34 |

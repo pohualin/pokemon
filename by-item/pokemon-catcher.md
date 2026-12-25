@@ -6,12 +6,12 @@ Unique designs: **16**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.29 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher - 2024 (Fernando Cifuentes) 187/198](https://www.tcgplayer.com/product/637579)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher 187/198](https://www.tcgplayer.com/product/488093)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88211_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Catcher - 2014 (Trent Orndorff) 36/39](https://www.tcgplayer.com/product/480932)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |

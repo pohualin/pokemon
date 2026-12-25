@@ -4,7 +4,7 @@ English products: **18** across **16** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-25 01:58
 
 | Card | Summary |
 | --- | --- |
@@ -16,13 +16,13 @@ Unique designs: **18**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117790_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Spoink 30/124](https://www.tcgplayer.com/product/117790)<br>**Set:** XY - Fates Collide<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/97996_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Spoink 1/30](https://www.tcgplayer.com/product/97996)<br>**Set:** XY Trainer Kit: Sylveon & Noivern<br>**Rarity:** Common ●<br>**Market:** $0.68 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89480_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Spoink 49/146](https://www.tcgplayer.com/product/89480)<br>**Set:** XY Base Set<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89479_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Spoink 59/149](https://www.tcgplayer.com/product/89479)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89479_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Spoink 59/149](https://www.tcgplayer.com/product/89479)<br>**Set:** Boundaries Crossed<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89478_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Spoink 77/102](https://www.tcgplayer.com/product/89478)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89477_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Spoink 121/146](https://www.tcgplayer.com/product/89477)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.56 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89476_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Spoink 62/100](https://www.tcgplayer.com/product/89476)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.84 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89475_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Spoink 7/12](https://www.tcgplayer.com/product/89475)<br>**Set:** EX Trainer Kit 2: Plusle & Minun<br>**Rarity:** Common ●<br>**Market:** $0.37 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89474_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Spoink - 066/106](https://www.tcgplayer.com/product/89474)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.72 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89473_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Spoink - 065/106](https://www.tcgplayer.com/product/89473)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.81 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89472_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Spoink 76/107](https://www.tcgplayer.com/product/89472)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89472_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Spoink 76/107](https://www.tcgplayer.com/product/89472)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89471_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Spoink - 74/97](https://www.tcgplayer.com/product/89471)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $1.67 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89470_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Spoink - 73/97](https://www.tcgplayer.com/product/89470)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.48 |
