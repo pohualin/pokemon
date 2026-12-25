@@ -24,7 +24,6 @@
 | Electrike | 1 | 1 of 35 | $1.88 | $2.50 |
 | Emboar | 1 | 1 of 17 | $0.49 | $0.49 |
 | Exeggutor | 1 | 1 of 51 | $0.39 | $0.81 |
-| Firebreather | 1 | 1 of 2 | $0.75 | $0.82 |
 | Gholdengo | 1 | 1 of 9 | $0.44 | $0.84 |
 | Giacomo | 1 | 1 of 4 | $0.50 | $0.55 |
 | Greedent | 1 | 1 of 18 | $1.63 | $2.83 |
@@ -67,7 +66,7 @@
 | Yamper | 1 | 1 of 7 | $2.19 | $3.10 |
 | Zamazenta | 1 | 1 of 20 | $2.29 | $2.85 |
 | Zorua | 2 | 1 of 31 | $2.68 | $3.08 |
-| **Total** | **73** | **61 of 1063** | **$94.83** | **$142.07** |
+| **Total** | **72** | **60 of 1061** | **$94.08** | **$141.25** |
 
 Market value is a marketplace snapshot — 2026-12-24 for every card — not what was paid.
 
@@ -95,7 +94,6 @@ Cards from orders not yet marked received are tracked in [paul-in-transit.md](pa
 | ![Electrike 196/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/632996_in_1000x1000.jpg) | **Design:** C of 35<br>**Card #:** [Electrike 196/182](https://www.tcgplayer.com/product/632996)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.88<br>**Market:** $2.50<br>**All printings:** [Electrike](../../by-pokemon/electrike.md) |
 | ![Mega Emboar ex 035\|300](https://tcgplayer-cdn.tcgplayer.com/product/692119_in_1000x1000.jpg) | **Design:** B of 17<br>**Card #:** [Mega Emboar ex 035](https://www.tcgplayer.com/product/692119)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.49<br>**Market:** $0.49<br>**All printings:** [Emboar](../../by-pokemon/emboar.md) |
 | ![Alolan Exeggutor 129/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716218_in_1000x1000.jpg) | **Design:** B of 51<br>**Card #:** [Alolan Exeggutor 129/128](https://www.tcgplayer.com/product/716218)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.39<br>**Market:** $0.81<br>**All printings:** [Exeggutor](../../by-pokemon/exeggutor.md) |
-| ![Firebreather 119/094\|300](https://tcgplayer-cdn.tcgplayer.com/product/662158_in_1000x1000.jpg) | **Design:** B of 2<br>**Card #:** [Firebreather 119/094](https://www.tcgplayer.com/product/662158)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.75<br>**Market:** $0.82<br>**All printings:** [Firebreather](../../by-trainer/firebreather.md) |
 | ![Gholdengo 142/128\|300](https://tcgplayer-cdn.tcgplayer.com/product/716227_in_1000x1000.jpg) | **Design:** B of 9<br>**Card #:** [Gholdengo 142/128](https://www.tcgplayer.com/product/716227)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.44<br>**Market:** $0.84<br>**All printings:** [Gholdengo](../../by-pokemon/gholdengo.md) |
 | ![Giacomo 138/131\|300](https://tcgplayer-cdn.tcgplayer.com/product/610493_in_1000x1000.jpg) | **Design:** A of 4<br>**Card #:** [Giacomo 138/131](https://www.tcgplayer.com/product/610493)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Ultra Rare Silver ★★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $0.50<br>**Market:** $0.55<br>**All printings:** [Giacomo](../../by-trainer/giacomo.md) |
 | ![Arven's Greedent 205/182\|300](https://tcgplayer-cdn.tcgplayer.com/product/633005_in_1000x1000.jpg) | **Design:** B of 18<br>**Card #:** [Arven's Greedent 205/182](https://www.tcgplayer.com/product/633005)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Condition:** Near Mint Holofoil<br>**Owned:** 1<br>**Paid:** $1.63<br>**Market:** $2.83<br>**All printings:** [Greedent](../../by-pokemon/greedent.md) |
