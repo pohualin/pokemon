@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/246417_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Volkner's Philosophy - 98/111 (Player Reward) 098/111](https://www.tcgplayer.com/product/246417)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.66 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/246417_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Volkner's Philosophy - 98/111 (Player Reward) 098/111](https://www.tcgplayer.com/product/246417)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.65 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/90406_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Volkner's Philosophy 98/111](https://www.tcgplayer.com/product/90406)<br>**Set:** Rising Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.42 |

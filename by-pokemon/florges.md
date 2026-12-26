@@ -4,12 +4,12 @@ English products: **11** across **9** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550132_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Florges 088/167](https://www.tcgplayer.com/product/550132)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487960_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Florges 093/198](https://www.tcgplayer.com/product/487960)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550132_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Florges 088/167](https://www.tcgplayer.com/product/550132)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487960_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Florges 093/198](https://www.tcgplayer.com/product/487960)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/246855_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Florges 073/203](https://www.tcgplayer.com/product/246855)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Holo Rare ★<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/201646_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Florges 152/236](https://www.tcgplayer.com/product/201646)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Holo Rare ★<br>**Market:** $1.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/165744_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Florges 86/131](https://www.tcgplayer.com/product/165744)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Rare ★<br>**Market:** $0.92 |

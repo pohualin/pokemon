@@ -4,7 +4,7 @@ English products: **21** across **13** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -12,12 +12,12 @@ Unique designs: **19**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89682_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swampert ex 95/95](https://www.tcgplayer.com/product/89682)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $545.97 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89675_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swampert - 2004 (Reed Weichler) 13/109](https://www.tcgplayer.com/product/477438)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $11.64 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/89675_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swampert - 13/109](https://www.tcgplayer.com/product/89675)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Holo Rare ★<br>**Market:** $104.41 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253205_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swampert 064/264](https://www.tcgplayer.com/product/253205)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.41 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253205_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swampert 064/264](https://www.tcgplayer.com/product/253205)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/177124_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swampert - 27/100 (EX Crystal Guardians) 027/100](https://www.tcgplayer.com/product/177124)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $48.73 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/173063_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swampert - 35/168 (SM Celestial Storm) 035/168](https://www.tcgplayer.com/product/173063)<br>**Set:** Deck Exclusives<br>**Rarity:** Holo Rare ★<br>**Market:** $18.85 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170852_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swampert 35/168](https://www.tcgplayer.com/product/170852)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Rare ★<br>**Market:** $1.42 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/125075_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Swampert - 12/147 (DPPt Supreme Victors) 012/147](https://www.tcgplayer.com/product/125075)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $8.68 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/108617_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [M Swampert EX XY87](https://www.tcgplayer.com/product/108617)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $70.82 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/108617_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [M Swampert EX XY87](https://www.tcgplayer.com/product/108617)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $71.09 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/100511_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Swampert EX - XY55](https://www.tcgplayer.com/product/100511)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $10.24 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/97731_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Swampert 11/106](https://www.tcgplayer.com/product/97731)<br>**Set:** EX Emerald<br>**Rarity:** Holo Rare ★<br>**Market:** $80.57 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/95928_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Swampert (Alpha) 36/160](https://www.tcgplayer.com/product/95928)<br>**Set:** XY - Primal Clash<br>**Rarity:** Holo Rare ★<br>**Market:** $28.75 |

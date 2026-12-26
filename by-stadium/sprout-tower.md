@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-15 02:00
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sprout Tower 097/111](https://www.tcgplayer.com/product/89482)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.51 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89482_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sprout Tower 097/111](https://www.tcgplayer.com/product/89482)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.50 |

@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-17 02:03
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107255_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buddy-Buddy Rescue 135/162](https://www.tcgplayer.com/product/107255)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/107255_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Buddy-Buddy Rescue 135/162](https://www.tcgplayer.com/product/107255)<br>**Set:** XY - BREAKthrough<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

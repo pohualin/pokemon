@@ -4,15 +4,15 @@ English products: **19** across **17** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gliscor 050/094](https://www.tcgplayer.com/product/662163)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662163_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Gliscor 050/094](https://www.tcgplayer.com/product/662163)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/523759_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Gliscor 092/182](https://www.tcgplayer.com/product/523759)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283985_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gliscor 096/196](https://www.tcgplayer.com/product/283985)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/272510_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gliscor E4 - 62/111 (Cracked Ice) 062/111](https://www.tcgplayer.com/product/272510)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $41.99 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253350_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gliscor 141/264](https://www.tcgplayer.com/product/253350)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253350_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gliscor 141/264](https://www.tcgplayer.com/product/253350)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/234310_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gliscor - 4/90 (Cracked Ice Holo) 004/090](https://www.tcgplayer.com/product/234310)<br>**Set:** Blister Exclusives<br>**Rarity:** Promo<br>**Market:** $22.96 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234248_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gliscor 072/163](https://www.tcgplayer.com/product/234248)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/189198_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Gliscor 99/214](https://www.tcgplayer.com/product/189198)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

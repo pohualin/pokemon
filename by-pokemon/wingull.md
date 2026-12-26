@@ -4,7 +4,7 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,8 +17,8 @@ Unique designs: **14**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/98054_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Wingull 18/108](https://www.tcgplayer.com/product/98054)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/90611_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Wingull (81)](https://www.tcgplayer.com/product/90611)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/90610_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Wingull (80)](https://www.tcgplayer.com/product/90610)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.31 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90609_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wingull 95/106](https://www.tcgplayer.com/product/90609)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/90609_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Wingull 95/106](https://www.tcgplayer.com/product/90609)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/90608_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Wingull 70/100](https://www.tcgplayer.com/product/90608)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $0.56 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90607_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wingull 81/107](https://www.tcgplayer.com/product/90607)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $2.85 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/90607_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Wingull 81/107](https://www.tcgplayer.com/product/90607)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $2.74 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/90606_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Wingull 84/100](https://www.tcgplayer.com/product/90606)<br>**Set:** EX Sandstorm<br>**Rarity:** Common ●<br>**Market:** $0.80 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/90605_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Wingull 77/109](https://www.tcgplayer.com/product/90605)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.52 |

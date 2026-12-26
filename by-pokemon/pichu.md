@@ -4,13 +4,13 @@ English products: **19** across **17** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88015_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pichu (2002 E3 Promo) 58/165](https://www.tcgplayer.com/product/724537)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/88015_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pichu (58)](https://www.tcgplayer.com/product/88015)<br>**Set:** Expedition<br>**Rarity:** Rare ★<br>**Market:** $58.96 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Pichu 071/182](https://www.tcgplayer.com/product/630819)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/630819_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ethan's Pichu 071/182](https://www.tcgplayer.com/product/630819)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 2011 (Ross Cawthon) 28/123](https://www.tcgplayer.com/product/480432)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $6.94 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 28/123 (Prerelease) [Staff]](https://www.tcgplayer.com/product/213014)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $500.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/88022_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pichu - 28/123 (Prerelease)](https://www.tcgplayer.com/product/213013)<br>**Set:** Nintendo Promos<br>**Rarity:** Promo<br>**Market:** $169.99 |
@@ -20,7 +20,7 @@ Unique designs: **15**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/88021_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pichu 25/99](https://www.tcgplayer.com/product/88021)<br>**Set:** Arceus<br>**Rarity:** Rare ★<br>**Market:** $12.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/88020_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pichu 011/017](https://www.tcgplayer.com/product/88020)<br>**Set:** POP Series 9<br>**Rarity:** Uncommon ◆<br>**Market:** $22.41 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/88019_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pichu 45/100](https://www.tcgplayer.com/product/88019)<br>**Set:** Stormfront<br>**Rarity:** Uncommon ◆<br>**Market:** $7.53 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88018_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pichu 93/123](https://www.tcgplayer.com/product/88018)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $33.19 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/88018_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pichu 93/123](https://www.tcgplayer.com/product/88018)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $33.65 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/88017_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pichu 21/108](https://www.tcgplayer.com/product/88017)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $16.66 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88016_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pichu 59/106](https://www.tcgplayer.com/product/88016)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $8.35 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88014_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Pichu 35/53](https://www.tcgplayer.com/product/88014)<br>**Set:** WoTC Promo<br>**Rarity:** Promo<br>**Market:** $119.60 |

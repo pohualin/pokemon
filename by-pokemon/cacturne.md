@@ -4,11 +4,11 @@ English products: **15** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727566_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cacturne 005/103](https://www.tcgplayer.com/product/727566)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/727566_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cacturne 005/103](https://www.tcgplayer.com/product/727566)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Rare ★<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/487836_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cacturne - 006/198](https://www.tcgplayer.com/product/487836)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/270475_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Cacturne - 27/108 (Prerelease) 027/108](https://www.tcgplayer.com/product/270475)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $55.90 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/234041_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cacturne 005/163](https://www.tcgplayer.com/product/234041)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |

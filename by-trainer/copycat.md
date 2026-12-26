@@ -6,7 +6,7 @@ Unique designs: **12**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -27,11 +27,11 @@ Unique designs: **12**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84423_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copycat - 2004 (Reed Weichler) 138/165](https://www.tcgplayer.com/product/477373)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.04 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84423_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copycat - 2004 (Tsuguyoshi Yamato) 138/165](https://www.tcgplayer.com/product/477372)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.71 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84423_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copycat - 2004 (Chris Fulop) 138/165](https://www.tcgplayer.com/product/477371)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84423_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copycat 138/165](https://www.tcgplayer.com/product/84423)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.60 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/84423_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Copycat 138/165](https://www.tcgplayer.com/product/84423)<br>**Set:** Expedition<br>**Rarity:** Uncommon ◆<br>**Market:** $1.59 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246768_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copycat - 143/203](https://www.tcgplayer.com/product/476105)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.29 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/246768_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Copycat 143/203](https://www.tcgplayer.com/product/246768)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/246794_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Copycat (Secret) 222/203](https://www.tcgplayer.com/product/246794)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $4.62 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246793_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copycat (Full Art) 200/203](https://www.tcgplayer.com/product/246793)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.30 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/246793_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Copycat (Full Art) 200/203](https://www.tcgplayer.com/product/246793)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.31 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Copycat - 127/168 (Regional Championships) [Staff]](https://www.tcgplayer.com/product/180461)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $50.00 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Copycat - 127/168 (Regional Championships)](https://www.tcgplayer.com/product/177525)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $7.06 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170988_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Copycat 127/168](https://www.tcgplayer.com/product/170988)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |

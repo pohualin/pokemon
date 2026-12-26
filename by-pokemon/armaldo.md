@@ -4,7 +4,7 @@ English products: **11** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -16,6 +16,6 @@ Unique designs: **10**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/83623_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Armaldo ex (Non-Holo) 016/017](https://www.tcgplayer.com/product/83623)<br>**Set:** POP Series 1<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $39.94 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/83624_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Armaldo ex 84/92](https://www.tcgplayer.com/product/83624)<br>**Set:** EX Legend Maker<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $137.98 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/83622_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Armaldo (Delta Species) 1/110](https://www.tcgplayer.com/product/83622)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Holo Rare ★<br>**Market:** $42.09 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83621_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Armaldo 18/146](https://www.tcgplayer.com/product/83621)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $4.67 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83620_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Armaldo 3/108](https://www.tcgplayer.com/product/83620)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $15.53 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/83621_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Armaldo 18/146](https://www.tcgplayer.com/product/83621)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $4.63 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/83620_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Armaldo 3/108](https://www.tcgplayer.com/product/83620)<br>**Set:** EX Power Keepers<br>**Rarity:** Holo Rare ★<br>**Market:** $15.48 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/83619_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Armaldo 1/100](https://www.tcgplayer.com/product/83619)<br>**Set:** EX Sandstorm<br>**Rarity:** Holo Rare ★<br>**Market:** $30.29 |

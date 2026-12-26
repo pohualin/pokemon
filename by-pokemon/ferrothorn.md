@@ -4,16 +4,16 @@ English products: **15** across **10** sets
 
 Unique designs: **13**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ferrothorn 104/128](https://www.tcgplayer.com/product/716497)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/716497_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Ferrothorn 104/128](https://www.tcgplayer.com/product/716497)<br>**Set:** ME: 30th Celebration<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693486_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Ferrothorn 063/086](https://www.tcgplayer.com/product/693486)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn (Poke Ball Pattern) 069/086](https://www.tcgplayer.com/product/642420)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn (Master Ball Pattern) 069/086](https://www.tcgplayer.com/product/642348)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $9.63 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn 069/086](https://www.tcgplayer.com/product/642179)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642260_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ferrothorn - 149/086](https://www.tcgplayer.com/product/642260)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.76 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn (Master Ball Pattern) 069/086](https://www.tcgplayer.com/product/642348)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $9.55 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642179_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Ferrothorn 069/086](https://www.tcgplayer.com/product/642179)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642260_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Ferrothorn - 149/086](https://www.tcgplayer.com/product/642260)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.63 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523890_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Ferrothorn - 209/182](https://www.tcgplayer.com/product/523890)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.05 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/523805_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Ferrothorn - 128/182](https://www.tcgplayer.com/product/523805)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/451775_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Ferrothorn 122/195](https://www.tcgplayer.com/product/451775)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.05 |

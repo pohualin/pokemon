@@ -6,10 +6,10 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550263_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lana's Aid - 219/167](https://www.tcgplayer.com/product/550263)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.89 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550251_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lana's Aid - 207/167](https://www.tcgplayer.com/product/550251)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.70 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550199_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lana's Aid - 155/167](https://www.tcgplayer.com/product/550199)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550263_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lana's Aid - 219/167](https://www.tcgplayer.com/product/550263)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $26.56 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550251_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lana's Aid - 207/167](https://www.tcgplayer.com/product/550251)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.66 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550199_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Lana's Aid - 155/167](https://www.tcgplayer.com/product/550199)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |

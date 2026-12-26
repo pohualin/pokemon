@@ -4,12 +4,12 @@ English products: **15** across **13** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675981_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staravia (Energy Symbol Pattern) 169/217](https://www.tcgplayer.com/product/677123)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675981_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staravia (Poke Ball) 169/217](https://www.tcgplayer.com/product/676983)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675981_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staravia (Poke Ball) 169/217](https://www.tcgplayer.com/product/676983)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675981_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Larry's Staravia 169/217](https://www.tcgplayer.com/product/675981)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/488038_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Staravia 149/198](https://www.tcgplayer.com/product/488038)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/263843_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Staravia 118/172](https://www.tcgplayer.com/product/263843)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |

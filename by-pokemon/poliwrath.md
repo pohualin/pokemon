@@ -4,21 +4,21 @@ English products: **24** across **20** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwrath 043/167](https://www.tcgplayer.com/product/550087)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516251_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poliwrath 062/165](https://www.tcgplayer.com/product/516251)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283970_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poliwrath 085/196](https://www.tcgplayer.com/product/283970)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550087_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Poliwrath 043/167](https://www.tcgplayer.com/product/550087)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516251_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Poliwrath 062/165](https://www.tcgplayer.com/product/516251)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283970_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Poliwrath 085/196](https://www.tcgplayer.com/product/283970)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/231418_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poliwrath - 21/95 (League Promo) [Staff] 021/095](https://www.tcgplayer.com/product/231419)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/231418_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Poliwrath - 21/95 (League Promo) 021/095](https://www.tcgplayer.com/product/231418)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $41.38 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/189114_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Poliwrath 39/214](https://www.tcgplayer.com/product/189114)<br>**Set:** SM - Unbroken Bonds<br>**Rarity:** Rare ★<br>**Market:** $0.62 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/141261_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Poliwrath - 25/108 (XY Evolutions) 025/108](https://www.tcgplayer.com/product/141261)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $3.69 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/126903_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Poliwrath 32/149](https://www.tcgplayer.com/product/126903)<br>**Set:** SM Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $0.64 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124038_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwrath 25/108](https://www.tcgplayer.com/product/124038)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $4.08 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/124038_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Poliwrath 25/108](https://www.tcgplayer.com/product/124038)<br>**Set:** XY - Evolutions<br>**Rarity:** Holo Rare ★<br>**Market:** $4.09 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42353_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwrath 013/102](https://www.tcgplayer.com/product/107007)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Holo Rare ★<br>**Market:** $300.00 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42353_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwrath 013/102](https://www.tcgplayer.com/product/42353)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $34.86 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/42353_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Poliwrath 013/102](https://www.tcgplayer.com/product/42353)<br>**Set:** Base Set<br>**Rarity:** Holo Rare ★<br>**Market:** $35.50 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/92192_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Poliwrath 17/111](https://www.tcgplayer.com/product/92192)<br>**Set:** XY - Furious Fists<br>**Rarity:** Holo Rare ★<br>**Market:** $1.71 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/88279_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Poliwrath 21/95](https://www.tcgplayer.com/product/88279)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $6.68 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/88278_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Poliwrath 35/146](https://www.tcgplayer.com/product/88278)<br>**Set:** Legends Awakened<br>**Rarity:** Rare ★<br>**Market:** $8.68 |

@@ -6,7 +6,7 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,4 +17,4 @@ Unique designs: **1**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488108_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Youngster - Pikachu 50 198/198](https://www.tcgplayer.com/product/556946)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488108_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Youngster - Pikachu 21 198/198](https://www.tcgplayer.com/product/556944)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488108_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Youngster - Darkrai Deck 198/198](https://www.tcgplayer.com/product/556909)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488108_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Youngster 198/198](https://www.tcgplayer.com/product/488108)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488108_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Youngster 198/198](https://www.tcgplayer.com/product/488108)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |

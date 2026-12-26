@@ -4,13 +4,13 @@ English products: **17** across **15** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693531_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Phantump 038/086](https://www.tcgplayer.com/product/693531)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Energy Symbol Pattern) 095/217](https://www.tcgplayer.com/product/677067)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Poke Ball) 095/217](https://www.tcgplayer.com/product/676927)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.35 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Energy Symbol Pattern) 095/217](https://www.tcgplayer.com/product/677067)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.29 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump (Poke Ball) 095/217](https://www.tcgplayer.com/product/676927)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675907_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop's Phantump 095/217](https://www.tcgplayer.com/product/675907)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phantump 012/167](https://www.tcgplayer.com/product/570363)<br>**Set:** Trick or Trade BOOster Bundle 2024<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550056_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Phantump 012/167](https://www.tcgplayer.com/product/550056)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.11 |

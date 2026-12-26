@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,6 +15,6 @@ Unique designs: **3**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jacq - Pikachu 51 175/198](https://www.tcgplayer.com/product/556919)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.41 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jacq - Darkrai Deck 175/198](https://www.tcgplayer.com/product/556832)<br>**Set:** Battle Academy 2024<br>**Rarity:** Uncommon ◆<br>**Market:** $0.46 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jacq - 175/198](https://www.tcgplayer.com/product/515577)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.44 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jacq - 175/198](https://www.tcgplayer.com/product/488080)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490289_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jacq - 250/198](https://www.tcgplayer.com/product/490289)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/490094_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jacq - 236/198](https://www.tcgplayer.com/product/490094)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.71 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/488080_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Jacq - 175/198](https://www.tcgplayer.com/product/488080)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/490289_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Jacq - 250/198](https://www.tcgplayer.com/product/490289)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Special Illustration Rare Gold ★★<br>**Market:** $3.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/490094_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Jacq - 236/198](https://www.tcgplayer.com/product/490094)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.66 |

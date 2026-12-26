@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-16 01:59
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/97076_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Magma Grunt 30/34](https://www.tcgplayer.com/product/97076)<br>**Set:** Double Crisis<br>**Rarity:** Uncommon ◆<br>**Market:** $1.72 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/97076_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Magma Grunt 30/34](https://www.tcgplayer.com/product/97076)<br>**Set:** Double Crisis<br>**Rarity:** Uncommon ◆<br>**Market:** $1.73 |

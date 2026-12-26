@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684349_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lumiose City - 111/088](https://www.tcgplayer.com/product/684349)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.18 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684348_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lumiose City - 077/088](https://www.tcgplayer.com/product/684348)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/684349_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lumiose City - 111/088](https://www.tcgplayer.com/product/684349)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.07 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684348_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Lumiose City - 077/088](https://www.tcgplayer.com/product/684348)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |

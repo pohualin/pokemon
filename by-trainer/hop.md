@@ -6,11 +6,11 @@ Unique designs: **4**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478186_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop 133/159](https://www.tcgplayer.com/product/478186)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.36 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478186_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hop 133/159](https://www.tcgplayer.com/product/478186)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Holo Rare ★<br>**Market:** $0.35 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208491_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop - 165/202 (Eevee Stamped)](https://www.tcgplayer.com/product/268248)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208491_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop - 165/202 (#54 Pikachu Stamped)](https://www.tcgplayer.com/product/268186)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.08 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/208491_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Hop - 165/202 (#42 Pikachu Stamped)](https://www.tcgplayer.com/product/268184)<br>**Set:** Battle Academy 2022<br>**Rarity:** Promo<br>**Market:** $0.12 |

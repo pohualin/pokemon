@@ -4,13 +4,13 @@ English products: **32** across **22** sets
 
 Unique designs: **31**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Treecko - 055](https://www.tcgplayer.com/product/709969)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.24 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709969_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Treecko - 055](https://www.tcgplayer.com/product/709969)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.55 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/232318_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Treecko - 3/25 003/025](https://www.tcgplayer.com/product/232318)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.37 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/231473_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Treecko 076/109](https://www.tcgplayer.com/product/231473)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.99 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/231473_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Treecko 076/109](https://www.tcgplayer.com/product/231473)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.98 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/213010_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Treecko - 70/106 (GEN CON) 070/106](https://www.tcgplayer.com/product/213010)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $80.98 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/212048_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Treecko - 6/160 (Sheen Holo) 006/160](https://www.tcgplayer.com/product/212048)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $3.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/178819_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Treecko 20/214](https://www.tcgplayer.com/product/178819)<br>**Set:** SM - Lost Thunder<br>**Rarity:** Common ●<br>**Market:** $0.74 |
@@ -24,10 +24,10 @@ Unique designs: **31**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/98341_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Treecko (#24) 24/30](https://www.tcgplayer.com/product/98341)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.38 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/98331_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Treecko (#7) 7/30](https://www.tcgplayer.com/product/98331)<br>**Set:** XY Trainer Kit: Latias & Latios<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/96419_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Treecko - XY36](https://www.tcgplayer.com/product/96419)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $5.94 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/95890_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Treecko 6/160](https://www.tcgplayer.com/product/95890)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/95890_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Treecko 6/160](https://www.tcgplayer.com/product/95890)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/90046_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Treecko Star 109/109](https://www.tcgplayer.com/product/90046)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3600.00 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/90045_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Treecko (Delta Species) 015/017](https://www.tcgplayer.com/product/90045)<br>**Set:** POP Series 4<br>**Rarity:** Common ●<br>**Market:** $27.71 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90044_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Treecko (Delta Species) 68/100](https://www.tcgplayer.com/product/90044)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $2.28 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/90044_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Treecko (Delta Species) 68/100](https://www.tcgplayer.com/product/90044)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $2.27 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/90043_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Treecko 6/116](https://www.tcgplayer.com/product/90043)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.56 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/90042_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Treecko (79)](https://www.tcgplayer.com/product/90042)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $0.66 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/90041_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Treecko (78)](https://www.tcgplayer.com/product/90041)<br>**Set:** Arceus<br>**Rarity:** Common ●<br>**Market:** $2.74 |

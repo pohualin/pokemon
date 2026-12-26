@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89627_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Energy Removal 2 134/147](https://www.tcgplayer.com/product/89627)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.27 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/89627_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Super Energy Removal 2 134/147](https://www.tcgplayer.com/product/89627)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.29 |

@@ -4,20 +4,20 @@ English products: **23** across **19** sets
 
 Unique designs: **21**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632983_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanma - 183/182](https://www.tcgplayer.com/product/632983)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.69 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632983_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Yanma - 183/182](https://www.tcgplayer.com/product/632983)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.94 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632830_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Yanma - 002/182](https://www.tcgplayer.com/product/632830)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/627706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanma - 185 (Cosmos Holo)](https://www.tcgplayer.com/product/627706)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.34 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/627706_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Yanma - 185 (Cosmos Holo)](https://www.tcgplayer.com/product/627706)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.35 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94136_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanma - 2016 (Jesper Eriksen) 3/119](https://www.tcgplayer.com/product/481821)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/94136_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Yanma 3/119](https://www.tcgplayer.com/product/94136)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Common ●<br>**Market:** $0.20 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanma - 2011 (Gustavo Wada) 84/102](https://www.tcgplayer.com/product/480524)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.43 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanma - 2011 (Gustavo Wada) 84/102](https://www.tcgplayer.com/product/480524)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/90688_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Yanma 84/102](https://www.tcgplayer.com/product/90688)<br>**Set:** Triumphant<br>**Rarity:** Common ●<br>**Market:** $0.36 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478054_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Yanma 008/159](https://www.tcgplayer.com/product/478054)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.08 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272206_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yanma 006/189](https://www.tcgplayer.com/product/272206)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232348_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Yanma 001/072](https://www.tcgplayer.com/product/232348)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/478054_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Yanma 008/159](https://www.tcgplayer.com/product/478054)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.09 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/272206_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Yanma 006/189](https://www.tcgplayer.com/product/272206)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/232348_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Yanma 001/072](https://www.tcgplayer.com/product/232348)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226366_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Yanma 006/185](https://www.tcgplayer.com/product/226366)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.07 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/194918_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Yanma 2/236](https://www.tcgplayer.com/product/194918)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/157619_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Yanma 2/156](https://www.tcgplayer.com/product/157619)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Common ●<br>**Market:** $0.17 |

@@ -4,16 +4,16 @@ English products: **24** across **24** sets
 
 Unique designs: **22**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693502_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kakuna 002/086](https://www.tcgplayer.com/product/693502)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693502_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kakuna 002/086](https://www.tcgplayer.com/product/693502)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/502563_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kakuna 014/165](https://www.tcgplayer.com/product/502563)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kakuna - 2009 (Stephen Silvestro) 66/111](https://www.tcgplayer.com/product/479906)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.79 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/86414_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kakuna 66/111](https://www.tcgplayer.com/product/86414)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.36 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241649_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kakuna 002/198](https://www.tcgplayer.com/product/241649)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226361_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kakuna 002/185](https://www.tcgplayer.com/product/226361)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226361_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kakuna 002/185](https://www.tcgplayer.com/product/226361)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/222997_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Kakuna 03/73](https://www.tcgplayer.com/product/222997)<br>**Set:** Champion's Path<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183775_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Kakuna 4/181](https://www.tcgplayer.com/product/183775)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/149023_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Kakuna 2/111](https://www.tcgplayer.com/product/149023)<br>**Set:** SM - Crimson Invasion<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |
@@ -31,4 +31,4 @@ Unique designs: **22**
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/86410_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Kakuna 070/144](https://www.tcgplayer.com/product/86410)<br>**Set:** Skyridge<br>**Rarity:** Common ●<br>**Market:** $12.25 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/86409_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Kakuna 050/110](https://www.tcgplayer.com/product/86409)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $1.81 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/86408_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Kakuna 41/75](https://www.tcgplayer.com/product/86408)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $6.66 |
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42510_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Kakuna 047/130](https://www.tcgplayer.com/product/42510)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.83 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/42510_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Kakuna 047/130](https://www.tcgplayer.com/product/42510)<br>**Set:** Base Set 2<br>**Rarity:** Uncommon ◆<br>**Market:** $0.76 |

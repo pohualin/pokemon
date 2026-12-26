@@ -4,16 +4,16 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mandibuzz 050/084](https://www.tcgplayer.com/product/704807)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675951_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mandibuzz ex 139/217](https://www.tcgplayer.com/product/675951)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.62 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704807_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mandibuzz 050/084](https://www.tcgplayer.com/product/704807)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.11 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675951_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mandibuzz ex 139/217](https://www.tcgplayer.com/product/675951)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.82 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz (Poke Ball Pattern) 064/086](https://www.tcgplayer.com/product/642755)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz (Master Ball Pattern) 064/086](https://www.tcgplayer.com/product/642682)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $13.27 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz (Master Ball Pattern) 064/086](https://www.tcgplayer.com/product/642682)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $13.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642513_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mandibuzz 064/086](https://www.tcgplayer.com/product/642513)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642594_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mandibuzz - 145/086](https://www.tcgplayer.com/product/642594)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.51 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/642594_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mandibuzz - 145/086](https://www.tcgplayer.com/product/642594)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $6.69 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253387_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mandibuzz 173/264](https://www.tcgplayer.com/product/253387)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/213214_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mandibuzz 120/192](https://www.tcgplayer.com/product/213214)<br>**Set:** SWSH02: Rebel Clash<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/183871_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mandibuzz 93/181](https://www.tcgplayer.com/product/183871)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.33 |

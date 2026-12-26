@@ -4,18 +4,18 @@ English products: **19** across **18** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654353_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nuzleaf 014/132](https://www.tcgplayer.com/product/654353)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.10 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654353_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Nuzleaf 014/132](https://www.tcgplayer.com/product/654353)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/542649_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nuzleaf 004/162](https://www.tcgplayer.com/product/542649)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/283877_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nuzleaf 012/196](https://www.tcgplayer.com/product/283877)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/246891_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nuzleaf 096/203](https://www.tcgplayer.com/product/246891)<br>**Set:** SWSH07: Evolving Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/226373_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nuzleaf 011/185](https://www.tcgplayer.com/product/226373)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/170821_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nuzleaf 13/168](https://www.tcgplayer.com/product/170821)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/120999_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nuzleaf 10/114](https://www.tcgplayer.com/product/120999)<br>**Set:** XY - Steam Siege<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/111610_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nuzleaf 72/122](https://www.tcgplayer.com/product/111610)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.71 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/111610_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nuzleaf 72/122](https://www.tcgplayer.com/product/111610)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Uncommon ◆<br>**Market:** $0.70 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/91139_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nuzleaf 6/106](https://www.tcgplayer.com/product/91139)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87827_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nuzleaf 71/99](https://www.tcgplayer.com/product/87827)<br>**Set:** Next Destinies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87826_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nuzleaf 75/111](https://www.tcgplayer.com/product/87826)<br>**Set:** Rising Rivals<br>**Rarity:** Common ●<br>**Market:** $0.30 |

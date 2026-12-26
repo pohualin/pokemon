@@ -6,15 +6,15 @@ Unique designs: **9**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550192_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enhanced Hammer - 148/167](https://www.tcgplayer.com/product/619090)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550192_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enhanced Hammer - 148/167](https://www.tcgplayer.com/product/550192)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550268_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Enhanced Hammer - 224/167](https://www.tcgplayer.com/product/550268)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $5.35 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550192_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Enhanced Hammer - 148/167](https://www.tcgplayer.com/product/550192)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550268_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Enhanced Hammer - 224/167](https://www.tcgplayer.com/product/550268)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Hyper Rare Gold ★★★<br>**Market:** $5.37 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131044_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Enhanced Hammer - 2018 (Robin Schulz) 124/145](https://www.tcgplayer.com/product/481953)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.16 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131044_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Enhanced Hammer 124/145](https://www.tcgplayer.com/product/131044)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.28 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131044_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Enhanced Hammer 124/145](https://www.tcgplayer.com/product/131044)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85265_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Enhanced Hammer - 2014 (Andrew Estrada) 94/108](https://www.tcgplayer.com/product/480858)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.69 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85265_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Enhanced Hammer - 2013 (Jason Klaczynski) 94/108](https://www.tcgplayer.com/product/480691)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85265_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Enhanced Hammer 94/108](https://www.tcgplayer.com/product/85265)<br>**Set:** Dark Explorers<br>**Rarity:** Uncommon ◆<br>**Market:** $1.07 |

@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-18 01:59
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87575_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moo-Moo Milk 155/165](https://www.tcgplayer.com/product/87575)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $1.75 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/87575_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Moo-Moo Milk 155/165](https://www.tcgplayer.com/product/87575)<br>**Set:** Expedition<br>**Rarity:** Common ●<br>**Market:** $1.77 |

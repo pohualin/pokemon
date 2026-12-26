@@ -6,12 +6,12 @@ Unique designs: **16**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.19 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/728056_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pokemon Catcher 129/103](https://www.tcgplayer.com/product/728056)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684324_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pokemon Catcher 082/088](https://www.tcgplayer.com/product/684324)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher - 2024 (Fernando Cifuentes) 187/198](https://www.tcgplayer.com/product/637579)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $0.50 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/488093_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pokemon Catcher 187/198](https://www.tcgplayer.com/product/488093)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/88211_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pokemon Catcher - 2014 (Trent Orndorff) 36/39](https://www.tcgplayer.com/product/480932)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.40 |
@@ -31,7 +31,7 @@ Unique designs: **16**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/208505_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pokemon Catcher 175/202](https://www.tcgplayer.com/product/208505)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher - 126/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219187)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.16 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher - 126/149 (#54 Charizard Stamped)](https://www.tcgplayer.com/product/219085)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.28 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher 126/149](https://www.tcgplayer.com/product/126998)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/126998_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pokemon Catcher 126/149](https://www.tcgplayer.com/product/126998)<br>**Set:** SM Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.13 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/177707_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pokemon Catcher - 36/39 (Pokemon League) 036/039](https://www.tcgplayer.com/product/177707)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $5.60 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/173099_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pokemon Catcher - 95/98 (Player Rewards) 095/098](https://www.tcgplayer.com/product/173099)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** — |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/146724_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Pokemon Catcher 64/73](https://www.tcgplayer.com/product/146724)<br>**Set:** Shining Legends<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |

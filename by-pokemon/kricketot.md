@@ -4,12 +4,12 @@ English products: **10** across **10** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478057_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kricketot 010/159](https://www.tcgplayer.com/product/478057)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272209_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kricketot 009/189](https://www.tcgplayer.com/product/272209)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478057_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kricketot 010/159](https://www.tcgplayer.com/product/478057)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.08 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/272209_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kricketot 009/189](https://www.tcgplayer.com/product/272209)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201163_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kricketot 13/236](https://www.tcgplayer.com/product/201163)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/153096_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Kricketot - 86/123 086/123](https://www.tcgplayer.com/product/153096)<br>**Set:** Countdown Calendar Promos<br>**Rarity:** Promo<br>**Market:** $0.04 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/111508_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Kricketot 5/122](https://www.tcgplayer.com/product/111508)<br>**Set:** XY - BREAKpoint<br>**Rarity:** Common ●<br>**Market:** $0.24 |

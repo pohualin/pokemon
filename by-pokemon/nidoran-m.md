@@ -4,14 +4,14 @@ English products: **17** across **17** sets
 
 Unique designs: **16**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632925_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoran M 117/182](https://www.tcgplayer.com/product/632925)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632925_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Rocket's Nidoran M 117/182](https://www.tcgplayer.com/product/632925)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/516006_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Nidoran M 032/165](https://www.tcgplayer.com/product/516006)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/183835_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Nidoran M 57/181](https://www.tcgplayer.com/product/183835)<br>**Set:** SM - Team Up<br>**Rarity:** Common ●<br>**Market:** $0.28 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/124056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoran M 43/108](https://www.tcgplayer.com/product/124056)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/124056_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Nidoran M 43/108](https://www.tcgplayer.com/product/124056)<br>**Set:** XY - Evolutions<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/121132_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nidoran M 43/114](https://www.tcgplayer.com/product/121132)<br>**Set:** XY - Steam Siege<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42399_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoran M 055/102](https://www.tcgplayer.com/product/107052)<br>**Set:** Base Set (Shadowless)<br>**Rarity:** Common ●<br>**Market:** $29.65 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/42399_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nidoran M 055/102](https://www.tcgplayer.com/product/42399)<br>**Set:** Base Set<br>**Rarity:** Common ●<br>**Market:** $0.89 |

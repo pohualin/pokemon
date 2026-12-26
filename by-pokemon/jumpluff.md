@@ -4,7 +4,7 @@ English products: **15** across **14** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -19,7 +19,7 @@ Unique designs: **14**
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/86368_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Jumpluff 3/124](https://www.tcgplayer.com/product/86368)<br>**Set:** Dragons Exalted<br>**Rarity:** Rare ★<br>**Market:** $0.89 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/86366_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Jumpluff 11/132](https://www.tcgplayer.com/product/86366)<br>**Set:** Secret Wonders<br>**Rarity:** Holo Rare ★<br>**Market:** $10.93 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/86365_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Jumpluff 11/109](https://www.tcgplayer.com/product/86365)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Holo Rare ★<br>**Market:** $16.60 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86364_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Jumpluff 017/147](https://www.tcgplayer.com/product/86364)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $31.90 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/86364_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Jumpluff 017/147](https://www.tcgplayer.com/product/86364)<br>**Set:** Aquapolis<br>**Rarity:** Rare ★<br>**Market:** $31.48 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/86363_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Jumpluff (H13)](https://www.tcgplayer.com/product/86363)<br>**Set:** Aquapolis<br>**Rarity:** Holo Rare ★<br>**Market:** $167.47 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/86362_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Jumpluff 09/64](https://www.tcgplayer.com/product/86362)<br>**Set:** Neo Revelation<br>**Rarity:** Holo Rare ★<br>**Market:** $113.99 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/86361_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Jumpluff 007/111](https://www.tcgplayer.com/product/86361)<br>**Set:** Neo Genesis<br>**Rarity:** Holo Rare ★<br>**Market:** $71.63 |

@@ -4,14 +4,14 @@ English products: **17** across **14** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink (Poke Ball Pattern) 061/086](https://www.tcgplayer.com/product/642421)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink (Master Ball Pattern) 061/086](https://www.tcgplayer.com/product/642349)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.47 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink (Poke Ball Pattern) 061/086](https://www.tcgplayer.com/product/642421)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.26 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink (Master Ball Pattern) 061/086](https://www.tcgplayer.com/product/642349)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.48 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642180_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Klink 061/086](https://www.tcgplayer.com/product/642180)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.09 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642261_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klink - 139/086](https://www.tcgplayer.com/product/642261)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642261_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Klink - 139/086](https://www.tcgplayer.com/product/642261)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.31 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623530_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [N's Klink 103/159](https://www.tcgplayer.com/product/623530)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567325_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Klink 099/142](https://www.tcgplayer.com/product/567325)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/451776_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Klink 123/195](https://www.tcgplayer.com/product/451776)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.07 |

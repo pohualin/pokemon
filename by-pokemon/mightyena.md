@@ -4,17 +4,17 @@ English products: **27** across **19** sets
 
 Unique designs: **25**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Energy Symbol Pattern)](https://www.tcgplayer.com/product/677094)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Dusk Ball)](https://www.tcgplayer.com/product/676954)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217 (Dusk Ball)](https://www.tcgplayer.com/product/676954)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675941_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mightyena - 129/217](https://www.tcgplayer.com/product/675941)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mightyena - 243/217](https://www.tcgplayer.com/product/676055)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.58 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550158_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mightyena 114/167](https://www.tcgplayer.com/product/550158)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/676055_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mightyena - 243/217](https://www.tcgplayer.com/product/676055)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $3.92 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/550158_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mightyena 114/167](https://www.tcgplayer.com/product/550158)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/542850_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mightyena 106/162](https://www.tcgplayer.com/product/542850)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mightyena TG09/TG30](https://www.tcgplayer.com/product/272480)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.92 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/272480_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mightyena TG09/TG30](https://www.tcgplayer.com/product/272480)<br>**Set:** SWSH10: Astral Radiance Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.99 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/272297_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mightyena 096/189](https://www.tcgplayer.com/product/272297)<br>**Set:** SWSH10: Astral Radiance<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/226556_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mightyena 104/185](https://www.tcgplayer.com/product/226556)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/183865_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mightyena 87/181](https://www.tcgplayer.com/product/183865)<br>**Set:** SM - Team Up<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
@@ -23,7 +23,7 @@ Unique designs: **25**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/97064_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Team Aqua's Mightyena 18/34](https://www.tcgplayer.com/product/97064)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $2.56 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/94512_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mightyena 54/119](https://www.tcgplayer.com/product/94512)<br>**Set:** XY - Phantom Forces<br>**Rarity:** Rare ★<br>**Market:** $0.63 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89836_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Team Magma's Mightyena - 37/95](https://www.tcgplayer.com/product/89836)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $5.70 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89835_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Magma's Mightyena - 21/95](https://www.tcgplayer.com/product/89835)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $5.74 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89835_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Team Magma's Mightyena - 21/95](https://www.tcgplayer.com/product/89835)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $5.65 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89793_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Team Aqua's Mightyena - 30/95](https://www.tcgplayer.com/product/89793)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $1.11 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89792_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Team Aqua's Mightyena - 15/95](https://www.tcgplayer.com/product/89792)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Rare ★<br>**Market:** $3.55 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87451_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Mightyena ex 101/110](https://www.tcgplayer.com/product/87451)<br>**Set:** EX Holon Phantoms<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $120.02 |

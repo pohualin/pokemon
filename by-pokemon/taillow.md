@@ -4,11 +4,11 @@ English products: **15** across **15** sets
 
 Unique designs: **15**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632958_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Taillow 156/182](https://www.tcgplayer.com/product/632958)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632958_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Taillow 156/182](https://www.tcgplayer.com/product/632958)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/226589_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Taillow 133/185](https://www.tcgplayer.com/product/226589)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/131021_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Taillow 103/145](https://www.tcgplayer.com/product/131021)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/125155_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Taillow 72](https://www.tcgplayer.com/product/125155)<br>**Set:** EX Battle Stadium<br>**Rarity:** Common ●<br>**Market:** $0.55 |
@@ -21,5 +21,5 @@ Unique designs: **15**
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89734_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Taillow 86/113](https://www.tcgplayer.com/product/89734)<br>**Set:** EX Delta Species<br>**Rarity:** Common ●<br>**Market:** $0.61 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89733_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Taillow 68/106](https://www.tcgplayer.com/product/89733)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.48 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/89732_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Taillow 80/107](https://www.tcgplayer.com/product/89732)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.37 |
-| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89731_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Taillow 76/97](https://www.tcgplayer.com/product/89731)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.63 |
+| ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89731_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Taillow 76/97](https://www.tcgplayer.com/product/89731)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.64 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89730_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Taillow 72/109](https://www.tcgplayer.com/product/89730)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $0.55 |

@@ -4,20 +4,20 @@ English products: **15** across **8** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642501_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Conkeldurr - 049/086](https://www.tcgplayer.com/product/671308)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642501_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Conkeldurr (Poke Ball Pattern) 049/086](https://www.tcgplayer.com/product/642743)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642501_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Conkeldurr (Master Ball Pattern) 049/086](https://www.tcgplayer.com/product/642670)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $13.43 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642501_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Conkeldurr 049/086](https://www.tcgplayer.com/product/642501)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642501_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Conkeldurr 049/086](https://www.tcgplayer.com/product/642501)<br>**Set:** SV: Black Bolt<br>**Rarity:** Rare ★<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550149_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Conkeldurr - 105/167 (Cosmos Holo)](https://www.tcgplayer.com/product/648337)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550149_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Conkeldurr 105/167](https://www.tcgplayer.com/product/550149)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642582_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Conkeldurr - 127/086](https://www.tcgplayer.com/product/642582)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $20.25 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/277004_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Conkeldurr V (Alternate Full Art) 074/078](https://www.tcgplayer.com/product/277004)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $3.85 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/277001_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Conkeldurr V (Full Art) 073/078](https://www.tcgplayer.com/product/277001)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.37 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276999_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Conkeldurr V 040/078](https://www.tcgplayer.com/product/276999)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.62 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/276999_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Conkeldurr V 040/078](https://www.tcgplayer.com/product/276999)<br>**Set:** Pokemon GO<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.61 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/234251_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Conkeldurr 075/163](https://www.tcgplayer.com/product/234251)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/84421_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Conkeldurr 67/146](https://www.tcgplayer.com/product/84421)<br>**Set:** XY Base Set<br>**Rarity:** Rare ★<br>**Market:** $1.06 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/84420_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Conkeldurr 81/135](https://www.tcgplayer.com/product/84420)<br>**Set:** Plasma Storm<br>**Rarity:** Rare ★<br>**Market:** $1.04 |

@@ -4,17 +4,17 @@ English products: **22** across **17** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gible (Energy Symbol Pattern) 109/217](https://www.tcgplayer.com/product/677080)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.29 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gible (Poke Ball) 109/217](https://www.tcgplayer.com/product/676940)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gible (Energy Symbol Pattern) 109/217](https://www.tcgplayer.com/product/677080)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gible (Poke Ball) 109/217](https://www.tcgplayer.com/product/676940)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675921_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cynthia's Gible 109/217](https://www.tcgplayer.com/product/675921)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632910_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gible (Cosmos Holo) 102/182](https://www.tcgplayer.com/product/637611)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $1.08 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632910_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gible 102/182](https://www.tcgplayer.com/product/632910)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632910_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gible (Cosmos Holo) 102/182](https://www.tcgplayer.com/product/637611)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $1.07 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632910_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Cynthia's Gible 102/182](https://www.tcgplayer.com/product/632910)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/523764_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Gible 094/182](https://www.tcgplayer.com/product/523764)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.18 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263827_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gible 107/172](https://www.tcgplayer.com/product/263827)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263827_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Gible 107/172](https://www.tcgplayer.com/product/263827)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/197805_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Gible SV38/SV94](https://www.tcgplayer.com/product/197805)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $7.02 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/195065_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Gible 112/236](https://www.tcgplayer.com/product/195065)<br>**Set:** SM - Unified Minds<br>**Rarity:** Common ●<br>**Market:** $0.81 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/165712_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Gible 60/131](https://www.tcgplayer.com/product/165712)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Common ●<br>**Market:** $0.23 |
@@ -27,6 +27,6 @@ Unique designs: **18**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85703_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Gible (87)](https://www.tcgplayer.com/product/85703)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.34 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85702_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Gible (86)](https://www.tcgplayer.com/product/85702)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85701_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Gible 106](https://www.tcgplayer.com/product/85701)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $0.63 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85700_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gible 014/017](https://www.tcgplayer.com/product/85700)<br>**Set:** POP Series 9<br>**Rarity:** Common ●<br>**Market:** $0.67 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85700_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Gible 014/017](https://www.tcgplayer.com/product/85700)<br>**Set:** POP Series 9<br>**Rarity:** Common ●<br>**Market:** $0.68 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85699_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Gible 007/017](https://www.tcgplayer.com/product/85699)<br>**Set:** POP Series 6<br>**Rarity:** Common ●<br>**Market:** $15.82 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/85698_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Gible 85/123](https://www.tcgplayer.com/product/85698)<br>**Set:** Mysterious Treasures<br>**Rarity:** Common ●<br>**Market:** $0.42 |

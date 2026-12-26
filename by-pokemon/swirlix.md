@@ -4,15 +4,15 @@ English products: **14** across **11** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swirlix (Energy Symbol Pattern) 093/217](https://www.tcgplayer.com/product/677065)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swirlix (Love Ball) 093/217](https://www.tcgplayer.com/product/676925)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swirlix 093/217](https://www.tcgplayer.com/product/675905)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swirlix 089/167](https://www.tcgplayer.com/product/550133)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.14 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451737_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swirlix 083/195](https://www.tcgplayer.com/product/451737)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swirlix (Love Ball) 093/217](https://www.tcgplayer.com/product/676925)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675905_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Swirlix 093/217](https://www.tcgplayer.com/product/675905)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/550133_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Swirlix 089/167](https://www.tcgplayer.com/product/550133)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451737_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Swirlix 083/195](https://www.tcgplayer.com/product/451737)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Common ●<br>**Market:** $0.22 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/241728_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Swirlix 067/198](https://www.tcgplayer.com/product/241728)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/201200_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Swirlix 153/236](https://www.tcgplayer.com/product/201200)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Common ●<br>**Market:** $0.31 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/113761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Swirlix RC19/RC32](https://www.tcgplayer.com/product/113761)<br>**Set:** Generations: Radiant Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $17.97 |

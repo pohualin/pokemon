@@ -6,7 +6,7 @@ Unique designs: **3**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,4 +15,4 @@ Unique designs: **3**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/452044_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Professor Burnet TG26/TG30](https://www.tcgplayer.com/product/452044)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.32 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/247299_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Burnet - SWSH167 (2021)](https://www.tcgplayer.com/product/278685)<br>**Set:** Professor Program Promos<br>**Rarity:** Promo<br>**Market:** $25.37 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/247299_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Burnet - SWSH167 (25th Anniversary Stamp)](https://www.tcgplayer.com/product/247300)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.37 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/247299_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Burnet - SWSH167](https://www.tcgplayer.com/product/247299)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.26 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/247299_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Professor Burnet - SWSH167](https://www.tcgplayer.com/product/247299)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.27 |

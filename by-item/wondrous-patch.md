@@ -6,11 +6,11 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662241_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wondrous Patch - 094/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704469)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662241_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wondrous Patch - 094/094 (Cosmos Holo)](https://www.tcgplayer.com/product/704469)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.55 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662241_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wondrous Patch - 094/094](https://www.tcgplayer.com/product/704468)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662241_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Wondrous Patch 094/094](https://www.tcgplayer.com/product/662241)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684331_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wondrous Patch 117/088](https://www.tcgplayer.com/product/684331)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.72 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/684331_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Wondrous Patch 117/088](https://www.tcgplayer.com/product/684331)<br>**Set:** ME03: Perfect Order<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.74 |

@@ -4,7 +4,7 @@ English products: **12** across **12** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,8 +15,8 @@ Unique designs: **12**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89068_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sentret 80/123](https://www.tcgplayer.com/product/89068)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Common ●<br>**Market:** $0.44 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89067_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sentret 016/017](https://www.tcgplayer.com/product/89067)<br>**Set:** POP Series 7<br>**Rarity:** Common ●<br>**Market:** $4.58 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89066_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Sentret 104/132](https://www.tcgplayer.com/product/89066)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.30 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89065_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sentret 62/92](https://www.tcgplayer.com/product/89065)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.54 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/89065_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Sentret 62/92](https://www.tcgplayer.com/product/89065)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $1.52 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89064_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Sentret 75/109](https://www.tcgplayer.com/product/89064)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Common ●<br>**Market:** $4.92 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89063_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Sentret 107/147](https://www.tcgplayer.com/product/89063)<br>**Set:** Aquapolis<br>**Rarity:** Common ●<br>**Market:** $10.26 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89062_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sentret 071/111](https://www.tcgplayer.com/product/89062)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.63 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89062_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Sentret 071/111](https://www.tcgplayer.com/product/89062)<br>**Set:** Neo Genesis<br>**Rarity:** Common ●<br>**Market:** $2.62 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89061_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Sentret 63/75](https://www.tcgplayer.com/product/89061)<br>**Set:** Neo Discovery<br>**Rarity:** Common ●<br>**Market:** $2.20 |

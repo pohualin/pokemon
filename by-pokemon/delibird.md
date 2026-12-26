@@ -4,14 +4,14 @@ English products: **22** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/726540_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Delibird 079/103](https://www.tcgplayer.com/product/726540)<br>**Set:** ME06: Delta Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693472_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delibird 018/086](https://www.tcgplayer.com/product/693472)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delibird - 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.17 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654444_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delibird - 105/132](https://www.tcgplayer.com/product/654444)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/693472_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Delibird 018/086](https://www.tcgplayer.com/product/693472)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/654491_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Delibird - 152/132](https://www.tcgplayer.com/product/654491)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $2.04 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/654444_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Delibird - 105/132](https://www.tcgplayer.com/product/654444)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Common ●<br>**Market:** $0.11 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird (Holiday Calendar) 046/193](https://www.tcgplayer.com/product/650941)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497457_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Delibird 046/193](https://www.tcgplayer.com/product/497457)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/241685_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Delibird - 032/198 (Holiday Calendar)](https://www.tcgplayer.com/product/283287)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $1.77 |
@@ -22,7 +22,7 @@ Unique designs: **17**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/166530_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Delibird - 38/149 (Pokemon League) [3rd Place] 038/149](https://www.tcgplayer.com/product/166532)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $20.98 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/166530_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Delibird - 38/149 (Pokemon League) [2nd Place] 038/149](https://www.tcgplayer.com/product/166531)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $18.90 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/166530_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Delibird - 38/149 (Pokemon League) [1st Place] 038/149](https://www.tcgplayer.com/product/166530)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $104.67 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/130926_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Delibird 26/145](https://www.tcgplayer.com/product/130926)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/130926_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Delibird 26/145](https://www.tcgplayer.com/product/130926)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/84751_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Delibird 38/149](https://www.tcgplayer.com/product/84751)<br>**Set:** Boundaries Crossed<br>**Rarity:** Uncommon ◆<br>**Market:** $0.38 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/84750_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Delibird 39/123](https://www.tcgplayer.com/product/84750)<br>**Set:** HeartGold SoulSilver<br>**Rarity:** Uncommon ◆<br>**Market:** $2.07 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/84749_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Delibird 006/017](https://www.tcgplayer.com/product/84749)<br>**Set:** POP Series 7<br>**Rarity:** Uncommon ◆<br>**Market:** $23.97 |

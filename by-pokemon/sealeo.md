@@ -4,14 +4,14 @@ English products: **14** across **13** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/590043_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Sealeo 044/191](https://www.tcgplayer.com/product/590043)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.15 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/241691_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Sealeo 038/198](https://www.tcgplayer.com/product/241691)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201227_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sealeo 51/236](https://www.tcgplayer.com/product/201227)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/97050_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Aqua's Sealeo 4/34](https://www.tcgplayer.com/product/97050)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $0.95 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201227_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Sealeo 51/236](https://www.tcgplayer.com/product/201227)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/97050_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Team Aqua's Sealeo 4/34](https://www.tcgplayer.com/product/97050)<br>**Set:** Double Crisis<br>**Rarity:** Common ●<br>**Market:** $0.96 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/95945_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Sealeo 47/160](https://www.tcgplayer.com/product/95945)<br>**Set:** XY - Primal Clash<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/91158_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Sealeo 25/106](https://www.tcgplayer.com/product/91158)<br>**Set:** XY - Flashfire<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/89797_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Team Aqua's Sealeo - 31/95](https://www.tcgplayer.com/product/89797)<br>**Set:** EX Team Magma vs Team Aqua<br>**Rarity:** Uncommon ◆<br>**Market:** $0.89 |

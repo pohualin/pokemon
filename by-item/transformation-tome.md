@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Transformation Tome 083/086](https://www.tcgplayer.com/product/693555)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/693555_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Transformation Tome 083/086](https://www.tcgplayer.com/product/693555)<br>**Set:** ME04: Chaos Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.14 |

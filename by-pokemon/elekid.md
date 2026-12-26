@@ -4,11 +4,11 @@ English products: **8** across **8** sets
 
 Unique designs: **8**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523671_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Elekid 059/182](https://www.tcgplayer.com/product/523671)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.23 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523671_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Elekid 059/182](https://www.tcgplayer.com/product/523671)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/85173_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Elekid (Delta Species) 48/101](https://www.tcgplayer.com/product/85173)<br>**Set:** EX Dragon Frontiers<br>**Rarity:** Common ●<br>**Market:** $1.27 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85172_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Elekid 21/102](https://www.tcgplayer.com/product/85172)<br>**Set:** Triumphant<br>**Rarity:** Rare ★<br>**Market:** $3.24 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85171_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Elekid 48/130](https://www.tcgplayer.com/product/85171)<br>**Set:** Diamond and Pearl<br>**Rarity:** Uncommon ◆<br>**Market:** $1.91 |

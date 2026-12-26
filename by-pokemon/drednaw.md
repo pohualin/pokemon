@@ -4,7 +4,7 @@ English products: **13** across **10** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -18,6 +18,6 @@ Unique designs: **11**
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/226424_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Drednaw 039/185](https://www.tcgplayer.com/product/226424)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/223750_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Drednaw - SWSH047](https://www.tcgplayer.com/product/223750)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.52 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/223074_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Drednaw VMAX (Secret) 75/73](https://www.tcgplayer.com/product/223074)<br>**Set:** Champion's Path<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $5.98 |
-| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/223068_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drednaw V (Full Art) 69/73](https://www.tcgplayer.com/product/223068)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.25 |
+| ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/223068_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Drednaw V (Full Art) 69/73](https://www.tcgplayer.com/product/223068)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.23 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/223010_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Drednaw VMAX 15/73](https://www.tcgplayer.com/product/223010)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.97 |
-| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/223009_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Drednaw V 14/73](https://www.tcgplayer.com/product/223009)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.65 |
+| ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/223009_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Drednaw V 14/73](https://www.tcgplayer.com/product/223009)<br>**Set:** Champion's Path<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.67 |

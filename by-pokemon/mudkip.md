@@ -4,16 +4,16 @@ English products: **26** across **20** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709971_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mudkip - 057](https://www.tcgplayer.com/product/709971)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $9.90 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709971_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mudkip - 057](https://www.tcgplayer.com/product/709971)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $10.78 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87605_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mudkip - 2004 (Reed Weichler) 59/109](https://www.tcgplayer.com/product/477406)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $9.77 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/87605_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mudkip - 59/109](https://www.tcgplayer.com/product/87605)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $7.64 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/253199_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Mudkip 062/264](https://www.tcgplayer.com/product/253199)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232333_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mudkip - 19/25 019/025](https://www.tcgplayer.com/product/232333)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.81 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/231460_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mudkip 059/109](https://www.tcgplayer.com/product/231460)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $3.30 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/232333_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Mudkip - 19/25 019/025](https://www.tcgplayer.com/product/232333)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.83 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/231460_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Mudkip 059/109](https://www.tcgplayer.com/product/231460)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $3.26 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/212046_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Mudkip - 33/160 (Sheen Holo) 033/160](https://www.tcgplayer.com/product/212046)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $11.64 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/170850_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Mudkip (33)](https://www.tcgplayer.com/product/170850)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $1.73 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/170849_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Mudkip (32)](https://www.tcgplayer.com/product/170849)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $1.94 |
@@ -24,7 +24,7 @@ Unique designs: **24**
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/96421_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Mudkip - XY38](https://www.tcgplayer.com/product/96421)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $20.93 |
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/95925_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Mudkip 33/160](https://www.tcgplayer.com/product/95925)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.51 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87616_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Mudkip Star 107/109](https://www.tcgplayer.com/product/87616)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2500.00 |
-| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87615_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Mudkip 116](https://www.tcgplayer.com/product/87615)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $3.94 |
+| ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87615_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Mudkip 116](https://www.tcgplayer.com/product/87615)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $4.01 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/87614_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Mudkip 80/106](https://www.tcgplayer.com/product/87614)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $11.60 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/87613_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Mudkip 011/017](https://www.tcgplayer.com/product/87613)<br>**Set:** POP Series 4<br>**Rarity:** Common ●<br>**Market:** $46.66 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/87612_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Mudkip - 058/100](https://www.tcgplayer.com/product/87612)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Common ●<br>**Market:** $5.04 |

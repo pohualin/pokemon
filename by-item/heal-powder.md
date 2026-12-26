@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heal Powder 104/105](https://www.tcgplayer.com/product/86039)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $1.21 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/86039_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Heal Powder 104/105](https://www.tcgplayer.com/product/86039)<br>**Set:** Neo Destiny<br>**Rarity:** Common ●<br>**Market:** $1.23 |

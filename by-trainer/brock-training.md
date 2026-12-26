@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197704_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Brock's Training 55/68](https://www.tcgplayer.com/product/197704)<br>**Set:** Hidden Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.32 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/197704_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Brock's Training 55/68](https://www.tcgplayer.com/product/197704)<br>**Set:** Hidden Fates<br>**Rarity:** Holo Rare ★<br>**Market:** $0.33 |

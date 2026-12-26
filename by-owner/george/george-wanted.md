@@ -2,7 +2,7 @@
 
 **Owner:** George — [collection](george-collection.md)
 
-**Last updated:** 2026-12-25
+**Last updated:** 2026-12-26
 
 The buy list for George's single cards. **6 missing designs** cost
 **~$51.40**; buying **every printing** (6 products) costs **~$51.40**. Market is
@@ -15,16 +15,16 @@ Owned cards are tracked separately in [george-collection.md](george-collection.m
 
 | Card | New designs | Design cost | All products | Product cost |
 |---|---|---|---|---|
-| Greninja ex | 1 | $12.57 | 1 | $12.57 |
+| Greninja ex | 1 | $12.81 | 1 | $12.81 |
 | Greninja V-UNION | 4 | $29.85 | 4 | $29.85 |
-| M Gardevoir EX | 1 | $29.30 | 1 | $29.30 |
-| **Total** | **6** | **$71.72** | **6** | **$71.72** |
+| M Gardevoir EX | 1 | $28.96 | 1 | $28.96 |
+| **Total** | **6** | **$71.62** | **6** | **$71.62** |
 
 ## Greninja ex — 1 design, 1 product
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg" width="55" alt="Greninja ex 148/128"></a> | A | 148/128 | Greninja ex | ME: 30th Celebration | Special Illustration Rare Gold | $12.57 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/716230_in_1000x1000.jpg" width="55" alt="Greninja ex 148/128"></a> | A | 148/128 | Greninja ex | ME: 30th Celebration | Special Illustration Rare Gold | $12.81 | New art |
 
 ## Greninja V-UNION — 4 designs, 4 products
 
@@ -41,7 +41,7 @@ Design letters follow the card reference note: [Greninja](../../by-pokemon/greni
 
 | Card | Design | Card # | Name | Set | Rarity | Market | Type |
 |---|---|---|---|---|---|---|---|
-| <a href="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg" width="55" alt="M Gardevoir EX 106/160"></a> | A | 106/160 | M Gardevoir EX | ME: 30th Celebration Classic Collection | Classic Collection | $29.30 | New art |
+| <a href="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg"><img src="https://tcgplayer-cdn.tcgplayer.com/product/96004_in_1000x1000.jpg" width="55" alt="M Gardevoir EX 106/160"></a> | A | 106/160 | M Gardevoir EX | ME: 30th Celebration Classic Collection | Classic Collection | $28.96 | New art |
 
 Design A per the card reference note: [Gardevoir](../../by-pokemon/gardevoir.md).
 The same design is also printed as XY - Primal Clash 106/160 (product 96004,

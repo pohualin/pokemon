@@ -6,9 +6,9 @@ Unique designs: **2**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-22 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Steven (Full Art) 95/98](https://www.tcgplayer.com/product/101517)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $38.57 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/101517_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Steven (Full Art) 95/98](https://www.tcgplayer.com/product/101517)<br>**Set:** XY - Ancient Origins<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $38.47 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/98126_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Steven 90/108](https://www.tcgplayer.com/product/98126)<br>**Set:** XY - Roaring Skies<br>**Rarity:** Uncommon ◆<br>**Market:** $0.31 |

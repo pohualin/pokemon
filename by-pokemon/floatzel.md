@@ -4,11 +4,11 @@ English products: **17** across **16** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Floatzel 058/182](https://www.tcgplayer.com/product/632871)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/632871_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Floatzel 058/182](https://www.tcgplayer.com/product/632871)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/509774_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Floatzel 049/197](https://www.tcgplayer.com/product/509774)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/487893_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Floatzel 047/198](https://www.tcgplayer.com/product/487893)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Uncommon ◆<br>**Market:** $0.07 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263738_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Floatzel 039/172](https://www.tcgplayer.com/product/263738)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
@@ -23,5 +23,5 @@ Unique designs: **17**
 | ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/85515_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Floatzel 16/95](https://www.tcgplayer.com/product/85515)<br>**Set:** Unleashed<br>**Rarity:** Rare ★<br>**Market:** $1.12 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/85514_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Floatzel 58](https://www.tcgplayer.com/product/85514)<br>**Set:** Supreme Victors<br>**Rarity:** Uncommon ◆<br>**Market:** $0.30 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/85513_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Floatzel 37/106](https://www.tcgplayer.com/product/85513)<br>**Set:** Great Encounters<br>**Rarity:** Uncommon ◆<br>**Market:** $0.77 |
-| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85512_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Floatzel 2/12](https://www.tcgplayer.com/product/85512)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.37 |
+| ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/85512_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Floatzel 2/12](https://www.tcgplayer.com/product/85512)<br>**Set:** DP Trainer Kit: Manaphy & Lucario<br>**Rarity:** Common ●<br>**Market:** $0.42 |
 | ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/85511_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Floatzel 26/130](https://www.tcgplayer.com/product/85511)<br>**Set:** Diamond and Pearl<br>**Rarity:** Rare ★<br>**Market:** $1.87 |

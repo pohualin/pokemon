@@ -4,19 +4,19 @@ English products: **41** across **31** sets
 
 Unique designs: **37**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709970_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torchic - 056](https://www.tcgplayer.com/product/709970)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.36 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632859_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Torchic 040/182](https://www.tcgplayer.com/product/632859)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/709970_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Torchic - 056](https://www.tcgplayer.com/product/709970)<br>**Set:** ME: Mega Evolution Promo<br>**Rarity:** Promo<br>**Market:** $5.67 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/632859_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Torchic 040/182](https://www.tcgplayer.com/product/632859)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89955_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torchic (Wizard World Chicago) 69/106](https://www.tcgplayer.com/product/630779)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Common ●<br>**Market:** $175.00 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89955_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Torchic 69/106](https://www.tcgplayer.com/product/89955)<br>**Set:** EX Emerald<br>**Rarity:** Common ●<br>**Market:** $0.86 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623449_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Torchic 022/159](https://www.tcgplayer.com/product/623449)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/623449_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Torchic 022/159](https://www.tcgplayer.com/product/623449)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89950_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Torchic - 2004 (Chris Fulop) 74/109](https://www.tcgplayer.com/product/477355)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $3.66 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/89950_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Torchic - 74/109](https://www.tcgplayer.com/product/89950)<br>**Set:** EX Ruby and Sapphire<br>**Rarity:** Common ●<br>**Market:** $2.28 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/275058_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Torchic - 2/12 002/012](https://www.tcgplayer.com/product/275058)<br>**Set:** McDonald's Promos 2016<br>**Rarity:** Promo<br>**Market:** $6.00 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232326_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Torchic - 11/25 011/025](https://www.tcgplayer.com/product/232326)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.57 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232326_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Torchic - 11/25 011/025](https://www.tcgplayer.com/product/232326)<br>**Set:** McDonald's 25th Anniversary Promos<br>**Rarity:** Promo<br>**Market:** $0.58 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/231471_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Torchic 074/109](https://www.tcgplayer.com/product/231471)<br>**Set:** First Partner Pack<br>**Rarity:** Promo<br>**Market:** $1.97 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/219235_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Torchic 022/189](https://www.tcgplayer.com/product/219235)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.33 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/212047_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Torchic - 25/160 (Sheen Holo) 025/160](https://www.tcgplayer.com/product/212047)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $9.95 |
@@ -35,8 +35,8 @@ Unique designs: **37**
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/95909_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Torchic 25/160](https://www.tcgplayer.com/product/95909)<br>**Set:** XY - Primal Clash<br>**Rarity:** Common ●<br>**Market:** $0.29 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/92184_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Torchic 12/111](https://www.tcgplayer.com/product/92184)<br>**Set:** XY - Furious Fists<br>**Rarity:** Common ●<br>**Market:** $0.35 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/89965_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Torchic Star 108/109](https://www.tcgplayer.com/product/89965)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4500.00 |
-| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89964_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Torchic RC5/RC25](https://www.tcgplayer.com/product/89964)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $10.39 |
-| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89963_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Torchic (15)](https://www.tcgplayer.com/product/89963)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $1.06 |
+| ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/89964_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Torchic RC5/RC25](https://www.tcgplayer.com/product/89964)<br>**Set:** Legendary Treasures: Radiant Collection<br>**Rarity:** Common ●<br>**Market:** $10.56 |
+| ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/89963_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Torchic (15)](https://www.tcgplayer.com/product/89963)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $1.08 |
 | ![Design Z\|300](https://tcgplayer-cdn.tcgplayer.com/product/89962_in_1000x1000.jpg) | **Design:** Z<br>**Card #:** [Torchic (14)](https://www.tcgplayer.com/product/89962)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $0.40 |
 | ![Design AA\|300](https://tcgplayer-cdn.tcgplayer.com/product/89961_in_1000x1000.jpg) | **Design:** AA<br>**Card #:** [Torchic 99/127](https://www.tcgplayer.com/product/89961)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $1.34 |
 | ![Design AB\|300](https://tcgplayer-cdn.tcgplayer.com/product/89960_in_1000x1000.jpg) | **Design:** AB<br>**Card #:** [Torchic 89/106](https://www.tcgplayer.com/product/89960)<br>**Set:** Great Encounters<br>**Rarity:** Common ●<br>**Market:** $2.81 |

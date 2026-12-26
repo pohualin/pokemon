@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589991_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lively Stadium 180/191](https://www.tcgplayer.com/product/589991)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/589991_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Lively Stadium 180/191](https://www.tcgplayer.com/product/589991)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |

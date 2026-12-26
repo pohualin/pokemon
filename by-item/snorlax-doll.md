@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523856_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Snorlax Doll 175/182](https://www.tcgplayer.com/product/523856)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523856_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Snorlax Doll 175/182](https://www.tcgplayer.com/product/523856)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.21 |

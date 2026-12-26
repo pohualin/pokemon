@@ -4,11 +4,11 @@ English products: **13** across **13** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/534466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skiploom 097/091](https://www.tcgplayer.com/product/534466)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.31 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/534466_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Skiploom 097/091](https://www.tcgplayer.com/product/534466)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.48 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/497413_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Skiploom 002/193](https://www.tcgplayer.com/product/497413)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89256_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skiploom - 2010 (Yuka Furusawa) 65/132](https://www.tcgplayer.com/product/480111)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.25 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/89256_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Skiploom 65/132](https://www.tcgplayer.com/product/89256)<br>**Set:** Secret Wonders<br>**Rarity:** Uncommon ◆<br>**Market:** $0.53 |
@@ -20,4 +20,4 @@ Unique designs: **12**
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/89255_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Skiploom 49/109](https://www.tcgplayer.com/product/89255)<br>**Set:** EX Team Rocket Returns<br>**Rarity:** Uncommon ◆<br>**Market:** $1.13 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/89254_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Skiploom 060/147](https://www.tcgplayer.com/product/89254)<br>**Set:** Aquapolis<br>**Rarity:** Uncommon ◆<br>**Market:** $34.53 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/89253_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Skiploom 52/64](https://www.tcgplayer.com/product/89253)<br>**Set:** Neo Revelation<br>**Rarity:** Common ●<br>**Market:** $2.45 |
-| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89252_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skiploom 049/111](https://www.tcgplayer.com/product/89252)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.48 |
+| ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/89252_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Skiploom 049/111](https://www.tcgplayer.com/product/89252)<br>**Set:** Neo Genesis<br>**Rarity:** Uncommon ◆<br>**Market:** $2.50 |

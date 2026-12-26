@@ -4,7 +4,7 @@ English products: **11** across **9** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,7 +15,7 @@ Unique designs: **11**
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/87762_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Nincada 10/124](https://www.tcgplayer.com/product/87762)<br>**Set:** Dragons Exalted<br>**Rarity:** Common ●<br>**Market:** $0.39 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/87761_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Nincada 117](https://www.tcgplayer.com/product/87761)<br>**Set:** Supreme Victors<br>**Rarity:** Common ●<br>**Market:** $1.35 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/87760_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Nincada 108/146](https://www.tcgplayer.com/product/87760)<br>**Set:** Legends Awakened<br>**Rarity:** Common ●<br>**Market:** $0.32 |
-| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87759_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nincada 67/107](https://www.tcgplayer.com/product/87759)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.45 |
+| ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/87759_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Nincada 67/107](https://www.tcgplayer.com/product/87759)<br>**Set:** EX Deoxys<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/87758_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Nincada - 68/97](https://www.tcgplayer.com/product/87758)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $4.73 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87757_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Nincada - 67/97](https://www.tcgplayer.com/product/87757)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.62 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87756_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Nincada - 66/97](https://www.tcgplayer.com/product/87756)<br>**Set:** EX Dragon<br>**Rarity:** Common ●<br>**Market:** $0.42 |

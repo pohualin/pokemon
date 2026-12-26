@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/97071_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Aqua Admin 25/34](https://www.tcgplayer.com/product/97071)<br>**Set:** Double Crisis<br>**Rarity:** Uncommon ◆<br>**Market:** $0.98 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/97071_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Team Aqua Admin 25/34](https://www.tcgplayer.com/product/97071)<br>**Set:** Double Crisis<br>**Rarity:** Uncommon ◆<br>**Market:** $0.97 |

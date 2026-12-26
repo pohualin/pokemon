@@ -4,14 +4,14 @@ English products: **15** across **12** sets
 
 Unique designs: **12**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escavalier (Poke Ball Pattern) 060/086](https://www.tcgplayer.com/product/642756)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.42 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escavalier (Poke Ball Pattern) 060/086](https://www.tcgplayer.com/product/642756)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.43 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escavalier (Master Ball Pattern) 060/086](https://www.tcgplayer.com/product/642683)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $11.07 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escavalier 060/086](https://www.tcgplayer.com/product/642514)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642595_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Escavalier - 138/086](https://www.tcgplayer.com/product/642595)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.22 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642514_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Escavalier 060/086](https://www.tcgplayer.com/product/642514)<br>**Set:** SV: Black Bolt<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642595_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Escavalier - 138/086](https://www.tcgplayer.com/product/642595)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $13.17 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623529_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Escavalier 102/159](https://www.tcgplayer.com/product/623529)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.06 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/263820_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Escavalier 101/172](https://www.tcgplayer.com/product/263820)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Rare ★<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/213002_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Escavalier - 80/101 (Championship Series) 080/101](https://www.tcgplayer.com/product/251202)<br>**Set:** League & Championship Cards<br>**Rarity:** Promo<br>**Market:** $10.52 |

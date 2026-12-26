@@ -4,22 +4,22 @@ English products: **24** across **20** sets
 
 Unique designs: **19**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/704790_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Shuppet 033/084](https://www.tcgplayer.com/product/704790)<br>**Set:** ME05: Pitch Black<br>**Rarity:** Common ●<br>**Market:** $0.20 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet (Energy Symbol Pattern) 090/217](https://www.tcgplayer.com/product/677062)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet (Dusk Ball) 090/217](https://www.tcgplayer.com/product/676922)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.22 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet (Dusk Ball) 090/217](https://www.tcgplayer.com/product/676922)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/675902_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Shuppet 090/217](https://www.tcgplayer.com/product/675902)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shuppet 059/159](https://www.tcgplayer.com/product/623486)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623486_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Shuppet 059/159](https://www.tcgplayer.com/product/623486)<br>**Set:** SV09: Journey Together<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shuppet 087/198](https://www.tcgplayer.com/product/515665)<br>**Set:** Trick or Trade BOOster Bundle 2023<br>**Rarity:** Common ●<br>**Market:** $0.13 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shuppet 087/198](https://www.tcgplayer.com/product/487952)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/487952_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Shuppet 087/198](https://www.tcgplayer.com/product/487952)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shuppet - 2018 (Magnus Pedersen) 63/168](https://www.tcgplayer.com/product/482018)<br>**Set:** World Championship Decks<br>**Rarity:** Common ●<br>**Market:** $1.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/170884_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Shuppet (63)](https://www.tcgplayer.com/product/170884)<br>**Set:** SM - Celestial Storm<br>**Rarity:** Common ●<br>**Market:** $0.24 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89198_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shuppet - 2007 (Jeremy Scharff-Kim) 40/100](https://www.tcgplayer.com/product/479730)<br>**Set:** World Championship Decks<br>**Rarity:** Uncommon ◆<br>**Market:** $1.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/89198_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Shuppet 40/100](https://www.tcgplayer.com/product/89198)<br>**Set:** EX Crystal Guardians<br>**Rarity:** Uncommon ◆<br>**Market:** $1.67 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283949_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shuppet 072/196](https://www.tcgplayer.com/product/283949)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.15 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/283949_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Shuppet 072/196](https://www.tcgplayer.com/product/283949)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/241723_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Shuppet 062/198](https://www.tcgplayer.com/product/241723)<br>**Set:** SWSH06: Chilling Reign<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/226471_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Shuppet 067/185](https://www.tcgplayer.com/product/226471)<br>**Set:** SWSH04: Vivid Voltage<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/197771_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Shuppet SV16/SV94](https://www.tcgplayer.com/product/197771)<br>**Set:** Hidden Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare Gold ✦<br>**Market:** $6.54 |
@@ -29,6 +29,6 @@ Unique designs: **19**
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/89201_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Shuppet 92/127](https://www.tcgplayer.com/product/89201)<br>**Set:** Platinum<br>**Rarity:** Common ●<br>**Market:** $0.61 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/89200_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Shuppet 110/132](https://www.tcgplayer.com/product/89200)<br>**Set:** Secret Wonders<br>**Rarity:** Common ●<br>**Market:** $0.46 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/89199_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Shuppet 61/108](https://www.tcgplayer.com/product/89199)<br>**Set:** EX Power Keepers<br>**Rarity:** Common ●<br>**Market:** $0.78 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89197_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shuppet 63/92](https://www.tcgplayer.com/product/89197)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $0.50 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/89197_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Shuppet 63/92](https://www.tcgplayer.com/product/89197)<br>**Set:** EX Legend Maker<br>**Rarity:** Common ●<br>**Market:** $0.51 |
 | ![Design R\|300](https://tcgplayer-cdn.tcgplayer.com/product/89196_in_1000x1000.jpg) | **Design:** R<br>**Card #:** [Shuppet 72/101](https://www.tcgplayer.com/product/89196)<br>**Set:** EX Hidden Legends<br>**Rarity:** Common ●<br>**Market:** $0.73 |
-| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89195_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shuppet 43/97](https://www.tcgplayer.com/product/89195)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $29.62 |
+| ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/89195_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Shuppet 43/97](https://www.tcgplayer.com/product/89195)<br>**Set:** EX Dragon<br>**Rarity:** Uncommon ◆<br>**Market:** $29.89 |

@@ -4,11 +4,11 @@ English products: **12** across **11** sets
 
 Unique designs: **11**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478019_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kricketune GG02/GG70](https://www.tcgplayer.com/product/478019)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $6.06 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/478019_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Kricketune GG02/GG70](https://www.tcgplayer.com/product/478019)<br>**Set:** SWSH: Crown Zenith: Galarian Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.99 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234047_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kricketune V - 006/163](https://www.tcgplayer.com/product/475973)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.85 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/234047_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Kricketune V 006/163](https://www.tcgplayer.com/product/234047)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.75 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/452028_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Kricketune V TG12/TG30](https://www.tcgplayer.com/product/452028)<br>**Set:** SWSH12: Silver Tempest Trainer Gallery<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.74 |

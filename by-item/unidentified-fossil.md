@@ -6,7 +6,7 @@ Unique designs: **7**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,5 +15,5 @@ Unique designs: **7**
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201327_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Unidentified Fossil 207/236](https://www.tcgplayer.com/product/201327)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Uncommon ◆<br>**Market:** $0.12 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/195275_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Unidentified Fossil 210/236](https://www.tcgplayer.com/product/195275)<br>**Set:** SM - Unified Minds<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/183959_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Unidentified Fossil 155/181](https://www.tcgplayer.com/product/183959)<br>**Set:** SM - Team Up<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/165778_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Unidentified Fossil 116/131](https://www.tcgplayer.com/product/165778)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.26 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/165778_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Unidentified Fossil 116/131](https://www.tcgplayer.com/product/165778)<br>**Set:** SM - Forbidden Light<br>**Rarity:** Uncommon ◆<br>**Market:** $0.25 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/157750_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Unidentified Fossil 134/156](https://www.tcgplayer.com/product/157750)<br>**Set:** SM - Ultra Prism<br>**Rarity:** Uncommon ◆<br>**Market:** $0.27 |

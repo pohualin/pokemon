@@ -6,8 +6,8 @@ Unique designs: **1**
 
 **Card type:** Stadium
 
-**Last updated:** 2026-12-23 01:59
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516719_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cycling Road 157/165](https://www.tcgplayer.com/product/516719)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516719_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Cycling Road 157/165](https://www.tcgplayer.com/product/516719)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

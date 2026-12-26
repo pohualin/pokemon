@@ -4,15 +4,15 @@ English products: **17** across **12** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642124_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Accelgor (Poke Ball Pattern) 009/086](https://www.tcgplayer.com/product/642369)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.36 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642124_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Accelgor (Poke Ball Pattern) 009/086](https://www.tcgplayer.com/product/642369)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.37 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642124_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Accelgor (Master Ball Pattern) 009/086](https://www.tcgplayer.com/product/642297)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $15.08 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642124_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Accelgor 009/086](https://www.tcgplayer.com/product/642124)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642124_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Accelgor 009/086](https://www.tcgplayer.com/product/642124)<br>**Set:** SV: White Flare<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642209_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Accelgor - 094/086](https://www.tcgplayer.com/product/642209)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $12.29 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623440_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Accelgor 013/159](https://www.tcgplayer.com/product/623440)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/623440_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Accelgor 013/159](https://www.tcgplayer.com/product/623440)<br>**Set:** SV09: Journey Together<br>**Rarity:** Uncommon ◆<br>**Market:** $0.09 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83460_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Accelgor - 2014 (Trent Orndorff) 11/108](https://www.tcgplayer.com/product/480813)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.39 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83460_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Accelgor - 2013 (Ian Whiton) 11/108](https://www.tcgplayer.com/product/480665)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $0.30 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/83460_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Accelgor 11/108](https://www.tcgplayer.com/product/83460)<br>**Set:** Dark Explorers<br>**Rarity:** Rare ★<br>**Market:** $1.75 |

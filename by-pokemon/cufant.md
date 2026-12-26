@@ -4,7 +4,7 @@ English products: **9** across **8** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card                                                                                  | Summary                                                                                                                                                                                  |
 | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -14,6 +14,6 @@ Unique designs: **9**
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/497566_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Cufant 149/193](https://www.tcgplayer.com/product/497566)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Common ●<br>**Market:** $0.13                    |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/253345_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Cufant 191/264](https://www.tcgplayer.com/product/253345)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.13                   |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/232523_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Cufant 049/072](https://www.tcgplayer.com/product/232523)<br>**Set:** Shining Fates<br>**Rarity:** Common ●<br>**Market:** $0.10                           |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cufant SV090/SV122](https://www.tcgplayer.com/product/232474)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare ✦<br>**Market:** $2.86 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/232474_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Cufant SV090/SV122](https://www.tcgplayer.com/product/232474)<br>**Set:** Shining Fates: Shiny Vault<br>**Rarity:** Shiny Holo Rare ✦<br>**Market:** $2.81 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/219395_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Cufant 131/189](https://www.tcgplayer.com/product/219395)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.11                 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/208447_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Cufant 136/202](https://www.tcgplayer.com/product/208447)<br>**Set:** SWSH01: Sword & Shield Base Set<br>**Rarity:** Common ●<br>**Market:** $0.15         |

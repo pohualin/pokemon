@@ -4,19 +4,19 @@ English products: **20** across **17** sets
 
 Unique designs: **18**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansear (Poke Ball Pattern) 014/086](https://www.tcgplayer.com/product/642374)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.19 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansear (Master Ball Pattern) 014/086](https://www.tcgplayer.com/product/642302)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.12 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansear (Poke Ball Pattern) 014/086](https://www.tcgplayer.com/product/642374)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.20 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansear (Master Ball Pattern) 014/086](https://www.tcgplayer.com/product/642302)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $3.05 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/642129_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pansear 014/086](https://www.tcgplayer.com/product/642129)<br>**Set:** SV: White Flare<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642214_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pansear - 099/086](https://www.tcgplayer.com/product/642214)<br>**Set:** SV: White Flare<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $8.88 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590020_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pansear 022/191](https://www.tcgplayer.com/product/590020)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/590020_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pansear 022/191](https://www.tcgplayer.com/product/590020)<br>**Set:** SV08: Surging Sparks<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/567247_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pansear 021/142](https://www.tcgplayer.com/product/567247)<br>**Set:** SV07: Stellar Crown<br>**Rarity:** Common ●<br>**Market:** $0.13 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/523621_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pansear 020/182](https://www.tcgplayer.com/product/523621)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/253137_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pansear 037/264](https://www.tcgplayer.com/product/253137)<br>**Set:** SWSH08: Fusion Strike<br>**Rarity:** Common ●<br>**Market:** $0.07 |
-| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219239_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pansear 026/189](https://www.tcgplayer.com/product/219239)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.13 |
+| ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/219239_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pansear 026/189](https://www.tcgplayer.com/product/219239)<br>**Set:** SWSH03: Darkness Ablaze<br>**Rarity:** Common ●<br>**Market:** $0.12 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/153054_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pansear - 21/114 (Energy Holo) 021/114](https://www.tcgplayer.com/product/153054)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $10.45 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138500_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Pansear 22/147](https://www.tcgplayer.com/product/138500)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Common ●<br>**Market:** $0.10 |
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/118872_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Pansear XY131](https://www.tcgplayer.com/product/118872)<br>**Set:** XY Promos<br>**Rarity:** Promo<br>**Market:** $1.57 |

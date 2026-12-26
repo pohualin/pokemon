@@ -6,7 +6,7 @@ Unique designs: **6**
 
 **Card type:** Supporter
 
-**Last updated:** 2026-12-24 02:01
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -17,8 +17,8 @@ Unique designs: **6**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (Mewtwo Stamped)](https://www.tcgplayer.com/product/219186)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.12 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#57 Charizard Stamped)](https://www.tcgplayer.com/product/219079)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.13 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#52 Charizard Stamped)](https://www.tcgplayer.com/product/219078)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.12 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#41 Charizard Stamped)](https://www.tcgplayer.com/product/219077)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.13 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#28 Charizard Stamped)](https://www.tcgplayer.com/product/219076)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.07 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#41 Charizard Stamped)](https://www.tcgplayer.com/product/219077)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.14 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau - 120/149 (#28 Charizard Stamped)](https://www.tcgplayer.com/product/219076)<br>**Set:** Battle Academy<br>**Rarity:** Promo<br>**Market:** $0.09 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau (19) (Alolan Ninetales Half-Deck) 120/149](https://www.tcgplayer.com/product/168218)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau (23) (Alolan Ninetales Half-Deck) 120/149](https://www.tcgplayer.com/product/168217)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/126992_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Hau (23) (Alolan Sandslash Half-Deck) 120/149](https://www.tcgplayer.com/product/168216)<br>**Set:** SM Trainer Kit: Alolan Sandslash & Alolan Ninetales<br>**Rarity:** Uncommon ◆<br>**Market:** $0.20 |

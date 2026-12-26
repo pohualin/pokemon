@@ -4,15 +4,15 @@ English products: **19** across **18** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654375_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Abomasnow ex - 036/132](https://www.tcgplayer.com/product/671626)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.05 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654375_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Abomasnow ex - 036/132](https://www.tcgplayer.com/product/654375)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.63 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Abomasnow ex - 157/132](https://www.tcgplayer.com/product/654496)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.43 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654375_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Abomasnow ex - 036/132](https://www.tcgplayer.com/product/671626)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Double Rare Black ★★<br>**Market:** $2.04 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/654375_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Mega Abomasnow ex - 036/132](https://www.tcgplayer.com/product/654375)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.64 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/654496_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Mega Abomasnow ex - 157/132](https://www.tcgplayer.com/product/654496)<br>**Set:** ME01: Mega Evolution<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.47 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/632873_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Abomasnow 060/182](https://www.tcgplayer.com/product/632873)<br>**Set:** SV10: Destined Rivals<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534472_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abomasnow 101/091](https://www.tcgplayer.com/product/534472)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.19 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/534472_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Abomasnow 101/091](https://www.tcgplayer.com/product/534472)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $2.27 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/497422_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Abomasnow 011/193](https://www.tcgplayer.com/product/497422)<br>**Set:** SV02: Paldea Evolved<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/283917_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Abomasnow 043/196](https://www.tcgplayer.com/product/283917)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.10 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/241659_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Abomasnow - 010/198 (Holiday Calendar)](https://www.tcgplayer.com/product/283285)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.58 |

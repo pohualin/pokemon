@@ -4,19 +4,19 @@ English products: **32** across **24** sets
 
 Unique designs: **27**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662156_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Empoleon ex - 114/094](https://www.tcgplayer.com/product/662156)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.36 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Empoleon ex - 070/094](https://www.tcgplayer.com/product/662155)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.55 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/662156_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Empoleon ex - 114/094](https://www.tcgplayer.com/product/662156)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $1.35 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/662155_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Empoleon ex - 070/094](https://www.tcgplayer.com/product/662155)<br>**Set:** ME02: Phantasmal Flames<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.60 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85198_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Empoleon - 2008 (Dylan Lefavour) 17/100](https://www.tcgplayer.com/product/479783)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $2.76 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/85198_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Empoleon 17/100](https://www.tcgplayer.com/product/85198)<br>**Set:** Majestic Dawn<br>**Rarity:** Rare ★<br>**Market:** $2.42 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85197_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Empoleon - 2007 (Akira Miyazaki) 4/130](https://www.tcgplayer.com/product/479547)<br>**Set:** World Championship Decks<br>**Rarity:** Rare ★<br>**Market:** $5.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/85197_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Empoleon 4/130](https://www.tcgplayer.com/product/85197)<br>**Set:** Diamond and Pearl<br>**Rarity:** Holo Rare ★<br>**Market:** $32.64 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234182_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Empoleon V - 040/163](https://www.tcgplayer.com/product/475997)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $79.13 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234182_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Empoleon V 040/163](https://www.tcgplayer.com/product/234182)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.69 |
-| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263736_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Empoleon - 037/172 (Cosmos Holo)](https://www.tcgplayer.com/product/448614)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $0.96 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/234182_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Empoleon V 040/163](https://www.tcgplayer.com/product/234182)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.70 |
+| ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263736_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Empoleon - 037/172 (Cosmos Holo)](https://www.tcgplayer.com/product/448614)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Holo Rare ★<br>**Market:** $1.06 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/263736_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Empoleon 037/172](https://www.tcgplayer.com/product/263736)<br>**Set:** SWSH09: Brilliant Stars<br>**Rarity:** Holo Rare ★<br>**Market:** $0.38 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/238555_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Empoleon V - SWSH108](https://www.tcgplayer.com/product/238555)<br>**Set:** SWSH: Sword & Shield Promo Cards<br>**Rarity:** Promo<br>**Market:** $0.78 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/234043_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Empoleon V (Alternate Full Art) 146/163](https://www.tcgplayer.com/product/234043)<br>**Set:** SWSH05: Battle Styles<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $60.19 |
@@ -34,7 +34,7 @@ Unique designs: **27**
 | ![Design S\|300](https://tcgplayer-cdn.tcgplayer.com/product/85207_in_1000x1000.jpg) | **Design:** S<br>**Card #:** [Empoleon LV.X - DP11](https://www.tcgplayer.com/product/85207)<br>**Set:** Diamond and Pearl Promos<br>**Rarity:** Promo<br>**Market:** $169.86 |
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/85206_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Empoleon LV.X 120/130](https://www.tcgplayer.com/product/85206)<br>**Set:** Diamond and Pearl<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $89.99 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/85205_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Empoleon FB 27](https://www.tcgplayer.com/product/85205)<br>**Set:** Supreme Victors<br>**Rarity:** Rare ★<br>**Market:** $7.19 |
-| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85204_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Empoleon 35/113](https://www.tcgplayer.com/product/85204)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $6.51 |
+| ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/85204_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Empoleon 35/113](https://www.tcgplayer.com/product/85204)<br>**Set:** Legendary Treasures<br>**Rarity:** Rare ★<br>**Market:** $6.49 |
 | ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/85203_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Empoleon (117 Secret Rare) 117/116](https://www.tcgplayer.com/product/85203)<br>**Set:** Plasma Freeze<br>**Rarity:** Secret Rare Gold ★<br>**Market:** $499.99 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/85202_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Empoleon - BW56](https://www.tcgplayer.com/product/85202)<br>**Set:** Black and White Promos<br>**Rarity:** Promo<br>**Market:** $14.22 |
 | ![Design Y\|300](https://tcgplayer-cdn.tcgplayer.com/product/85201_in_1000x1000.jpg) | **Design:** Y<br>**Card #:** [Empoleon 29/108](https://www.tcgplayer.com/product/85201)<br>**Set:** Dark Explorers<br>**Rarity:** Holo Rare ★<br>**Market:** $6.22 |

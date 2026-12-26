@@ -6,7 +6,7 @@ Unique designs: **2**
 
 **Card type:** Item
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,4 +15,4 @@ Unique designs: **2**
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523861_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Techno Radar - 180/182](https://www.tcgplayer.com/product/577593)<br>**Set:** Prize Pack Series Cards<br>**Rarity:** Uncommon ◆<br>**Market:** $0.11 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/523861_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Techno Radar 180/182](https://www.tcgplayer.com/product/523861)<br>**Set:** SV04: Paradox Rift<br>**Rarity:** Uncommon ◆<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Techno Radar (Poke Ball Pattern) 130/131](https://www.tcgplayer.com/product/610636)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.24 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Techno Radar 130/131](https://www.tcgplayer.com/product/610485)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.04 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610485_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Techno Radar 130/131](https://www.tcgplayer.com/product/610485)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Uncommon ◆<br>**Market:** $0.05 |

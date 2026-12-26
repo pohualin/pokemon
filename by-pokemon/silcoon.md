@@ -4,11 +4,11 @@ English products: **11** across **9** sets
 
 Unique designs: **9**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Energy Symbol Pattern) 012/217](https://www.tcgplayer.com/product/677001)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Energy Symbol Pattern) 012/217](https://www.tcgplayer.com/product/677001)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.18 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon (Love Ball) 012/217](https://www.tcgplayer.com/product/676861)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.19 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675824_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Silcoon 012/217](https://www.tcgplayer.com/product/675824)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/283871_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Silcoon 007/196](https://www.tcgplayer.com/product/283871)<br>**Set:** SWSH11: Lost Origin<br>**Rarity:** Uncommon ◆<br>**Market:** $0.17 |

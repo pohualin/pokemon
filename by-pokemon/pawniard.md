@@ -4,20 +4,20 @@ English products: **29** across **20** sets
 
 Unique designs: **24**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675958_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pawniard (Energy Symbol Pattern) 146/217](https://www.tcgplayer.com/product/677106)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.17 |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675958_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pawniard (Quick Ball) 146/217](https://www.tcgplayer.com/product/676966)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.21 |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675958_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pawniard 146/217](https://www.tcgplayer.com/product/675958)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.16 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/675958_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Pawniard 146/217](https://www.tcgplayer.com/product/675958)<br>**Set:** ME: Ascended Heroes<br>**Rarity:** Common ●<br>**Market:** $0.14 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642515_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawniard (Poke Ball Pattern) 064/086](https://www.tcgplayer.com/product/642757)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.25 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642515_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawniard (Master Ball Pattern) 064/086](https://www.tcgplayer.com/product/642684)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.90 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642515_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawniard (Master Ball Pattern) 064/086](https://www.tcgplayer.com/product/642684)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $1.91 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/642515_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Pawniard 064/086](https://www.tcgplayer.com/product/642515)<br>**Set:** SV: Black Bolt<br>**Rarity:** Common ●<br>**Market:** $0.07 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642596_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pawniard - 142/086](https://www.tcgplayer.com/product/642596)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.33 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/642596_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Pawniard - 142/086](https://www.tcgplayer.com/product/642596)<br>**Set:** SV: Black Bolt<br>**Rarity:** Illustration Rare Gold ★<br>**Market:** $5.43 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509935_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pawniard - 148/197 (Cosmos Holo)](https://www.tcgplayer.com/product/562090)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Promo<br>**Market:** $0.27 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/509935_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Pawniard 148/197](https://www.tcgplayer.com/product/509935)<br>**Set:** SV03: Obsidian Flames<br>**Rarity:** Common ●<br>**Market:** $0.12 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/556854_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawniard - Darkrai Deck 111](https://www.tcgplayer.com/product/556854)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.12 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/556854_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Pawniard - Darkrai Deck 111](https://www.tcgplayer.com/product/556854)<br>**Set:** Battle Academy 2024<br>**Rarity:** Promo<br>**Market:** $0.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/535126_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Pawniard 185/091](https://www.tcgplayer.com/product/535126)<br>**Set:** SV: Paldean Fates<br>**Rarity:** Shiny Rare Gold ✦<br>**Market:** $3.61 |
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/488021_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Pawniard 132/198](https://www.tcgplayer.com/product/488021)<br>**Set:** SV01: Scarlet & Violet Base Set<br>**Rarity:** Common ●<br>**Market:** $0.09 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/478230_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Pawniard (92) 092/159](https://www.tcgplayer.com/product/478230)<br>**Set:** SWSH: Crown Zenith<br>**Rarity:** Common ●<br>**Market:** $0.19 |
@@ -35,5 +35,5 @@ Unique designs: **24**
 | ![Design T\|300](https://tcgplayer-cdn.tcgplayer.com/product/87971_in_1000x1000.jpg) | **Design:** T<br>**Card #:** [Pawniard (72)](https://www.tcgplayer.com/product/87971)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.28 |
 | ![Design U\|300](https://tcgplayer-cdn.tcgplayer.com/product/87970_in_1000x1000.jpg) | **Design:** U<br>**Card #:** [Pawniard (71)](https://www.tcgplayer.com/product/87970)<br>**Set:** Plasma Freeze<br>**Rarity:** Common ●<br>**Market:** $0.25 |
 | ![Design V\|300](https://tcgplayer-cdn.tcgplayer.com/product/87969_in_1000x1000.jpg) | **Design:** V<br>**Card #:** [Pawniard 78/108](https://www.tcgplayer.com/product/87969)<br>**Set:** Dark Explorers<br>**Rarity:** Common ●<br>**Market:** $0.37 |
-| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87968_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Pawniard (81)](https://www.tcgplayer.com/product/87968)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.55 |
+| ![Design W\|300](https://tcgplayer-cdn.tcgplayer.com/product/87968_in_1000x1000.jpg) | **Design:** W<br>**Card #:** [Pawniard (81)](https://www.tcgplayer.com/product/87968)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.56 |
 | ![Design X\|300](https://tcgplayer-cdn.tcgplayer.com/product/87967_in_1000x1000.jpg) | **Design:** X<br>**Card #:** [Pawniard (75)](https://www.tcgplayer.com/product/87967)<br>**Set:** Noble Victories<br>**Rarity:** Common ●<br>**Market:** $0.37 |

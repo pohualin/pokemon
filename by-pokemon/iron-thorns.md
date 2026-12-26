@@ -4,7 +4,7 @@ English products: **11** across **8** sets
 
 Unique designs: **5**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -15,7 +15,7 @@ Unique designs: **5**
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/610387_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Iron Thorns ex 032/131](https://www.tcgplayer.com/product/610387)<br>**Set:** SV: Prismatic Evolutions<br>**Rarity:** Double Rare Black ★★<br>**Market:** $0.74 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542806_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Thorns - 062/162 (Cosmos Holo)](https://www.tcgplayer.com/product/604490)<br>**Set:** Miscellaneous Cards & Products<br>**Rarity:** Rare ★<br>**Market:** $2.94 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542806_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Thorns - 062/162](https://www.tcgplayer.com/product/543961)<br>**Set:** Deck Exclusives<br>**Rarity:** Rare ★<br>**Market:** $0.21 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542806_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Thorns 062/162](https://www.tcgplayer.com/product/542806)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.16 |
-| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550240_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Thorns ex - 196/167](https://www.tcgplayer.com/product/550240)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.56 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098 (Pokemon Center)](https://www.tcgplayer.com/product/543949)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $33.96 |
-| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098](https://www.tcgplayer.com/product/543948)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.87 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/542806_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Iron Thorns 062/162](https://www.tcgplayer.com/product/542806)<br>**Set:** SV05: Temporal Forces<br>**Rarity:** Rare ★<br>**Market:** $0.17 |
+| ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/550240_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Iron Thorns ex - 196/167](https://www.tcgplayer.com/product/550240)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $4.55 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098 (Pokemon Center)](https://www.tcgplayer.com/product/543949)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $34.10 |
+| ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/543948_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Iron Thorns - 098](https://www.tcgplayer.com/product/543948)<br>**Set:** SV: Scarlet & Violet Promo Cards<br>**Rarity:** Promo<br>**Market:** $1.88 |

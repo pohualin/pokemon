@@ -4,7 +4,7 @@ English products: **12** across **8** sets
 
 Unique designs: **10**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
@@ -19,4 +19,4 @@ Unique designs: **10**
 | ![Design G\|300](https://tcgplayer-cdn.tcgplayer.com/product/173383_in_1000x1000.jpg) | **Design:** G<br>**Card #:** [Tapu Fini - SM92](https://www.tcgplayer.com/product/173383)<br>**Set:** SM Promos<br>**Rarity:** Promo<br>**Market:** $2.37 |
 | ![Design H\|300](https://tcgplayer-cdn.tcgplayer.com/product/138521_in_1000x1000.jpg) | **Design:** H<br>**Card #:** [Tapu Fini GX (Secret) 152/147](https://www.tcgplayer.com/product/138521)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Rainbow Rare Silver ★<br>**Market:** $15.21 |
 | ![Design I\|300](https://tcgplayer-cdn.tcgplayer.com/product/138520_in_1000x1000.jpg) | **Design:** I<br>**Card #:** [Tapu Fini GX (Full Art) 133/147](https://www.tcgplayer.com/product/138520)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $5.66 |
-| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138519_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tapu Fini GX 39/147](https://www.tcgplayer.com/product/138519)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.21 |
+| ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/138519_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Tapu Fini GX 39/147](https://www.tcgplayer.com/product/138519)<br>**Set:** SM - Burning Shadows<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.24 |

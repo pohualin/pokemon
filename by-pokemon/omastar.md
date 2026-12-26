@@ -4,13 +4,13 @@ English products: **17** across **15** sets
 
 Unique designs: **17**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
 | ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/516702_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Omastar 139/165](https://www.tcgplayer.com/product/516702)<br>**Set:** SV: Scarlet & Violet 151<br>**Rarity:** Rare ★<br>**Market:** $0.28 |
-| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omastar V (Full Art) 174/195](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.83 |
-| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451668_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omastar V 035/195](https://www.tcgplayer.com/product/451668)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.73 |
+| ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451822_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Omastar V (Full Art) 174/195](https://www.tcgplayer.com/product/451822)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $2.85 |
+| ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/451668_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Omastar V 035/195](https://www.tcgplayer.com/product/451668)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Ultra Rare Silver ★★<br>**Market:** $0.72 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/183854_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Omastar 76/181](https://www.tcgplayer.com/product/183854)<br>**Set:** SM - Team Up<br>**Rarity:** Holo Rare ★<br>**Market:** $1.24 |
 | ![Design E\|300](https://tcgplayer-cdn.tcgplayer.com/product/117781_in_1000x1000.jpg) | **Design:** E<br>**Card #:** [Omastar BREAK 19/124](https://www.tcgplayer.com/product/117781)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare BREAK BREAK<br>**Market:** $3.13 |
 | ![Design F\|300](https://tcgplayer-cdn.tcgplayer.com/product/117780_in_1000x1000.jpg) | **Design:** F<br>**Card #:** [Omastar 18/124](https://www.tcgplayer.com/product/117780)<br>**Set:** XY - Fates Collide<br>**Rarity:** Rare ★<br>**Market:** $0.38 |
@@ -20,8 +20,8 @@ Unique designs: **17**
 | ![Design J\|300](https://tcgplayer-cdn.tcgplayer.com/product/87869_in_1000x1000.jpg) | **Design:** J<br>**Card #:** [Omastar 20/108](https://www.tcgplayer.com/product/87869)<br>**Set:** EX Power Keepers<br>**Rarity:** Rare ★<br>**Market:** $1.90 |
 | ![Design K\|300](https://tcgplayer-cdn.tcgplayer.com/product/87868_in_1000x1000.jpg) | **Design:** K<br>**Card #:** [Omastar 23/92](https://www.tcgplayer.com/product/87868)<br>**Set:** EX Legend Maker<br>**Rarity:** Rare ★<br>**Market:** $2.70 |
 | ![Design L\|300](https://tcgplayer-cdn.tcgplayer.com/product/87867_in_1000x1000.jpg) | **Design:** L<br>**Card #:** [Omastar 058/110](https://www.tcgplayer.com/product/87867)<br>**Set:** Legendary Collection<br>**Rarity:** Uncommon ◆<br>**Market:** $2.59 |
-| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87866_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Omastar 43/75](https://www.tcgplayer.com/product/87866)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $4.87 |
+| ![Design M\|300](https://tcgplayer-cdn.tcgplayer.com/product/87866_in_1000x1000.jpg) | **Design:** M<br>**Card #:** [Omastar 43/75](https://www.tcgplayer.com/product/87866)<br>**Set:** Neo Discovery<br>**Rarity:** Uncommon ◆<br>**Market:** $4.89 |
 | ![Design N\|300](https://tcgplayer-cdn.tcgplayer.com/product/87864_in_1000x1000.jpg) | **Design:** N<br>**Card #:** [Omastar 023/144](https://www.tcgplayer.com/product/87864)<br>**Set:** Skyridge<br>**Rarity:** Rare ★<br>**Market:** $33.86 |
 | ![Design O\|300](https://tcgplayer-cdn.tcgplayer.com/product/87863_in_1000x1000.jpg) | **Design:** O<br>**Card #:** [Omastar 19/100](https://www.tcgplayer.com/product/87863)<br>**Set:** EX Sandstorm<br>**Rarity:** Rare ★<br>**Market:** $2.11 |
 | ![Design P\|300](https://tcgplayer-cdn.tcgplayer.com/product/84635_in_1000x1000.jpg) | **Design:** P<br>**Card #:** [Dark Omastar 019/105](https://www.tcgplayer.com/product/84635)<br>**Set:** Neo Destiny<br>**Rarity:** Rare ★<br>**Market:** $59.20 |
-| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/44442_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Omastar 40/62](https://www.tcgplayer.com/product/44442)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $6.60 |
+| ![Design Q\|300](https://tcgplayer-cdn.tcgplayer.com/product/44442_in_1000x1000.jpg) | **Design:** Q<br>**Card #:** [Omastar 40/62](https://www.tcgplayer.com/product/44442)<br>**Set:** Fossil<br>**Rarity:** Uncommon ◆<br>**Market:** $6.58 |

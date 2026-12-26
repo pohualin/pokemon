@@ -4,11 +4,11 @@ English products: **14** across **11** sets
 
 Unique designs: **14**
 
-**Last updated:** 2026-12-25 01:58
+**Last updated:** 2026-12-26 01:59
 
 | Card | Summary |
 | --- | --- |
-| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550096_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glalie 052/167](https://www.tcgplayer.com/product/550096)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.18 |
+| ![Design A\|300](https://tcgplayer-cdn.tcgplayer.com/product/550096_in_1000x1000.jpg) | **Design:** A<br>**Card #:** [Glalie 052/167](https://www.tcgplayer.com/product/550096)<br>**Set:** SV06: Twilight Masquerade<br>**Rarity:** Uncommon ◆<br>**Market:** $0.19 |
 | ![Design B\|300](https://tcgplayer-cdn.tcgplayer.com/product/451679_in_1000x1000.jpg) | **Design:** B<br>**Card #:** [Glalie 042/195](https://www.tcgplayer.com/product/451679)<br>**Set:** SWSH12: Silver Tempest<br>**Rarity:** Uncommon ◆<br>**Market:** $0.15 |
 | ![Design C\|300](https://tcgplayer-cdn.tcgplayer.com/product/201224_in_1000x1000.jpg) | **Design:** C<br>**Card #:** [Glalie 48/236](https://www.tcgplayer.com/product/201224)<br>**Set:** SM - Cosmic Eclipse<br>**Rarity:** Rare ★<br>**Market:** $0.33 |
 | ![Design D\|300](https://tcgplayer-cdn.tcgplayer.com/product/130932_in_1000x1000.jpg) | **Design:** D<br>**Card #:** [Glalie 32/145](https://www.tcgplayer.com/product/130932)<br>**Set:** SM - Guardians Rising<br>**Rarity:** Uncommon ◆<br>**Market:** $0.23 |
